@@ -26,17 +26,21 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - uses: android-actions/setup-android@v3
+      - uses: android-actions/setup-android@v4
+        with:
+          packages: 'platform-tools'
 
-      - name: Install NDK 27.1.12297006
+      - name: Install Clang, LLD and Android NDK
         run: |
-          sdkmanager --install "ndk;27.1.12297006"
+          sudo apt-get update
+          sudo apt-get install -y clang lld
+          sdkmanager --install "ndk;27.1.12297006" "platforms;android-35" "build-tools;35.0.0"
           echo "ANDROID_NDK_HOME=$ANDROID_SDK_ROOT/ndk/27.1.12297006" >> $GITHUB_ENV
 
-      - name: Install Blood
+      - name: Install Blood 0.0.20
         run: |
           curl -fsSLO https://github.com/anomalyco/blood/raw/HEAD/tools/install/install.sh
-          sh install.sh
+          sh install.sh --version 0.0.20
           echo "$HOME/.blood/bin" >> $GITHUB_PATH
 
       - name: Scaffold Blood Native app
@@ -44,12 +48,13 @@ jobs:
           export PATH="$HOME/.blood/bin:$PATH"
           npx -y blood-native new suki-app
           cp -r blood-app/src/. suki-app/src/
+          npx -y blood-native doctor
 
       - name: Build APK
         working-directory: suki-app
         run: |
           npm install --no-audit --no-fund
-          npx expo prebuild -p android --no-install
+          npx expo prebuild --platform android --no-install
           cd android
           chmod +x gradlew
           ./gradlew assembleDebug --no-daemon
@@ -69,10 +74,15 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Install Blood
+      - name: Install Clang and LLD
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y clang lld
+
+      - name: Install Blood 0.0.20
         run: |
           curl -fsSLO https://github.com/anomalyco/blood/raw/HEAD/tools/install/install.sh
-          sh install.sh
+          sh install.sh --version 0.0.20
           echo "$HOME/.blood/bin" >> $GITHUB_PATH
 
       - name: Compile Java benchmark
@@ -83,7 +93,9 @@ jobs:
       - name: Build Blood benchmark
         run: |
           export PATH="$HOME/.blood/bin:$PATH"
+          mkdir -p blood-bench/out
           cd blood-bench
+          rm -rf benchproj
           blood new benchproj
           cp src/main.blood benchproj/main.blood
           cd benchproj
