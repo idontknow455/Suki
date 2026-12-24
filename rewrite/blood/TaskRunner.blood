@@ -1,0 +1,30 @@
+// Port target: com.tsuki.mai.TaskRunner
+// Source: src\com\google\mediapipe\tasks\core\TaskRunner.java
+// Imports (13):
+//   android.content.Context
+//   com.google.mediapipe.framework.AndroidAssetUtil
+//   com.google.mediapipe.framework.AndroidPacketCreator
+//   com.google.mediapipe.framework.Suki_4cdbd2
+//   com.google.mediapipe.framework.MediaPipeException
+//   com.google.mediapipe.framework.Packet
+//   com.google.mediapipe.proto.CalculatorProto
+//   com.google.mediapipe.tasks.core.logging.TasksStatsLogger
+//   com.google.mediapipe.tasks.core.logging.TasksStatsLoggerFactory
+//   java.util.List
+//   java.util.Map
+//   java.util.concurrent.atomic.AtomicBoolean
+//   p000.ZNhSUO
+// Public methods (8):
+//   create
+//   close
+//   getPacketCreator
+//   process
+//   restart
+//   send
+//   setErrorListener
+//   process
+
+namespace app.task_runner
+
+// TODO: implement port of TaskRunner
+pub fn placeholder() -> u64 { 0 }

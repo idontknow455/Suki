@@ -1,0 +1,13 @@
+// Port target: com.tsuki.mai.SkipButtonClick
+// Source: src\com\tsuki\mai\playback\SkipButtonClick.java
+// Imports (2):
+//   support.Support_7dc2da
+//   support.SupportTostring_a86e5b
+// Public methods (2):
+//   get
+//   f6rOkeW
+
+namespace app.skip_button_click
+
+// TODO: implement port of SkipButtonClick
+pub fn placeholder() -> u64 { 0 }

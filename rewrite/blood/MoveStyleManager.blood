@@ -1,0 +1,20 @@
+// Port target: com.tsuki.mai.MoveStyleManager
+// Source: src\com\tsuki\mai\p006ui\MoveStyleManager.java
+// Imports (5):
+//   android.content.Context
+//   android.content.SharedPreferences
+//   support.SupportCgcjahsiim_3c7454
+//   support.SupportUgssdblux_75f6ef
+//   support.SupportA05t2pmh_c9af92
+// Public methods (6):
+//   CGCJaHsiIM
+//   UHRdfFZU
+//   gF9zmS4
+//   observeIsTransformStyle
+//   GNJJJSAf
+//   VjuiSz15
+
+namespace app.move_style_manager
+
+// TODO: implement port of MoveStyleManager
+pub fn placeholder() -> u64 { 0 }

@@ -1,0 +1,14 @@
+// Port target: com.tsuki.mai.EditorBackend
+// Source: src\com\tsuki\mai\scripts\EditorBackend.java
+// Imports (4):
+//   android.app.Activity
+//   android.graphics.Bitmap
+//   java.util.List
+//   java.util.Map
+// Public methods (0):
+
+
+namespace app.editor_backend
+
+// TODO: implement port of EditorBackend
+pub fn placeholder() -> u64 { 0 }

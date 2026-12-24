@@ -1,0 +1,51 @@
+// Port target: com.tsuki.mai.Environment
+// Source: src\com\google\p005ai\edge\litert\Environment.java
+// Imports (13):
+//   android.content.Context
+//   java.io.File
+//   java.util.ArrayList
+//   java.util.Iterator
+//   java.util.LinkedHashMap
+//   java.util.Map
+//   java.util.Set
+//   p000.BVWVeKmIb
+//   p000.Da39ps
+//   p000.LQieKsISC
+//   p000.rFNUJbAal
+//   p000.vughN
+//   p000.xYdseCv
+// Public methods (29):
+//   getEntries
+//   getValue
+//   create
+//   nativeCreate
+//   nativeDestroy
+//   nativeGetAvailableAccelerators
+//   destroy
+//   getAvailableAccelerators
+//   nativeDestroy
+//   nativeGetAvailableAccelerators
+//   create
+//   create
+//   create
+//   create
+//   create
+//   create
+//   create
+//   create
+//   create
+//   create
+//   create
+//   create
+//   create
+//   create
+//   create
+//   create
+//   create
+//   create
+//   create
+
+namespace app.environment
+
+// TODO: implement port of Environment
+pub fn placeholder() -> u64 { 0 }

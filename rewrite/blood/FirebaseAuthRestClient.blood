@@ -1,0 +1,25 @@
+// Port target: com.tsuki.mai.FirebaseAuthRestClient
+// Source: src\com\tsuki\mai\auth\FirebaseAuthRestClient.java
+// Imports (11):
+//   android.content.Context
+//   android.util.Log
+//   java.io.BufferedReader
+//   java.io.InputStream
+//   java.io.InputStreamReader
+//   java.io.OutputStream
+//   java.net.HttpURLConnection
+//   java.net.URL
+//   java.net.URLEncoder
+//   java.nio.charset.StandardCharsets
+//   org.json.JSONObject
+// Public methods (5):
+//   ensureValidSession
+//   refreshIdToken
+//   signInAnonymously
+//   linkEmailPassword
+//   linkGoogleIdToken
+
+namespace app.firebase_auth_rest_client
+
+// TODO: implement port of FirebaseAuthRestClient
+pub fn placeholder() -> u64 { 0 }

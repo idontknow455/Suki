@@ -1,0 +1,11 @@
+// Port target: com.tsuki.mai.TaskResult
+// Source: src\com\google\mediapipe\tasks\core\TaskResult.java
+// Imports (0):
+
+// Public methods (0):
+
+
+namespace app.task_result
+
+// TODO: implement port of TaskResult
+pub fn placeholder() -> u64 { 0 }

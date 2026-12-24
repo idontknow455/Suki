@@ -15,7 +15,7 @@ import p000.VSC5IsCPU;
 import p000.WmKiLjjMF;
 import p000.ePGx5;
 import p000.favAhDHu;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.mwBAfJ;
 import p000.oOwmwT;
 import p000.sUMaKo;
@@ -52,10 +52,10 @@ public class FirebaseCommonRegistrar implements ComponentRegistrar {
         arrayList.add(P7QN3tBz.K9OlLG("device-name", f6rOkeW(Build.PRODUCT)));
         arrayList.add(P7QN3tBz.K9OlLG("device-model", f6rOkeW(Build.DEVICE)));
         arrayList.add(P7QN3tBz.K9OlLG("device-brand", f6rOkeW(Build.BRAND)));
-        arrayList.add(P7QN3tBz.v1apS("android-target-sdk", new hLre3N(4)));
-        arrayList.add(P7QN3tBz.v1apS("android-min-sdk", new hLre3N(5)));
-        arrayList.add(P7QN3tBz.v1apS("android-platform", new hLre3N(6)));
-        arrayList.add(P7QN3tBz.v1apS("android-installer", new hLre3N(7)));
+        arrayList.add(P7QN3tBz.v1apS("android-target-sdk", new NetworkCallback_dd8298(4)));
+        arrayList.add(P7QN3tBz.v1apS("android-min-sdk", new NetworkCallback_dd8298(5)));
+        arrayList.add(P7QN3tBz.v1apS("android-platform", new NetworkCallback_dd8298(6)));
+        arrayList.add(P7QN3tBz.v1apS("android-installer", new NetworkCallback_dd8298(7)));
         try {
             sUMaKo.AAWjF6fH.getClass();
             str = "2.2.10";

@@ -1,7 +1,7 @@
 package com.google.mediapipe.framework.image;
 
 import android.graphics.Bitmap;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 
 /* JADX INFO: loaded from: classes2.dex */
 public final class BitmapExtractor {
@@ -13,7 +13,7 @@ public final class BitmapExtractor {
         if (container != null) {
             return ((BitmapImageContainer) container).getBitmap();
         }
-        hLre3N.wZgCypW("Extracting Bitmap from a MPImage created by objects other than Bitmap is not supported");
+        NetworkCallback_dd8298.wZgCypW("Extracting Bitmap from a MPImage created by objects other than Bitmap is not supported");
         return null;
     }
 }

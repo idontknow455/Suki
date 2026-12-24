@@ -9,7 +9,7 @@ import javax.annotation.Nullable;
 import p000.Fjel5;
 import p000.JXUfVj;
 import p000.fYtANAXOh;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.jEN8HHPr9;
 import p000.piv5era;
 import p000.u4mgNn;
@@ -172,7 +172,7 @@ public final class PacketGetter {
     public static <T> List<T> getProtoVector(Packet packet, JXUfVj jXUfVj) {
         byte[][] bArrNativeGetProtoVector = nativeGetProtoVector(packet.getNativeHandle());
         if (bArrNativeGetProtoVector == null) {
-            hLre3N.HFMOOd6dn("Vector of protocol buffer objects should not be null!");
+            NetworkCallback_dd8298.HFMOOd6dn("Vector of protocol buffer objects should not be null!");
             return null;
         }
         try {

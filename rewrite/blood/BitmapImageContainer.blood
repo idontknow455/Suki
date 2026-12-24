@@ -1,0 +1,14 @@
+// Port target: com.tsuki.mai.BitmapImageContainer
+// Source: src\com\google\mediapipe\framework\image\BitmapImageContainer.java
+// Imports (1):
+//   android.graphics.Bitmap
+// Public methods (4):
+//   convertFormatCode
+//   close
+//   getBitmap
+//   getImageProperties
+
+namespace app.bitmap_image_container
+
+// TODO: implement port of BitmapImageContainer
+pub fn placeholder() -> u64 { 0 }

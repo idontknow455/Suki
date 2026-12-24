@@ -1,0 +1,17 @@
+// Port target: com.tsuki.mai.HandLandmarksConnections
+// Source: src\com\google\mediapipe\tasks\vision\handlandmarker\HandLandmarksConnections.java
+// Imports (7):
+//   com.google.mediapipe.tasks.components.containers.Connection
+//   java.util.Arrays
+//   java.util.Collections
+//   java.util.HashSet
+//   java.util.Set
+//   java.util.stream.Collectors
+//   java.util.stream.Stream
+// Public methods (0):
+
+
+namespace app.hand_landmarks_connections
+
+// TODO: implement port of HandLandmarksConnections
+pub fn placeholder() -> u64 { 0 }

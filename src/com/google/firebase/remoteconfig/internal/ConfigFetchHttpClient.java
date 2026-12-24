@@ -23,8 +23,8 @@ import java.util.regex.Pattern;
 import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p000.AbstractC0375dw;
-import p000.AbstractC1066uz;
+import support.SupportA05t2pmh_8603db;
+import support.SupportAawjf6fh_c3b515;
 import p000.B0iq3dAE;
 import p000.NuDET4P;
 import p000.YziMe;
@@ -130,12 +130,12 @@ public class ConfigFetchHttpClient {
         Context context = this.f6rOkeW;
         httpURLConnection.setRequestProperty("X-Android-Package", context.getPackageName());
         try {
-            byte[] bArrNz1TwXGk = AbstractC0375dw.Nz1TwXGk(context, context.getPackageName());
+            byte[] bArrNz1TwXGk = SupportA05t2pmh_8603db.Nz1TwXGk(context, context.getPackageName());
             if (bArrNz1TwXGk == null) {
                 context.getPackageName();
                 strQVd7WzeM = null;
             } else {
-                strQVd7WzeM = AbstractC1066uz.QVd7WzeM(bArrNz1TwXGk);
+                strQVd7WzeM = SupportAawjf6fh_c3b515.QVd7WzeM(bArrNz1TwXGk);
             }
         } catch (PackageManager.NameNotFoundException unused) {
             context.getPackageName();

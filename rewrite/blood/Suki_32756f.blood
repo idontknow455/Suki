@@ -1,0 +1,42 @@
+// Port target: com.tsuki.mai.Suki_32756f
+// Source: src\com\google\protobuf\Suki_32756f.java
+// Imports (18):
+//   java.util.ArrayList
+//   java.util.Iterator
+//   java.util.List
+//   p000.E0uO4B
+//   p000.Hbh8MYh
+//   p000.KZyfnzK
+//   p000.MKhzAcm
+//   p000.PckWl
+//   p000.UG6npKp5
+//   p000.Ws70Ncn
+//   p000.c6VIEU
+//   p000.fYtANAXOh
+//   support.NetworkCallback_dd8298
+//   p000.iCCvwEy
+//   p000.lEQ3MlMC
+//   p000.ocRHAsFW
+//   p000.sBfYaYQtX
+//   p000.tobfIrTQ
+// Public methods (15):
+//   UgSSdblux
+//   ensureExtensionsAreMutable
+//   extensionsAreInitialized
+//   extensionsSerializedSize
+//   extensionsSerializedSizeAsMessageSet
+//   getExtension
+//   getExtensionCount
+//   hasExtension
+//   l844Z
+//   mergeExtensionFields
+//   newExtensionWriter
+//   newMessageSetExtensionWriter
+//   parseUnknownField
+//   parseUnknownFieldAsMessageSet
+//   getExtension
+
+namespace app.suki_32756f
+
+// TODO: implement port of Suki_32756f
+pub fn placeholder() -> u64 { 0 }

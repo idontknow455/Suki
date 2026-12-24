@@ -1,0 +1,11 @@
+// Port target: com.tsuki.mai.LicenseClient$$ExternalSyntheticLambda18
+// Source: src\com\pairip\licensecheck\LicenseClient$$ExternalSyntheticLambda18.java
+// Imports (0):
+
+// Public methods (1):
+//   run
+
+namespace app.license_client$$_external_synthetic_lambda18
+
+// TODO: implement port of LicenseClient$$ExternalSyntheticLambda18
+pub fn placeholder() -> u64 { 0 }

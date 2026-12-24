@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.AccountPolicyManager
+// Source: src\com\tsuki\mai\auth\AccountPolicyManager.java
+// Imports (20):
+//   android.app.Activity
+//   android.content.Context
+//   android.os.Handler
+//   android.os.Looper
+//   android.util.Log
+//   android.widget.Toast
+//   com.tsuki.mai.p006ui.CreditsBridge
+//   java.io.OutputStream
+//   java.lang.ref.WeakReference
+//   java.net.HttpURLConnection
+//   java.net.URL
+//   java.nio.charset.StandardCharsets
+//   java.util.ArrayList
+//   java.util.Iterator
+//   java.util.List
+//   java.util.Random
+//   java.util.concurrent.ExecutorService
+//   java.util.concurrent.Executors
+//   java.util.concurrent.atomic.AtomicBoolean
+//   org.json.JSONObject
+// Public methods (38):
+//   getInstance
+//   onActivityCreate
+//   onActivityResume
+//   isFeatureAllowed
+//   checkFeatureOrNotify
+//   run
+//   isProUnlocked
+//   getProfileTelegramSummary
+//   getProfileMemberSummary
+//   getCurrentPolicy
+//   getStore
+//   isOfflinePromptActive
+//   getLastSyncError
+//   enterOfflineLocalMode
+//   manualRefreshNow
+//   manualRefreshNow
+//   triggerSync
+//   run
+//   run
+//   requestLinkCode
+//   run
+//   run
+//   run
+//   run
+//   run
+//   run
+//   linkEmailPassword
+//   run
+//   run
+//   run
+
+namespace app.account_policy_manager
+
+// TODO: implement port of AccountPolicyManager
+pub fn placeholder() -> u64 { 0 }

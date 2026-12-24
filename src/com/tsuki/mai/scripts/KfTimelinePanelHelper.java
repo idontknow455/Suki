@@ -392,9 +392,9 @@ public final class KfTimelinePanelHelper {
             Class<?> cls = Class.forName("com.tsuki.mai.playback.MotionBlurLayerManager");
             mMbIsEnabled = cls.getMethod("OoSFfuaRsz", String.class);
             mMbNotifyChanged = cls.getMethod("GEi5BTC", new Class[0]);
-            mGetActiveActivity = Class.forName("f3UpLYpsfx").getMethod("GKq38MfC", new Class[0]);
+            mGetActiveActivity = Class.forName("ViewClickListener_7c92b1").getMethod("GKq38MfC", new Class[0]);
             mThemeVisibleAccent = Class.forName("com.tsuki.mai.ui.ThemeColorManager").getMethod("iAaOLnv", new Class[0]);
-            Class<?> cls2 = Class.forName("cMSkgjPJ");
+            Class<?> cls2 = Class.forName("Support_4297f6");
             fRowId = cls2.getField("VjuiSz15");
             fHasRowBounds = cls2.getField("GKq38MfC");
             fRowTop = cls2.getField("CGCJaHsiIM");
@@ -406,7 +406,7 @@ public final class KfTimelinePanelHelper {
             fSpiralTop = cls2.getField("sJLpDVHI");
             fSpiralBottom = cls2.getField("be1UVu8");
             fSpiralScrollY = cls2.getField("PQeTSVc");
-            Class<?> cls3 = Class.forName("G5cJYzR");
+            Class<?> cls3 = Class.forName("SupportGf9zms4_eebda2");
             fNodeTracking = cls3.getField("DPcYq08IPM");
             fNodeDragging = cls3.getField("KFWzVXZUa");
             fNodeChildId = cls3.getField("oS1pctgTVU");
@@ -427,7 +427,7 @@ public final class KfTimelinePanelHelper {
             fChPrevPressed = cls4.getField("pCMOplmOO");
             mChIsConsumed = cls4.getMethod("whjgU", new Class[0]);
             mChConsume = cls4.getMethod("f6rOkeW", new Class[0]);
-            Class<?> cls5 = Class.forName("wrznDVW");
+            Class<?> cls5 = Class.forName("SupportWhjgu_4e0584");
             fLayerId = cls5.getField("f6rOkeW");
             fLayerType = cls5.getField("ezDzCv6");
             fLayerIs3d = cls5.getField("ETXmI");
@@ -1487,7 +1487,7 @@ public final class KfTimelinePanelHelper {
                 if (str5 == null) {
                     str5 = "";
                 }
-                str3 = str6 + "  →  " + ((String) method2.invoke(null, str5, 14));
+                str3 = str6 + "  竊  " + ((String) method2.invoke(null, str5, 14));
             } else if (i2 == 2) {
                 str3 = zIsIndonesianCached ? "Siklus parent" : "Parent cycle";
                 i = COLOR_INVALID;

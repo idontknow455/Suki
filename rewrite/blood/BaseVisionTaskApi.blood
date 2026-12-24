@@ -1,0 +1,29 @@
+// Port target: com.tsuki.mai.BaseVisionTaskApi
+// Source: src\com\google\mediapipe\tasks\vision\core\BaseVisionTaskApi.java
+// Imports (12):
+//   android.graphics.RectF
+//   com.google.mediapipe.formats.proto.RectProto
+//   com.google.mediapipe.framework.MediaPipeException
+//   com.google.mediapipe.framework.Packet
+//   com.google.mediapipe.framework.ProtoUtil
+//   com.google.mediapipe.framework.image.MPImage
+//   com.google.mediapipe.tasks.core.TaskResult
+//   com.google.mediapipe.tasks.core.TaskRunner
+//   java.util.HashMap
+//   java.util.Map
+//   org.mozilla.javascript.Context
+//   p000.w0AmcI
+// Public methods (8):
+//   generateResultTimestampMs
+//   close
+//   processImageData
+//   processVideoData
+//   sendLiveStreamData
+//   sendLiveStreamData
+//   processImageData
+//   processVideoData
+
+namespace app.base_vision_task_api
+
+// TODO: implement port of BaseVisionTaskApi
+pub fn placeholder() -> u64 { 0 }

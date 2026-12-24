@@ -1,13 +1,13 @@
 package com.tsuki.mai.p006ui;
 
-import p000.SpeIa36AK;
-import p000.YEM40JkT;
+import support.SupportCgcjahsiim_3c7454;
+import support.SupportCgcjahsiim_c76828;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class WaveSharpnessHelper {
     public static final float clampSharpness(float f) {
         if (Math.abs(f) <= Float.MAX_VALUE) {
-            return YEM40JkT.gF9zmS4(f, -1.0f, 1.0f);
+            return SupportCgcjahsiim_c76828.gF9zmS4(f, -1.0f, 1.0f);
         }
         return 0.0f;
     }
@@ -17,11 +17,11 @@ public final class WaveSharpnessHelper {
         if (f5 < 1.0f) {
             f5 = 1.0f;
         }
-        float fGF9zmS4 = (YEM40JkT.gF9zmS4(YEM40JkT.gF9zmS4(((f - f2) - f4) / f5, 0.0f, 1.0f), 0.0f, 1.0f) * 2.0f) - 1.0f;
+        float fGF9zmS4 = (SupportCgcjahsiim_c76828.gF9zmS4(SupportCgcjahsiim_c76828.gF9zmS4(((f - f2) - f4) / f5, 0.0f, 1.0f), 0.0f, 1.0f) * 2.0f) - 1.0f;
         if (Math.abs(fGF9zmS4) < 0.035f) {
             return 0.0f;
         }
-        return YEM40JkT.gF9zmS4(fGF9zmS4, -1.0f, 1.0f);
+        return SupportCgcjahsiim_c76828.gF9zmS4(fGF9zmS4, -1.0f, 1.0f);
     }
 
     public static final float computeSharpnessScreenX(float f, float f2, float f3, float f4) {
@@ -29,7 +29,7 @@ public final class WaveSharpnessHelper {
         if (f5 < 1.0f) {
             f5 = 1.0f;
         }
-        return (YEM40JkT.gF9zmS4((clampSharpness(f) + 1.0f) * 0.5f, 0.0f, 1.0f) * f5) + f2 + f4;
+        return (SupportCgcjahsiim_c76828.gF9zmS4((clampSharpness(f) + 1.0f) * 0.5f, 0.0f, 1.0f) * f5) + f2 + f4;
     }
 
     public static final float evalOscillate(float f, float f2, float f3, float f4) {
@@ -40,12 +40,12 @@ public final class WaveSharpnessHelper {
         double d = ((double) f2) * 0.5d * ((double) f4);
         double dFloor = d - Math.floor(d);
         double d2 = fClampSharpness;
-        double dCGCJaHsiIM = YEM40JkT.CGCJaHsiIM((d2 + 1.0d) * 0.5d, 0.012d, 0.988d);
-        return (float) (((double) f) * Math.pow(YEM40JkT.CGCJaHsiIM((dFloor < dCGCJaHsiIM ? 1.0d - Math.cos((dFloor / dCGCJaHsiIM) * 3.141592653589793d) : Math.cos(((dFloor - dCGCJaHsiIM) / (1.0d - dCGCJaHsiIM)) * 3.141592653589793d) + 1.0d) * 0.5d, 0.0d, 1.0d), (Math.abs(d2) * 0.75d) + 1.0d));
+        double dCGCJaHsiIM = SupportCgcjahsiim_c76828.CGCJaHsiIM((d2 + 1.0d) * 0.5d, 0.012d, 0.988d);
+        return (float) (((double) f) * Math.pow(SupportCgcjahsiim_c76828.CGCJaHsiIM((dFloor < dCGCJaHsiIM ? 1.0d - Math.cos((dFloor / dCGCJaHsiIM) * 3.141592653589793d) : Math.cos(((dFloor - dCGCJaHsiIM) / (1.0d - dCGCJaHsiIM)) * 3.141592653589793d) + 1.0d) * 0.5d, 0.0d, 1.0d), (Math.abs(d2) * 0.75d) + 1.0d));
     }
 
     public static final String formatSharpnessLabel(float f) {
-        int iDPcYq08IPM = SpeIa36AK.DPcYq08IPM(clampSharpness(f) * 100.0f);
+        int iDPcYq08IPM = SupportCgcjahsiim_3c7454.DPcYq08IPM(clampSharpness(f) * 100.0f);
         StringBuilder sb = iDPcYq08IPM > 0 ? new StringBuilder("Sharpness  +") : new StringBuilder("Sharpness  ");
         sb.append(iDPcYq08IPM);
         sb.append('%');

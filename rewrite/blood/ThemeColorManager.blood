@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.ThemeColorManager
+// Source: src\com\tsuki\mai\p006ui\ThemeColorManager.java
+// Imports (42):
+//   android.app.Activity
+//   android.content.Context
+//   android.content.SharedPreferences
+//   android.graphics.Color
+//   androidx.compose.foundation.BorderModifierNodeElement
+//   androidx.compose.foundation.layout.Suki_32756f
+//   androidx.compose.foundation.layout.SupportEzdzcv6_eee0ac
+//   java.lang.reflect.Field
+//   java.util.Arrays
+//   java.util.Collections
+//   java.util.Locale
+//   java.util.Map
+//   java.util.WeakHashMap
+//   java.util.concurrent.ConcurrentHashMap
+//   support.Support_734111
+//   support.SupportA05t2pmh_8603db
+//   support.SupportF6rokew_26d7e9
+//   support.SupportAawjf6fh_e30dd9
+//   support.Support_9a0988
+//   support.SupportEzdzcv6_5fa930
+// Public methods (55):
+//   CGCJaHsiIM
+//   DPcYq08IPM
+//   G6qHT2S
+//   GEi5BTC
+//   GKq38MfC
+//   GNJJJSAf
+//   IIZXRTC
+//   KFWzVXZUa
+//   OoSFfuaRsz
+//   Pklcmu2
+//   RgszFzzQd
+//   TmbWSdE
+//   UHRdfFZU
+//   UycxZ1sk
+//   VjuiSz15
+//   applyActiveCardOutline
+//   applyActivePropertyOutline
+//   applyActiveSubChipOutline
+//   applyDarkAccentOutline
+//   applyFxDtet
+//   applyHwI6Aon
+//   applyWbHWjVL
+//   b41aE3Xw6x
+//   be1UVu8
+//   bindWaveformData
+//   c3kDDFvK3
+//   decorateTopBarToggleModifier
+//   drawDarkAccentCircleOutline
+//   drawDarkAccentLineOutline
+//   drawDarkAccentPathOutline
+
+namespace app.theme_color_manager
+
+// TODO: implement port of ThemeColorManager
+pub fn placeholder() -> u64 { 0 }

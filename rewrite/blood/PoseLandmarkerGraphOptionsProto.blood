@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.PoseLandmarkerGraphOptionsProto
+// Source: src\com\google\mediapipe\tasks\vision\poselandmarker\proto\PoseLandmarkerGraphOptionsProto.java
+// Imports (21):
+//   com.google.mediapipe.proto.CalculatorOptionsProto
+//   com.google.mediapipe.tasks.core.proto.BaseOptionsProto
+//   com.google.mediapipe.tasks.vision.posedetector.proto.PoseDetectorGraphOptionsProto
+//   com.google.protobuf.V1u4irID
+//   java.io.InputStream
+//   java.nio.ByteBuffer
+//   p000.G07r1S
+//   p000.Hbh8MYh
+//   p000.JXUfVj
+//   p000.K6SP5uRv
+//   p000.KZyfnzK
+//   p000.MKhzAcm
+//   p000.OHcOk
+//   p000.Pya3MTG
+//   p000.c6VIEU
+//   p000.fYtANAXOh
+//   p000.iCCvwEy
+//   p000.mm4JTE
+//   p000.ocRHAsFW
+//   p000.u4mgNn
+// Public methods (53):
+//   registerAllExtensions
+//   clearBaseOptions
+//   clearMinTrackingConfidence
+//   clearPoseDetectorGraphOptions
+//   clearPoseLandmarksDetectorGraphOptions
+//   getDefaultInstance
+//   mergeBaseOptions
+//   mergePoseDetectorGraphOptions
+//   mergePoseLandmarksDetectorGraphOptions
+//   newBuilder
+//   parseDelimitedFrom
+//   parseFrom
+//   parser
+//   setBaseOptions
+//   setMinTrackingConfidence
+//   setPoseDetectorGraphOptions
+//   setPoseLandmarksDetectorGraphOptions
+//   dynamicMethod
+//   getMinTrackingConfidence
+//   hasBaseOptions
+//   hasMinTrackingConfidence
+//   hasPoseDetectorGraphOptions
+//   hasPoseLandmarksDetectorGraphOptions
+//   clearBaseOptions
+//   clearMinTrackingConfidence
+//   clearPoseDetectorGraphOptions
+//   clearPoseLandmarksDetectorGraphOptions
+//   getMinTrackingConfidence
+//   hasBaseOptions
+//   hasMinTrackingConfidence
+
+namespace app.pose_landmarker_graph_options_proto
+
+// TODO: implement port of PoseLandmarkerGraphOptionsProto
+pub fn placeholder() -> u64 { 0 }

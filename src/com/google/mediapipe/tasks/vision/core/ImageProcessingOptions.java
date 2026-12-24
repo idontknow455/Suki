@@ -3,7 +3,7 @@ package com.google.mediapipe.tasks.vision.core;
 import android.graphics.RectF;
 import java.util.Optional;
 import p000.H6OWkXZ5h;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class ImageProcessingOptions {
@@ -22,18 +22,18 @@ public abstract class ImageProcessingOptions {
                     float f4 = rectF.bottom;
                     if (f3 < f4) {
                         if (f < 0.0f || f2 > 1.0f || f3 < 0.0f || f4 > 1.0f) {
-                            hLre3N.wZgCypW(H6OWkXZ5h.VqSO4Lt("Expected RectF values in [0,1], found: ", rectF.toShortString(), "."));
+                            NetworkCallback_dd8298.wZgCypW(H6OWkXZ5h.VqSO4Lt("Expected RectF values in [0,1], found: ", rectF.toShortString(), "."));
                             return null;
                         }
                     }
                 }
-                hLre3N.wZgCypW(H6OWkXZ5h.VqSO4Lt("Expected left < right and top < bottom, found: ", rectF.toShortString(), "."));
+                NetworkCallback_dd8298.wZgCypW(H6OWkXZ5h.VqSO4Lt("Expected left < right and top < bottom, found: ", rectF.toShortString(), "."));
                 return null;
             }
             if (imageProcessingOptionsAutoBuild.rotationDegrees() % 90 == 0) {
                 return imageProcessingOptionsAutoBuild;
             }
-            hLre3N.pCMOplmOO("Expected rotation to be a multiple of 90°, found: %d.", new Object[]{Integer.valueOf(imageProcessingOptionsAutoBuild.rotationDegrees())});
+            NetworkCallback_dd8298.pCMOplmOO("Expected rotation to be a multiple of 90ﾂｰ, found: %d.", new Object[]{Integer.valueOf(imageProcessingOptionsAutoBuild.rotationDegrees())});
             return null;
         }
 

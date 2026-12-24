@@ -1,0 +1,18 @@
+// Port target: com.tsuki.mai.LuminarEngine
+// Source: src\com\tsuki\mai\tools\LuminarEngine.java
+// Imports (5):
+//   android.content.Context
+//   android.graphics.Bitmap
+//   java.io.ByteArrayOutputStream
+//   java.io.InputStream
+//   org.mozilla.javascript.Parser
+// Public methods (4):
+//   create
+//   isAlive
+//   interpolate
+//   close
+
+namespace app.luminar_engine
+
+// TODO: implement port of LuminarEngine
+pub fn placeholder() -> u64 { 0 }

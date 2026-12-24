@@ -19,11 +19,11 @@ import p000.Rkbbp;
 import p000.UCRH6ME;
 import p000.dJDuY7;
 import p000.fGyQFlhfe;
-import p000.tFO73nW;
+import support.Activity_390153;
 import p000.xZmG3;
 
 /* JADX INFO: loaded from: classes.dex */
-public class ProxyBillingActivityV2 extends tFO73nW {
+public class ProxyBillingActivityV2 extends Activity_390153 {
     public ResultReceiver BeCsUfuE;
     public ResultReceiver HyZdy;
     public ResultReceiver IexGxNR;
@@ -66,7 +66,7 @@ public class ProxyBillingActivityV2 extends tFO73nW {
         return ucrh6me2;
     }
 
-    @Override // p000.tFO73nW, android.app.Activity
+    @Override // support.Activity_390153, android.app.Activity
     public final void onCreate(Bundle bundle) {
         super.onCreate(bundle);
         this.wG8XtF = QVd7WzeM(new JnfqfOBx(6), new C0585jm(6, this));
@@ -343,7 +343,7 @@ public class ProxyBillingActivityV2 extends tFO73nW {
         }
     }
 
-    @Override // p000.tFO73nW, android.app.Activity
+    @Override // support.Activity_390153, android.app.Activity
     public final void onSaveInstanceState(Bundle bundle) {
         super.onSaveInstanceState(bundle);
         ResultReceiver resultReceiver = this.j8bBm6Bc;

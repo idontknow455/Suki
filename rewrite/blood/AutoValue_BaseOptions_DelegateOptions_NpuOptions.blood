@@ -1,0 +1,17 @@
+// Port target: com.tsuki.mai.AutoValue_BaseOptions_DelegateOptions_NpuOptions
+// Source: src\com\google\mediapipe\tasks\core\AutoValue_BaseOptions_DelegateOptions_NpuOptions.java
+// Imports (3):
+//   p000.H6OWkXZ5h
+//   support.NetworkCallback_dd8298
+//   p000.xd5R7wH
+// Public methods (5):
+//   compilerPluginLibraryDirectory
+//   dispatchLibraryDirectory
+//   equals
+//   hashCode
+//   toString
+
+namespace app.auto_value__base_options__delegate_options__npu_options
+
+// TODO: implement port of AutoValue_BaseOptions_DelegateOptions_NpuOptions
+pub fn placeholder() -> u64 { 0 }

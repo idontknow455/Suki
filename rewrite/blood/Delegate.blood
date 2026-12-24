@@ -1,0 +1,11 @@
+// Port target: com.tsuki.mai.Delegate
+// Source: src\com\google\mediapipe\tasks\core\Delegate.java
+// Imports (0):
+
+// Public methods (0):
+
+
+namespace app.delegate
+
+// TODO: implement port of Delegate
+pub fn placeholder() -> u64 { 0 }

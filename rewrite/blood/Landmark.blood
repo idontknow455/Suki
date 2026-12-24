@@ -1,0 +1,27 @@
+// Port target: com.tsuki.mai.Landmark
+// Source: src\com\google\mediapipe\tasks\components\containers\Landmark.java
+// Imports (6):
+//   com.google.mediapipe.formats.proto.LandmarkProto
+//   java.util.ArrayList
+//   java.util.Iterator
+//   java.util.List
+//   java.util.Objects
+//   java.util.Optional
+// Public methods (12):
+//   create
+//   createFromProto
+//   createListFromProto
+//   equals
+//   hashCode
+//   presence
+//   toString
+//   visibility
+//   mo10x
+//   mo11y
+//   mo12z
+//   create
+
+namespace app.landmark
+
+// TODO: implement port of Landmark
+pub fn placeholder() -> u64 { 0 }

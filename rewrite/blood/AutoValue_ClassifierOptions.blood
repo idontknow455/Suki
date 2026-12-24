@@ -1,0 +1,23 @@
+// Port target: com.tsuki.mai.AutoValue_ClassifierOptions
+// Source: src\com\google\mediapipe\tasks\components\processors\AutoValue_ClassifierOptions.java
+// Imports (5):
+//   java.util.List
+//   java.util.Optional
+//   p000.cJndfciT
+//   support.NetworkCallback_dd8298
+//   p000.xd5R7wH
+// Public methods (9):
+//   autoBuild
+//   categoryAllowlist
+//   categoryDenylist
+//   displayNamesLocale
+//   equals
+//   hashCode
+//   maxResults
+//   scoreThreshold
+//   toString
+
+namespace app.auto_value__classifier_options
+
+// TODO: implement port of AutoValue_ClassifierOptions
+pub fn placeholder() -> u64 { 0 }

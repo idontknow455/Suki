@@ -3,7 +3,7 @@ package com.google.mediapipe.tasks.components.processors;
 import java.util.List;
 import java.util.Optional;
 import p000.cJndfciT;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.xd5R7wH;
 
 /* JADX INFO: loaded from: classes2.dex */
@@ -40,7 +40,7 @@ final class AutoValue_ClassifierOptions extends ClassifierOptions {
                 this.categoryAllowlist = list;
                 return this;
             }
-            hLre3N.HFMOOd6dn("Null categoryAllowlist");
+            NetworkCallback_dd8298.HFMOOd6dn("Null categoryAllowlist");
             return null;
         }
 
@@ -50,7 +50,7 @@ final class AutoValue_ClassifierOptions extends ClassifierOptions {
                 this.categoryDenylist = list;
                 return this;
             }
-            hLre3N.HFMOOd6dn("Null categoryDenylist");
+            NetworkCallback_dd8298.HFMOOd6dn("Null categoryDenylist");
             return null;
         }
 

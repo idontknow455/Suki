@@ -4,8 +4,8 @@ import com.google.mediapipe.tasks.components.containers.Category;
 import com.google.mediapipe.tasks.components.containers.NormalizedLandmark;
 import java.util.List;
 import java.util.Optional;
-import p000.hLre3N;
-import p000.v9PYFr2V;
+import support.NetworkCallback_dd8298;
+import support.SupportAawjf6fh_94613f;
 
 /* JADX INFO: loaded from: classes2.dex */
 final class AutoValue_FaceLandmarkerResult extends FaceLandmarkerResult {
@@ -17,19 +17,19 @@ final class AutoValue_FaceLandmarkerResult extends FaceLandmarkerResult {
     public AutoValue_FaceLandmarkerResult(long j, List<List<NormalizedLandmark>> list, Optional<List<List<Category>>> optional, Optional<List<float[]>> optional2) {
         this.timestampMs = j;
         if (list == null) {
-            hLre3N.HFMOOd6dn("Null faceLandmarks");
+            NetworkCallback_dd8298.HFMOOd6dn("Null faceLandmarks");
             throw null;
         }
         this.faceLandmarks = list;
         if (optional == null) {
-            hLre3N.HFMOOd6dn("Null faceBlendshapes");
+            NetworkCallback_dd8298.HFMOOd6dn("Null faceBlendshapes");
             throw null;
         }
         this.faceBlendshapes = optional;
         if (optional2 != null) {
             this.facialTransformationMatrixes = optional2;
         } else {
-            hLre3N.HFMOOd6dn("Null facialTransformationMatrixes");
+            NetworkCallback_dd8298.HFMOOd6dn("Null facialTransformationMatrixes");
             throw null;
         }
     }
@@ -80,6 +80,6 @@ final class AutoValue_FaceLandmarkerResult extends FaceLandmarkerResult {
         sb.append(", faceBlendshapes=");
         sb.append(this.faceBlendshapes);
         sb.append(", facialTransformationMatrixes=");
-        return v9PYFr2V.K9OlLG(sb, this.facialTransformationMatrixes, "}");
+        return SupportAawjf6fh_94613f.K9OlLG(sb, this.facialTransformationMatrixes, "}");
     }
 }

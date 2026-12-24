@@ -1,7 +1,7 @@
 package com.google.mediapipe.tasks.components.containers;
 
 import java.util.Optional;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 
 /* JADX INFO: loaded from: classes2.dex */
 final class AutoValue_NormalizedKeypoint extends NormalizedKeypoint {
@@ -18,14 +18,14 @@ final class AutoValue_NormalizedKeypoint extends NormalizedKeypoint {
         this.f38x = f;
         this.f39y = f2;
         if (optional == null) {
-            hLre3N.HFMOOd6dn("Null label");
+            NetworkCallback_dd8298.HFMOOd6dn("Null label");
             throw null;
         }
         this.label = optional;
         if (optional2 != null) {
             this.score = optional2;
         } else {
-            hLre3N.HFMOOd6dn("Null score");
+            NetworkCallback_dd8298.HFMOOd6dn("Null score");
             throw null;
         }
     }

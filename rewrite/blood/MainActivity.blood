@@ -1,0 +1,35 @@
+// Port target: com.tsuki.mai.MainActivity
+// Source: src\com\tsuki\mai\MainActivity.java
+// Imports (81):
+//   android.app.Activity
+//   android.app.ActivityManager
+//   android.app.Dialog
+//   android.content.Context
+//   android.content.Intent
+//   android.content.SharedPreferences
+//   android.net.Uri
+//   android.os.Bundle
+//   android.os.Process
+//   android.view.View
+//   android.view.ViewGroup
+//   com.tsuki.mai.auth.AuthConfig
+//   com.tsuki.mai.p006ui.CreditsBridge
+//   com.tsuki.mai.p006ui.ThemeColorManager
+//   com.tsuki.mai.p006ui.TsukiUiKit
+//   com.tsuki.mai.playback.FrameStepManager
+//   com.tsuki.mai.tools.LuminarTools
+//   java.io.File
+//   java.lang.ref.WeakReference
+//   java.util.HashSet
+// Public methods (6):
+//   GNJJJSAf
+//   onActivityResult
+//   onCreate
+//   onNewIntent
+//   onPause
+//   onResume
+
+namespace app.main_activity
+
+// TODO: implement port of MainActivity
+pub fn placeholder() -> u64 { 0 }

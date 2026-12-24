@@ -17,7 +17,7 @@ import p000.L8WylxF6;
 import p000.LQieKsISC;
 import p000.P70L5;
 import p000.g29xUFQ;
-import p000.kpF3wsvz;
+import support.NetworkCallback_011370;
 import p000.rFNUJbAal;
 import p000.vughN;
 import p000.x81uH1X;
@@ -730,7 +730,7 @@ public final class CompiledModel extends JniHandle {
                 return false;
             }
             CpuOptions cpuOptions = (CpuOptions) obj;
-            return kpF3wsvz.efpUr(this.numThreads, cpuOptions.numThreads) && kpF3wsvz.efpUr(this.xnnPackFlags, cpuOptions.xnnPackFlags) && kpF3wsvz.efpUr(this.xnnPackWeightCachePath, cpuOptions.xnnPackWeightCachePath);
+            return NetworkCallback_011370.efpUr(this.numThreads, cpuOptions.numThreads) && NetworkCallback_011370.efpUr(this.xnnPackFlags, cpuOptions.xnnPackFlags) && NetworkCallback_011370.efpUr(this.xnnPackWeightCachePath, cpuOptions.xnnPackWeightCachePath);
         }
 
         public final Integer getNumThreads() {
@@ -1046,7 +1046,7 @@ public final class CompiledModel extends JniHandle {
                 return false;
             }
             QualcommOptions qualcommOptions = (QualcommOptions) obj;
-            return this.logLevel == qualcommOptions.logLevel && kpF3wsvz.efpUr(this.useHtpPreference, qualcommOptions.useHtpPreference) && kpF3wsvz.efpUr(this.useQint16AsQuint16, qualcommOptions.useQint16AsQuint16) && kpF3wsvz.efpUr(this.enableWeightSharing, qualcommOptions.enableWeightSharing) && kpF3wsvz.efpUr(this.dumpTensorIds, qualcommOptions.dumpTensorIds) && kpF3wsvz.efpUr(this.useConvHmx, qualcommOptions.useConvHmx) && kpF3wsvz.efpUr(this.useFoldRelu, qualcommOptions.useFoldRelu) && this.htpPerformanceMode == qualcommOptions.htpPerformanceMode && this.profiling == qualcommOptions.profiling && kpF3wsvz.efpUr(this.irJsonDir, qualcommOptions.irJsonDir) && kpF3wsvz.efpUr(this.dlcDir, qualcommOptions.dlcDir) && kpF3wsvz.efpUr(this.vtcmSize, qualcommOptions.vtcmSize) && kpF3wsvz.efpUr(this.numHvxThreads, qualcommOptions.numHvxThreads) && this.optimizationLevel == qualcommOptions.optimizationLevel;
+            return this.logLevel == qualcommOptions.logLevel && NetworkCallback_011370.efpUr(this.useHtpPreference, qualcommOptions.useHtpPreference) && NetworkCallback_011370.efpUr(this.useQint16AsQuint16, qualcommOptions.useQint16AsQuint16) && NetworkCallback_011370.efpUr(this.enableWeightSharing, qualcommOptions.enableWeightSharing) && NetworkCallback_011370.efpUr(this.dumpTensorIds, qualcommOptions.dumpTensorIds) && NetworkCallback_011370.efpUr(this.useConvHmx, qualcommOptions.useConvHmx) && NetworkCallback_011370.efpUr(this.useFoldRelu, qualcommOptions.useFoldRelu) && this.htpPerformanceMode == qualcommOptions.htpPerformanceMode && this.profiling == qualcommOptions.profiling && NetworkCallback_011370.efpUr(this.irJsonDir, qualcommOptions.irJsonDir) && NetworkCallback_011370.efpUr(this.dlcDir, qualcommOptions.dlcDir) && NetworkCallback_011370.efpUr(this.vtcmSize, qualcommOptions.vtcmSize) && NetworkCallback_011370.efpUr(this.numHvxThreads, qualcommOptions.numHvxThreads) && this.optimizationLevel == qualcommOptions.optimizationLevel;
         }
 
         public final String getDlcDir() {
@@ -1451,7 +1451,7 @@ public final class CompiledModel extends JniHandle {
                 return false;
             }
             GpuOptions gpuOptions = (GpuOptions) obj;
-            return kpF3wsvz.efpUr(this.constantTensorSharing, gpuOptions.constantTensorSharing) && kpF3wsvz.efpUr(this.infiniteFloatCapping, gpuOptions.infiniteFloatCapping) && kpF3wsvz.efpUr(this.allowSrcQuantizedFcConvOps, gpuOptions.allowSrcQuantizedFcConvOps) && this.precision == gpuOptions.precision && this.bufferStorageType == gpuOptions.bufferStorageType && kpF3wsvz.efpUr(this.preferTextureWeights, gpuOptions.preferTextureWeights) && kpF3wsvz.efpUr(this.serializationDir, gpuOptions.serializationDir) && kpF3wsvz.efpUr(this.modelCacheKey, gpuOptions.modelCacheKey) && kpF3wsvz.efpUr(this.serializeProgramCache, gpuOptions.serializeProgramCache) && kpF3wsvz.efpUr(this.serializeExternalTensors, gpuOptions.serializeExternalTensors) && kpF3wsvz.efpUr(this.externalTensorsMode, gpuOptions.externalTensorsMode) && kpF3wsvz.efpUr(this.externalTensorPattern, gpuOptions.externalTensorPattern) && this.backend == gpuOptions.backend && this.priority == gpuOptions.priority && kpF3wsvz.efpUr(this.numStepsOfCommandBufferPreparations, gpuOptions.numStepsOfCommandBufferPreparations);
+            return NetworkCallback_011370.efpUr(this.constantTensorSharing, gpuOptions.constantTensorSharing) && NetworkCallback_011370.efpUr(this.infiniteFloatCapping, gpuOptions.infiniteFloatCapping) && NetworkCallback_011370.efpUr(this.allowSrcQuantizedFcConvOps, gpuOptions.allowSrcQuantizedFcConvOps) && this.precision == gpuOptions.precision && this.bufferStorageType == gpuOptions.bufferStorageType && NetworkCallback_011370.efpUr(this.preferTextureWeights, gpuOptions.preferTextureWeights) && NetworkCallback_011370.efpUr(this.serializationDir, gpuOptions.serializationDir) && NetworkCallback_011370.efpUr(this.modelCacheKey, gpuOptions.modelCacheKey) && NetworkCallback_011370.efpUr(this.serializeProgramCache, gpuOptions.serializeProgramCache) && NetworkCallback_011370.efpUr(this.serializeExternalTensors, gpuOptions.serializeExternalTensors) && NetworkCallback_011370.efpUr(this.externalTensorsMode, gpuOptions.externalTensorsMode) && NetworkCallback_011370.efpUr(this.externalTensorPattern, gpuOptions.externalTensorPattern) && this.backend == gpuOptions.backend && this.priority == gpuOptions.priority && NetworkCallback_011370.efpUr(this.numStepsOfCommandBufferPreparations, gpuOptions.numStepsOfCommandBufferPreparations);
         }
 
         public final Boolean getAllowSrcQuantizedFcConvOps() {

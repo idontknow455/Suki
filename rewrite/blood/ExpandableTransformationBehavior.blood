@@ -1,0 +1,12 @@
+// Port target: com.tsuki.mai.ExpandableTransformationBehavior
+// Source: src\com\google\android\material\transformation\ExpandableTransformationBehavior.java
+// Imports (2):
+//   android.content.Context
+//   android.util.AttributeSet
+// Public methods (0):
+
+
+namespace app.expandable_transformation_behavior
+
+// TODO: implement port of ExpandableTransformationBehavior
+pub fn placeholder() -> u64 { 0 }

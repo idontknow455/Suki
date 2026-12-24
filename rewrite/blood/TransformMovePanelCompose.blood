@@ -1,0 +1,31 @@
+// Port target: com.tsuki.mai.TransformMovePanelCompose
+// Source: src\com\tsuki\mai\p006ui\TransformMovePanelCompose.java
+// Imports (19):
+//   android.app.Activity
+//   android.content.res.Configuration
+//   android.content.res.Resources
+//   android.graphics.Canvas
+//   android.graphics.Paint
+//   android.graphics.Path
+//   androidx.compose.foundation.layout.Suki_32756f
+//   androidx.compose.p003ui.viewinterop.SupportEzdzcv6_eee0ac
+//   java.util.Set
+//   support.SupportUhkhm3qdn_117c78
+//   support.SupportF6rokew_26d7e9
+//   support.Support_340a26
+//   support.SupportInvoke_aa285c
+//   support.SupportInvoke_ae0f75
+//   support.Support_7dc2da
+//   support.SupportInvoke_35c6e7
+//   support.Support_c5689e
+//   support.ViewClickListener_7c92b1
+//   support.SupportInvoke_8062db
+// Public methods (3):
+//   VjuiSz15
+//   render
+//   renderAnchor
+
+namespace app.transform_move_panel_compose
+
+// TODO: implement port of TransformMovePanelCompose
+pub fn placeholder() -> u64 { 0 }

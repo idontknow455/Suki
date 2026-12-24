@@ -1,0 +1,11 @@
+// Port target: com.tsuki.mai.PacketWithHeaderCallback
+// Source: src\com\google\mediapipe\framework\PacketWithHeaderCallback.java
+// Imports (0):
+
+// Public methods (0):
+
+
+namespace app.packet_with_header_callback
+
+// TODO: implement port of PacketWithHeaderCallback
+pub fn placeholder() -> u64 { 0 }

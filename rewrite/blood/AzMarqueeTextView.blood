@@ -1,0 +1,24 @@
+// Port target: com.tsuki.mai.AzMarqueeTextView
+// Source: src\com\tsuki\mai\scripts\AzMarqueeTextView.java
+// Imports (10):
+//   android.content.Context
+//   android.graphics.Canvas
+//   android.graphics.Color
+//   android.graphics.LinearGradient
+//   android.graphics.Paint
+//   android.graphics.Shader
+//   android.os.SystemClock
+//   android.text.TextPaint
+//   android.view.View
+//   android.widget.TextView
+// Public methods (5):
+//   run
+//   computeGapPx
+//   needsMarquee
+//   stopLoop
+//   onWindowFocusChanged
+
+namespace app.az_marquee_text_view
+
+// TODO: implement port of AzMarqueeTextView
+pub fn placeholder() -> u64 { 0 }

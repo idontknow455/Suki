@@ -1,0 +1,35 @@
+// Port target: com.tsuki.mai.TensorType
+// Source: src\com\google\p005ai\edge\litert\TensorType.java
+// Imports (7):
+//   java.util.List
+//   p000.Da39ps
+//   p000.iSrlW8ZYG
+//   support.NetworkCallback_011370
+//   p000.rFNUJbAal
+//   p000.vgE25n5N
+//   p000.xYdseCv
+// Public methods (19):
+//   getEntries
+//   component1
+//   component2
+//   copy
+//   equals
+//   getElementType
+//   getLayout
+//   hashCode
+//   toString
+//   component1
+//   component2
+//   copy
+//   equals
+//   getDimensions
+//   getHasStrides
+//   getRank
+//   getStrides
+//   hashCode
+//   toString
+
+namespace app.tensor_type
+
+// TODO: implement port of TensorType
+pub fn placeholder() -> u64 { 0 }

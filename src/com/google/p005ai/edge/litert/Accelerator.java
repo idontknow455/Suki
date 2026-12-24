@@ -1,7 +1,7 @@
 package com.google.p005ai.edge.litert;
 
 import p000.Da39ps;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.lwH0w;
 import p000.rFNUJbAal;
 import p000.xYdseCv;
@@ -51,7 +51,7 @@ public enum Accelerator {
             if (i == accelerator4.getValue()) {
                 return accelerator4;
             }
-            hLre3N.wZgCypW(lwH0w.pCMOplmOO(i, "Invalid accelerator value: "));
+            NetworkCallback_dd8298.wZgCypW(lwH0w.pCMOplmOO(i, "Invalid accelerator value: "));
             return null;
         }
 

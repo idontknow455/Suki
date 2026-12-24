@@ -1,0 +1,13 @@
+// Port target: com.tsuki.mai.ComponentDiscoveryService
+// Source: src\com\google\firebase\components\ComponentDiscoveryService.java
+// Imports (3):
+//   android.app.Service
+//   android.content.Intent
+//   android.os.IBinder
+// Public methods (1):
+//   onBind
+
+namespace app.component_discovery_service
+
+// TODO: implement port of ComponentDiscoveryService
+pub fn placeholder() -> u64 { 0 }

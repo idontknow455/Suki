@@ -1,7 +1,7 @@
 package com.google.mediapipe.proto;
 
-import com.google.protobuf.BJ6if9D7;
-import com.google.protobuf.K1RHrz;
+import com.google.protobuf.Suki_930144;
+import com.google.protobuf.Suki_32756f;
 import com.google.protobuf.V1u4irID;
 import java.io.InputStream;
 import java.nio.ByteBuffer;
@@ -90,7 +90,7 @@ public final class CalculatorOptionsProto {
     public static void registerAllExtensions(MKhzAcm mKhzAcm) {
     }
 
-    public static final class CalculatorOptions extends K1RHrz implements CalculatorOptionsOrBuilder {
+    public static final class CalculatorOptions extends Suki_32756f implements CalculatorOptionsOrBuilder {
         private static final CalculatorOptions DEFAULT_INSTANCE;
         public static final int MERGE_FIELDS_FIELD_NUMBER = 1;
         private static volatile JXUfVj PARSER;
@@ -150,7 +150,7 @@ public final class CalculatorOptionsProto {
                     this.memoizedIsInitialized = (byte) (obj == null ? 0 : 1);
                     return null;
                 case 2:
-                    return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0001\u0001\u0000\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0001ဇ\u0000", new Object[]{"bitField0_", "mergeFields_"});
+                    return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0001\u0001\u0000\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0001痼Ⅸu0000", new Object[]{"bitField0_", "mergeFields_"});
                 case 3:
                     return new CalculatorOptions();
                 case 4:
@@ -208,7 +208,7 @@ public final class CalculatorOptionsProto {
             return toBuilder();
         }
 
-        public static final class Builder extends BJ6if9D7 implements CalculatorOptionsOrBuilder {
+        public static final class Builder extends Suki_930144 implements CalculatorOptionsOrBuilder {
             private Builder() {
                 super(CalculatorOptions.DEFAULT_INSTANCE);
             }

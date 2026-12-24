@@ -1,7 +1,7 @@
 package com.google.mediapipe.tasks.components.containers;
 
 import java.util.Optional;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 
 /* JADX INFO: loaded from: classes2.dex */
 final class AutoValue_NormalizedLandmark extends NormalizedLandmark {
@@ -22,14 +22,14 @@ final class AutoValue_NormalizedLandmark extends NormalizedLandmark {
         this.f41y = f2;
         this.f42z = f3;
         if (optional == null) {
-            hLre3N.HFMOOd6dn("Null visibility");
+            NetworkCallback_dd8298.HFMOOd6dn("Null visibility");
             throw null;
         }
         this.visibility = optional;
         if (optional2 != null) {
             this.presence = optional2;
         } else {
-            hLre3N.HFMOOd6dn("Null presence");
+            NetworkCallback_dd8298.HFMOOd6dn("Null presence");
             throw null;
         }
     }

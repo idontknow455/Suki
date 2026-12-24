@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.HolisticLandmarker
+// Source: src\com\google\mediapipe\tasks\vision\holisticlandmarker\HolisticLandmarker.java
+// Imports (45):
+//   android.content.Context
+//   android.os.ParcelFileDescriptor
+//   com.google.mediapipe.formats.proto.ClassificationProto
+//   com.google.mediapipe.formats.proto.LandmarkProto
+//   com.google.mediapipe.framework.AndroidPacketGetter
+//   com.google.mediapipe.framework.MediaPipeException
+//   com.google.mediapipe.framework.Packet
+//   com.google.mediapipe.framework.PacketGetter
+//   com.google.mediapipe.framework.image.BitmapImageBuilder
+//   com.google.mediapipe.framework.image.ByteBufferImageBuilder
+//   com.google.mediapipe.framework.image.MPImage
+//   com.google.mediapipe.tasks.core.BaseOptions
+//   com.google.mediapipe.tasks.core.ErrorListener
+//   com.google.mediapipe.tasks.core.OutputHandler
+//   com.google.mediapipe.tasks.core.TaskInfo
+//   com.google.mediapipe.tasks.core.TaskOptions
+//   com.google.mediapipe.tasks.core.TaskResult
+//   com.google.mediapipe.tasks.core.TaskRunner
+//   com.google.mediapipe.tasks.core.proto.BaseOptionsProto
+//   com.google.mediapipe.tasks.vision.core.BaseVisionTaskApi
+// Public methods (42):
+//   autoBuild
+//   build
+//   setBaseOptions
+//   setErrorListener
+//   setMinFaceDetectionConfidence
+//   setMinFacePresenceConfidence
+//   setMinFaceSuppressionThreshold
+//   setMinHandLandmarksConfidence
+//   setMinPoseDetectionConfidence
+//   setMinPosePresenceConfidence
+//   setMinPoseSuppressionThreshold
+//   setOutputFaceBlendshapes
+//   setOutputPoseSegmentationMasks
+//   setResultListener
+//   setRunningMode
+//   builder
+//   baseOptions
+//   convertToAnyProto
+//   errorListener
+//   minFaceDetectionConfidence
+//   minFacePresenceConfidence
+//   minFaceSuppressionThreshold
+//   minHandLandmarksConfidence
+//   minPoseDetectionConfidence
+//   minPosePresenceConfidence
+//   minPoseSuppressionThreshold
+//   outputFaceBlendshapes
+//   outputPoseSegmentationMasks
+//   runningMode
+//   createFromBuffer
+
+namespace app.holistic_landmarker
+
+// TODO: implement port of HolisticLandmarker
+pub fn placeholder() -> u64 { 0 }

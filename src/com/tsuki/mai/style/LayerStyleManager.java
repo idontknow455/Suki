@@ -14,59 +14,59 @@ import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.atomic.AtomicInteger;
 import org.json.JSONArray;
 import org.json.JSONObject;
-import p000.BR5hKZl9;
-import p000.DtCPkAhvHS;
-import p000.EDdrGK7h;
-import p000.Gs0LuPN;
-import p000.NVU1I76T;
-import p000.OeH2scV0n;
-import p000.QigpcTxW;
-import p000.SpeIa36AK;
-import p000.V5wTnZ;
-import p000.V89bSX2BkV;
-import p000.Xke4AdRM;
-import p000.Yh9SB1;
-import p000.YsU7tp;
-import p000.dqe5KkZ;
-import p000.lpDEzQ097;
-import p000.qcMlACWN;
-import p000.sBdI1DoRUZ;
-import p000.tw5kSC8X;
-import p000.wrznDVW;
-import p000.yAS1mhXis2;
-import p000.yNf4kkN;
-import p000.zZMjorsI;
+import support.Support_dd467b;
+import support.SupportG6qht2s_f472d8;
+import support.SupportAawjf6fh_fb1e82;
+import support.SupportAawjf6fh_b1c1dc;
+import support.SupportAawjf6fh_19f52c;
+import support.Support_7dc2da;
+import support.Support_472272;
+import support.SupportCgcjahsiim_3c7454;
+import support.SupportUgssdblux_75f6ef;
+import support.Support_e0b7b9;
+import support.SupportF6rokew_af3f92;
+import support.SupportEtxmi_6b479a;
+import support.SupportF6rokew_fff4ac;
+import support.SupportF6rokew_965d9a;
+import support.SupportA05t2pmh_c9af92;
+import support.ViewImpl_80df23;
+import support.SupportCgcjahsiim_623f71;
+import support.SupportF6rokew_eb63ca;
+import support.SupportWhjgu_4e0584;
+import support.SupportCompare_3d9d00;
+import support.SupportF6rokew_2b18f4;
+import support.Support_2decd9;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class LayerStyleManager {
-    public static V5wTnZ CGCJaHsiIM;
+    public static SupportUgssdblux_75f6ef CGCJaHsiIM;
     public static volatile String GKq38MfC;
     public static volatile long UHRdfFZU;
-    public static final yAS1mhXis2 c3kDDFvK3;
+    public static final SupportCompare_3d9d00 c3kDDFvK3;
     public static volatile String gF9zmS4;
     public static final ConcurrentHashMap VjuiSz15 = new ConcurrentHashMap();
     public static final AtomicInteger GNJJJSAf = new AtomicInteger(1);
 
     static {
         HashMap map = new HashMap(8);
-        map.put("shadow_color", new EDdrGK7h("shadow_color", "Warna Bayangan"));
-        map.put("shadow_size", new EDdrGK7h("shadow_size", "Ukuran Bayangan"));
-        map.put("shadow_alpha", new EDdrGK7h("shadow_alpha", "Alpha Bayangan"));
-        map.put("shadow_pos_x", new EDdrGK7h("shadow_pos_x", "Posisi X Bayangan"));
-        map.put("shadow_pos_y", new EDdrGK7h("shadow_pos_y", "Posisi Y Bayangan"));
-        map.put("shadow_pos", new EDdrGK7h("shadow_pos", "Posisi Bayangan"));
-        map.put("border_color", new EDdrGK7h("border_color", "Warna Border"));
-        map.put("border_size", new EDdrGK7h("border_size", "Ukuran Border"));
+        map.put("shadow_color", new SupportAawjf6fh_fb1e82("shadow_color", "Warna Bayangan"));
+        map.put("shadow_size", new SupportAawjf6fh_fb1e82("shadow_size", "Ukuran Bayangan"));
+        map.put("shadow_alpha", new SupportAawjf6fh_fb1e82("shadow_alpha", "Alpha Bayangan"));
+        map.put("shadow_pos_x", new SupportAawjf6fh_fb1e82("shadow_pos_x", "Posisi X Bayangan"));
+        map.put("shadow_pos_y", new SupportAawjf6fh_fb1e82("shadow_pos_y", "Posisi Y Bayangan"));
+        map.put("shadow_pos", new SupportAawjf6fh_fb1e82("shadow_pos", "Posisi Bayangan"));
+        map.put("border_color", new SupportAawjf6fh_fb1e82("border_color", "Warna Border"));
+        map.put("border_size", new SupportAawjf6fh_fb1e82("border_size", "Ukuran Border"));
         Collections.unmodifiableMap(map);
-        c3kDDFvK3 = new yAS1mhXis2();
+        c3kDDFvK3 = new SupportCompare_3d9d00();
     }
 
-    public static final QigpcTxW CGCJaHsiIM(String str, long j, boolean z) {
+    public static final Support_472272 CGCJaHsiIM(String str, long j, boolean z) {
         boolean z2;
-        QigpcTxW qigpcTxW;
-        zZMjorsI zzmjorsiHwGIq43 = hwGIq43(str);
+        Support_472272 qigpcTxW;
+        Support_2decd9 zzmjorsiHwGIq43 = hwGIq43(str);
         if (zzmjorsiHwGIq43 == null) {
-            return new QigpcTxW(false, -16777216, 15.0f, 0.0f, 12.0f, 12.0f, false, 0, -16777216, 0.0f);
+            return new Support_472272(false, -16777216, 15.0f, 0.0f, 12.0f, 12.0f, false, 0, -16777216, 0.0f);
         }
         synchronized (zzmjorsiHwGIq43) {
             try {
@@ -92,7 +92,7 @@ public final class LayerStyleManager {
                         z3 = true;
                     }
                 }
-                qigpcTxW = new QigpcTxW(z2, iGF9zmS4, fGKq38MfC, fGKq38MfC2, fGKq38MfC3, fGKq38MfC4, z3, i, iGF9zmS5, fGKq38MfC5);
+                qigpcTxW = new Support_472272(z2, iGF9zmS4, fGKq38MfC, fGKq38MfC2, fGKq38MfC3, fGKq38MfC4, z3, i, iGF9zmS5, fGKq38MfC5);
             } catch (Throwable th) {
                 throw th;
             }
@@ -101,12 +101,12 @@ public final class LayerStyleManager {
     }
 
     public static final void DPcYq08IPM(String str) {
-        zZMjorsI zzmjorsiHwGIq43;
+        Support_2decd9 zzmjorsiHwGIq43;
         if (VjuiSz15.isEmpty()) {
             return;
         }
         try {
-            NVU1I76T nvu1i76tCGCJaHsiIM = FrameStepManager.CGCJaHsiIM();
+            SupportAawjf6fh_19f52c nvu1i76tCGCJaHsiIM = FrameStepManager.CGCJaHsiIM();
             if (nvu1i76tCGCJaHsiIM == null || nvu1i76tCGCJaHsiIM.ul9uLJUM == null || nvu1i76tCGCJaHsiIM.pCMOplmOO() || (zzmjorsiHwGIq43 = hwGIq43(wMfnL4Ss(str))) == null || zzmjorsiHwGIq43.PQeTSVc.isEmpty()) {
                 return;
             }
@@ -120,7 +120,7 @@ public final class LayerStyleManager {
             return;
         }
         int iMax = Math.max(0, Math.min(2, i));
-        zZMjorsI zzmjorsiPQeTSVc = PQeTSVc(str);
+        Support_2decd9 zzmjorsiPQeTSVc = PQeTSVc(str);
         synchronized (zzmjorsiPQeTSVc) {
             zzmjorsiPQeTSVc.sJLpDVHI = iMax;
             if (z && zzmjorsiPQeTSVc.be1UVu8 <= 0.01f) {
@@ -134,7 +134,7 @@ public final class LayerStyleManager {
         if (str.length() == 0) {
             return;
         }
-        zZMjorsI zzmjorsiPQeTSVc = PQeTSVc(str);
+        Support_2decd9 zzmjorsiPQeTSVc = PQeTSVc(str);
         synchronized (zzmjorsiPQeTSVc) {
             if (z) {
                 try {
@@ -150,25 +150,25 @@ public final class LayerStyleManager {
         iAaOLnv();
     }
 
-    public static float GKq38MfC(zZMjorsI zzmjorsi, String str, long j) {
+    public static float GKq38MfC(Support_2decd9 zzmjorsi, String str, long j) {
         List list = (List) zzmjorsi.PQeTSVc.get(str);
         if (list == null || list.isEmpty()) {
             return IIZXRTC(zzmjorsi, str);
         }
         int size = list.size();
         int i = 0;
-        if (j <= ((V89bSX2BkV) list.get(0)).VjuiSz15 || size == 1) {
-            return ((V89bSX2BkV) list.get(0)).GNJJJSAf;
+        if (j <= ((Support_e0b7b9) list.get(0)).VjuiSz15 || size == 1) {
+            return ((Support_e0b7b9) list.get(0)).GNJJJSAf;
         }
         int i2 = size - 1;
-        V89bSX2BkV v89bSX2BkV = (V89bSX2BkV) list.get(i2);
+        Support_e0b7b9 v89bSX2BkV = (Support_e0b7b9) list.get(i2);
         if (j >= v89bSX2BkV.VjuiSz15) {
             return v89bSX2BkV.GNJJJSAf;
         }
         while (i < i2) {
-            V89bSX2BkV v89bSX2BkV2 = (V89bSX2BkV) list.get(i);
+            Support_e0b7b9 v89bSX2BkV2 = (Support_e0b7b9) list.get(i);
             i++;
-            V89bSX2BkV v89bSX2BkV3 = (V89bSX2BkV) list.get(i);
+            Support_e0b7b9 v89bSX2BkV3 = (Support_e0b7b9) list.get(i);
             long j2 = v89bSX2BkV2.VjuiSz15;
             if (j >= j2) {
                 long j3 = v89bSX2BkV3.VjuiSz15;
@@ -191,7 +191,7 @@ public final class LayerStyleManager {
             GKq38MfC = null;
             int i = GNJJJSAf.get();
             try {
-                V5wTnZ v5wTnZ = CGCJaHsiIM;
+                SupportUgssdblux_75f6ef v5wTnZ = CGCJaHsiIM;
                 if (v5wTnZ != null) {
                     v5wTnZ.setValue(Integer.valueOf(i));
                 }
@@ -201,7 +201,7 @@ public final class LayerStyleManager {
     }
 
     /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
-    public static float IIZXRTC(zZMjorsI zzmjorsi, String str) {
+    public static float IIZXRTC(Support_2decd9 zzmjorsi, String str) {
         switch (str.hashCode()) {
             case -1563765824:
                 if (str.equals("shadow_size")) {
@@ -236,9 +236,9 @@ public final class LayerStyleManager {
     public static final void KFWzVXZUa() {
         try {
             if (CGCJaHsiIM == null) {
-                CGCJaHsiIM = lpDEzQ097.Nz1TwXGk(Integer.valueOf(GNJJJSAf.get()));
+                CGCJaHsiIM = SupportA05t2pmh_c9af92.Nz1TwXGk(Integer.valueOf(GNJJJSAf.get()));
             }
-            V5wTnZ v5wTnZ = CGCJaHsiIM;
+            SupportUgssdblux_75f6ef v5wTnZ = CGCJaHsiIM;
             if (v5wTnZ != null) {
                 v5wTnZ.getValue();
             }
@@ -251,17 +251,17 @@ public final class LayerStyleManager {
         return obj instanceof Number ? ((Number) obj).floatValue() : f;
     }
 
-    public static final zZMjorsI PQeTSVc(String str) {
+    public static final Support_2decd9 PQeTSVc(String str) {
         if (str == null || str.length() == 0) {
-            return new zZMjorsI();
+            return new Support_2decd9();
         }
         ConcurrentHashMap concurrentHashMap = VjuiSz15;
-        zZMjorsI zzmjorsi = (zZMjorsI) concurrentHashMap.get(str);
+        Support_2decd9 zzmjorsi = (Support_2decd9) concurrentHashMap.get(str);
         if (zzmjorsi != null) {
             return zzmjorsi;
         }
-        zZMjorsI zzmjorsi2 = new zZMjorsI();
-        zZMjorsI zzmjorsi3 = (zZMjorsI) concurrentHashMap.putIfAbsent(str, zzmjorsi2);
+        Support_2decd9 zzmjorsi2 = new Support_2decd9();
+        Support_2decd9 zzmjorsi3 = (Support_2decd9) concurrentHashMap.putIfAbsent(str, zzmjorsi2);
         return zzmjorsi3 == null ? zzmjorsi2 : zzmjorsi3;
     }
 
@@ -269,7 +269,7 @@ public final class LayerStyleManager {
         if (str.length() == 0) {
             return;
         }
-        zZMjorsI zzmjorsiPQeTSVc = PQeTSVc(str);
+        Support_2decd9 zzmjorsiPQeTSVc = PQeTSVc(str);
         synchronized (zzmjorsiPQeTSVc) {
             if (z) {
                 try {
@@ -286,7 +286,7 @@ public final class LayerStyleManager {
     }
 
     /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
-    public static void RgszFzzQd(zZMjorsI zzmjorsi, String str, float f) {
+    public static void RgszFzzQd(Support_2decd9 zzmjorsi, String str, float f) {
         float fVjuiSz15 = VjuiSz15(str, f);
         switch (str.hashCode()) {
             case -1563765824:
@@ -323,7 +323,7 @@ public final class LayerStyleManager {
     }
 
     public static final boolean TmbWSdE(String str, String str2, long j) {
-        zZMjorsI zzmjorsiHwGIq43 = hwGIq43(str);
+        Support_2decd9 zzmjorsiHwGIq43 = hwGIq43(str);
         boolean z = false;
         if (zzmjorsiHwGIq43 == null) {
             return false;
@@ -338,14 +338,14 @@ public final class LayerStyleManager {
     }
 
     /* JADX WARN: Code duplicated, block: B:23:0x0067  */
-    public static final QigpcTxW UHRdfFZU(wrznDVW wrzndvw, long j) {
+    public static final Support_472272 UHRdfFZU(SupportWhjgu_4e0584 wrzndvw, long j) {
         String str;
-        zZMjorsI zzmjorsiHwGIq43;
+        Support_2decd9 zzmjorsiHwGIq43;
         boolean z;
         if (!VjuiSz15.isEmpty() && wrzndvw != null && (str = wrzndvw.f6rOkeW) != null && (zzmjorsiHwGIq43 = hwGIq43(str)) != null) {
-            BR5hKZl9 bR5hKZl9 = wrzndvw.ul9uLJUM;
-            boolean z2 = bR5hKZl9 instanceof dqe5KkZ;
-            boolean z3 = bR5hKZl9 instanceof yNf4kkN;
+            Support_dd467b bR5hKZl9 = wrzndvw.ul9uLJUM;
+            boolean z2 = bR5hKZl9 instanceof SupportF6rokew_965d9a;
+            boolean z3 = bR5hKZl9 instanceof SupportF6rokew_2b18f4;
             if (z2 || z3) {
                 synchronized (zzmjorsiHwGIq43) {
                     try {
@@ -370,7 +370,7 @@ public final class LayerStyleManager {
                         }
                         boolean z4 = !z2 ? fGKq38MfC5 <= 0.01f : !zzmjorsiHwGIq43.c3kDDFvK3 || fGKq38MfC5 <= 0.01f;
                         if (z || z4) {
-                            return new QigpcTxW(z, iGF9zmS4, fGKq38MfC, fGKq38MfC2, fGKq38MfC3, fGKq38MfC4, z4, i, iGF9zmS5, fGKq38MfC5);
+                            return new Support_472272(z, iGF9zmS4, fGKq38MfC, fGKq38MfC2, fGKq38MfC3, fGKq38MfC4, z4, i, iGF9zmS5, fGKq38MfC5);
                         }
                         return null;
                     } catch (Throwable th) {
@@ -398,9 +398,9 @@ public final class LayerStyleManager {
         return ("shadow_pos_x".equals(str) || "shadow_pos_y".equals(str)) ? Math.max(-100.0f, Math.min(100.0f, f)) : Math.max(0.0f, Math.min(100.0f, f));
     }
 
-    public static final List appendLayerStyleEffects(wrznDVW wrzndvw, List list, long j) {
-        QigpcTxW qigpcTxWUHRdfFZU;
-        if (VjuiSz15.isEmpty() || !sBdI1DoRUZ.VjuiSz15() || (qigpcTxWUHRdfFZU = UHRdfFZU(wrzndvw, j)) == null) {
+    public static final List appendLayerStyleEffects(SupportWhjgu_4e0584 wrzndvw, List list, long j) {
+        Support_472272 qigpcTxWUHRdfFZU;
+        if (VjuiSz15.isEmpty() || !SupportCgcjahsiim_623f71.VjuiSz15() || (qigpcTxWUHRdfFZU = UHRdfFZU(wrzndvw, j)) == null) {
             return list;
         }
         ArrayList arrayList = new ArrayList((list != null ? list.size() : 0) + 2);
@@ -418,7 +418,7 @@ public final class LayerStyleManager {
             map.put("position", Float.valueOf(qigpcTxWUHRdfFZU.sJLpDVHI));
             map.put("softness", Float.valueOf(0.002f));
             map.put("opacity", Float.valueOf(1.0f));
-            arrayList.add(new Xke4AdRM("border", null, map, Collections.EMPTY_MAP));
+            arrayList.add(new SupportF6rokew_af3f92("border", null, map, Collections.EMPTY_MAP));
         }
         if (!qigpcTxWUHRdfFZU.VjuiSz15) {
             return arrayList;
@@ -444,7 +444,7 @@ public final class LayerStyleManager {
         map2.put("direction", Float.valueOf(degrees));
         map2.put("distance", Float.valueOf(fHypot));
         map2.put("softness", Float.valueOf(fMax3));
-        arrayList.add(new Xke4AdRM("drop_shadow", null, map2, Collections.EMPTY_MAP));
+        arrayList.add(new SupportF6rokew_af3f92("drop_shadow", null, map2, Collections.EMPTY_MAP));
         return arrayList;
     }
 
@@ -453,7 +453,7 @@ public final class LayerStyleManager {
             return;
         }
         int i2 = i | (-16777216);
-        zZMjorsI zzmjorsiPQeTSVc = PQeTSVc(str);
+        Support_2decd9 zzmjorsiPQeTSVc = PQeTSVc(str);
         synchronized (zzmjorsiPQeTSVc) {
             try {
                 if (str2.equals("shadow_color")) {
@@ -477,9 +477,9 @@ public final class LayerStyleManager {
                     long jMax = Math.max(0L, j);
                     int iC3kDDFvK3 = c3kDDFvK3(list, jMax);
                     if (iC3kDDFvK3 >= 0) {
-                        ((V89bSX2BkV) list.get(iC3kDDFvK3)).CGCJaHsiIM = i2;
+                        ((Support_e0b7b9) list.get(iC3kDDFvK3)).CGCJaHsiIM = i2;
                     } else {
-                        list.add(new V89bSX2BkV(i2, jMax));
+                        list.add(new Support_e0b7b9(i2, jMax));
                         Collections.sort(list, c3kDDFvK3);
                     }
                 }
@@ -492,7 +492,7 @@ public final class LayerStyleManager {
 
     public static final int be1UVu8(String str, String str2) {
         int size;
-        zZMjorsI zzmjorsiHwGIq43 = hwGIq43(str);
+        Support_2decd9 zzmjorsiHwGIq43 = hwGIq43(str);
         if (zzmjorsiHwGIq43 == null) {
             return 0;
         }
@@ -508,7 +508,7 @@ public final class LayerStyleManager {
         int i = -1;
         long j2 = 36;
         for (int i2 = 0; i2 < size; i2++) {
-            long jAbs = Math.abs(((V89bSX2BkV) list.get(i2)).VjuiSz15 - j);
+            long jAbs = Math.abs(((Support_e0b7b9) list.get(i2)).VjuiSz15 - j);
             if (jAbs <= 35 && jAbs < j2) {
                 i = i2;
                 j2 = jAbs;
@@ -521,14 +521,14 @@ public final class LayerStyleManager {
         long jMax = Math.max(0L, j);
         int iC3kDDFvK3 = c3kDDFvK3(list, jMax);
         if (iC3kDDFvK3 >= 0) {
-            ((V89bSX2BkV) list.get(iC3kDDFvK3)).GNJJJSAf = f;
+            ((Support_e0b7b9) list.get(iC3kDDFvK3)).GNJJJSAf = f;
         } else {
-            list.add(new V89bSX2BkV(jMax, f));
+            list.add(new Support_e0b7b9(jMax, f));
             Collections.sort(list, c3kDDFvK3);
         }
     }
 
-    public static int gF9zmS4(zZMjorsI zzmjorsi, String str, long j) {
+    public static int gF9zmS4(Support_2decd9 zzmjorsi, String str, long j) {
         List list = (List) zzmjorsi.PQeTSVc.get(str);
         if (list == null || list.isEmpty()) {
             if (str.equals("shadow_color")) {
@@ -540,19 +540,19 @@ public final class LayerStyleManager {
             return -1;
         }
         int size = list.size();
-        if (j <= ((V89bSX2BkV) list.get(0)).VjuiSz15 || size == 1) {
-            return ((V89bSX2BkV) list.get(0)).CGCJaHsiIM | (-16777216);
+        if (j <= ((Support_e0b7b9) list.get(0)).VjuiSz15 || size == 1) {
+            return ((Support_e0b7b9) list.get(0)).CGCJaHsiIM | (-16777216);
         }
         int i = size - 1;
-        V89bSX2BkV v89bSX2BkV = (V89bSX2BkV) list.get(i);
+        Support_e0b7b9 v89bSX2BkV = (Support_e0b7b9) list.get(i);
         if (j >= v89bSX2BkV.VjuiSz15) {
             return v89bSX2BkV.CGCJaHsiIM | (-16777216);
         }
         int i2 = 0;
         while (i2 < i) {
-            V89bSX2BkV v89bSX2BkV2 = (V89bSX2BkV) list.get(i2);
+            Support_e0b7b9 v89bSX2BkV2 = (Support_e0b7b9) list.get(i2);
             i2++;
-            V89bSX2BkV v89bSX2BkV3 = (V89bSX2BkV) list.get(i2);
+            Support_e0b7b9 v89bSX2BkV3 = (Support_e0b7b9) list.get(i2);
             long j2 = v89bSX2BkV2.VjuiSz15;
             if (j >= j2) {
                 long j3 = v89bSX2BkV3.VjuiSz15;
@@ -567,7 +567,7 @@ public final class LayerStyleManager {
                     int i5 = (i3 >> 16) & 255;
                     int i6 = (i3 >> 8) & 255;
                     int i7 = i3 & 255;
-                    return Math.max(0, Math.min(255, SpeIa36AK.DPcYq08IPM((((i4 & 255) - i7) * f) + i7))) | (Math.max(0, Math.min(255, SpeIa36AK.DPcYq08IPM(((((i4 >> 16) & 255) - i5) * f) + i5))) << 16) | (-16777216) | (Math.max(0, Math.min(255, SpeIa36AK.DPcYq08IPM(((((i4 >> 8) & 255) - i6) * f) + i6))) << 8);
+                    return Math.max(0, Math.min(255, SupportCgcjahsiim_3c7454.DPcYq08IPM((((i4 & 255) - i7) * f) + i7))) | (Math.max(0, Math.min(255, SupportCgcjahsiim_3c7454.DPcYq08IPM(((((i4 >> 16) & 255) - i5) * f) + i5))) << 16) | (-16777216) | (Math.max(0, Math.min(255, SupportCgcjahsiim_3c7454.DPcYq08IPM(((((i4 >> 8) & 255) - i6) * f) + i6))) << 8);
                 }
             }
         }
@@ -580,7 +580,7 @@ public final class LayerStyleManager {
         return -1;
     }
 
-    public static final float getEffectOverscanX(Xke4AdRM xke4AdRM, float f, float f2) {
+    public static final float getEffectOverscanX(SupportF6rokew_af3f92 xke4AdRM, float f, float f2) {
         if (xke4AdRM == null || f <= 0.0f || f2 <= 0.0f) {
             return 0.0f;
         }
@@ -591,7 +591,7 @@ public final class LayerStyleManager {
         return (f2 / f) * getEffectOverscanY(xke4AdRM, f, f2);
     }
 
-    public static final float getEffectOverscanY(Xke4AdRM xke4AdRM, float f, float f2) {
+    public static final float getEffectOverscanY(SupportF6rokew_af3f92 xke4AdRM, float f, float f2) {
         String str;
         int length;
         if (xke4AdRM != null && f > 0.0f && f2 > 0.0f && ((length = (str = xke4AdRM.f6rOkeW).length()) == 6 || length == 11)) {
@@ -615,8 +615,8 @@ public final class LayerStyleManager {
         return GNJJJSAf.get();
     }
 
-    public static final int getLayerStyleHash(wrznDVW wrzndvw, long j) {
-        QigpcTxW qigpcTxWUHRdfFZU;
+    public static final int getLayerStyleHash(SupportWhjgu_4e0584 wrzndvw, long j) {
+        Support_472272 qigpcTxWUHRdfFZU;
         if (VjuiSz15.isEmpty() || (qigpcTxWUHRdfFZU = UHRdfFZU(wrzndvw, j)) == null) {
             return 0;
         }
@@ -624,32 +624,32 @@ public final class LayerStyleManager {
         return qigpcTxWUHRdfFZU.VjuiSz15 ? Float.floatToIntBits(qigpcTxWUHRdfFZU.GKq38MfC) + ((Float.floatToIntBits(qigpcTxWUHRdfFZU.UHRdfFZU) + ((Float.floatToIntBits(qigpcTxWUHRdfFZU.gF9zmS4) + ((Float.floatToIntBits(qigpcTxWUHRdfFZU.CGCJaHsiIM) + (((((iFloatToIntBits * 31) + 202) * 31) + qigpcTxWUHRdfFZU.GNJJJSAf) * 31)) * 31)) * 31)) * 31) : iFloatToIntBits;
     }
 
-    public static final zZMjorsI hwGIq43(String str) {
+    public static final Support_2decd9 hwGIq43(String str) {
         if (str == null || str.length() == 0) {
             return null;
         }
-        return (zZMjorsI) VjuiSz15.get(str);
+        return (Support_2decd9) VjuiSz15.get(str);
     }
 
     public static void iAaOLnv() {
         int iIncrementAndGet = GNJJJSAf.incrementAndGet();
         try {
-            V5wTnZ v5wTnZ = CGCJaHsiIM;
+            SupportUgssdblux_75f6ef v5wTnZ = CGCJaHsiIM;
             if (v5wTnZ != null) {
                 v5wTnZ.setValue(Integer.valueOf(iIncrementAndGet));
             }
         } catch (Throwable unused) {
         }
         PreRenderCacheManager.GNJJJSAf();
-        oNyrbkj3mb(YsU7tp.f6rOkeW);
-        qcMlACWN qcmlacwnVjuiSz15 = PreRenderCacheManager.VjuiSz15();
-        if (qcmlacwnVjuiSz15 == null || qcmlacwnVjuiSz15 == YsU7tp.f6rOkeW) {
+        oNyrbkj3mb(SupportF6rokew_fff4ac.f6rOkeW);
+        ViewImpl_80df23 qcmlacwnVjuiSz15 = PreRenderCacheManager.VjuiSz15();
+        if (qcmlacwnVjuiSz15 == null || qcmlacwnVjuiSz15 == SupportF6rokew_fff4ac.f6rOkeW) {
             return;
         }
         oNyrbkj3mb(qcmlacwnVjuiSz15);
     }
 
-    public static final void loadLayerStylesFromProjectJson(Gs0LuPN gs0LuPN) {
+    public static final void loadLayerStylesFromProjectJson(SupportAawjf6fh_b1c1dc gs0LuPN) {
         LinkedHashMap linkedHashMap;
         int i;
         int i2;
@@ -668,7 +668,7 @@ public final class LayerStyleManager {
                     String next = itKeys.next();
                     JSONObject jSONObjectOptJSONObject = jSONObject.optJSONObject(next);
                     if (jSONObjectOptJSONObject != null) {
-                        zZMjorsI zzmjorsi = new zZMjorsI();
+                        Support_2decd9 zzmjorsi = new Support_2decd9();
                         int i3 = 0;
                         zzmjorsi.VjuiSz15 = jSONObjectOptJSONObject.optBoolean("shEn", false);
                         zzmjorsi.GNJJJSAf = jSONObjectOptJSONObject.optInt("shCol", -16777216) | (-16777216);
@@ -704,14 +704,14 @@ public final class LayerStyleManager {
                                             i2 = i5;
                                             long jMax = Math.max(0L, jSONArrayOptJSONArray2.optLong(0, 0L));
                                             if (zRebHBOT7M) {
-                                                arrayList.add(new V89bSX2BkV(jSONArrayOptJSONArray2.optInt(1, -16777216), jMax));
+                                                arrayList.add(new Support_e0b7b9(jSONArrayOptJSONArray2.optInt(1, -16777216), jMax));
                                                 str = str2;
                                             } else {
                                                 itKeys2 = itKeys2;
                                                 jSONArrayOptJSONArray = jSONArrayOptJSONArray;
                                                 zRebHBOT7M = zRebHBOT7M;
                                                 str = str2;
-                                                arrayList.add(new V89bSX2BkV(jMax, VjuiSz15(str, (float) jSONArrayOptJSONArray2.optDouble(1, 0.0d))));
+                                                arrayList.add(new Support_e0b7b9(jMax, VjuiSz15(str, (float) jSONArrayOptJSONArray2.optDouble(1, 0.0d))));
                                             }
                                             i5 = i2 + 1;
                                             itKeys2 = itKeys2;
@@ -754,20 +754,20 @@ public final class LayerStyleManager {
         return GNJJJSAf.get() + i;
     }
 
-    public static void oNyrbkj3mb(qcMlACWN qcmlacwn) {
+    public static void oNyrbkj3mb(ViewImpl_80df23 qcmlacwn) {
         if (qcmlacwn == null) {
             return;
         }
         try {
-            Yh9SB1 yh9SB1 = qcmlacwn.wZgCypW;
+            SupportEtxmi_6b479a yh9SB1 = qcmlacwn.wZgCypW;
             if (yh9SB1 != null) {
                 yh9SB1.K9OlLG++;
-                tw5kSC8X tw5ksc8x = yh9SB1.ezDzCv6;
+                SupportF6rokew_eb63ca tw5ksc8x = yh9SB1.ezDzCv6;
                 if (tw5ksc8x != null) {
                     tw5ksc8x.ul9uLJUM();
                 }
             }
-            OeH2scV0n oeH2scV0n = qcmlacwn.whjgU;
+            Support_7dc2da oeH2scV0n = qcmlacwn.whjgU;
             if (oeH2scV0n != null) {
                 oeH2scV0n.f6rOkeW();
             }
@@ -775,7 +775,7 @@ public final class LayerStyleManager {
         }
     }
 
-    public static void oS1pctgTVU(zZMjorsI zzmjorsi, String str, long j) {
+    public static void oS1pctgTVU(Support_2decd9 zzmjorsi, String str, long j) {
         int iC3kDDFvK3;
         LinkedHashMap linkedHashMap = zzmjorsi.PQeTSVc;
         List list = (List) linkedHashMap.get(str);
@@ -792,17 +792,17 @@ public final class LayerStyleManager {
             return;
         }
         float fVjuiSz15 = VjuiSz15(str2, f);
-        zZMjorsI zzmjorsiPQeTSVc = PQeTSVc(str);
+        Support_2decd9 zzmjorsiPQeTSVc = PQeTSVc(str);
         synchronized (zzmjorsiPQeTSVc) {
             try {
                 RgszFzzQd(zzmjorsiPQeTSVc, str2, fVjuiSz15);
                 if (z) {
-                    if (DtCPkAhvHS.Zzys6L4(str2, "shadow_")) {
+                    if (SupportG6qht2s_f472d8.Zzys6L4(str2, "shadow_")) {
                         zzmjorsiPQeTSVc.VjuiSz15 = true;
                         if (!"shadow_alpha".equals(str2) && zzmjorsiPQeTSVc.gF9zmS4 <= 0.01f) {
                             zzmjorsiPQeTSVc.gF9zmS4 = 75.0f;
                         }
-                    } else if (DtCPkAhvHS.Zzys6L4(str2, "border_")) {
+                    } else if (SupportG6qht2s_f472d8.Zzys6L4(str2, "border_")) {
                         zzmjorsiPQeTSVc.c3kDDFvK3 = true;
                         if (!"border_size".equals(str2) && zzmjorsiPQeTSVc.be1UVu8 <= 0.01f) {
                             zzmjorsiPQeTSVc.be1UVu8 = 18.0f;
@@ -828,7 +828,7 @@ public final class LayerStyleManager {
         GKq38MfC = str;
         int i = GNJJJSAf.get();
         try {
-            V5wTnZ v5wTnZ = CGCJaHsiIM;
+            SupportUgssdblux_75f6ef v5wTnZ = CGCJaHsiIM;
             if (v5wTnZ != null) {
                 v5wTnZ.setValue(Integer.valueOf(i));
             }
@@ -838,7 +838,7 @@ public final class LayerStyleManager {
 
     public static final void setActiveEditorContext(String str, long j, boolean z) {
         if (str != null && str.length() != 0) {
-            if (!SpeIa36AK.GNJJJSAf(str, gF9zmS4)) {
+            if (!SupportCgcjahsiim_3c7454.GNJJJSAf(str, gF9zmS4)) {
                 GKq38MfC = null;
             }
             gF9zmS4 = str;
@@ -848,7 +848,7 @@ public final class LayerStyleManager {
         }
     }
 
-    public static boolean w0KhwPmH4(zZMjorsI zzmjorsi, String str) {
+    public static boolean w0KhwPmH4(Support_2decd9 zzmjorsi, String str) {
         List list = (List) zzmjorsi.PQeTSVc.get(str);
         return !(list == null || list.isEmpty());
     }
@@ -868,7 +868,7 @@ public final class LayerStyleManager {
         return gF9zmS4;
     }
 
-    public static final void writeLayerStylesToProjectJson(Gs0LuPN gs0LuPN) {
+    public static final void writeLayerStylesToProjectJson(SupportAawjf6fh_b1c1dc gs0LuPN) {
         if (gs0LuPN != null) {
             ConcurrentHashMap concurrentHashMap = VjuiSz15;
             if (concurrentHashMap.isEmpty()) {
@@ -878,7 +878,7 @@ public final class LayerStyleManager {
                 JSONObject jSONObject = new JSONObject();
                 for (Map.Entry entry : concurrentHashMap.entrySet()) {
                     String str = (String) entry.getKey();
-                    zZMjorsI zzmjorsi = (zZMjorsI) entry.getValue();
+                    Support_2decd9 zzmjorsi = (Support_2decd9) entry.getValue();
                     synchronized (zzmjorsi) {
                         try {
                             if (zzmjorsi.VjuiSz15 || zzmjorsi.c3kDDFvK3 || zzmjorsi.gF9zmS4 > 0.01f || zzmjorsi.be1UVu8 > 0.01f || !zzmjorsi.PQeTSVc.isEmpty()) {
@@ -906,7 +906,7 @@ public final class LayerStyleManager {
                                             int size = list.size();
                                             int i = 0;
                                             while (i < size) {
-                                                V89bSX2BkV v89bSX2BkV = (V89bSX2BkV) list.get(i);
+                                                Support_e0b7b9 v89bSX2BkV = (Support_e0b7b9) list.get(i);
                                                 JSONArray jSONArray2 = new JSONArray();
                                                 Iterator it2 = it;
                                                 List list2 = list;

@@ -2,8 +2,8 @@ package com.google.mediapipe.tasks.components.containers;
 
 import java.util.List;
 import java.util.Optional;
-import p000.hLre3N;
-import p000.v9PYFr2V;
+import support.NetworkCallback_dd8298;
+import support.SupportAawjf6fh_94613f;
 
 /* JADX INFO: loaded from: classes2.dex */
 final class AutoValue_Classifications extends Classifications {
@@ -13,7 +13,7 @@ final class AutoValue_Classifications extends Classifications {
 
     public AutoValue_Classifications(List<Category> list, int i, Optional<String> optional) {
         if (list == null) {
-            hLre3N.HFMOOd6dn("Null categories");
+            NetworkCallback_dd8298.HFMOOd6dn("Null categories");
             throw null;
         }
         this.categories = list;
@@ -21,7 +21,7 @@ final class AutoValue_Classifications extends Classifications {
         if (optional != null) {
             this.headName = optional;
         } else {
-            hLre3N.HFMOOd6dn("Null headName");
+            NetworkCallback_dd8298.HFMOOd6dn("Null headName");
             throw null;
         }
     }
@@ -64,6 +64,6 @@ final class AutoValue_Classifications extends Classifications {
         sb.append(", headIndex=");
         sb.append(this.headIndex);
         sb.append(", headName=");
-        return v9PYFr2V.K9OlLG(sb, this.headName, "}");
+        return SupportAawjf6fh_94613f.K9OlLG(sb, this.headName, "}");
     }
 }

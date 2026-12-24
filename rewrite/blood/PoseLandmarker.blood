@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.PoseLandmarker
+// Source: src\com\google\mediapipe\tasks\vision\poselandmarker\PoseLandmarker.java
+// Imports (41):
+//   android.content.Context
+//   android.os.ParcelFileDescriptor
+//   com.google.mediapipe.formats.proto.LandmarkProto
+//   com.google.mediapipe.framework.AndroidPacketGetter
+//   com.google.mediapipe.framework.MediaPipeException
+//   com.google.mediapipe.framework.Packet
+//   com.google.mediapipe.framework.PacketGetter
+//   com.google.mediapipe.framework.image.BitmapImageBuilder
+//   com.google.mediapipe.framework.image.ByteBufferImageBuilder
+//   com.google.mediapipe.framework.image.MPImage
+//   com.google.mediapipe.proto.CalculatorOptionsProto
+//   com.google.mediapipe.tasks.components.containers.Connection
+//   com.google.mediapipe.tasks.core.BaseOptions
+//   com.google.mediapipe.tasks.core.ErrorListener
+//   com.google.mediapipe.tasks.core.OutputHandler
+//   com.google.mediapipe.tasks.core.TaskInfo
+//   com.google.mediapipe.tasks.core.TaskOptions
+//   com.google.mediapipe.tasks.core.TaskResult
+//   com.google.mediapipe.tasks.core.TaskRunner
+//   com.google.mediapipe.tasks.core.proto.BaseOptionsProto
+// Public methods (33):
+//   autoBuild
+//   build
+//   setBaseOptions
+//   setErrorListener
+//   setMinPoseDetectionConfidence
+//   setMinPosePresenceConfidence
+//   setMinTrackingConfidence
+//   setNumPoses
+//   setOutputSegmentationMasks
+//   setResultListener
+//   setRunningMode
+//   builder
+//   baseOptions
+//   errorListener
+//   minPoseDetectionConfidence
+//   minPosePresenceConfidence
+//   minTrackingConfidence
+//   numPoses
+//   outputSegmentationMasks
+//   runningMode
+//   createFromBuffer
+//   createFromFile
+//   createFromOptions
+//   convertToTaskInput
+//   convertToTaskResult
+//   getSegmentationMasks
+//   detect
+//   detectAsync
+//   detectForVideo
+//   detectAsync
+
+namespace app.pose_landmarker
+
+// TODO: implement port of PoseLandmarker
+pub fn placeholder() -> u64 { 0 }

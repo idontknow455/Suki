@@ -3,7 +3,7 @@ package com.google.mediapipe.tasks.vision.imagesegmenter;
 import com.google.mediapipe.framework.image.MPImage;
 import java.util.List;
 import java.util.Optional;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.x81uH1X;
 
 /* JADX INFO: loaded from: classes2.dex */
@@ -15,17 +15,17 @@ final class AutoValue_ImageSegmenterResult extends ImageSegmenterResult {
 
     public AutoValue_ImageSegmenterResult(Optional<List<MPImage>> optional, Optional<MPImage> optional2, List<Float> list, long j) {
         if (optional == null) {
-            hLre3N.HFMOOd6dn("Null confidenceMasks");
+            NetworkCallback_dd8298.HFMOOd6dn("Null confidenceMasks");
             throw null;
         }
         this.confidenceMasks = optional;
         if (optional2 == null) {
-            hLre3N.HFMOOd6dn("Null categoryMask");
+            NetworkCallback_dd8298.HFMOOd6dn("Null categoryMask");
             throw null;
         }
         this.categoryMask = optional2;
         if (list == null) {
-            hLre3N.HFMOOd6dn("Null qualityScores");
+            NetworkCallback_dd8298.HFMOOd6dn("Null qualityScores");
             throw null;
         }
         this.qualityScores = list;

@@ -1,0 +1,20 @@
+// Port target: com.tsuki.mai.ImageSegmenterResult
+// Source: src\com\google\mediapipe\tasks\vision\imagesegmenter\ImageSegmenterResult.java
+// Imports (6):
+//   com.google.mediapipe.framework.image.MPImage
+//   com.google.mediapipe.tasks.core.TaskResult
+//   java.util.Collections
+//   java.util.List
+//   java.util.Optional
+//   p000.NHyKVyq6j
+// Public methods (5):
+//   create
+//   categoryMask
+//   confidenceMasks
+//   qualityScores
+//   timestampMs
+
+namespace app.image_segmenter_result
+
+// TODO: implement port of ImageSegmenterResult
+pub fn placeholder() -> u64 { 0 }

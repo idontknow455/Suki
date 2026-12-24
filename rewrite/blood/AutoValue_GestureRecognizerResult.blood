@@ -1,0 +1,23 @@
+// Port target: com.tsuki.mai.AutoValue_GestureRecognizerResult
+// Source: src\com\google\mediapipe\tasks\vision\gesturerecognizer\AutoValue_GestureRecognizerResult.java
+// Imports (6):
+//   com.google.mediapipe.tasks.components.containers.Category
+//   com.google.mediapipe.tasks.components.containers.Landmark
+//   com.google.mediapipe.tasks.components.containers.NormalizedLandmark
+//   java.util.List
+//   p000.cJndfciT
+//   support.NetworkCallback_dd8298
+// Public methods (8):
+//   equals
+//   gestures
+//   handedness
+//   hashCode
+//   landmarks
+//   timestampMs
+//   toString
+//   worldLandmarks
+
+namespace app.auto_value__gesture_recognizer_result
+
+// TODO: implement port of AutoValue_GestureRecognizerResult
+pub fn placeholder() -> u64 { 0 }

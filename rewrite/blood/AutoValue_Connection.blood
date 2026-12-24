@@ -1,0 +1,15 @@
+// Port target: com.tsuki.mai.AutoValue_Connection
+// Source: src\com\google\mediapipe\tasks\components\containers\AutoValue_Connection.java
+// Imports (1):
+//   p000.lwH0w
+// Public methods (5):
+//   end
+//   equals
+//   hashCode
+//   start
+//   toString
+
+namespace app.auto_value__connection
+
+// TODO: implement port of AutoValue_Connection
+pub fn placeholder() -> u64 { 0 }

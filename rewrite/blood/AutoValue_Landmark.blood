@@ -1,0 +1,16 @@
+// Port target: com.tsuki.mai.AutoValue_Landmark
+// Source: src\com\google\mediapipe\tasks\components\containers\AutoValue_Landmark.java
+// Imports (2):
+//   java.util.Optional
+//   support.NetworkCallback_dd8298
+// Public methods (5):
+//   presence
+//   visibility
+//   mo10x
+//   mo11y
+//   mo12z
+
+namespace app.auto_value__landmark
+
+// TODO: implement port of AutoValue_Landmark
+pub fn placeholder() -> u64 { 0 }

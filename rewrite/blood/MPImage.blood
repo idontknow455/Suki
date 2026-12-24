@@ -1,0 +1,29 @@
+// Port target: com.tsuki.mai.MPImage
+// Source: src\com\google\mediapipe\framework\image\MPImage.java
+// Imports (8):
+//   java.io.Closeable
+//   java.lang.annotation.Retention
+//   java.lang.annotation.RetentionPolicy
+//   java.util.Collections
+//   java.util.HashMap
+//   java.util.Iterator
+//   java.util.List
+//   java.util.Map
+// Public methods (12):
+//   acquire
+//   acquire
+//   addContainer
+//   close
+//   getContainedImageProperties
+//   getContainer
+//   getHeight
+//   getInternal
+//   getTimestamp
+//   getWidth
+//   getContainer
+//   getContainer
+
+namespace app.m_p_image
+
+// TODO: implement port of MPImage
+pub fn placeholder() -> u64 { 0 }

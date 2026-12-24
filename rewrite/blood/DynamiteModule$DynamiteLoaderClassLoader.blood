@@ -1,0 +1,11 @@
+// Port target: com.tsuki.mai.DynamiteModule$DynamiteLoaderClassLoader
+// Source: src\com\google\android\gms\dynamite\DynamiteModule$DynamiteLoaderClassLoader.java
+// Imports (0):
+
+// Public methods (0):
+
+
+namespace app.dynamite_module$_dynamite_loader_class_loader
+
+// TODO: implement port of DynamiteModule$DynamiteLoaderClassLoader
+pub fn placeholder() -> u64 { 0 }

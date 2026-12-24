@@ -1,0 +1,29 @@
+// Port target: com.tsuki.mai.ClassifierOptions
+// Source: src\com\google\mediapipe\tasks\components\processors\ClassifierOptions.java
+// Imports (7):
+//   com.google.mediapipe.tasks.components.processors.proto.ClassifierOptionsProto
+//   java.util.Collections
+//   java.util.List
+//   java.util.Objects
+//   java.util.Optional
+//   support.NetworkCallback_dd8298
+//   p000.oNxkw
+// Public methods (13):
+//   autoBuild
+//   build
+//   setCategoryAllowlist
+//   setCategoryDenylist
+//   setDisplayNamesLocale
+//   setMaxResults
+//   setScoreThreshold
+//   builder
+//   categoryAllowlist
+//   categoryDenylist
+//   displayNamesLocale
+//   maxResults
+//   scoreThreshold
+
+namespace app.classifier_options
+
+// TODO: implement port of ClassifierOptions
+pub fn placeholder() -> u64 { 0 }

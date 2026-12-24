@@ -1,0 +1,11 @@
+// Port target: com.tsuki.mai.ComponentRegistrar
+// Source: src\com\google\firebase\components\ComponentRegistrar.java
+// Imports (1):
+//   java.util.List
+// Public methods (0):
+
+
+namespace app.component_registrar
+
+// TODO: implement port of ComponentRegistrar
+pub fn placeholder() -> u64 { 0 }

@@ -33,7 +33,7 @@ import java.util.Objects;
 import java.util.Optional;
 import java.util.function.Consumer;
 import p000.LQq9BhA;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 
 /* JADX INFO: loaded from: classes2.dex */
 public final class ObjectDetector extends BaseVisionTaskApi {
@@ -55,11 +55,11 @@ public final class ObjectDetector extends BaseVisionTaskApi {
                 ObjectDetectorOptions objectDetectorOptionsAutoBuild = autoBuild();
                 if (objectDetectorOptionsAutoBuild.runningMode() == RunningMode.LIVE_STREAM) {
                     if (!objectDetectorOptionsAutoBuild.resultListener().isPresent()) {
-                        hLre3N.wZgCypW("The object detector is in the live stream mode, a user-defined result listener must be provided in ObjectDetectorOptions.");
+                        NetworkCallback_dd8298.wZgCypW("The object detector is in the live stream mode, a user-defined result listener must be provided in ObjectDetectorOptions.");
                         return null;
                     }
                 } else if (objectDetectorOptionsAutoBuild.resultListener().isPresent()) {
-                    hLre3N.wZgCypW("The object detector is in the image or the video mode, a user-defined result listener shouldn't be provided in ObjectDetectorOptions.");
+                    NetworkCallback_dd8298.wZgCypW("The object detector is in the image or the video mode, a user-defined result listener shouldn't be provided in ObjectDetectorOptions.");
                     return null;
                 }
                 return objectDetectorOptionsAutoBuild;
@@ -244,7 +244,7 @@ public final class ObjectDetector extends BaseVisionTaskApi {
 
     private static void validateImageProcessingOptions(ImageProcessingOptions imageProcessingOptions) {
         if (imageProcessingOptions.regionOfInterest().isPresent()) {
-            hLre3N.wZgCypW("ObjectDetector doesn't support region-of-interest.");
+            NetworkCallback_dd8298.wZgCypW("ObjectDetector doesn't support region-of-interest.");
         }
     }
 

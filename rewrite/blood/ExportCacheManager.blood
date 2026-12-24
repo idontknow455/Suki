@@ -1,0 +1,51 @@
+// Port target: com.tsuki.mai.ExportCacheManager
+// Source: src\com\tsuki\mai\export\ExportCacheManager.java
+// Imports (33):
+//   android.content.Context
+//   java.io.ByteArrayOutputStream
+//   java.io.File
+//   java.io.FileInputStream
+//   java.io.FileOutputStream
+//   java.io.IOException
+//   java.lang.reflect.InvocationTargetException
+//   java.nio.charset.StandardCharsets
+//   java.security.MessageDigest
+//   java.security.NoSuchAlgorithmException
+//   java.util.ArrayList
+//   java.util.Arrays
+//   java.util.Collections
+//   java.util.Locale
+//   java.util.TreeSet
+//   java.util.concurrent.ConcurrentHashMap
+//   org.json.JSONArray
+//   org.json.JSONObject
+//   org.json.JSONTokener
+//   support.Support_cc6187
+// Public methods (22):
+//   CGCJaHsiIM
+//   GKq38MfC
+//   GNJJJSAf
+//   IIZXRTC
+//   PQeTSVc
+//   TmbWSdE
+//   UHRdfFZU
+//   VjuiSz15
+//   attachSessionFile
+//   be1UVu8
+//   beginExportLookup
+//   c3kDDFvK3
+//   deleteIfNotCached
+//   gF9zmS4
+//   hwGIq43
+//   lookupCachedResult
+//   onProjectSaved
+//   sJLpDVHI
+//   stageRestoreArgs
+//   storeExportResult
+//   tryRestoreOnOpen
+//   w0KhwPmH4
+
+namespace app.export_cache_manager
+
+// TODO: implement port of ExportCacheManager
+pub fn placeholder() -> u64 { 0 }

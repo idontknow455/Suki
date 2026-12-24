@@ -1,7 +1,7 @@
 package com.google.mediapipe.framework.image;
 
 import android.media.Image;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 
 /* JADX INFO: loaded from: classes2.dex */
 public class MediaImageExtractor {
@@ -13,7 +13,7 @@ public class MediaImageExtractor {
         if (container != null) {
             return ((MediaImageContainer) container).getImage();
         }
-        hLre3N.wZgCypW("Extract Media Image from a MPImage created by objects other than Media Image is not supported");
+        NetworkCallback_dd8298.wZgCypW("Extract Media Image from a MPImage created by objects other than Media Image is not supported");
         return null;
     }
 }

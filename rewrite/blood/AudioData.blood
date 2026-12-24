@@ -1,0 +1,37 @@
+// Port target: com.tsuki.mai.AudioData
+// Source: src\com\google\mediapipe\tasks\components\containers\AudioData.java
+// Imports (7):
+//   android.media.AudioFormat
+//   android.media.AudioRecord
+//   java.nio.ByteBuffer
+//   java.nio.ByteOrder
+//   java.nio.FloatBuffer
+//   support.NetworkCallback_dd8298
+//   p000.xd5R7wH
+// Public methods (21):
+//   autoBuild
+//   build
+//   setNumOfChannels
+//   setSampleRate
+//   builder
+//   create
+//   getNumOfChannels
+//   getSampleRate
+//   getBuffer
+//   getCapacity
+//   load
+//   create
+//   getBuffer
+//   getBufferLength
+//   getFormat
+//   load
+//   create
+//   load
+//   load
+//   load
+//   load
+
+namespace app.audio_data
+
+// TODO: implement port of AudioData
+pub fn placeholder() -> u64 { 0 }

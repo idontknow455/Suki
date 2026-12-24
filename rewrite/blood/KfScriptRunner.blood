@@ -1,0 +1,44 @@
+// Port target: com.tsuki.mai.KfScriptRunner
+// Source: src\com\tsuki\mai\scripts\KfScriptRunner.java
+// Imports (13):
+//   android.app.Activity
+//   android.os.Handler
+//   android.os.HandlerThread
+//   java.io.File
+//   java.util.LinkedHashMap
+//   java.util.Map
+//   java.util.Objects
+//   java.util.concurrent.atomic.AtomicBoolean
+//   org.mozilla.javascript.Callable
+//   org.mozilla.javascript.Context
+//   org.mozilla.javascript.RhinoException
+//   org.mozilla.javascript.Script
+//   org.mozilla.javascript.ScriptableObject
+// Public methods (22):
+//   ensureWorkerRhino
+//   prewarm
+//   run
+//   runScript
+//   runScript
+//   shutdownActive
+//   getActive
+//   getScriptInfo
+//   getDockHost
+//   isCancelled
+//   isClosed
+//   cancel
+//   registerPanel
+//   notifySelectionChanged
+//   postCallback
+//   run
+//   shutdown
+//   run
+//   run
+//   run
+//   run
+//   run
+
+namespace app.kf_script_runner
+
+// TODO: implement port of KfScriptRunner
+pub fn placeholder() -> u64 { 0 }

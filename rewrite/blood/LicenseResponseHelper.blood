@@ -1,0 +1,24 @@
+// Port target: com.tsuki.mai.LicenseResponseHelper
+// Source: src\com\pairip\licensecheck\LicenseResponseHelper.java
+// Imports (13):
+//   android.os.Bundle
+//   android.util.Base64
+//   java.nio.charset.Charset
+//   java.security.InvalidKeyException
+//   java.security.KeyFactory
+//   java.security.NoSuchAlgorithmException
+//   java.security.PublicKey
+//   java.security.Signature
+//   java.security.SignatureException
+//   java.security.spec.InvalidKeySpecException
+//   java.security.spec.X509EncodedKeySpec
+//   org.json.JSONException
+//   org.json.JSONObject
+// Public methods (2):
+//   validateResponse
+//   getRepeatedCheckMetadata
+
+namespace app.license_response_helper
+
+// TODO: implement port of LicenseResponseHelper
+pub fn placeholder() -> u64 { 0 }

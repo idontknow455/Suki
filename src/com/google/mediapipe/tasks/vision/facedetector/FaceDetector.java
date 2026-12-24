@@ -31,7 +31,7 @@ import java.util.Collections;
 import java.util.List;
 import java.util.Optional;
 import p000.LQq9BhA;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 
 /* JADX INFO: loaded from: classes2.dex */
 public final class FaceDetector extends BaseVisionTaskApi {
@@ -53,11 +53,11 @@ public final class FaceDetector extends BaseVisionTaskApi {
                 FaceDetectorOptions faceDetectorOptionsAutoBuild = autoBuild();
                 if (faceDetectorOptionsAutoBuild.runningMode() == RunningMode.LIVE_STREAM) {
                     if (!faceDetectorOptionsAutoBuild.resultListener().isPresent()) {
-                        hLre3N.wZgCypW("The face detector is in the live stream mode, a user-defined result listener must be provided in FaceDetectorOptions.");
+                        NetworkCallback_dd8298.wZgCypW("The face detector is in the live stream mode, a user-defined result listener must be provided in FaceDetectorOptions.");
                         return null;
                     }
                 } else if (faceDetectorOptionsAutoBuild.resultListener().isPresent()) {
-                    hLre3N.wZgCypW("The face detector is in the image or the video mode, a user-defined result listener shouldn't be provided in FaceDetectorOptions.");
+                    NetworkCallback_dd8298.wZgCypW("The face detector is in the image or the video mode, a user-defined result listener shouldn't be provided in FaceDetectorOptions.");
                     return null;
                 }
                 return faceDetectorOptionsAutoBuild;
@@ -165,7 +165,7 @@ public final class FaceDetector extends BaseVisionTaskApi {
 
     private static void validateImageProcessingOptions(ImageProcessingOptions imageProcessingOptions) {
         if (imageProcessingOptions.regionOfInterest().isPresent()) {
-            hLre3N.wZgCypW("FaceDetector doesn't support region-of-interest.");
+            NetworkCallback_dd8298.wZgCypW("FaceDetector doesn't support region-of-interest.");
         }
     }
 

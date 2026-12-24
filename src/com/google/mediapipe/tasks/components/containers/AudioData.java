@@ -5,7 +5,7 @@ import android.media.AudioRecord;
 import java.nio.ByteBuffer;
 import java.nio.ByteOrder;
 import java.nio.FloatBuffer;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.xd5R7wH;
 
 /* JADX INFO: loaded from: classes2.dex */
@@ -23,13 +23,13 @@ public class AudioData {
             public AudioDataFormat build() {
                 AudioDataFormat audioDataFormatAutoBuild = autoBuild();
                 if (audioDataFormatAutoBuild.getNumOfChannels() <= 0) {
-                    hLre3N.wZgCypW("Number of channels should be greater than 0");
+                    NetworkCallback_dd8298.wZgCypW("Number of channels should be greater than 0");
                     return null;
                 }
                 if (audioDataFormatAutoBuild.getSampleRate() > 0.0f) {
                     return audioDataFormatAutoBuild;
                 }
-                hLre3N.wZgCypW("Sample rate should be greater than 0");
+                NetworkCallback_dd8298.wZgCypW("Sample rate should be greater than 0");
                 return null;
             }
 
@@ -77,7 +77,7 @@ public class AudioData {
 
         public void load(float[] fArr, int i, int i2) {
             if (i + i2 > fArr.length) {
-                hLre3N.pCMOplmOO("Index out of range. offset (%d) + size (%d) should <= newData.length (%d)", new Object[]{Integer.valueOf(i), Integer.valueOf(i2), Integer.valueOf(fArr.length)});
+                NetworkCallback_dd8298.pCMOplmOO("Index out of range. offset (%d) + size (%d) should <= newData.length (%d)", new Object[]{Integer.valueOf(i), Integer.valueOf(i2), Integer.valueOf(fArr.length)});
                 return;
             }
             float[] fArr2 = this.buffer;
@@ -123,7 +123,7 @@ public class AudioData {
     public int load(AudioRecord audioRecord) {
         int i;
         if (!this.format.equals(AudioDataFormat.create(audioRecord.getFormat()))) {
-            hLre3N.wZgCypW("Incompatible audio format.");
+            NetworkCallback_dd8298.wZgCypW("Incompatible audio format.");
             return 0;
         }
         if (audioRecord.getAudioFormat() == 4) {
@@ -136,7 +136,7 @@ public class AudioData {
             }
         } else {
             if (audioRecord.getAudioFormat() != 2) {
-                hLre3N.wZgCypW("Unsupported encoding. Requires ENCODING_PCM_16BIT or ENCODING_PCM_FLOAT.");
+                NetworkCallback_dd8298.wZgCypW("Unsupported encoding. Requires ENCODING_PCM_16BIT or ENCODING_PCM_FLOAT.");
                 return 0;
             }
             int bufferSizeInFrames2 = audioRecord.getBufferSizeInFrames() * audioRecord.getChannelCount();
@@ -174,7 +174,7 @@ public class AudioData {
         if (i2 % this.format.getNumOfChannels() == 0) {
             this.buffer.load(fArr, i, i2);
         } else {
-            hLre3N.pCMOplmOO("Size (%d) needs to be a multiplier of the number of channels (%d)", new Object[]{Integer.valueOf(i2), Integer.valueOf(this.format.getNumOfChannels())});
+            NetworkCallback_dd8298.pCMOplmOO("Size (%d) needs to be a multiplier of the number of channels (%d)", new Object[]{Integer.valueOf(i2), Integer.valueOf(this.format.getNumOfChannels())});
         }
     }
 
@@ -191,7 +191,7 @@ public class AudioData {
             load(fArr);
             return;
         }
-        hLre3N.pCMOplmOO("Index out of range. offset (%d) + size (%d) should <= newData.length (%d)", new Object[]{Integer.valueOf(i), Integer.valueOf(i2), Integer.valueOf(sArr.length)});
+        NetworkCallback_dd8298.pCMOplmOO("Index out of range. offset (%d) + size (%d) should <= newData.length (%d)", new Object[]{Integer.valueOf(i), Integer.valueOf(i2), Integer.valueOf(sArr.length)});
     }
 
     public void load(float[] fArr) {

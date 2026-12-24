@@ -1,0 +1,13 @@
+// Port target: com.tsuki.mai.TransportBackendDiscovery
+// Source: src\com\google\android\datatransport\runtime\backends\TransportBackendDiscovery.java
+// Imports (3):
+//   android.app.Service
+//   android.content.Intent
+//   android.os.IBinder
+// Public methods (1):
+//   onBind
+
+namespace app.transport_backend_discovery
+
+// TODO: implement port of TransportBackendDiscovery
+pub fn placeholder() -> u64 { 0 }

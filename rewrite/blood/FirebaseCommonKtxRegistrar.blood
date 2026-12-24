@@ -1,0 +1,27 @@
+// Port target: com.tsuki.mai.FirebaseCommonKtxRegistrar
+// Source: src\com\google\firebase\FirebaseCommonKtxRegistrar.java
+// Imports (17):
+//   com.google.firebase.components.ComponentRegistrar
+//   java.util.List
+//   java.util.concurrent.Executor
+//   p000.Agf6HYCC
+//   p000.CWnn3LT3
+//   p000.FNuV1kd
+//   p000.FUSQDn
+//   p000.LGOwEirfL
+//   support.SupportA05t2pmh_dab2b6
+//   p000.WmKiLjjMF
+//   p000.k91
+//   p000.oOwmwT
+//   p000.oq9Xze3p
+//   p000.pw0CC5f
+//   p000.t78RT
+//   p000.tpdBX5TzA
+//   p000.yhKfRoIU
+// Public methods (1):
+//   getComponents
+
+namespace app.firebase_common_ktx_registrar
+
+// TODO: implement port of FirebaseCommonKtxRegistrar
+pub fn placeholder() -> u64 { 0 }

@@ -3,7 +3,7 @@ package com.google.mediapipe.tasks.vision.facedetector;
 import com.google.mediapipe.tasks.components.containers.Detection;
 import java.util.List;
 import p000.cJndfciT;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 
 /* JADX INFO: loaded from: classes2.dex */
 final class AutoValue_FaceDetectorResult extends FaceDetectorResult {
@@ -15,7 +15,7 @@ final class AutoValue_FaceDetectorResult extends FaceDetectorResult {
         if (list != null) {
             this.detections = list;
         } else {
-            hLre3N.HFMOOd6dn("Null detections");
+            NetworkCallback_dd8298.HFMOOd6dn("Null detections");
             throw null;
         }
     }

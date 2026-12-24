@@ -3,7 +3,7 @@ package com.google.mediapipe.framework;
 import android.content.Context;
 
 /* JADX INFO: loaded from: classes2.dex */
-public abstract class MediaPipeRunner extends Graph {
+public abstract class MediaPipeRunner extends Suki_4cdbd2 {
     protected Context context;
 
     public MediaPipeRunner(Context context) {

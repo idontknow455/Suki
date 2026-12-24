@@ -1,0 +1,19 @@
+// Port target: com.tsuki.mai.AdService
+// Source: src\com\google\android\gms\ads\AdService.java
+// Imports (9):
+//   android.app.IntentService
+//   android.content.Intent
+//   android.os.RemoteException
+//   p000.BinderC0730nj
+//   p000.C0603k3
+//   p000.C0995t1
+//   p000.D0BRswPjp
+//   p000.InterfaceC0904ql
+//   p000.s90
+// Public methods (1):
+//   onHandleIntent
+
+namespace app.ad_service
+
+// TODO: implement port of AdService
+pub fn placeholder() -> u64 { 0 }

@@ -1,6 +1,6 @@
 package com.google.mediapipe.tasks.components.containers;
 
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 
 /* JADX INFO: loaded from: classes2.dex */
 final class AutoValue_Category extends Category {
@@ -13,14 +13,14 @@ final class AutoValue_Category extends Category {
         this.score = f;
         this.index = i;
         if (str == null) {
-            hLre3N.HFMOOd6dn("Null categoryName");
+            NetworkCallback_dd8298.HFMOOd6dn("Null categoryName");
             throw null;
         }
         this.categoryName = str;
         if (str2 != null) {
             this.displayName = str2;
         } else {
-            hLre3N.HFMOOd6dn("Null displayName");
+            NetworkCallback_dd8298.HFMOOd6dn("Null displayName");
             throw null;
         }
     }

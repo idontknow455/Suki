@@ -2,7 +2,7 @@ package com.google.mediapipe.tasks.core;
 
 import com.google.mediapipe.tasks.core.TaskOptions;
 import java.util.List;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.x81uH1X;
 import p000.xd5R7wH;
 
@@ -65,7 +65,7 @@ final class AutoValue_TaskInfo<T extends TaskOptions> extends TaskInfo<T> {
                 this.inputStreams = list;
                 return this;
             }
-            hLre3N.HFMOOd6dn("Null inputStreams");
+            NetworkCallback_dd8298.HFMOOd6dn("Null inputStreams");
             return null;
         }
 
@@ -75,7 +75,7 @@ final class AutoValue_TaskInfo<T extends TaskOptions> extends TaskInfo<T> {
                 this.outputStreams = list;
                 return this;
             }
-            hLre3N.HFMOOd6dn("Null outputStreams");
+            NetworkCallback_dd8298.HFMOOd6dn("Null outputStreams");
             return null;
         }
 
@@ -85,7 +85,7 @@ final class AutoValue_TaskInfo<T extends TaskOptions> extends TaskInfo<T> {
                 this.taskGraphName = str;
                 return this;
             }
-            hLre3N.HFMOOd6dn("Null taskGraphName");
+            NetworkCallback_dd8298.HFMOOd6dn("Null taskGraphName");
             return null;
         }
 
@@ -95,7 +95,7 @@ final class AutoValue_TaskInfo<T extends TaskOptions> extends TaskInfo<T> {
                 this.taskName = str;
                 return this;
             }
-            hLre3N.HFMOOd6dn("Null taskName");
+            NetworkCallback_dd8298.HFMOOd6dn("Null taskName");
             return null;
         }
 
@@ -105,7 +105,7 @@ final class AutoValue_TaskInfo<T extends TaskOptions> extends TaskInfo<T> {
                 this.taskOptions = t;
                 return this;
             }
-            hLre3N.HFMOOd6dn("Null taskOptions");
+            NetworkCallback_dd8298.HFMOOd6dn("Null taskOptions");
             return null;
         }
 
@@ -115,7 +115,7 @@ final class AutoValue_TaskInfo<T extends TaskOptions> extends TaskInfo<T> {
                 this.taskRunningModeName = str;
                 return this;
             }
-            hLre3N.HFMOOd6dn("Null taskRunningModeName");
+            NetworkCallback_dd8298.HFMOOd6dn("Null taskRunningModeName");
             return null;
         }
     }

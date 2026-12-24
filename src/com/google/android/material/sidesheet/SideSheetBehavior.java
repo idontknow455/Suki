@@ -7,13 +7,13 @@ import android.util.AttributeSet;
 import android.util.TypedValue;
 import android.view.View;
 import android.view.ViewConfiguration;
-import com.tsuki.mai.R;
+import com.tsuki.mai.Suki_e1e1d3;
 import java.util.LinkedHashSet;
 import p000.AW12RYq0k;
 import p000.C0460g6;
 import p000.Mz0A957;
 import p000.XrnpDMR1C;
-import p000.an1;
+import support.SupportA05t2pmh_da8547;
 import p000.b22;
 import p000.zMKNSE0bB;
 
@@ -32,10 +32,10 @@ public class SideSheetBehavior<V extends View> extends b22 {
         new LinkedHashSet();
         TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, XrnpDMR1C.HFMOOd6dn);
         if (typedArrayObtainStyledAttributes.hasValue(3)) {
-            this.nccOKIk2y = (!typedArrayObtainStyledAttributes.hasValue(3) || (resourceId = typedArrayObtainStyledAttributes.getResourceId(3, 0)) == 0 || (colorStateListRDKpR1 = an1.rDKpR1(context, resourceId)) == null) ? typedArrayObtainStyledAttributes.getColorStateList(3) : colorStateListRDKpR1;
+            this.nccOKIk2y = (!typedArrayObtainStyledAttributes.hasValue(3) || (resourceId = typedArrayObtainStyledAttributes.getResourceId(3, 0)) == 0 || (colorStateListRDKpR1 = SupportA05t2pmh_da8547.rDKpR1(context, resourceId)) == null) ? typedArrayObtainStyledAttributes.getColorStateList(3) : colorStateListRDKpR1;
         }
         if (typedArrayObtainStyledAttributes.hasValue(6)) {
-            this.efpUr = zMKNSE0bB.whjgU(context, attributeSet, 0, R.style.Widget_Material3_SideSheet).f6rOkeW();
+            this.efpUr = zMKNSE0bB.whjgU(context, attributeSet, 0, Suki_e1e1d3.style.Widget_Material3_SideSheet).f6rOkeW();
         }
         if (typedArrayObtainStyledAttributes.hasValue(5)) {
             typedArrayObtainStyledAttributes.getResourceId(5, -1);
@@ -55,7 +55,7 @@ public class SideSheetBehavior<V extends View> extends b22 {
                 }
             } else {
                 TypedValue typedValue = new TypedValue();
-                context.getTheme().resolveAttribute(android.R.attr.colorBackground, typedValue, true);
+                context.getTheme().resolveAttribute(android.Suki_e1e1d3.attr.colorBackground, typedValue, true);
                 this.u7AVZt5.setTint(typedValue.data);
             }
         }

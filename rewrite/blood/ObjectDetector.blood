@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.ObjectDetector
+// Source: src\com\google\mediapipe\tasks\vision\objectdetector\ObjectDetector.java
+// Imports (34):
+//   android.content.Context
+//   android.os.ParcelFileDescriptor
+//   com.google.mediapipe.formats.proto.DetectionProto
+//   com.google.mediapipe.framework.AndroidPacketGetter
+//   com.google.mediapipe.framework.Packet
+//   com.google.mediapipe.framework.PacketGetter
+//   com.google.mediapipe.framework.image.BitmapImageBuilder
+//   com.google.mediapipe.framework.image.MPImage
+//   com.google.mediapipe.proto.CalculatorOptionsProto
+//   com.google.mediapipe.tasks.core.BaseOptions
+//   com.google.mediapipe.tasks.core.ErrorListener
+//   com.google.mediapipe.tasks.core.OutputHandler
+//   com.google.mediapipe.tasks.core.TaskInfo
+//   com.google.mediapipe.tasks.core.TaskOptions
+//   com.google.mediapipe.tasks.core.TaskResult
+//   com.google.mediapipe.tasks.core.TaskRunner
+//   com.google.mediapipe.tasks.core.proto.BaseOptionsProto
+//   com.google.mediapipe.tasks.vision.core.BaseVisionTaskApi
+//   com.google.mediapipe.tasks.vision.core.ImageProcessingOptions
+//   com.google.mediapipe.tasks.vision.core.RunningMode
+// Public methods (35):
+//   autoBuild
+//   build
+//   setBaseOptions
+//   setCategoryAllowlist
+//   setCategoryDenylist
+//   setDisplayNamesLocale
+//   setErrorListener
+//   setMaxResults
+//   setResultListener
+//   setRunningMode
+//   setScoreThreshold
+//   builder
+//   baseOptions
+//   categoryAllowlist
+//   categoryDenylist
+//   accept
+//   accept
+//   accept
+//   displayNamesLocale
+//   errorListener
+//   maxResults
+//   runningMode
+//   scoreThreshold
+//   createFromBuffer
+//   createFromFile
+//   createFromOptions
+//   convertToTaskInput
+//   convertToTaskResult
+//   detect
+//   detectAsync
+
+namespace app.object_detector
+
+// TODO: implement port of ObjectDetector
+pub fn placeholder() -> u64 { 0 }

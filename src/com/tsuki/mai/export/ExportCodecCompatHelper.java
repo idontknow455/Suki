@@ -31,22 +31,22 @@ import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.atomic.AtomicReference;
 import org.mozilla.javascript.Parser;
-import p000.DtCPkAhvHS;
-import p000.FE3kM16sZ;
-import p000.GFbq7Igw4e;
-import p000.GaELp;
-import p000.JFQRMx;
-import p000.LtaCxxfR;
-import p000.Pt2NeN;
-import p000.SpeIa36AK;
-import p000.V7vwIWFGQ;
-import p000.YEM40JkT;
-import p000.aE66pd;
-import p000.lv1;
-import p000.oV6mVb;
-import p000.ou8pz;
-import p000.qdFvj;
-import p000.yluye;
+import support.SupportG6qht2s_f472d8;
+import support.SupportUycxz1sk_ed61d9;
+import support.Support_a5a50a;
+import support.SupportF6rokew_fc8f7d;
+import support.SupportL844z_588ee1;
+import support.SupportGnjjjsaf_ae7554;
+import support.SupportValueof_a67204;
+import support.SupportCgcjahsiim_3c7454;
+import support.SupportEquals_ae48be;
+import support.SupportCgcjahsiim_c76828;
+import support.ExceptionImpl_d65059;
+import support.SupportAdikda_6280bb;
+import support.SupportF6rokew_543f96;
+import support.SupportValueof_1fe402;
+import support.SupportEquals_443990;
+import support.SupportEquals_80e020;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class ExportCodecCompatHelper {
@@ -99,8 +99,8 @@ public final class ExportCodecCompatHelper {
                                         }
                                         String name = mediaCodecInfo.getName();
                                         String lowerCase = mediaCodecInfo.getName().toLowerCase(Locale.US);
-                                        SpeIa36AK.UHRdfFZU(lowerCase, "toLowerCase(...)");
-                                        if (!DtCPkAhvHS.Zzys6L4(lowerCase, "omx.google.") && !DtCPkAhvHS.Zzys6L4(lowerCase, "c2.android.") && !DtCPkAhvHS.RgszFzzQd(lowerCase, ".sw.") && !DtCPkAhvHS.RgszFzzQd(lowerCase, "swcodec")) {
+                                        SupportCgcjahsiim_3c7454.UHRdfFZU(lowerCase, "toLowerCase(...)");
+                                        if (!SupportG6qht2s_f472d8.Zzys6L4(lowerCase, "omx.google.") && !SupportG6qht2s_f472d8.Zzys6L4(lowerCase, "c2.android.") && !SupportG6qht2s_f472d8.RgszFzzQd(lowerCase, ".sw.") && !SupportG6qht2s_f472d8.RgszFzzQd(lowerCase, "swcodec")) {
                                             if (Build.VERSION.SDK_INT >= 29) {
                                                 try {
                                                     z = mediaCodecInfo.isSoftwareOnly() || !mediaCodecInfo.isHardwareAccelerated();
@@ -108,7 +108,7 @@ public final class ExportCodecCompatHelper {
                                                 }
                                             }
                                         }
-                                        arrayList.add(new GFbq7Igw4e(name, str, !z, codecCapabilities, videoCapabilities, j));
+                                        arrayList.add(new Support_a5a50a(name, str, !z, codecCapabilities, videoCapabilities, j));
                                         break;
                                     }
                                     i++;
@@ -174,7 +174,7 @@ public final class ExportCodecCompatHelper {
         }
     }
 
-    public static Object[] PQeTSVc(List list, int i, int i2, int i3, int i4, int i5, int i6, String str, JFQRMx jFQRMx, boolean z, Throwable[] thArr) throws Exception {
+    public static Object[] PQeTSVc(List list, int i, int i2, int i3, int i4, int i5, int i6, String str, SupportL844z_588ee1 jFQRMx, boolean z, Throwable[] thArr) throws Exception {
         int i7;
         int[] iArr;
         int i8;
@@ -192,11 +192,11 @@ public final class ExportCodecCompatHelper {
         int i13 = i2;
         Iterator it2 = list.iterator();
         while (it2.hasNext()) {
-            GFbq7Igw4e gFbq7Igw4e = (GFbq7Igw4e) it2.next();
+            Support_a5a50a gFbq7Igw4e = (Support_a5a50a) it2.next();
             if (z) {
                 String lowerCase = gFbq7Igw4e.VjuiSz15.toLowerCase(Locale.US);
-                SpeIa36AK.UHRdfFZU(lowerCase, "toLowerCase(...)");
-                if (DtCPkAhvHS.Zzys6L4(lowerCase, "c2.")) {
+                SupportCgcjahsiim_3c7454.UHRdfFZU(lowerCase, "toLowerCase(...)");
+                if (SupportG6qht2s_f472d8.Zzys6L4(lowerCase, "c2.")) {
                     continue;
                 }
             }
@@ -413,7 +413,7 @@ public final class ExportCodecCompatHelper {
     /* JADX WARN: Code duplicated, block: B:64:0x017e  */
     /* JADX WARN: Code duplicated, block: B:73:0x0197  */
     /* JADX WARN: Code duplicated, block: B:74:0x0198  */
-    public static Object[] be1UVu8(GaELp gaELp, List list, int i, int i2, int i3, int i4, int i5, int i6, String str, JFQRMx jFQRMx, Throwable[] thArr) throws Throwable {
+    public static Object[] be1UVu8(SupportF6rokew_fc8f7d gaELp, List list, int i, int i2, int i3, int i4, int i5, int i6, String str, SupportL844z_588ee1 jFQRMx, Throwable[] thArr) throws Throwable {
         int i7;
         int i8;
         List listUycxZ1sk;
@@ -422,13 +422,13 @@ public final class ExportCodecCompatHelper {
         Object[] objArr;
         MediaCodec mediaCodecCreateByCodecName;
         MediaMuxer mediaMuxer;
-        LtaCxxfR ltaCxxfR;
+        SupportGnjjjsaf_ae7554 ltaCxxfR;
         ExecutorService executorService;
         int[] iArr2;
         int i9;
         Iterator it2 = list.iterator();
         while (it2.hasNext()) {
-            GFbq7Igw4e gFbq7Igw4e = (GFbq7Igw4e) it2.next();
+            Support_a5a50a gFbq7Igw4e = (Support_a5a50a) it2.next();
             Map map = VjuiSz15;
             MediaCodecInfo.VideoCapabilities videoCapabilities = gFbq7Igw4e.UHRdfFZU;
             String str2 = gFbq7Igw4e.VjuiSz15;
@@ -445,7 +445,7 @@ public final class ExportCodecCompatHelper {
             if (codecCapabilities == null || (iArr2 = codecCapabilities.colorFormats) == null) {
                 i7 = 3;
                 i8 = 0;
-                listUycxZ1sk = FE3kM16sZ.UycxZ1sk(iArr3);
+                listUycxZ1sk = SupportUycxz1sk_ed61d9.UycxZ1sk(iArr3);
             } else {
                 i8 = 0;
                 ArrayList arrayList = new ArrayList();
@@ -480,7 +480,7 @@ public final class ExportCodecCompatHelper {
                 boolean zIsEmpty = arrayList.isEmpty();
                 listUycxZ1sk = arrayList;
                 if (zIsEmpty) {
-                    listUycxZ1sk = FE3kM16sZ.UycxZ1sk(iArr3);
+                    listUycxZ1sk = SupportUycxz1sk_ed61d9.UycxZ1sk(iArr3);
                 }
             }
             if (zEqualsIgnoreCase) {
@@ -557,7 +557,7 @@ public final class ExportCodecCompatHelper {
                                             throw new RuntimeException(th);
                                         }
                                     }
-                                    ltaCxxfR = new LtaCxxfR(mediaCodecCreateByCodecName, i, i2, i21);
+                                    ltaCxxfR = new SupportGnjjjsaf_ae7554(mediaCodecCreateByCodecName, i, i2, i21);
                                     if (gaELp != null) {
                                         try {
                                             map3.put(gaELp, ltaCxxfR);
@@ -651,7 +651,7 @@ public final class ExportCodecCompatHelper {
         while (i < size) {
             Object obj = arrayList.get(i);
             i++;
-            if (SpeIa36AK.GNJJJSAf(((GFbq7Igw4e) obj).VjuiSz15, str)) {
+            if (SupportCgcjahsiim_3c7454.GNJJJSAf(((Support_a5a50a) obj).VjuiSz15, str)) {
                 arrayList2.add(obj);
             } else {
                 arrayList3.add(obj);
@@ -663,16 +663,16 @@ public final class ExportCodecCompatHelper {
         return arrayList4;
     }
 
-    public static final EGLSurface createEglSurface(lv1 lv1Var, GaELp gaELp) {
-        LtaCxxfR ltaCxxfR;
+    public static final EGLSurface createEglSurface(SupportAdikda_6280bb lv1Var, SupportF6rokew_fc8f7d gaELp) {
+        SupportGnjjjsaf_ae7554 ltaCxxfR;
         if (gaELp != null) {
             Object obj = gaELp.UgSSdblux;
             if (obj instanceof Surface) {
-                SpeIa36AK.gF9zmS4(obj, "null cannot be cast to non-null type android.view.Surface");
+                SupportCgcjahsiim_3c7454.gF9zmS4(obj, "null cannot be cast to non-null type android.view.Surface");
                 return lv1Var.wZgCypW((Surface) obj);
             }
         }
-        if (gaELp == null || (ltaCxxfR = (LtaCxxfR) VjuiSz15.get(gaELp)) == null) {
+        if (gaELp == null || (ltaCxxfR = (SupportGnjjjsaf_ae7554) VjuiSz15.get(gaELp)) == null) {
             throw new IllegalStateException("Missing ByteBuffer export session and encoder Surface");
         }
         return lv1Var.yzolvGg(ltaCxxfR.GNJJJSAf, ltaCxxfR.CGCJaHsiIM);
@@ -685,7 +685,7 @@ public final class ExportCodecCompatHelper {
         while (i < size) {
             Object obj = arrayList.get(i);
             i++;
-            if (((GFbq7Igw4e) obj).CGCJaHsiIM == z) {
+            if (((Support_a5a50a) obj).CGCJaHsiIM == z) {
                 arrayList2.add(obj);
             }
         }
@@ -695,7 +695,7 @@ public final class ExportCodecCompatHelper {
     /* JADX WARN: Code duplicated, block: B:12:0x0047 A[PHI: r6
   0x0047: PHI (r6v9 long) = (r6v4 long), (r6v4 long), (r6v7 long), (r6v4 long), (r6v4 long) binds: [B:14:0x004b, B:16:0x004f, B:27:0x007a, B:25:0x0076, B:10:0x0042] A[DONT_GENERATE, DONT_INLINE]] */
     /* JADX WARN: Multi-variable type inference failed */
-    public static final Object[] initEncoderAndMuxer(GaELp gaELp, int i, int i2, int i3, int i4, String str, int i5, String str2, boolean z, JFQRMx jFQRMx, int i6) throws Exception {
+    public static final Object[] initEncoderAndMuxer(SupportF6rokew_fc8f7d gaELp, int i, int i2, int i3, int i4, String str, int i5, String str2, boolean z, SupportL844z_588ee1 jFQRMx, int i6) throws Exception {
         int i7;
         char c;
         boolean zGNJJJSAf;
@@ -712,21 +712,21 @@ public final class ExportCodecCompatHelper {
         int iMax = Math.max(2, i) & (-2);
         int iMax2 = Math.max(2, i2) & (-2);
         int iMax3 = Math.max(1, i3);
-        long jGKq38MfC = YEM40JkT.GKq38MfC((long) (((double) iMax) * ((double) iMax2) * ((double) iMax3) * 0.16d), 2000000L, 60000000L);
+        long jGKq38MfC = SupportCgcjahsiim_c76828.GKq38MfC((long) (((double) iMax) * ((double) iMax2) * ((double) iMax3) * 0.16d), 2000000L, 60000000L);
         Object obj = jFQRMx.QVd7WzeM;
-        oV6mVb ov6mvb = obj instanceof oV6mVb ? (oV6mVb) obj : null;
+        SupportF6rokew_543f96 ov6mvb = obj instanceof SupportF6rokew_543f96 ? (SupportF6rokew_543f96) obj : null;
         if (ov6mvb != null) {
-            ou8pz ou8pzVar = ov6mvb.f6rOkeW;
-            if (ou8pzVar == null || ou8pzVar == ou8pz.AUTO) {
+            SupportValueof_1fe402 ou8pzVar = ov6mvb.f6rOkeW;
+            if (ou8pzVar == null || ou8pzVar == SupportValueof_1fe402.AUTO) {
                 i7 = (int) jGKq38MfC;
             } else {
-                if (ou8pzVar == ou8pz.CUSTOM) {
-                    int iDPcYq08IPM = SpeIa36AK.DPcYq08IPM((Float.isNaN(ov6mvb.whjgU) ? 12.0f : YEM40JkT.gF9zmS4(ov6mvb.whjgU, 1.0f, 100.0f)) * 10.0f) * 100000;
+                if (ou8pzVar == SupportValueof_1fe402.CUSTOM) {
+                    int iDPcYq08IPM = SupportCgcjahsiim_3c7454.DPcYq08IPM((Float.isNaN(ov6mvb.whjgU) ? 12.0f : SupportCgcjahsiim_c76828.gF9zmS4(ov6mvb.whjgU, 1.0f, 100.0f)) * 10.0f) * 100000;
                     if (iDPcYq08IPM > 0) {
                         i7 = iDPcYq08IPM;
                     }
                 } else {
-                    jGKq38MfC = YEM40JkT.GKq38MfC(SpeIa36AK.KFWzVXZUa(jGKq38MfC * ou8pzVar.AAWjF6fH), 1000000L, 100000000L);
+                    jGKq38MfC = SupportCgcjahsiim_c76828.GKq38MfC(SupportCgcjahsiim_3c7454.KFWzVXZUa(jGKq38MfC * ou8pzVar.AAWjF6fH), 1000000L, 100000000L);
                 }
                 i7 = (int) jGKq38MfC;
             }
@@ -750,7 +750,7 @@ public final class ExportCodecCompatHelper {
                 if (objInvoke != null && (string = objInvoke.toString()) != null) {
                     str3 = string;
                 }
-                zGNJJJSAf = SpeIa36AK.GNJJJSAf(DtCPkAhvHS.YlnM712G(str3).toString(), "-1");
+                zGNJJJSAf = SupportCgcjahsiim_3c7454.GNJJJSAf(SupportG6qht2s_f472d8.YlnM712G(str3).toString(), "-1");
             } catch (Throwable unused) {
                 zGNJJJSAf = c;
             }
@@ -758,7 +758,7 @@ public final class ExportCodecCompatHelper {
             c = 0;
         }
         Throwable[] thArr = new Throwable[1];
-        SpeIa36AK.CGCJaHsiIM(str);
+        SupportCgcjahsiim_3c7454.CGCJaHsiIM(str);
         int i14 = i7;
         Object[] objArrPQeTSVc = PQeTSVc(listC3kDDFvK3, iMax, iMax2, iMax3, iMax3, i14, i5, str, jFQRMx, zGNJJJSAf, thArr);
         if (objArrPQeTSVc != null) {
@@ -890,17 +890,17 @@ public final class ExportCodecCompatHelper {
             if (th == null || !linkedHashSet.add(th)) {
                 break;
             }
-            if ((th instanceof aE66pd) || (th instanceof MediaCodec.CodecException) || (th instanceof MediaCodec.CryptoException) || (th instanceof IOException)) {
+            if ((th instanceof ExceptionImpl_d65059) || (th instanceof MediaCodec.CodecException) || (th instanceof MediaCodec.CryptoException) || (th instanceof IOException)) {
                 return true;
             }
             String message = th.getMessage();
             if (message != null) {
                 lowerCase = message.toLowerCase(Locale.US);
-                SpeIa36AK.UHRdfFZU(lowerCase, "toLowerCase(...)");
+                SupportCgcjahsiim_3c7454.UHRdfFZU(lowerCase, "toLowerCase(...)");
             } else {
                 lowerCase = null;
             }
-            if (lowerCase != null && (DtCPkAhvHS.RgszFzzQd(lowerCase, "mediacodec") || DtCPkAhvHS.RgszFzzQd(lowerCase, "mediamuxer") || DtCPkAhvHS.RgszFzzQd(lowerCase, "codec") || DtCPkAhvHS.RgszFzzQd(lowerCase, "encoder") || DtCPkAhvHS.RgszFzzQd(lowerCase, "muxer") || DtCPkAhvHS.RgszFzzQd(lowerCase, "inputsurface") || DtCPkAhvHS.RgszFzzQd(lowerCase, "pbuffer") || DtCPkAhvHS.RgszFzzQd(lowerCase, "glreadpixels") || DtCPkAhvHS.RgszFzzQd(lowerCase, "eglchooseconfig") || DtCPkAhvHS.RgszFzzQd(lowerCase, "eglcreatecontext") || DtCPkAhvHS.RgszFzzQd(lowerCase, "eglcreatewindowsurface") || DtCPkAhvHS.RgszFzzQd(lowerCase, "eglcreatepbuffersurface") || DtCPkAhvHS.RgszFzzQd(lowerCase, "eglmakecurrent") || DtCPkAhvHS.RgszFzzQd(lowerCase, "eglswapbuffers") || DtCPkAhvHS.RgszFzzQd(lowerCase, "enospc") || DtCPkAhvHS.RgszFzzQd(lowerCase, "no space left"))) {
+            if (lowerCase != null && (SupportG6qht2s_f472d8.RgszFzzQd(lowerCase, "mediacodec") || SupportG6qht2s_f472d8.RgszFzzQd(lowerCase, "mediamuxer") || SupportG6qht2s_f472d8.RgszFzzQd(lowerCase, "codec") || SupportG6qht2s_f472d8.RgszFzzQd(lowerCase, "encoder") || SupportG6qht2s_f472d8.RgszFzzQd(lowerCase, "muxer") || SupportG6qht2s_f472d8.RgszFzzQd(lowerCase, "inputsurface") || SupportG6qht2s_f472d8.RgszFzzQd(lowerCase, "pbuffer") || SupportG6qht2s_f472d8.RgszFzzQd(lowerCase, "glreadpixels") || SupportG6qht2s_f472d8.RgszFzzQd(lowerCase, "eglchooseconfig") || SupportG6qht2s_f472d8.RgszFzzQd(lowerCase, "eglcreatecontext") || SupportG6qht2s_f472d8.RgszFzzQd(lowerCase, "eglcreatewindowsurface") || SupportG6qht2s_f472d8.RgszFzzQd(lowerCase, "eglcreatepbuffersurface") || SupportG6qht2s_f472d8.RgszFzzQd(lowerCase, "eglmakecurrent") || SupportG6qht2s_f472d8.RgszFzzQd(lowerCase, "eglswapbuffers") || SupportG6qht2s_f472d8.RgszFzzQd(lowerCase, "enospc") || SupportG6qht2s_f472d8.RgszFzzQd(lowerCase, "no space left"))) {
                 return true;
             }
             StackTraceElement[] stackTrace = th.getStackTrace();
@@ -908,7 +908,7 @@ public final class ExportCodecCompatHelper {
                 int iMin = Math.min(stackTrace.length, 6);
                 for (int i = 0; i < iMin; i++) {
                     String className = stackTrace[i].getClassName();
-                    if (DtCPkAhvHS.Zzys6L4(className, "android.media.") || DtCPkAhvHS.Zzys6L4(className, "com.tsuki.mai.export.ExportCodecCompatHelper") || className.equals("GaELp") || className.equals("LGOwEirfL") || className.equals("aj514aF") || className.equals("bkAoTYPI") || className.equals("MR8tVFy") || className.equals("lv1")) {
+                    if (SupportG6qht2s_f472d8.Zzys6L4(className, "android.media.") || SupportG6qht2s_f472d8.Zzys6L4(className, "com.tsuki.mai.export.ExportCodecCompatHelper") || className.equals("SupportF6rokew_fc8f7d") || className.equals("LGOwEirfL") || className.equals("aj514aF") || className.equals("bkAoTYPI") || className.equals("MR8tVFy") || className.equals("SupportAdikda_6280bb")) {
                         return true;
                     }
                 }
@@ -918,27 +918,27 @@ public final class ExportCodecCompatHelper {
         return false;
     }
 
-    public static final yluye pickBestAvcEncoder() {
+    public static final SupportEquals_80e020 pickBestAvcEncoder() {
         ArrayList arrayListCGCJaHsiIM = CGCJaHsiIM("video/avc");
         if (!arrayListCGCJaHsiIM.isEmpty()) {
             int size = arrayListCGCJaHsiIM.size();
             int i = 0;
-            GFbq7Igw4e gFbq7Igw4e = null;
+            Support_a5a50a gFbq7Igw4e = null;
             while (i < size) {
                 Object obj = arrayListCGCJaHsiIM.get(i);
                 i++;
-                GFbq7Igw4e gFbq7Igw4e2 = (GFbq7Igw4e) obj;
+                Support_a5a50a gFbq7Igw4e2 = (Support_a5a50a) obj;
                 if (gFbq7Igw4e != null) {
                     boolean z = gFbq7Igw4e2.CGCJaHsiIM;
                     if (z == gFbq7Igw4e.CGCJaHsiIM) {
                         if (z) {
                             Locale locale = Locale.US;
                             String lowerCase = gFbq7Igw4e2.VjuiSz15.toLowerCase(locale);
-                            SpeIa36AK.UHRdfFZU(lowerCase, "toLowerCase(...)");
-                            boolean zZzys6L4 = DtCPkAhvHS.Zzys6L4(lowerCase, "omx.");
+                            SupportCgcjahsiim_3c7454.UHRdfFZU(lowerCase, "toLowerCase(...)");
+                            boolean zZzys6L4 = SupportG6qht2s_f472d8.Zzys6L4(lowerCase, "omx.");
                             String lowerCase2 = gFbq7Igw4e.VjuiSz15.toLowerCase(locale);
-                            SpeIa36AK.UHRdfFZU(lowerCase2, "toLowerCase(...)");
-                            if (zZzys6L4 != DtCPkAhvHS.Zzys6L4(lowerCase2, "omx.")) {
+                            SupportCgcjahsiim_3c7454.UHRdfFZU(lowerCase2, "toLowerCase(...)");
+                            if (zZzys6L4 != SupportG6qht2s_f472d8.Zzys6L4(lowerCase2, "omx.")) {
                                 if (zZzys6L4) {
                                 }
                             }
@@ -953,22 +953,22 @@ public final class ExportCodecCompatHelper {
                 gFbq7Igw4e = gFbq7Igw4e2;
             }
             if (gFbq7Igw4e != null) {
-                return new yluye(gFbq7Igw4e.VjuiSz15, gFbq7Igw4e.UHRdfFZU);
+                return new SupportEquals_80e020(gFbq7Igw4e.VjuiSz15, gFbq7Igw4e.UHRdfFZU);
             }
         }
         return null;
     }
 
-    public static final void releaseSession(GaELp gaELp) {
-        LtaCxxfR ltaCxxfR;
+    public static final void releaseSession(SupportF6rokew_fc8f7d gaELp) {
+        SupportGnjjjsaf_ae7554 ltaCxxfR;
         ExecutorService executorService;
-        if (gaELp == null || (ltaCxxfR = (LtaCxxfR) VjuiSz15.remove(gaELp)) == null || (executorService = ltaCxxfR.w0KhwPmH4) == null) {
+        if (gaELp == null || (ltaCxxfR = (SupportGnjjjsaf_ae7554) VjuiSz15.remove(gaELp)) == null || (executorService = ltaCxxfR.w0KhwPmH4) == null) {
             return;
         }
         executorService.shutdownNow();
     }
 
-    public static final V7vwIWFGQ resolveForcedPlan(int i, int i2, yluye yluyeVar) {
+    public static final SupportEquals_ae48be resolveForcedPlan(int i, int i2, SupportEquals_80e020 yluyeVar) {
         boolean zIsSizeSupported;
         boolean zIsSizeSupported2;
         boolean zIsSizeSupported3;
@@ -987,7 +987,7 @@ public final class ExportCodecCompatHelper {
             }
         }
         if (zIsSizeSupported) {
-            return new V7vwIWFGQ(iMax, iMax2, iMax, iMax2, 0);
+            return new SupportEquals_ae48be(iMax, iMax2, iMax, iMax2, 0);
         }
         if (iMax != iMax2) {
             if (videoCapabilities == null) {
@@ -1000,18 +1000,18 @@ public final class ExportCodecCompatHelper {
                 }
             }
             if (zIsSizeSupported4) {
-                return new V7vwIWFGQ(iMax, iMax2, iMax2, iMax, 90);
+                return new SupportEquals_ae48be(iMax, iMax2, iMax2, iMax, 90);
             }
         }
         ArrayList arrayListCGCJaHsiIM = CGCJaHsiIM("video/avc");
         ArrayList arrayListCGCJaHsiIM2 = CGCJaHsiIM("video/hevc");
         List<List> listAsList = Arrays.asList(gF9zmS4(arrayListCGCJaHsiIM, true), gF9zmS4(arrayListCGCJaHsiIM2, true), gF9zmS4(arrayListCGCJaHsiIM, false), gF9zmS4(arrayListCGCJaHsiIM2, false));
-        SpeIa36AK.UHRdfFZU(listAsList, "asList(...)");
+        SupportCgcjahsiim_3c7454.UHRdfFZU(listAsList, "asList(...)");
         for (List list : listAsList) {
             if (list == null || !list.isEmpty()) {
                 Iterator it = list.iterator();
                 while (it.hasNext()) {
-                    MediaCodecInfo.VideoCapabilities videoCapabilities2 = ((GFbq7Igw4e) it.next()).UHRdfFZU;
+                    MediaCodecInfo.VideoCapabilities videoCapabilities2 = ((Support_a5a50a) it.next()).UHRdfFZU;
                     if (videoCapabilities2 == null) {
                         zIsSizeSupported2 = false;
                     } else {
@@ -1022,14 +1022,14 @@ public final class ExportCodecCompatHelper {
                         }
                     }
                     if (zIsSizeSupported2) {
-                        return new V7vwIWFGQ(iMax, iMax2, iMax, iMax2, 0);
+                        return new SupportEquals_ae48be(iMax, iMax2, iMax, iMax2, 0);
                     }
                 }
             }
             if (iMax != iMax2 && (list == null || !list.isEmpty())) {
                 Iterator it2 = list.iterator();
                 while (it2.hasNext()) {
-                    MediaCodecInfo.VideoCapabilities videoCapabilities3 = ((GFbq7Igw4e) it2.next()).UHRdfFZU;
+                    MediaCodecInfo.VideoCapabilities videoCapabilities3 = ((Support_a5a50a) it2.next()).UHRdfFZU;
                     if (videoCapabilities3 == null) {
                         zIsSizeSupported3 = false;
                     } else {
@@ -1040,7 +1040,7 @@ public final class ExportCodecCompatHelper {
                         }
                     }
                     if (zIsSizeSupported3) {
-                        return new V7vwIWFGQ(iMax, iMax2, iMax2, iMax, 90);
+                        return new SupportEquals_ae48be(iMax, iMax2, iMax2, iMax, 90);
                     }
                 }
             }
@@ -1050,11 +1050,11 @@ public final class ExportCodecCompatHelper {
             while (it3.hasNext()) {
                 Iterator it4 = ((List) it3.next()).iterator();
                 while (it4.hasNext()) {
-                    MediaCodecInfo.VideoCapabilities videoCapabilities4 = ((GFbq7Igw4e) it4.next()).UHRdfFZU;
+                    MediaCodecInfo.VideoCapabilities videoCapabilities4 = ((Support_a5a50a) it4.next()).UHRdfFZU;
                     if (videoCapabilities4 != null) {
                         try {
                             if (((Number) videoCapabilities4.getSupportedWidths().getUpper()).intValue() >= iMax2 && ((Number) videoCapabilities4.getSupportedHeights().getUpper()).intValue() >= iMax) {
-                                return new V7vwIWFGQ(iMax, iMax2, iMax2, iMax, 90);
+                                return new SupportEquals_ae48be(iMax, iMax2, iMax2, iMax, 90);
                             }
                         } catch (Throwable unused5) {
                             continue;
@@ -1063,27 +1063,27 @@ public final class ExportCodecCompatHelper {
                 }
             }
         }
-        return new V7vwIWFGQ(iMax, iMax2, iMax, iMax2, 0);
+        return new SupportEquals_ae48be(iMax, iMax2, iMax, iMax2, 0);
     }
 
-    public static void sJLpDVHI(JFQRMx jFQRMx, String str, int i, boolean z, int i2, Integer num) {
-        Pt2NeN pt2NeN;
+    public static void sJLpDVHI(SupportL844z_588ee1 jFQRMx, String str, int i, boolean z, int i2, Integer num) {
+        SupportValueof_a67204 pt2NeN;
         if (z) {
             if (i2 != 0) {
-                pt2NeN = i2 != 1 ? Pt2NeN.QVd7WzeM : Pt2NeN.AAWjF6fH;
+                pt2NeN = i2 != 1 ? SupportValueof_a67204.QVd7WzeM : SupportValueof_a67204.AAWjF6fH;
             } else {
-                pt2NeN = Pt2NeN.ADIKda;
+                pt2NeN = SupportValueof_a67204.ADIKda;
             }
             if (i2 != 0) {
                 num = null;
             }
-            jFQRMx.ETXmI = new qdFvj(str, i, pt2NeN, num);
+            jFQRMx.ETXmI = new SupportEquals_443990(str, i, pt2NeN, num);
         }
     }
 
     public static final boolean shouldWrapAsEncoderException(Throwable th) {
         String lowerCase;
-        if ((th instanceof aE66pd) || (th instanceof MediaCodec.CodecException)) {
+        if ((th instanceof ExceptionImpl_d65059) || (th instanceof MediaCodec.CodecException)) {
             return false;
         }
         LinkedHashSet linkedHashSet = new LinkedHashSet();
@@ -1091,18 +1091,18 @@ public final class ExportCodecCompatHelper {
             String message = cause.getMessage();
             if (message != null) {
                 lowerCase = message.toLowerCase(Locale.US);
-                SpeIa36AK.UHRdfFZU(lowerCase, "toLowerCase(...)");
+                SupportCgcjahsiim_3c7454.UHRdfFZU(lowerCase, "toLowerCase(...)");
             } else {
                 lowerCase = null;
             }
-            if (lowerCase != null && (DtCPkAhvHS.RgszFzzQd(lowerCase, "enospc") || DtCPkAhvHS.RgszFzzQd(lowerCase, "no space left"))) {
+            if (lowerCase != null && (SupportG6qht2s_f472d8.RgszFzzQd(lowerCase, "enospc") || SupportG6qht2s_f472d8.RgszFzzQd(lowerCase, "no space left"))) {
                 return false;
             }
         }
         return isEncoderOrMediaException(th);
     }
 
-    public static final void signalEndOfStream(GaELp gaELp) {
+    public static final void signalEndOfStream(SupportF6rokew_fc8f7d gaELp) {
         if (gaELp == null) {
             return;
         }
@@ -1115,7 +1115,7 @@ public final class ExportCodecCompatHelper {
             }
             return;
         }
-        LtaCxxfR ltaCxxfR = (LtaCxxfR) VjuiSz15.get(gaELp);
+        SupportGnjjjsaf_ae7554 ltaCxxfR = (SupportGnjjjsaf_ae7554) VjuiSz15.get(gaELp);
         if (ltaCxxfR == null || ltaCxxfR.rebHBOT7M) {
             return;
         }
@@ -1123,13 +1123,13 @@ public final class ExportCodecCompatHelper {
         ltaCxxfR.VjuiSz15.queueInputBuffer(ltaCxxfR.GNJJJSAf(gaELp), 0, 0, ltaCxxfR.TmbWSdE, 4);
     }
 
-    public static final boolean submitFrame(lv1 lv1Var, EGLSurface eGLSurface, GaELp gaELp, long j) {
+    public static final boolean submitFrame(SupportAdikda_6280bb lv1Var, EGLSurface eGLSurface, SupportF6rokew_fc8f7d gaELp, long j) {
         return submitFrameWithExporter(gaELp, lv1Var, eGLSurface, j);
     }
 
-    public static final boolean submitFrameWithExporter(GaELp gaELp, lv1 lv1Var, EGLSurface eGLSurface, long j) {
-        LtaCxxfR ltaCxxfR;
-        LtaCxxfR ltaCxxfR2;
+    public static final boolean submitFrameWithExporter(SupportF6rokew_fc8f7d gaELp, SupportAdikda_6280bb lv1Var, EGLSurface eGLSurface, long j) {
+        SupportGnjjjsaf_ae7554 ltaCxxfR;
+        SupportGnjjjsaf_ae7554 ltaCxxfR2;
         Image inputImage;
         int i;
         Image image;
@@ -1137,12 +1137,12 @@ public final class ExportCodecCompatHelper {
         int i3;
         if (gaELp != null && gaELp.UgSSdblux != null) {
             Object obj = lv1Var.AAWjF6fH;
-            SpeIa36AK.gF9zmS4(obj, "null cannot be cast to non-null type android.opengl.EGLDisplay");
+            SupportCgcjahsiim_3c7454.gF9zmS4(obj, "null cannot be cast to non-null type android.opengl.EGLDisplay");
             EGLDisplay eGLDisplay = (EGLDisplay) obj;
             EGLExt.eglPresentationTimeANDROID(eGLDisplay, eGLSurface, j);
             return EGL14.eglSwapBuffers(eGLDisplay, eGLSurface);
         }
-        if (gaELp == null || (ltaCxxfR = (LtaCxxfR) VjuiSz15.get(gaELp)) == null) {
+        if (gaELp == null || (ltaCxxfR = (SupportGnjjjsaf_ae7554) VjuiSz15.get(gaELp)) == null) {
             throw new IllegalStateException("No ByteBuffer export session active on submitFrame");
         }
         long jMax = Math.max(0L, j / 1000);
@@ -1174,11 +1174,11 @@ public final class ExportCodecCompatHelper {
                 int i10 = i8 + 1;
                 final int i11 = (i7 * i10) / i6;
                 ExecutorService executorService = executorService;
-                final LtaCxxfR ltaCxxfR3 = ltaCxxfR;
+                final SupportGnjjjsaf_ae7554 ltaCxxfR3 = ltaCxxfR;
                 executorService.execute(new Runnable() { // from class: VRMJVJlBQ1
                     @Override // java.lang.Runnable
                     public final void run() {
-                        LtaCxxfR ltaCxxfR4 = ltaCxxfR3;
+                        SupportGnjjjsaf_ae7554 ltaCxxfR4 = ltaCxxfR3;
                         int i12 = i8;
                         int i13 = i9;
                         int i14 = i11;

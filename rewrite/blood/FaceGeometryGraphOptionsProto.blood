@@ -1,0 +1,56 @@
+// Port target: com.tsuki.mai.FaceGeometryGraphOptionsProto
+// Source: src\com\google\mediapipe\tasks\vision\facegeometry\proto\FaceGeometryGraphOptionsProto.java
+// Imports (20):
+//   com.google.mediapipe.proto.CalculatorOptionsProto
+//   com.google.mediapipe.tasks.vision.facegeometry.calculators.proto.FaceGeometryPipelineCalculatorOptionsProto
+//   com.google.protobuf.V1u4irID
+//   java.io.InputStream
+//   java.nio.ByteBuffer
+//   p000.G07r1S
+//   p000.Hbh8MYh
+//   p000.JXUfVj
+//   p000.K6SP5uRv
+//   p000.KZyfnzK
+//   p000.MKhzAcm
+//   p000.OHcOk
+//   p000.Pya3MTG
+//   p000.c6VIEU
+//   p000.fYtANAXOh
+//   p000.iCCvwEy
+//   p000.mm4JTE
+//   p000.ocRHAsFW
+//   p000.u4mgNn
+//   p000.xd5R7wH
+// Public methods (27):
+//   registerAllExtensions
+//   clearGeometryPipelineOptions
+//   getDefaultInstance
+//   mergeGeometryPipelineOptions
+//   newBuilder
+//   parseDelimitedFrom
+//   parseFrom
+//   parser
+//   setGeometryPipelineOptions
+//   dynamicMethod
+//   hasGeometryPipelineOptions
+//   clearGeometryPipelineOptions
+//   hasGeometryPipelineOptions
+//   mergeGeometryPipelineOptions
+//   setGeometryPipelineOptions
+//   setGeometryPipelineOptions
+//   newBuilder
+//   parseDelimitedFrom
+//   parseFrom
+//   parseFrom
+//   parseFrom
+//   parseFrom
+//   parseFrom
+//   parseFrom
+//   parseFrom
+//   parseFrom
+//   parseFrom
+
+namespace app.face_geometry_graph_options_proto
+
+// TODO: implement port of FaceGeometryGraphOptionsProto
+pub fn placeholder() -> u64 { 0 }

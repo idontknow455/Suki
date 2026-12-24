@@ -1,0 +1,22 @@
+// Port target: com.tsuki.mai.AutoValue_BaseOptions
+// Source: src\com\google\mediapipe\tasks\core\AutoValue_BaseOptions.java
+// Imports (5):
+//   java.nio.ByteBuffer
+//   java.util.Optional
+//   support.NetworkCallback_dd8298
+//   support.SupportAawjf6fh_94613f
+//   p000.xd5R7wH
+// Public methods (8):
+//   autoBuild
+//   delegate
+//   equals
+//   hashCode
+//   modelAssetBuffer
+//   modelAssetFileDescriptor
+//   modelAssetPath
+//   toString
+
+namespace app.auto_value__base_options
+
+// TODO: implement port of AutoValue_BaseOptions
+pub fn placeholder() -> u64 { 0 }

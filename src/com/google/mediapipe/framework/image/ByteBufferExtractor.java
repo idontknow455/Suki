@@ -4,7 +4,7 @@ import android.graphics.Bitmap;
 import java.nio.ByteBuffer;
 import java.nio.ByteOrder;
 import java.util.Locale;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.lwH0w;
 
 /* JADX INFO: loaded from: classes2.dex */
@@ -52,7 +52,7 @@ public class ByteBufferExtractor {
         }
         if (i != 1 || i2 != 2) {
             Locale locale = Locale.ENGLISH;
-            hLre3N.wZgCypW(lwH0w.yzolvGg("Convert bytebuffer image format from ", " to ", i, " is not supported", i2));
+            NetworkCallback_dd8298.wZgCypW(lwH0w.yzolvGg("Convert bytebuffer image format from ", " to ", i, " is not supported", i2));
             return null;
         }
         ByteBuffer byteBufferAllocateDirect2 = ByteBuffer.allocateDirect((byteBuffer.capacity() / 4) * 3);
@@ -85,7 +85,7 @@ public class ByteBufferExtractor {
         }
         MPImageContainer container3 = mPImage.getContainer(1);
         if (container3 == null) {
-            hLre3N.wZgCypW("Extracting ByteBuffer from a MPImage created by objects other than Bitmap or Bytebuffer is not supported");
+            NetworkCallback_dd8298.wZgCypW("Extracting ByteBuffer from a MPImage created by objects other than Bitmap or Bytebuffer is not supported");
             return null;
         }
         ByteBuffer byteBufferAsReadOnlyBuffer = extractByteBufferFromBitmap(((BitmapImageContainer) container3).getBitmap(), i).asReadOnlyBuffer();
@@ -95,7 +95,7 @@ public class ByteBufferExtractor {
 
     private static ByteBuffer extractByteBufferFromBitmap(Bitmap bitmap, int i) {
         if (bitmap.isPremultiplied()) {
-            hLre3N.wZgCypW("Extracting ByteBuffer from a MPImage created by a premultiplied Bitmap is not supported");
+            NetworkCallback_dd8298.wZgCypW("Extracting ByteBuffer from a MPImage created by a premultiplied Bitmap is not supported");
             return null;
         }
         if (bitmap.getConfig() == Bitmap.Config.ARGB_8888) {
@@ -123,7 +123,7 @@ public class ByteBufferExtractor {
                 return byteBufferAllocateDirect2;
             }
         }
-        hLre3N.pCMOplmOO("Extracting ByteBuffer from a MPImage created by Bitmap and convert from %s to format %d is not supported", new Object[]{bitmap.getConfig(), Integer.valueOf(i)});
+        NetworkCallback_dd8298.pCMOplmOO("Extracting ByteBuffer from a MPImage created by Bitmap and convert from %s to format %d is not supported", new Object[]{bitmap.getConfig(), Integer.valueOf(i)});
         return null;
     }
 
@@ -141,7 +141,7 @@ public class ByteBufferExtractor {
             ByteBufferImageContainer byteBufferImageContainer = (ByteBufferImageContainer) container2;
             return Result.create(byteBufferImageContainer.getByteBuffer().asReadOnlyBuffer(), byteBufferImageContainer.getImageFormat());
         }
-        hLre3N.wZgCypW("Extract ByteBuffer from a MPImage created by objects other than Bitmap or Bytebuffer is not supported");
+        NetworkCallback_dd8298.wZgCypW("Extract ByteBuffer from a MPImage created by objects other than Bitmap or Bytebuffer is not supported");
         return null;
     }
 
@@ -150,7 +150,7 @@ public class ByteBufferExtractor {
         if (container.getImageProperties().getStorageType() == 2) {
             return ((ByteBufferImageContainer) container).getByteBuffer().asReadOnlyBuffer().order(ByteOrder.nativeOrder());
         }
-        hLre3N.wZgCypW("Extract ByteBuffer from a MPImage created by objects other than Bytebuffer is not supported");
+        NetworkCallback_dd8298.wZgCypW("Extract ByteBuffer from a MPImage created by objects other than Bytebuffer is not supported");
         return null;
     }
 }

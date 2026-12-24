@@ -1,0 +1,25 @@
+// Port target: com.tsuki.mai.AssetCacheDbHelper
+// Source: src\com\google\mediapipe\framework\AssetCacheDbHelper.java
+// Imports (10):
+//   android.content.ContentValues
+//   android.content.Context
+//   android.database.Cursor
+//   android.database.sqlite.SQLiteDatabase
+//   android.database.sqlite.SQLiteOpenHelper
+//   android.provider.BaseColumns
+//   java.io.File
+//   java.util.logging.Level
+//   p000.jEN8HHPr9
+//   p000.w0AmcI
+// Public methods (6):
+//   checkVersion
+//   insertAsset
+//   invalidateCache
+//   onCreate
+//   onDowngrade
+//   onUpgrade
+
+namespace app.asset_cache_db_helper
+
+// TODO: implement port of AssetCacheDbHelper
+pub fn placeholder() -> u64 { 0 }

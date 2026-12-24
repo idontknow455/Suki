@@ -1,7 +1,7 @@
 package com.google.mediapipe.tasks.core;
 
 import java.util.Optional;
-import p000.v9PYFr2V;
+import support.SupportAawjf6fh_94613f;
 
 /* JADX INFO: loaded from: classes2.dex */
 final class AutoValue_BaseOptions_DelegateOptions_GpuOptions extends BaseOptions.DelegateOptions.GpuOptions {
@@ -82,6 +82,6 @@ final class AutoValue_BaseOptions_DelegateOptions_GpuOptions extends BaseOptions
         sb.append(", serializedModelDir=");
         sb.append(this.serializedModelDir);
         sb.append(", modelToken=");
-        return v9PYFr2V.K9OlLG(sb, this.modelToken, "}");
+        return SupportAawjf6fh_94613f.K9OlLG(sb, this.modelToken, "}");
     }
 }

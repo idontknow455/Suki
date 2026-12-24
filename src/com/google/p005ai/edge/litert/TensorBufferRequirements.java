@@ -3,7 +3,7 @@ package com.google.p005ai.edge.litert;
 import java.util.ArrayList;
 import java.util.List;
 import p000.cJndfciT;
-import p000.kpF3wsvz;
+import support.NetworkCallback_011370;
 import p000.lwH0w;
 import p000.vgE25n5N;
 
@@ -63,7 +63,7 @@ public final class TensorBufferRequirements {
             return false;
         }
         TensorBufferRequirements tensorBufferRequirements = (TensorBufferRequirements) obj;
-        return kpF3wsvz.efpUr(this.supportedTypes, tensorBufferRequirements.supportedTypes) && this.bufferSize == tensorBufferRequirements.bufferSize && kpF3wsvz.efpUr(this.strides, tensorBufferRequirements.strides);
+        return NetworkCallback_011370.efpUr(this.supportedTypes, tensorBufferRequirements.supportedTypes) && this.bufferSize == tensorBufferRequirements.bufferSize && NetworkCallback_011370.efpUr(this.strides, tensorBufferRequirements.strides);
     }
 
     public final int getBufferSize() {

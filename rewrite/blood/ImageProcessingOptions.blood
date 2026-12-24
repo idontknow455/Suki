@@ -1,0 +1,20 @@
+// Port target: com.tsuki.mai.ImageProcessingOptions
+// Source: src\com\google\mediapipe\tasks\vision\core\ImageProcessingOptions.java
+// Imports (4):
+//   android.graphics.RectF
+//   java.util.Optional
+//   p000.H6OWkXZ5h
+//   support.NetworkCallback_dd8298
+// Public methods (7):
+//   autoBuild
+//   build
+//   setRegionOfInterest
+//   setRotationDegrees
+//   builder
+//   regionOfInterest
+//   rotationDegrees
+
+namespace app.image_processing_options
+
+// TODO: implement port of ImageProcessingOptions
+pub fn placeholder() -> u64 { 0 }

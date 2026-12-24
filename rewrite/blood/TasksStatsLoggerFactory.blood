@@ -1,0 +1,11 @@
+// Port target: com.tsuki.mai.TasksStatsLoggerFactory
+// Source: src\com\google\mediapipe\tasks\core\logging\TasksStatsLoggerFactory.java
+// Imports (1):
+//   android.content.Context
+// Public methods (1):
+//   create
+
+namespace app.tasks_stats_logger_factory
+
+// TODO: implement port of TasksStatsLoggerFactory
+pub fn placeholder() -> u64 { 0 }

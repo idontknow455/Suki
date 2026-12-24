@@ -1,0 +1,13 @@
+// Port target: com.tsuki.mai.MediaPipeException
+// Source: src\com\google\mediapipe\framework\MediaPipeException.java
+// Imports (1):
+//   java.nio.charset.StandardCharsets
+// Public methods (3):
+//   description
+//   getStatusCode
+//   getStatusMessage
+
+namespace app.media_pipe_exception
+
+// TODO: implement port of MediaPipeException
+pub fn placeholder() -> u64 { 0 }

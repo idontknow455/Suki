@@ -38,7 +38,7 @@ import java.util.Optional;
 import java.util.Set;
 import p000.LQq9BhA;
 import p000.PaLixp;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.v3uGIHuIy;
 
 /* JADX INFO: loaded from: classes2.dex */
@@ -70,11 +70,11 @@ public final class HandLandmarker extends BaseVisionTaskApi {
                 HandLandmarkerOptions handLandmarkerOptionsAutoBuild = autoBuild();
                 if (handLandmarkerOptionsAutoBuild.runningMode() == RunningMode.LIVE_STREAM) {
                     if (!handLandmarkerOptionsAutoBuild.resultListener().isPresent()) {
-                        hLre3N.wZgCypW("The hand landmarker is in the live stream mode, a user-defined result listener must be provided in HandLandmarkerOptions.");
+                        NetworkCallback_dd8298.wZgCypW("The hand landmarker is in the live stream mode, a user-defined result listener must be provided in HandLandmarkerOptions.");
                         return null;
                     }
                 } else if (handLandmarkerOptionsAutoBuild.resultListener().isPresent()) {
-                    hLre3N.wZgCypW("The hand landmarker is in the image or the video mode, a user-defined result listener shouldn't be provided in HandLandmarkerOptions.");
+                    NetworkCallback_dd8298.wZgCypW("The hand landmarker is in the image or the video mode, a user-defined result listener shouldn't be provided in HandLandmarkerOptions.");
                     return null;
                 }
                 return handLandmarkerOptionsAutoBuild;
@@ -207,7 +207,7 @@ public final class HandLandmarker extends BaseVisionTaskApi {
 
     private static void validateImageProcessingOptions(ImageProcessingOptions imageProcessingOptions) {
         if (imageProcessingOptions.regionOfInterest().isPresent()) {
-            hLre3N.wZgCypW("HandLandmarker doesn't support region-of-interest.");
+            NetworkCallback_dd8298.wZgCypW("HandLandmarker doesn't support region-of-interest.");
         }
     }
 

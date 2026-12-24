@@ -1,0 +1,35 @@
+// Port target: com.tsuki.mai.CustomEventAdapter
+// Source: src\com\google\android\gms\ads\mediation\customevent\CustomEventAdapter.java
+// Imports (17):
+//   android.content.Context
+//   android.os.Bundle
+//   android.view.View
+//   com.google.android.gms.ads.mediation.MediationBannerAdapter
+//   com.google.android.gms.ads.mediation.MediationInterstitialAdapter
+//   com.google.android.gms.ads.mediation.MediationNativeAdapter
+//   p000.L8Hlh
+//   p000.MCtRct
+//   p000.SfPYoFu
+//   p000.SidGeT8
+//   p000.WwPa3Zt
+//   p000.bbMhSW
+//   p000.e0gonnJC
+//   p000.eUIIUBuip
+//   p000.kYvkGUN
+//   p000.pJrsw19
+//   p000.s90
+// Public methods (9):
+//   f6rOkeW
+//   getBannerView
+//   onDestroy
+//   onPause
+//   onResume
+//   requestBannerAd
+//   requestInterstitialAd
+//   requestNativeAd
+//   showInterstitial
+
+namespace app.custom_event_adapter
+
+// TODO: implement port of CustomEventAdapter
+pub fn placeholder() -> u64 { 0 }

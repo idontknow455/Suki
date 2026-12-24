@@ -35,7 +35,7 @@ import java.util.List;
 import java.util.Objects;
 import java.util.Optional;
 import p000.LQq9BhA;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.oNxkw;
 
 /* JADX INFO: loaded from: classes2.dex */
@@ -58,21 +58,21 @@ public final class ImageClassifier extends BaseVisionTaskApi {
                 ImageClassifierOptions imageClassifierOptionsAutoBuild = autoBuild();
                 if (imageClassifierOptionsAutoBuild.runningMode() == RunningMode.LIVE_STREAM) {
                     if (!imageClassifierOptionsAutoBuild.resultListener().isPresent()) {
-                        hLre3N.wZgCypW("The image classifier is in the live stream mode, a user-defined result listener must be provided in the ImageClassifierOptions.");
+                        NetworkCallback_dd8298.wZgCypW("The image classifier is in the live stream mode, a user-defined result listener must be provided in the ImageClassifierOptions.");
                         return null;
                     }
                 } else if (imageClassifierOptionsAutoBuild.resultListener().isPresent()) {
-                    hLre3N.wZgCypW("The image classifier is in the image or video mode, a user-defined result listener shouldn't be provided in ImageClassifierOptions.");
+                    NetworkCallback_dd8298.wZgCypW("The image classifier is in the image or video mode, a user-defined result listener shouldn't be provided in ImageClassifierOptions.");
                     return null;
                 }
                 if (imageClassifierOptionsAutoBuild.maxResults().isPresent() && imageClassifierOptionsAutoBuild.maxResults().get().intValue() <= 0) {
-                    hLre3N.wZgCypW("If specified, maxResults must be > 0.");
+                    NetworkCallback_dd8298.wZgCypW("If specified, maxResults must be > 0.");
                     return null;
                 }
                 if (imageClassifierOptionsAutoBuild.categoryAllowlist().isEmpty() || imageClassifierOptionsAutoBuild.categoryDenylist().isEmpty()) {
                     return imageClassifierOptionsAutoBuild;
                 }
-                hLre3N.wZgCypW("Category allowlist and denylist are mutually exclusive.");
+                NetworkCallback_dd8298.wZgCypW("Category allowlist and denylist are mutually exclusive.");
                 return null;
             }
 

@@ -2,8 +2,8 @@ package com.google.mediapipe.tasks.core;
 
 import java.nio.ByteBuffer;
 import java.util.Optional;
-import p000.hLre3N;
-import p000.v9PYFr2V;
+import support.NetworkCallback_dd8298;
+import support.SupportAawjf6fh_94613f;
 import p000.xd5R7wH;
 
 /* JADX INFO: loaded from: classes2.dex */
@@ -37,7 +37,7 @@ final class AutoValue_BaseOptions extends BaseOptions {
                 this.delegate = delegate;
                 return this;
             }
-            hLre3N.HFMOOd6dn("Null delegate");
+            NetworkCallback_dd8298.HFMOOd6dn("Null delegate");
             return null;
         }
 
@@ -126,6 +126,6 @@ final class AutoValue_BaseOptions extends BaseOptions {
         sb.append(", delegate=");
         sb.append(this.delegate);
         sb.append(", delegateOptions=");
-        return v9PYFr2V.K9OlLG(sb, this.delegateOptions, "}");
+        return SupportAawjf6fh_94613f.K9OlLG(sb, this.delegateOptions, "}");
     }
 }

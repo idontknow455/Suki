@@ -1,0 +1,11 @@
+// Port target: com.tsuki.mai.iPX7E8r
+// Source: src\com\google\protobuf\iPX7E8r.java
+// Imports (1):
+//   java.util.Iterator
+// Public methods (0):
+
+
+namespace app.i_p_x7_e8r
+
+// TODO: implement port of iPX7E8r
+pub fn placeholder() -> u64 { 0 }

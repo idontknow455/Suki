@@ -1,0 +1,31 @@
+// Port target: com.tsuki.mai.AutoValue_GestureRecognizer_GestureRecognizerOptions
+// Source: src\com\google\mediapipe\tasks\vision\gesturerecognizer\AutoValue_GestureRecognizer_GestureRecognizerOptions.java
+// Imports (10):
+//   com.google.mediapipe.framework.image.MPImage
+//   com.google.mediapipe.tasks.components.processors.ClassifierOptions
+//   com.google.mediapipe.tasks.core.BaseOptions
+//   com.google.mediapipe.tasks.core.ErrorListener
+//   com.google.mediapipe.tasks.core.OutputHandler
+//   com.google.mediapipe.tasks.vision.core.RunningMode
+//   java.util.Optional
+//   support.NetworkCallback_dd8298
+//   support.SupportAawjf6fh_94613f
+//   p000.xd5R7wH
+// Public methods (12):
+//   baseOptions
+//   cannedGesturesClassifierOptions
+//   customGesturesClassifierOptions
+//   equals
+//   errorListener
+//   hashCode
+//   minHandDetectionConfidence
+//   minHandPresenceConfidence
+//   minTrackingConfidence
+//   numHands
+//   runningMode
+//   toString
+
+namespace app.auto_value__gesture_recognizer__gesture_recognizer_options
+
+// TODO: implement port of AutoValue_GestureRecognizer_GestureRecognizerOptions
+pub fn placeholder() -> u64 { 0 }

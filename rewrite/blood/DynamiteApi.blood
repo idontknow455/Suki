@@ -1,0 +1,12 @@
+// Port target: com.tsuki.mai.DynamiteApi
+// Source: src\com\google\android\gms\common\util\DynamiteApi.java
+// Imports (2):
+//   java.lang.annotation.ElementType
+//   java.lang.annotation.Target
+// Public methods (0):
+
+
+namespace app.dynamite_api
+
+// TODO: implement port of DynamiteApi
+pub fn placeholder() -> u64 { 0 }

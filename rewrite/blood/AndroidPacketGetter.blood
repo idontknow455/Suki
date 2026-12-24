@@ -1,0 +1,23 @@
+// Port target: com.tsuki.mai.AndroidPacketGetter
+// Source: src\com\google\mediapipe\framework\AndroidPacketGetter.java
+// Imports (7):
+//   android.graphics.Bitmap
+//   java.nio.ByteBuffer
+//   java.nio.ByteOrder
+//   java.util.Locale
+//   p000.gFtJR2g0
+//   p000.lwH0w
+//   p000.w0AmcI
+// Public methods (7):
+//   copyGray8ToBitmap
+//   copyRgbToBitmap
+//   copyRgbaToBitmap
+//   getBitmap
+//   getBitmapFromGray8
+//   getBitmapFromRgb
+//   getBitmapFromRgba
+
+namespace app.android_packet_getter
+
+// TODO: implement port of AndroidPacketGetter
+pub fn placeholder() -> u64 { 0 }

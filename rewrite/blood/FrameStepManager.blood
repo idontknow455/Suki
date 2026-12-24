@@ -1,0 +1,43 @@
+// Port target: com.tsuki.mai.FrameStepManager
+// Source: src\com\tsuki\mai\playback\FrameStepManager.java
+// Imports (29):
+//   android.app.ActivityThread
+//   android.app.Application
+//   android.content.Context
+//   android.os.Handler
+//   android.os.Looper
+//   android.os.SystemClock
+//   android.os.Vibrator
+//   androidx.compose.foundation.CombinedClickableElement
+//   androidx.compose.foundation.SupportEzdzcv6_eee0ac
+//   androidx.compose.foundation.iPX7E8r
+//   com.tsuki.mai.p006ui.ThemeColorManager
+//   java.lang.ref.WeakReference
+//   support.SupportF6rokew_26d7e9
+//   support.SupportF6rokew_adeb1a
+//   support.RunnableTask_80b643
+//   support.SupportAawjf6fh_19f52c
+//   support.Support_7dc2da
+//   support.SupportUgssdblux_75f6ef
+//   support.SupportF6rokew_c0dfc0
+//   support.ViewClickListener_7c92b1
+// Public methods (14):
+//   CGCJaHsiIM
+//   GKq38MfC
+//   GNJJJSAf
+//   UHRdfFZU
+//   VjuiSz15
+//   attachClickModifier
+//   attachSimpleClickModifier
+//   c3kDDFvK3
+//   captureShutterState
+//   gF9zmS4
+//   getButtonTint
+//   observeFrameStepMode
+//   onButtonClick
+//   setPlaybackController
+
+namespace app.frame_step_manager
+
+// TODO: implement port of FrameStepManager
+pub fn placeholder() -> u64 { 0 }

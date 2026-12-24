@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.TelegramGateOverlay
+// Source: src\com\tsuki\mai\auth\TelegramGateOverlay.java
+// Imports (26):
+//   android.app.Activity
+//   android.app.AlertDialog
+//   android.content.ClipData
+//   android.content.ClipboardManager
+//   android.content.Context
+//   android.content.DialogInterface
+//   android.content.Intent
+//   android.graphics.Typeface
+//   android.graphics.drawable.GradientDrawable
+//   android.net.Uri
+//   android.os.CountDownTimer
+//   android.util.DisplayMetrics
+//   android.util.TypedValue
+//   android.view.KeyEvent
+//   android.view.MotionEvent
+//   android.view.View
+//   android.view.ViewGroup
+//   android.widget.EditText
+//   android.widget.FrameLayout
+//   android.widget.LinearLayout
+// Public methods (38):
+//   showOrUpdate
+//   dismiss
+//   onTouch
+//   onKey
+//   onClick
+//   onClick
+//   onTick
+//   onFinish
+//   onClick
+//   onComplete
+//   onClick
+//   onClick
+//   onClick
+//   onClick
+//   onClick
+//   onSuccess
+//   onError
+//   onComplete
+//   confirmSignOut
+//   onClick
+//   bindPendingCodeUi
+//   onClick
+//   onTick
+//   onFinish
+//   showFeatureRestrictedDialog
+//   showAccountSheet
+//   onClick
+//   onClick
+//   onClick
+//   onClick
+
+namespace app.telegram_gate_overlay
+
+// TODO: implement port of TelegramGateOverlay
+pub fn placeholder() -> u64 { 0 }

@@ -1,0 +1,51 @@
+// Port target: com.tsuki.mai.ExportCodecCompatHelper
+// Source: src\com\tsuki\mai\export\ExportCodecCompatHelper.java
+// Imports (47):
+//   android.media.Image
+//   android.media.MediaCodec
+//   android.media.MediaCodecInfo
+//   android.media.MediaCodecList
+//   android.media.MediaCrypto
+//   android.media.MediaFormat
+//   android.media.MediaMuxer
+//   android.opengl.EGL14
+//   android.opengl.EGLDisplay
+//   android.opengl.EGLExt
+//   android.opengl.EGLSurface
+//   android.opengl.GLES20
+//   android.os.Build
+//   android.util.Log
+//   android.util.Range
+//   android.view.Surface
+//   java.io.IOException
+//   java.nio.ByteBuffer
+//   java.util.ArrayList
+//   java.util.Arrays
+// Public methods (22):
+//   CGCJaHsiIM
+//   GKq38MfC
+//   GNJJJSAf
+//   IIZXRTC
+//   PQeTSVc
+//   UHRdfFZU
+//   VjuiSz15
+//   be1UVu8
+//   c3kDDFvK3
+//   createEglSurface
+//   gF9zmS4
+//   initEncoderAndMuxer
+//   isEncoderOrMediaException
+//   pickBestAvcEncoder
+//   releaseSession
+//   resolveForcedPlan
+//   sJLpDVHI
+//   shouldWrapAsEncoderException
+//   signalEndOfStream
+//   submitFrame
+//   submitFrameWithExporter
+//   run
+
+namespace app.export_codec_compat_helper
+
+// TODO: implement port of ExportCodecCompatHelper
+pub fn placeholder() -> u64 { 0 }

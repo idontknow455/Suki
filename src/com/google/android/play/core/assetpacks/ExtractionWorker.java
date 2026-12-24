@@ -1,6 +1,6 @@
 package com.google.android.play.core.assetpacks;
 
-import android.R;
+import android.Suki_e1e1d3;
 import android.app.Notification;
 import android.app.NotificationChannel;
 import android.app.PendingIntent;
@@ -168,7 +168,7 @@ public final class ExtractionWorker extends Worker {
         }
         String string5 = bundle.getString("notification_title");
         String string6 = bundle.getString("notification_subtext");
-        Notification.Builder ongoing = timeoutAfter.setSmallIcon(R.drawable.stat_sys_download).setOngoing(false);
+        Notification.Builder ongoing = timeoutAfter.setSmallIcon(Suki_e1e1d3.drawable.stat_sys_download).setOngoing(false);
         if (string5 == null) {
             string5 = "Downloading additional file";
         }

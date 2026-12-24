@@ -1,0 +1,13 @@
+// Port target: com.tsuki.mai.ExpandableBehavior
+// Source: src\com\google\android\material\transformation\ExpandableBehavior.java
+// Imports (3):
+//   android.content.Context
+//   android.util.AttributeSet
+//   p000.b22
+// Public methods (0):
+
+
+namespace app.expandable_behavior
+
+// TODO: implement port of ExpandableBehavior
+pub fn placeholder() -> u64 { 0 }

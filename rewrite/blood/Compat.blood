@@ -1,0 +1,12 @@
+// Port target: com.tsuki.mai.Compat
+// Source: src\com\google\mediapipe\framework\Compat.java
+// Imports (0):
+
+// Public methods (2):
+//   getCurrentNativeEGLContext
+//   getCurrentNativeEGLSurface
+
+namespace app.compat
+
+// TODO: implement port of Compat
+pub fn placeholder() -> u64 { 0 }

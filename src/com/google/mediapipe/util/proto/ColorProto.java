@@ -16,7 +16,7 @@ import p000.Pya3MTG;
 import p000.Tvb8DEyK;
 import p000.fYtANAXOh;
 import p000.gKV7BFuV;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.iCCvwEy;
 import p000.mm4JTE;
 import p000.ocRHAsFW;
@@ -206,7 +206,7 @@ public final class ColorProto {
                 case 1:
                     return null;
                 case 2:
-                    return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0001\u0003\u0000\u0001\u0001\u0003\u0003\u0000\u0000\u0000\u0001င\u0000\u0002င\u0001\u0003င\u0002", new Object[]{"bitField0_", "r_", "g_", "b_"});
+                    return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0001\u0003\u0000\u0001\u0001\u0003\u0003\u0000\u0000\u0000\u0001痼Ыu0000\u0002痼Ыu0001\u0003痼Ыu0002", new Object[]{"bitField0_", "r_", "g_", "b_"});
                 case 3:
                     return new Color();
                 case 4:
@@ -651,7 +651,7 @@ public final class ColorProto {
             if (gkv7bfuvInternalGetLabelToColor.containsKey(str)) {
                 return (Color) gkv7bfuvInternalGetLabelToColor.get(str);
             }
-            hLre3N.whjgU();
+            NetworkCallback_dd8298.whjgU();
             return null;
         }
 
@@ -737,7 +737,7 @@ public final class ColorProto {
                 if (labelToColorMap.containsKey(str)) {
                     return labelToColorMap.get(str);
                 }
-                hLre3N.whjgU();
+                NetworkCallback_dd8298.whjgU();
                 return null;
             }
 

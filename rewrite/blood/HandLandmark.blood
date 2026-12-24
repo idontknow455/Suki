@@ -1,0 +1,11 @@
+// Port target: com.tsuki.mai.HandLandmark
+// Source: src\com\google\mediapipe\tasks\vision\handlandmarker\HandLandmark.java
+// Imports (0):
+
+// Public methods (0):
+
+
+namespace app.hand_landmark
+
+// TODO: implement port of HandLandmark
+pub fn placeholder() -> u64 { 0 }

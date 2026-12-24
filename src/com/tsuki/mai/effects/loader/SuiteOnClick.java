@@ -1,21 +1,21 @@
 package com.tsuki.mai.effects.loader;
 
-import p000.KfSuiteUi;
-import p000.OeH2scV0n;
-import p000.RHta768t;
-import p000.dLG4I;
+import support.ViewClickListener_ec52d9;
+import support.Support_7dc2da;
+import support.SupportTostring_a86e5b;
+import support.Support_c5689e;
 
 /* JADX INFO: loaded from: classes3.dex */
-public final class SuiteOnClick implements OeH2scV0n, dLG4I {
+public final class SuiteOnClick implements Support_7dc2da, Support_c5689e {
     public static final SuiteOnClick INSTANCE = new SuiteOnClick();
 
-    @Override // p000.OeH2scV0n
+    @Override // support.Support_7dc2da
     public final Object f6rOkeW() {
-        KfSuiteUi.openSuiteManager();
-        return RHta768t.f6rOkeW;
+        ViewClickListener_ec52d9.openSuiteManager();
+        return SupportTostring_a86e5b.f6rOkeW;
     }
 
-    @Override // p000.dLG4I
+    @Override // support.Support_c5689e
     public final Object invoke(Object obj) {
         return f6rOkeW();
     }

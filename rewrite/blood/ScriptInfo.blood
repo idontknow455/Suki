@@ -1,0 +1,11 @@
+// Port target: com.tsuki.mai.ScriptInfo
+// Source: src\com\tsuki\mai\scripts\ScriptInfo.java
+// Imports (0):
+
+// Public methods (0):
+
+
+namespace app.script_info
+
+// TODO: implement port of ScriptInfo
+pub fn placeholder() -> u64 { 0 }

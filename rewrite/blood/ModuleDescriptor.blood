@@ -1,0 +1,11 @@
+// Port target: com.tsuki.mai.ModuleDescriptor
+// Source: src\com\google\android\gms\dynamite\descriptors\com\google\android\gms\ads\dynamite\ModuleDescriptor.java
+// Imports (0):
+
+// Public methods (0):
+
+
+namespace app.module_descriptor
+
+// TODO: implement port of ModuleDescriptor
+pub fn placeholder() -> u64 { 0 }

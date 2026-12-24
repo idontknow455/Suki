@@ -1,0 +1,20 @@
+// Port target: com.tsuki.mai.ToolIcons
+// Source: src\com\tsuki\mai\tools\ToolIcons.java
+// Imports (9):
+//   android.content.Context
+//   android.graphics.Canvas
+//   android.graphics.Paint
+//   android.graphics.Path
+//   android.graphics.RectF
+//   android.graphics.drawable.GradientDrawable
+//   android.util.TypedValue
+//   android.view.View
+//   android.widget.LinearLayout
+// Public methods (2):
+//   tile
+//   m74dp
+
+namespace app.tool_icons
+
+// TODO: implement port of ToolIcons
+pub fn placeholder() -> u64 { 0 }

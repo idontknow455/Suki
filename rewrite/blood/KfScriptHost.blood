@@ -1,0 +1,46 @@
+// Port target: com.tsuki.mai.KfScriptHost
+// Source: src\com\tsuki\mai\scripts\KfScriptHost.java
+// Imports (12):
+//   java.util.LinkedHashMap
+//   java.util.List
+//   java.util.Map
+//   java.util.concurrent.atomic.AtomicBoolean
+//   org.mozilla.javascript.BaseFunction
+//   org.mozilla.javascript.Callable
+//   org.mozilla.javascript.ClassShutter
+//   org.mozilla.javascript.Context
+//   org.mozilla.javascript.ContextFactory
+//   org.mozilla.javascript.Scriptable
+//   org.mozilla.javascript.ScriptableObject
+//   org.mozilla.javascript.Undefined
+// Public methods (25):
+//   makeContext
+//   visibleToScripts
+//   hasFeature
+//   observeInstructionCount
+//   enter
+//   resetBudget
+//   exit
+//   createRunScope
+//   createRunScope
+//   newNamespace
+//   seal
+//   defFn
+//   call
+//   arg
+//   isUndefinedOrNull
+//   asString
+//   asDouble
+//   asFloat
+//   asInt
+//   asLong
+//   asBool
+//   asCallable
+//   asScriptable
+//   toFloatMap
+//   toJsValue
+
+namespace app.kf_script_host
+
+// TODO: implement port of KfScriptHost
+pub fn placeholder() -> u64 { 0 }

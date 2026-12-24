@@ -1,0 +1,30 @@
+// Port target: com.tsuki.mai.AutoValue_ObjectDetector_ObjectDetectorOptions
+// Source: src\com\google\mediapipe\tasks\vision\objectdetector\AutoValue_ObjectDetector_ObjectDetectorOptions.java
+// Imports (10):
+//   com.google.mediapipe.framework.image.MPImage
+//   com.google.mediapipe.tasks.core.BaseOptions
+//   com.google.mediapipe.tasks.core.ErrorListener
+//   com.google.mediapipe.tasks.core.OutputHandler
+//   com.google.mediapipe.tasks.vision.core.RunningMode
+//   java.util.List
+//   java.util.Optional
+//   support.NetworkCallback_dd8298
+//   support.SupportAawjf6fh_94613f
+//   p000.xd5R7wH
+// Public methods (11):
+//   baseOptions
+//   categoryAllowlist
+//   categoryDenylist
+//   displayNamesLocale
+//   equals
+//   errorListener
+//   hashCode
+//   maxResults
+//   runningMode
+//   scoreThreshold
+//   toString
+
+namespace app.auto_value__object_detector__object_detector_options
+
+// TODO: implement port of AutoValue_ObjectDetector_ObjectDetectorOptions
+pub fn placeholder() -> u64 { 0 }

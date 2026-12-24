@@ -1,0 +1,18 @@
+// Port target: com.tsuki.mai.AutoValue_FaceDetectorResult
+// Source: src\com\google\mediapipe\tasks\vision\facedetector\AutoValue_FaceDetectorResult.java
+// Imports (4):
+//   com.google.mediapipe.tasks.components.containers.Detection
+//   java.util.List
+//   p000.cJndfciT
+//   support.NetworkCallback_dd8298
+// Public methods (5):
+//   detections
+//   equals
+//   hashCode
+//   timestampMs
+//   toString
+
+namespace app.auto_value__face_detector_result
+
+// TODO: implement port of AutoValue_FaceDetectorResult
+pub fn placeholder() -> u64 { 0 }

@@ -1,0 +1,13 @@
+// Port target: com.tsuki.mai.AutoValue_BaseOptions_DelegateOptions_CpuOptions
+// Source: src\com\google\mediapipe\tasks\core\AutoValue_BaseOptions_DelegateOptions_CpuOptions.java
+// Imports (0):
+
+// Public methods (3):
+//   equals
+//   hashCode
+//   toString
+
+namespace app.auto_value__base_options__delegate_options__cpu_options
+
+// TODO: implement port of AutoValue_BaseOptions_DelegateOptions_CpuOptions
+pub fn placeholder() -> u64 { 0 }

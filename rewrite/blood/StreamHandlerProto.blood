@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.StreamHandlerProto
+// Source: src\com\google\mediapipe\proto\StreamHandlerProto.java
+// Imports (20):
+//   com.google.protobuf.V1u4irID
+//   java.io.InputStream
+//   java.nio.ByteBuffer
+//   java.util.Collections
+//   java.util.List
+//   p000.G07r1S
+//   p000.JXUfVj
+//   p000.K6SP5uRv
+//   p000.KZyfnzK
+//   p000.MKhzAcm
+//   p000.OHcOk
+//   p000.Pya3MTG
+//   p000.bJD8g
+//   p000.fYtANAXOh
+//   p000.iCCvwEy
+//   p000.mm4JTE
+//   p000.ocRHAsFW
+//   p000.u4mgNn
+//   p000.xd5R7wH
+//   p000.ySi0j
+// Public methods (95):
+//   registerAllExtensions
+//   clearInputStreamHandler
+//   clearOptions
+//   getDefaultInstance
+//   mergeOptions
+//   newBuilder
+//   parseDelimitedFrom
+//   parseFrom
+//   parser
+//   setInputStreamHandler
+//   setInputStreamHandlerBytes
+//   setOptions
+//   dynamicMethod
+//   getInputStreamHandler
+//   getInputStreamHandlerBytes
+//   hasInputStreamHandler
+//   hasOptions
+//   clearInputStreamHandler
+//   clearOptions
+//   getInputStreamHandler
+//   getInputStreamHandlerBytes
+//   hasInputStreamHandler
+//   hasOptions
+//   mergeOptions
+//   setInputStreamHandler
+//   setInputStreamHandlerBytes
+//   setOptions
+//   setOptions
+//   newBuilder
+//   parseDelimitedFrom
+
+namespace app.stream_handler_proto
+
+// TODO: implement port of StreamHandlerProto
+pub fn placeholder() -> u64 { 0 }

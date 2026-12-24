@@ -39,7 +39,7 @@ import java.util.Optional;
 import java.util.Set;
 import p000.LQq9BhA;
 import p000.PaLixp;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.xLSTLKMaP;
 
 /* JADX INFO: loaded from: classes2.dex */
@@ -64,11 +64,11 @@ public final class PoseLandmarker extends BaseVisionTaskApi {
                 PoseLandmarkerOptions poseLandmarkerOptionsAutoBuild = autoBuild();
                 if (poseLandmarkerOptionsAutoBuild.runningMode() == RunningMode.LIVE_STREAM) {
                     if (!poseLandmarkerOptionsAutoBuild.resultListener().isPresent()) {
-                        hLre3N.wZgCypW("The pose landmarker is in the live stream mode, a user-defined result listener must be provided in PoseLandmarkerOptions.");
+                        NetworkCallback_dd8298.wZgCypW("The pose landmarker is in the live stream mode, a user-defined result listener must be provided in PoseLandmarkerOptions.");
                         return null;
                     }
                 } else if (poseLandmarkerOptionsAutoBuild.resultListener().isPresent()) {
-                    hLre3N.wZgCypW("The pose landmarker is in the image or the video mode, a user-defined result listener shouldn't be provided in PoseLandmarkerOptions.");
+                    NetworkCallback_dd8298.wZgCypW("The pose landmarker is in the image or the video mode, a user-defined result listener shouldn't be provided in PoseLandmarkerOptions.");
                     return null;
                 }
                 return poseLandmarkerOptionsAutoBuild;
@@ -233,7 +233,7 @@ public final class PoseLandmarker extends BaseVisionTaskApi {
 
     private static void validateImageProcessingOptions(ImageProcessingOptions imageProcessingOptions) {
         if (imageProcessingOptions.regionOfInterest().isPresent()) {
-            hLre3N.wZgCypW("PoseLandmarker doesn't support region-of-interest.");
+            NetworkCallback_dd8298.wZgCypW("PoseLandmarker doesn't support region-of-interest.");
         }
     }
 

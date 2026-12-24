@@ -1,0 +1,16 @@
+// Port target: com.tsuki.mai.ImageEmbedderResult
+// Source: src\com\google\mediapipe\tasks\vision\imageembedder\ImageEmbedderResult.java
+// Imports (3):
+//   com.google.mediapipe.tasks.components.containers.EmbeddingResult
+//   com.google.mediapipe.tasks.components.containers.proto.EmbeddingsProto
+//   com.google.mediapipe.tasks.core.TaskResult
+// Public methods (4):
+//   create
+//   createFromProto
+//   embeddingResult
+//   timestampMs
+
+namespace app.image_embedder_result
+
+// TODO: implement port of ImageEmbedderResult
+pub fn placeholder() -> u64 { 0 }

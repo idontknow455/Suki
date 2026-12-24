@@ -1,0 +1,46 @@
+// Port target: com.tsuki.mai.X5PRUel
+// Source: src\com\google\protobuf\X5PRUel.java
+// Imports (14):
+//   org.mozilla.javascript.Token
+//   p000.DF2obX7
+//   p000.Fjel5
+//   p000.HR4BK
+//   p000.HRz2F9a
+//   p000.KZyfnzK
+//   p000.OHcOk
+//   p000.W9I6SzU
+//   p000.ZHhoZw
+//   p000.cfsmx7
+//   p000.oEssMy
+//   p000.piv5era
+//   p000.qV83AYDN7
+//   p000.ySi0j
+// Public methods (23):
+//   AAWjF6fH
+//   ADIKda
+//   ETXmI
+//   HFMOOd6dn
+//   K9OlLG
+//   LjzdkTaiR
+//   LyrUgTu
+//   O6GpiiET
+//   QVd7WzeM
+//   UgSSdblux
+//   VqSO4Lt
+//   ezDzCv6
+//   f6rOkeW
+//   l844Z
+//   pCMOplmOO
+//   qLct9R1Ik
+//   rGxYDgGQl
+//   rj2oTU
+//   ul9uLJUM
+//   v1apS
+//   wZgCypW
+//   whjgU
+//   yzolvGg
+
+namespace app.x5_p_r_uel
+
+// TODO: implement port of X5PRUel
+pub fn placeholder() -> u64 { 0 }

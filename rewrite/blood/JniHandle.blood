@@ -1,0 +1,15 @@
+// Port target: com.tsuki.mai.JniHandle
+// Source: src\com\google\p005ai\edge\litert\JniHandle.java
+// Imports (2):
+//   java.util.concurrent.atomic.AtomicBoolean
+//   p000.xd5R7wH
+// Public methods (4):
+//   assertNotDestroyed
+//   close
+//   destroy
+//   m8xd49d20cb
+
+namespace app.jni_handle
+
+// TODO: implement port of JniHandle
+pub fn placeholder() -> u64 { 0 }

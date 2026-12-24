@@ -1,0 +1,40 @@
+// Port target: com.tsuki.mai.LuminarPanel
+// Source: src\com\tsuki\mai\tools\LuminarPanel.java
+// Imports (17):
+//   android.app.Activity
+//   android.app.Dialog
+//   android.content.SharedPreferences
+//   android.graphics.drawable.ColorDrawable
+//   android.graphics.drawable.GradientDrawable
+//   android.view.View
+//   android.view.Window
+//   android.widget.Button
+//   android.widget.CompoundButton
+//   android.widget.LinearLayout
+//   android.widget.ScrollView
+//   android.widget.SeekBar
+//   android.widget.Switch
+//   android.widget.TextView
+//   java.lang.reflect.Method
+//   java.util.Locale
+//   org.mozilla.javascript.Context
+// Public methods (14):
+//   show
+//   onClick
+//   onClick
+//   run
+//   run
+//   run
+//   run
+//   invoke
+//   cut
+//   onProgressChanged
+//   onStartTrackingTouch
+//   onStopTrackingTouch
+//   onCheckedChanged
+//   onClick
+
+namespace app.luminar_panel
+
+// TODO: implement port of LuminarPanel
+pub fn placeholder() -> u64 { 0 }

@@ -1,0 +1,12 @@
+// Port target: com.tsuki.mai.ModelResourcesCacheService
+// Source: src\com\google\mediapipe\tasks\core\ModelResourcesCacheService.java
+// Imports (1):
+//   com.google.mediapipe.framework.GraphService
+// Public methods (2):
+//   installServiceObject
+//   nativeInstallServiceObject
+
+namespace app.model_resources_cache_service
+
+// TODO: implement port of ModelResourcesCacheService
+pub fn placeholder() -> u64 { 0 }

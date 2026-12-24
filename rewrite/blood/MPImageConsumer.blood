@@ -1,0 +1,11 @@
+// Port target: com.tsuki.mai.MPImageConsumer
+// Source: src\com\google\mediapipe\framework\image\MPImageConsumer.java
+// Imports (0):
+
+// Public methods (0):
+
+
+namespace app.m_p_image_consumer
+
+// TODO: implement port of MPImageConsumer
+pub fn placeholder() -> u64 { 0 }

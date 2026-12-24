@@ -8,7 +8,7 @@ import p000.CWnn3LT3;
 import p000.FNuV1kd;
 import p000.FUSQDn;
 import p000.LGOwEirfL;
-import p000.MxOrvpb7;
+import support.SupportA05t2pmh_dab2b6;
 import p000.WmKiLjjMF;
 import p000.k91;
 import p000.oOwmwT;
@@ -36,7 +36,7 @@ public final class FirebaseCommonKtxRegistrar implements ComponentRegistrar {
         FUSQDn fUSQDnEzDzCv8 = lGOwEirfLF6rOkeW3.ezDzCv6();
         LGOwEirfL lGOwEirfLF6rOkeW4 = FUSQDn.f6rOkeW(new oOwmwT(pw0CC5f.class, FNuV1kd.class));
         lGOwEirfLF6rOkeW4.whjgU(new CWnn3LT3(new oOwmwT(pw0CC5f.class, Executor.class), 1, 0));
-        lGOwEirfLF6rOkeW4.wZgCypW = MxOrvpb7.YjE2wtb2;
+        lGOwEirfLF6rOkeW4.wZgCypW = SupportA05t2pmh_dab2b6.YjE2wtb2;
         return oq9Xze3p.w1oFEcp8(fUSQDnEzDzCv6, fUSQDnEzDzCv7, fUSQDnEzDzCv8, lGOwEirfLF6rOkeW4.ezDzCv6());
     }
 }

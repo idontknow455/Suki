@@ -3,8 +3,8 @@ package com.tsuki.mai;
 import android.app.Activity;
 import android.view.View;
 import android.view.Window;
-import p000.MPkTA3x;
-import p000.mkTB6dO;
+import support.SupportAawjf6fh_221c58;
+import support.SupportCgcjahsiim_3f2a06;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class KeyframeDragHelper {
@@ -42,7 +42,7 @@ public final class KeyframeDragHelper {
         for (Object obj : iterable) {
             if (obj instanceof Number) {
                 long jLongValue = ((Number) obj).longValue();
-                float fAbs = Math.abs(MPkTA3x.wZgCypW(jLongValue, f) - f2);
+                float fAbs = Math.abs(SupportAawjf6fh_221c58.wZgCypW(jLongValue, f) - f2);
                 if (fAbs <= f5 && fAbs < f6) {
                     f6 = fAbs;
                     lValueOf = Long.valueOf(jLongValue);
@@ -56,7 +56,7 @@ public final class KeyframeDragHelper {
         Window window;
         View decorView;
         try {
-            Activity activityGF9zmS4 = mkTB6dO.gF9zmS4();
+            Activity activityGF9zmS4 = SupportCgcjahsiim_3f2a06.gF9zmS4();
             if (activityGF9zmS4 == null || (window = activityGF9zmS4.getWindow()) == null || (decorView = window.getDecorView()) == null) {
                 return;
             }

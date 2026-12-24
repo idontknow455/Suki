@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.KfScriptManager
+// Source: src\com\tsuki\mai\scripts\KfScriptManager.java
+// Imports (29):
+//   android.app.Activity
+//   android.content.ContentResolver
+//   android.content.ContentUris
+//   android.content.Context
+//   android.content.Intent
+//   android.content.SharedPreferences
+//   android.content.UriPermission
+//   android.database.Cursor
+//   android.net.Uri
+//   android.os.Environment
+//   android.provider.DocumentsContract
+//   android.provider.MediaStore
+//   com.tsuki.mai.p006ui.TsukiUiKit
+//   java.io.ByteArrayOutputStream
+//   java.io.File
+//   java.io.FileInputStream
+//   java.io.FileOutputStream
+//   java.io.InputStream
+//   java.nio.charset.StandardCharsets
+//   java.security.MessageDigest
+// Public methods (39):
+//   invalidateCache
+//   setBackend
+//   getBackend
+//   getScriptsDir
+//   getOutputsDir
+//   launchSafPicker
+//   getSavedScanTreeUri
+//   saveScanTreeUri
+//   getSavedScanFolderLabel
+//   launchSafTreePicker
+//   handleActivityResult
+//   run
+//   run
+//   run
+//   run
+//   run
+//   importFromUri
+//   scanStorageFolders
+//   saveScriptBytes
+//   ensureBuiltInScripts
+//   listScripts
+//   listEnabledScripts
+//   isScriptEnabled
+//   saveAndApproveScript
+//   isEdgePanelEnabled
+//   setEdgePanelEnabled
+//   isEdgeSideRight
+//   setEdgeSideRight
+//   getEdgeHandleYFraction
+//   setEdgeHandleYFraction
+
+namespace app.kf_script_manager
+
+// TODO: implement port of KfScriptManager
+pub fn placeholder() -> u64 { 0 }

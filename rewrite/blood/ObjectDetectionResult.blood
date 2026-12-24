@@ -1,0 +1,16 @@
+// Port target: com.tsuki.mai.ObjectDetectionResult
+// Source: src\com\google\mediapipe\tasks\vision\objectdetector\ObjectDetectionResult.java
+// Imports (4):
+//   com.google.mediapipe.formats.proto.DetectionProto
+//   com.google.mediapipe.tasks.components.containers.Detection
+//   com.google.mediapipe.tasks.core.TaskResult
+//   java.util.List
+// Public methods (3):
+//   create
+//   detections
+//   timestampMs
+
+namespace app.object_detection_result
+
+// TODO: implement port of ObjectDetectionResult
+pub fn placeholder() -> u64 { 0 }

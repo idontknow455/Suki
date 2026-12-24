@@ -1,0 +1,11 @@
+// Port target: com.tsuki.mai.ErrorListener
+// Source: src\com\google\mediapipe\tasks\core\ErrorListener.java
+// Imports (0):
+
+// Public methods (0):
+
+
+namespace app.error_listener
+
+// TODO: implement port of ErrorListener
+pub fn placeholder() -> u64 { 0 }

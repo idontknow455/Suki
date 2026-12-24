@@ -5,7 +5,7 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.os.RemoteException;
 import android.widget.LinearLayout;
-import com.tsuki.mai.R;
+import com.tsuki.mai.Suki_e1e1d3;
 import p000.BinderC0730nj;
 import p000.C0603k3;
 import p000.C0995t1;
@@ -26,8 +26,8 @@ public final class OutOfContextTestingActivity extends Activity {
             finish();
             return;
         }
-        setContentView(R.layout.admob_empty_layout);
-        LinearLayout linearLayout = (LinearLayout) findViewById(R.id.layout);
+        setContentView(Suki_e1e1d3.layout.admob_empty_layout);
+        LinearLayout linearLayout = (LinearLayout) findViewById(Suki_e1e1d3.id.layout);
         Intent intent = getIntent();
         if (intent == null) {
             finish();

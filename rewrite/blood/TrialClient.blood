@@ -1,0 +1,13 @@
+// Port target: com.tsuki.mai.TrialClient
+// Source: src\com\pairip\licensecheck\TrialClient.java
+// Imports (2):
+//   android.content.Context
+//   java.util.Objects
+// Public methods (2):
+//   stopTrial
+//   checkTrialStatus
+
+namespace app.trial_client
+
+// TODO: implement port of TrialClient
+pub fn placeholder() -> u64 { 0 }

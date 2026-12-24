@@ -1,0 +1,35 @@
+// Port target: com.tsuki.mai.PanelLayoutPersistence
+// Source: src\com\tsuki\mai\p006ui\PanelLayoutPersistence.java
+// Imports (15):
+//   android.app.Activity
+//   android.content.Context
+//   android.content.SharedPreferences
+//   android.content.res.Configuration
+//   android.content.res.Resources
+//   android.util.DisplayMetrics
+//   java.util.Collections
+//   java.util.Map
+//   java.util.WeakHashMap
+//   support.SupportCgcjahsiim_3c7454
+//   support.SupportCgcjahsiim_c76828
+//   support.Support_17ea2d
+//   support.ViewClickListener_7c92b1
+//   support.SupportF6rokew_8629ba
+//   p000.zoc2E
+// Public methods (11):
+//   CGCJaHsiIM
+//   UHRdfFZU
+//   VjuiSz15
+//   clearCurrentPreviewHeight
+//   clearLandscapeRightWidthDp
+//   gF9zmS4
+//   loadLandscapeRightWidthDp
+//   saveLandscapeRightWidthDp
+//   savePreviewHeightPx
+//   syncPreviewHeight
+//   GNJJJSAf
+
+namespace app.panel_layout_persistence
+
+// TODO: implement port of PanelLayoutPersistence
+pub fn placeholder() -> u64 { 0 }

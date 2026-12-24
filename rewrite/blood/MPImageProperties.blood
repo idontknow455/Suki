@@ -1,0 +1,17 @@
+// Port target: com.tsuki.mai.MPImageProperties
+// Source: src\com\google\mediapipe\framework\image\MPImageProperties.java
+// Imports (0):
+
+// Public methods (7):
+//   build
+//   setImageFormat
+//   setStorageType
+//   builder
+//   getImageFormat
+//   getStorageType
+//   hashCode
+
+namespace app.m_p_image_properties
+
+// TODO: implement port of MPImageProperties
+pub fn placeholder() -> u64 { 0 }

@@ -1,0 +1,24 @@
+// Port target: com.tsuki.mai.PoseLandmarkerResult
+// Source: src\com\google\mediapipe\tasks\vision\poselandmarker\PoseLandmarkerResult.java
+// Imports (10):
+//   com.google.mediapipe.formats.proto.LandmarkProto
+//   com.google.mediapipe.framework.image.MPImage
+//   com.google.mediapipe.tasks.components.containers.Landmark
+//   com.google.mediapipe.tasks.components.containers.NormalizedLandmark
+//   com.google.mediapipe.tasks.core.TaskResult
+//   java.util.ArrayList
+//   java.util.Collections
+//   java.util.Iterator
+//   java.util.List
+//   java.util.Optional
+// Public methods (5):
+//   create
+//   landmarks
+//   segmentationMasks
+//   timestampMs
+//   worldLandmarks
+
+namespace app.pose_landmarker_result
+
+// TODO: implement port of PoseLandmarkerResult
+pub fn placeholder() -> u64 { 0 }

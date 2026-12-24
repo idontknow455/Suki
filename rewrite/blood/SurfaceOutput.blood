@@ -1,0 +1,14 @@
+// Port target: com.tsuki.mai.SurfaceOutput
+// Source: src\com\google\mediapipe\framework\SurfaceOutput.java
+// Imports (1):
+//   javax.annotation.Nullable
+// Public methods (4):
+//   setEglSurface
+//   setFlipY
+//   setSurface
+//   setUpdatePresentationTime
+
+namespace app.surface_output
+
+// TODO: implement port of SurfaceOutput
+pub fn placeholder() -> u64 { 0 }

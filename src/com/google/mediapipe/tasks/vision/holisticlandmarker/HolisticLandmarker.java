@@ -28,7 +28,7 @@ import com.google.mediapipe.tasks.vision.handlandmarker.proto.HandLandmarksDetec
 import com.google.mediapipe.tasks.vision.holisticlandmarker.proto.HolisticLandmarkerGraphOptionsProto;
 import com.google.mediapipe.tasks.vision.posedetector.proto.PoseDetectorGraphOptionsProto;
 import com.google.mediapipe.tasks.vision.poselandmarker.proto.PoseLandmarksDetectorGraphOptionsProto;
-import com.google.protobuf.Any;
+import com.google.protobuf.Suki_ed36a1;
 import com.google.protobuf.V1u4irID;
 import java.io.File;
 import java.io.IOException;
@@ -43,7 +43,7 @@ import p000.LQq9BhA;
 import p000.Oh1kh;
 import p000.PaLixp;
 import p000.grbZuTFxR;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.xLSTLKMaP;
 
 /* JADX INFO: loaded from: classes2.dex */
@@ -84,11 +84,11 @@ public final class HolisticLandmarker extends BaseVisionTaskApi {
                 HolisticLandmarkerOptions holisticLandmarkerOptionsAutoBuild = autoBuild();
                 if (holisticLandmarkerOptionsAutoBuild.runningMode() == RunningMode.LIVE_STREAM) {
                     if (!holisticLandmarkerOptionsAutoBuild.resultListener().isPresent()) {
-                        hLre3N.wZgCypW("The holistic landmarker is in the live stream mode, a user-defined result listener must be provided in HolisticLandmarkerOptions.");
+                        NetworkCallback_dd8298.wZgCypW("The holistic landmarker is in the live stream mode, a user-defined result listener must be provided in HolisticLandmarkerOptions.");
                         return null;
                     }
                 } else if (holisticLandmarkerOptionsAutoBuild.resultListener().isPresent()) {
-                    hLre3N.wZgCypW("The holistic landmarker is in the image or the video mode, a user-defined result listener shouldn't be provided in HolisticLandmarkerOptions.");
+                    NetworkCallback_dd8298.wZgCypW("The holistic landmarker is in the image or the video mode, a user-defined result listener shouldn't be provided in HolisticLandmarkerOptions.");
                     return null;
                 }
                 return holisticLandmarkerOptionsAutoBuild;
@@ -132,7 +132,7 @@ public final class HolisticLandmarker extends BaseVisionTaskApi {
         public abstract BaseOptions baseOptions();
 
         @Override // com.google.mediapipe.tasks.core.TaskOptions
-        public Any convertToAnyProto() {
+        public Suki_ed36a1 convertToAnyProto() {
             int i = 0;
             HolisticLandmarkerGraphOptionsProto.HolisticLandmarkerGraphOptions.Builder baseOptions = HolisticLandmarkerGraphOptionsProto.HolisticLandmarkerGraphOptions.newBuilder().setBaseOptions((BaseOptionsProto.BaseOptions) ((BaseOptionsProto.BaseOptions.Builder) BaseOptionsProto.BaseOptions.newBuilder().setUseStreamMode(runningMode() != RunningMode.IMAGE).mergeFrom((V1u4irID) convertBaseOptionsToProto(baseOptions()))).build());
             HandLandmarksDetectorGraphOptionsProto.HandLandmarksDetectorGraphOptions.Builder builderNewBuilder = HandLandmarksDetectorGraphOptionsProto.HandLandmarksDetectorGraphOptions.newBuilder();
@@ -158,7 +158,7 @@ public final class HolisticLandmarker extends BaseVisionTaskApi {
             Objects.requireNonNull(builderNewBuilder3);
             optionalMinFacePresenceConfidence.ifPresent(new PaLixp(builderNewBuilder3, i));
             baseOptions.setHandLandmarksDetectorGraphOptions((HandLandmarksDetectorGraphOptionsProto.HandLandmarksDetectorGraphOptions) builderNewBuilder.build()).setFaceDetectorGraphOptions((FaceDetectorGraphOptionsProto.FaceDetectorGraphOptions) builderNewBuilder2.build()).setFaceLandmarksDetectorGraphOptions((FaceLandmarksDetectorGraphOptionsProto.FaceLandmarksDetectorGraphOptions) builderNewBuilder3.build()).setPoseDetectorGraphOptions((PoseDetectorGraphOptionsProto.PoseDetectorGraphOptions) builderNewBuilder4.build()).setPoseLandmarksDetectorGraphOptions((PoseLandmarksDetectorGraphOptionsProto.PoseLandmarksDetectorGraphOptions) builderNewBuilder5.build());
-            Oh1kh oh1khHFMOOd6dn = Any.HFMOOd6dn();
+            Oh1kh oh1khHFMOOd6dn = Suki_ed36a1.HFMOOd6dn();
             oh1khHFMOOd6dn.whjgU();
             oh1khHFMOOd6dn.ezDzCv6(((HolisticLandmarkerGraphOptionsProto.HolisticLandmarkerGraphOptions) baseOptions.build()).toByteString());
             return oh1khHFMOOd6dn.build();
@@ -290,7 +290,7 @@ public final class HolisticLandmarker extends BaseVisionTaskApi {
 
     private static void validateImageProcessingOptions(ImageProcessingOptions imageProcessingOptions) {
         if (imageProcessingOptions.regionOfInterest().isPresent()) {
-            hLre3N.wZgCypW("HolisticLandmarker doesn't support region-of-interest.");
+            NetworkCallback_dd8298.wZgCypW("HolisticLandmarker doesn't support region-of-interest.");
         }
     }
 

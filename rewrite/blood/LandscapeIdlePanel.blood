@@ -1,0 +1,56 @@
+// Port target: com.tsuki.mai.LandscapeIdlePanel
+// Source: src\com\tsuki\mai\p006ui\LandscapeIdlePanel.java
+// Imports (51):
+//   android.content.Context
+//   android.graphics.Bitmap
+//   android.graphics.BitmapFactory
+//   androidx.compose.foundation.BorderModifierNodeElement
+//   androidx.compose.foundation.layout.Suki_930144
+//   androidx.compose.foundation.layout.Suki_32756f
+//   androidx.compose.foundation.layout.SupportEzdzcv6_eee0ac
+//   java.io.InputStream
+//   java.lang.ref.WeakReference
+//   java.util.Locale
+//   support.SupportUhkhm3qdn_117c78
+//   support.SupportA05t2pmh_8603db
+//   support.SupportF6rokew_26d7e9
+//   support.SupportG6qht2s_f472d8
+//   support.SupportAawjf6fh_e30dd9
+//   support.SupportValueof_a1f196
+//   support.SupportA05t2pmh_dab2b6
+//   support.Support_7dc2da
+//   support.SupportEquals_d2032f
+//   support.SupportInvoke_3c0529
+// Public methods (27):
+//   CGCJaHsiIM
+//   GKq38MfC
+//   GNJJJSAf
+//   UHRdfFZU
+//   VjuiSz15
+//   applyPanelContentHeight
+//   buildLockedLandscapeOverlayModifier
+//   captureActivePanelState
+//   captureLayersList
+//   captureSelectedLayerState
+//   captureShowAddShapeState
+//   decorateRightPanelColumnModifier
+//   decorateRightRailItemModifier
+//   gF9zmS4
+//   observeShowLayerOptions
+//   registerCurveCloseCallback
+//   render
+//   renderLandscapeCenterSpacer
+//   renderLeftRailLayerOptionsButton
+//   resolveCurveColumnArrangement
+//   resolveCurveGraphModifier
+//   resolveCurvePresetsArrangement
+//   resolveInnerCurveCanvasModifier
+//   resolvePanelContentArrangement
+//   resolveRightPanelOuterArrangement
+//   syncPanelState
+//   wrapRightRailClick
+
+namespace app.landscape_idle_panel
+
+// TODO: implement port of LandscapeIdlePanel
+pub fn placeholder() -> u64 { 0 }

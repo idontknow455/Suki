@@ -16,7 +16,7 @@ import p000.JfxwV;
 import p000.NUGcc17J;
 import p000.PXDHu;
 import p000.Pb4JcqXq;
-import p000.as1;
+import support.SupportAawjf6fh_98657b;
 import p000.pIgol;
 import p000.s90;
 import p000.un0;
@@ -70,7 +70,7 @@ public class WorkManagerUtil extends AbstractBinderC0719n8 implements InterfaceC
     public final void zzf(PXDHu pXDHu) {
         Context context = (Context) Pb4JcqXq.VyNX2(pXDHu);
         try {
-            w6epFAJOX.ezDzCv6(context.getApplicationContext(), new NUGcc17J(new as1(16)));
+            w6epFAJOX.ezDzCv6(context.getApplicationContext(), new NUGcc17J(new SupportAawjf6fh_98657b(16)));
         } catch (IllegalStateException unused) {
         }
         try {
@@ -90,7 +90,7 @@ public class WorkManagerUtil extends AbstractBinderC0719n8 implements InterfaceC
     public final boolean zzg(PXDHu pXDHu, yKA2A yka2a) throws Throwable {
         Context context = (Context) Pb4JcqXq.VyNX2(pXDHu);
         try {
-            w6epFAJOX.ezDzCv6(context.getApplicationContext(), new NUGcc17J(new as1(16)));
+            w6epFAJOX.ezDzCv6(context.getApplicationContext(), new NUGcc17J(new SupportAawjf6fh_98657b(16)));
         } catch (IllegalStateException unused) {
         }
         Eq0h9UWZu eq0h9UWZu = new Eq0h9UWZu(2, false, false, false, false, -1L, -1L, BVWVeKmIb.veVFw0SX(new LinkedHashSet()));

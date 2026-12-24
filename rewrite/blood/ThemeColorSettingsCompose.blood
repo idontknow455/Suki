@@ -1,0 +1,20 @@
+// Port target: com.tsuki.mai.ThemeColorSettingsCompose
+// Source: src\com\tsuki\mai\p006ui\ThemeColorSettingsCompose.java
+// Imports (10):
+//   android.content.Context
+//   androidx.compose.p003ui.platform.AndroidCompositionLocals_androidKt
+//   support.SupportUhkhm3qdn_117c78
+//   support.SupportAawjf6fh_461551
+//   support.Support_67dc41
+//   support.SupportEtxmi_0ad8ed
+//   p000.J881hOZdp
+//   support.SupportCgcjahsiim_3c7454
+//   support.SupportEzdzcv6_cbba2d
+//   support.SupportInvoke_533a53
+// Public methods (1):
+//   renderSection
+
+namespace app.theme_color_settings_compose
+
+// TODO: implement port of ThemeColorSettingsCompose
+pub fn placeholder() -> u64 { 0 }

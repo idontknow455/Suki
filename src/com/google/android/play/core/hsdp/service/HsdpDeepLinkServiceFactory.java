@@ -8,7 +8,7 @@ import android.os.Build;
 import p000.FuAjQFs3g;
 import p000.HJc7q6;
 import p000.NOXDWhz;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.nz1;
 import p000.o90;
 import p000.xPgZWIjS;
@@ -37,14 +37,14 @@ public final class HsdpDeepLinkServiceFactory {
 
     private static HJc7q6 createInternal(Context context, boolean z, boolean z2) {
         if (!z2 && !(context instanceof Activity)) {
-            hLre3N.wZgCypW("Context must be an Activity when using activity-based HSDP.");
+            NetworkCallback_dd8298.wZgCypW("Context must be an Activity when using activity-based HSDP.");
             return null;
         }
         if (!z || (context instanceof Activity)) {
             boolean z3 = ActivityManager.isRunningInTestHarness() || (Build.VERSION.SDK_INT >= 29 && ActivityManager.isRunningInUserTestHarness());
             return new FuAjQFs3g(context, z3JbSK.rGxYDgGQl(new NOXDWhz(context, z3)), z3JbSK.rGxYDgGQl(new xPgZWIjS(context, 2)), z3, z2, z);
         }
-        hLre3N.wZgCypW("Context must be an Activity when enabling loading panel.");
+        NetworkCallback_dd8298.wZgCypW("Context must be an Activity when enabling loading panel.");
         return null;
     }
 

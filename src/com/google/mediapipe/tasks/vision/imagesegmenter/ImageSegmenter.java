@@ -34,7 +34,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 import p000.LQq9BhA;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.w0AmcI;
 
 /* JADX INFO: loaded from: classes2.dex */
@@ -59,7 +59,7 @@ public final class ImageSegmenter extends BaseVisionTaskApi {
                 if (imageSegmenterOptionsAutoBuild.runningMode() != RunningMode.LIVE_STREAM || imageSegmenterOptionsAutoBuild.resultListener().isPresent()) {
                     return imageSegmenterOptionsAutoBuild;
                 }
-                hLre3N.wZgCypW("The image segmenter is in the live stream mode, a user-defined result listener must be provided in ImageSegmenterOptions.");
+                NetworkCallback_dd8298.wZgCypW("The image segmenter is in the live stream mode, a user-defined result listener must be provided in ImageSegmenterOptions.");
                 return null;
             }
 
@@ -112,13 +112,13 @@ public final class ImageSegmenter extends BaseVisionTaskApi {
             public final SegmentationOptions build() {
                 SegmentationOptions segmentationOptionsAutoBuild = autoBuild();
                 if (segmentationOptionsAutoBuild.outputWidth() <= 0 || segmentationOptionsAutoBuild.outputHeight() <= 0) {
-                    hLre3N.wZgCypW("Both outputWidth and outputHeight must be larger than 0.");
+                    NetworkCallback_dd8298.wZgCypW("Both outputWidth and outputHeight must be larger than 0.");
                     return null;
                 }
                 if (!segmentationOptionsAutoBuild.imageProcessingOptions().regionOfInterest().isPresent()) {
                     return segmentationOptionsAutoBuild;
                 }
-                hLre3N.wZgCypW("ImageSegmenter doesn't support region-of-interest.");
+                NetworkCallback_dd8298.wZgCypW("ImageSegmenter doesn't support region-of-interest.");
                 return null;
             }
 
@@ -164,7 +164,7 @@ public final class ImageSegmenter extends BaseVisionTaskApi {
 
     public static ImageSegmenter createFromOptions(Context context, final ImageSegmenterOptions imageSegmenterOptions) {
         if (!imageSegmenterOptions.outputConfidenceMasks() && !imageSegmenterOptions.outputCategoryMask()) {
-            hLre3N.wZgCypW("At least one of `outputConfidenceMasks` and `outputCategoryMask` must be set.");
+            NetworkCallback_dd8298.wZgCypW("At least one of `outputConfidenceMasks` and `outputCategoryMask` must be set.");
             return null;
         }
         ArrayList arrayList = new ArrayList();

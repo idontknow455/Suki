@@ -1,0 +1,15 @@
+// Port target: com.tsuki.mai.SuiteOnClick
+// Source: src\com\tsuki\mai\effects\loader\SuiteOnClick.java
+// Imports (4):
+//   support.ViewClickListener_ec52d9
+//   support.Support_7dc2da
+//   support.SupportTostring_a86e5b
+//   support.Support_c5689e
+// Public methods (2):
+//   f6rOkeW
+//   invoke
+
+namespace app.suite_on_click
+
+// TODO: implement port of SuiteOnClick
+pub fn placeholder() -> u64 { 0 }

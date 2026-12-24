@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.HolisticLandmarkerGraphOptionsProto
+// Source: src\com\google\mediapipe\tasks\vision\holisticlandmarker\proto\HolisticLandmarkerGraphOptionsProto.java
+// Imports (23):
+//   com.google.mediapipe.tasks.core.proto.BaseOptionsProto
+//   com.google.mediapipe.tasks.vision.facedetector.proto.FaceDetectorGraphOptionsProto
+//   com.google.mediapipe.tasks.vision.facelandmarker.proto.FaceLandmarksDetectorGraphOptionsProto
+//   com.google.mediapipe.tasks.vision.handlandmarker.proto.HandLandmarksDetectorGraphOptionsProto
+//   com.google.mediapipe.tasks.vision.handlandmarker.proto.HandRoiRefinementGraphOptionsProto
+//   com.google.mediapipe.tasks.vision.posedetector.proto.PoseDetectorGraphOptionsProto
+//   com.google.mediapipe.tasks.vision.poselandmarker.proto.PoseLandmarksDetectorGraphOptionsProto
+//   com.google.protobuf.V1u4irID
+//   java.io.InputStream
+//   java.nio.ByteBuffer
+//   p000.G07r1S
+//   p000.JXUfVj
+//   p000.K6SP5uRv
+//   p000.KZyfnzK
+//   p000.MKhzAcm
+//   p000.OHcOk
+//   p000.Pya3MTG
+//   p000.fYtANAXOh
+//   p000.iCCvwEy
+//   p000.mm4JTE
+// Public methods (81):
+//   registerAllExtensions
+//   clearBaseOptions
+//   clearFaceDetectorGraphOptions
+//   clearFaceLandmarksDetectorGraphOptions
+//   clearHandLandmarksDetectorGraphOptions
+//   clearHandRoiRefinementGraphOptions
+//   clearPoseDetectorGraphOptions
+//   clearPoseLandmarksDetectorGraphOptions
+//   getDefaultInstance
+//   mergeBaseOptions
+//   mergeFaceDetectorGraphOptions
+//   mergeFaceLandmarksDetectorGraphOptions
+//   mergeHandLandmarksDetectorGraphOptions
+//   mergeHandRoiRefinementGraphOptions
+//   mergePoseDetectorGraphOptions
+//   mergePoseLandmarksDetectorGraphOptions
+//   newBuilder
+//   parseDelimitedFrom
+//   parseFrom
+//   parser
+//   setBaseOptions
+//   setFaceDetectorGraphOptions
+//   setFaceLandmarksDetectorGraphOptions
+//   setHandLandmarksDetectorGraphOptions
+//   setHandRoiRefinementGraphOptions
+//   setPoseDetectorGraphOptions
+//   setPoseLandmarksDetectorGraphOptions
+//   dynamicMethod
+//   hasBaseOptions
+//   hasFaceDetectorGraphOptions
+
+namespace app.holistic_landmarker_graph_options_proto
+
+// TODO: implement port of HolisticLandmarkerGraphOptionsProto
+pub fn placeholder() -> u64 { 0 }

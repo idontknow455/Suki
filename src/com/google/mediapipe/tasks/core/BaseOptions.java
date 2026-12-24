@@ -3,7 +3,7 @@ package com.google.mediapipe.tasks.core;
 import java.nio.ByteBuffer;
 import java.nio.MappedByteBuffer;
 import java.util.Optional;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class BaseOptions {
@@ -37,11 +37,11 @@ public abstract class BaseOptions {
             BaseOptions baseOptionsAutoBuild = autoBuild();
             boolean z = true;
             if ((baseOptionsAutoBuild.modelAssetPath().isPresent() ? 1 : 0) + (baseOptionsAutoBuild.modelAssetFileDescriptor().isPresent() ? 1 : 0) + (baseOptionsAutoBuild.modelAssetBuffer().isPresent() ? 1 : 0) != 1) {
-                hLre3N.wZgCypW("Please specify only one of the model asset path, the model asset file descriptor, and the model asset buffer.");
+                NetworkCallback_dd8298.wZgCypW("Please specify only one of the model asset path, the model asset file descriptor, and the model asset buffer.");
                 return null;
             }
             if (baseOptionsAutoBuild.modelAssetBuffer().isPresent() && !baseOptionsAutoBuild.modelAssetBuffer().get().isDirect() && !(baseOptionsAutoBuild.modelAssetBuffer().get() instanceof MappedByteBuffer)) {
-                hLre3N.wZgCypW("The model buffer should be either a direct ByteBuffer or a MappedByteBuffer.");
+                NetworkCallback_dd8298.wZgCypW("The model buffer should be either a direct ByteBuffer or a MappedByteBuffer.");
                 return null;
             }
             if (baseOptionsAutoBuild.delegateOptions().isPresent()) {
@@ -54,7 +54,7 @@ public abstract class BaseOptions {
                     z = baseOptionsAutoBuild.delegateOptions().get() instanceof DelegateOptions.NpuOptions;
                 }
                 if (!z) {
-                    hLre3N.wZgCypW("Specified Delegate type does not match the provided delegate options.");
+                    NetworkCallback_dd8298.wZgCypW("Specified Delegate type does not match the provided delegate options.");
                     return null;
                 }
             }

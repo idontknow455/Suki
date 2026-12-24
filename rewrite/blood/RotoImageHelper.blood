@@ -1,0 +1,19 @@
+// Port target: com.tsuki.mai.RotoImageHelper
+// Source: src\com\tsuki\mai\roto\RotoImageHelper.java
+// Imports (7):
+//   android.graphics.Bitmap
+//   android.graphics.BitmapFactory
+//   android.graphics.Matrix
+//   android.media.ExifInterface
+//   java.util.Locale
+//   org.mozilla.javascript.Context
+//   support.Support_3d0196
+// Public methods (3):
+//   decodeImageToFrame
+//   getLongZero
+//   isImageFile
+
+namespace app.roto_image_helper
+
+// TODO: implement port of RotoImageHelper
+pub fn placeholder() -> u64 { 0 }

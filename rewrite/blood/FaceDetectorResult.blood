@@ -1,0 +1,19 @@
+// Port target: com.tsuki.mai.FaceDetectorResult
+// Source: src\com\google\mediapipe\tasks\vision\facedetector\FaceDetectorResult.java
+// Imports (7):
+//   com.google.mediapipe.formats.proto.DetectionProto
+//   com.google.mediapipe.tasks.components.containers.Detection
+//   com.google.mediapipe.tasks.core.TaskResult
+//   java.util.ArrayList
+//   java.util.Collections
+//   java.util.Iterator
+//   java.util.List
+// Public methods (3):
+//   create
+//   detections
+//   timestampMs
+
+namespace app.face_detector_result
+
+// TODO: implement port of FaceDetectorResult
+pub fn placeholder() -> u64 { 0 }

@@ -1,0 +1,55 @@
+// Port target: com.tsuki.mai.EmbedderOptionsProto
+// Source: src\com\google\mediapipe\tasks\components\processors\proto\EmbedderOptionsProto.java
+// Imports (16):
+//   com.google.protobuf.V1u4irID
+//   java.io.InputStream
+//   java.nio.ByteBuffer
+//   p000.G07r1S
+//   p000.JXUfVj
+//   p000.K6SP5uRv
+//   p000.KZyfnzK
+//   p000.MKhzAcm
+//   p000.OHcOk
+//   p000.Pya3MTG
+//   p000.fYtANAXOh
+//   p000.iCCvwEy
+//   p000.mm4JTE
+//   p000.ocRHAsFW
+//   p000.u4mgNn
+//   p000.xd5R7wH
+// Public methods (34):
+//   registerAllExtensions
+//   clearL2Normalize
+//   clearQuantize
+//   getDefaultInstance
+//   newBuilder
+//   parseDelimitedFrom
+//   parseFrom
+//   parser
+//   setL2Normalize
+//   setQuantize
+//   dynamicMethod
+//   getL2Normalize
+//   getQuantize
+//   hasL2Normalize
+//   hasQuantize
+//   clearL2Normalize
+//   clearQuantize
+//   getL2Normalize
+//   getQuantize
+//   hasL2Normalize
+//   hasQuantize
+//   setL2Normalize
+//   setQuantize
+//   newBuilder
+//   parseDelimitedFrom
+//   parseFrom
+//   parseFrom
+//   parseFrom
+//   parseFrom
+//   parseFrom
+
+namespace app.embedder_options_proto
+
+// TODO: implement port of EmbedderOptionsProto
+pub fn placeholder() -> u64 { 0 }

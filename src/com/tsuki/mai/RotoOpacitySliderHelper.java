@@ -1,16 +1,16 @@
 package com.tsuki.mai;
 
-import androidx.compose.foundation.layout.K1RHrz;
+import androidx.compose.foundation.layout.Suki_32756f;
 import androidx.compose.foundation.layout.LayoutWeightElement;
-import androidx.compose.p003ui.viewinterop.X5PRUel;
-import p000.A9wpCYS;
-import p000.Ag92vGOx1;
-import p000.ON1YTCjS4;
-import p000.x43Tlvyiyx;
+import androidx.compose.p003ui.viewinterop.SupportEzdzcv6_eee0ac;
+import support.SupportUhkhm3qdn_117c78;
+import support.SupportF6rokew_26d7e9;
+import support.SupportInvoke_876163;
+import support.SupportInvoke_bd8fe8;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class RotoOpacitySliderHelper {
-    public static final void renderRotoSlider(Object obj, A9wpCYS a9wpCYS, int i) {
-        X5PRUel.f6rOkeW(new ON1YTCjS4(obj), Ag92vGOx1.f6rOkeW.l844Z(K1RHrz.ezDzCv6).l844Z(new LayoutWeightElement(1.0f, true)), new x43Tlvyiyx(), a9wpCYS, 48, 0);
+    public static final void renderRotoSlider(Object obj, SupportUhkhm3qdn_117c78 a9wpCYS, int i) {
+        SupportEzdzcv6_eee0ac.f6rOkeW(new SupportInvoke_876163(obj), SupportF6rokew_26d7e9.f6rOkeW.l844Z(Suki_32756f.ezDzCv6).l844Z(new LayoutWeightElement(1.0f, true)), new SupportInvoke_bd8fe8(), a9wpCYS, 48, 0);
     }
 }

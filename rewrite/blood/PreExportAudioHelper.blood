@@ -1,0 +1,38 @@
+// Port target: com.tsuki.mai.PreExportAudioHelper
+// Source: src\com\tsuki\mai\export\PreExportAudioHelper.java
+// Imports (32):
+//   android.app.ActivityManager
+//   android.content.Context
+//   android.media.MediaExtractor
+//   android.os.SystemClock
+//   java.io.File
+//   java.io.FileInputStream
+//   java.io.FileOutputStream
+//   java.io.IOException
+//   java.lang.reflect.InvocationTargetException
+//   java.util.ArrayList
+//   java.util.Arrays
+//   java.util.HashMap
+//   java.util.LinkedHashMap
+//   java.util.concurrent.CancellationException
+//   java.util.concurrent.ConcurrentHashMap
+//   support.SupportAawjf6fh_461551
+//   support.SupportF6rokew_45c9ae
+//   support.SupportG6qht2s_f472d8
+//   support.SupportUgssdblux_a627d9
+//   support.SupportInvoke_e311db
+// Public methods (9):
+//   CGCJaHsiIM
+//   GKq38MfC
+//   GNJJJSAf
+//   UHRdfFZU
+//   VjuiSz15
+//   cleanupOldPreExports
+//   gF9zmS4
+//   muxAudioForPreExport
+//   resolveAudioDropped
+
+namespace app.pre_export_audio_helper
+
+// TODO: implement port of PreExportAudioHelper
+pub fn placeholder() -> u64 { 0 }

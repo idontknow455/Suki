@@ -1,7 +1,7 @@
 package com.google.mediapipe.tasks.vision.imagesegmenter;
 
 import com.google.mediapipe.tasks.vision.core.ImageProcessingOptions;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.xd5R7wH;
 
 /* JADX INFO: loaded from: classes2.dex */
@@ -37,7 +37,7 @@ final class AutoValue_ImageSegmenter_SegmentationOptions extends ImageSegmenter.
                 this.imageProcessingOptions = imageProcessingOptions;
                 return this;
             }
-            hLre3N.HFMOOd6dn("Null imageProcessingOptions");
+            NetworkCallback_dd8298.HFMOOd6dn("Null imageProcessingOptions");
             return null;
         }
 

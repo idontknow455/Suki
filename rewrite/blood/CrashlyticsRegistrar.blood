@@ -1,0 +1,30 @@
+// Port target: com.tsuki.mai.CrashlyticsRegistrar
+// Source: src\com\google\firebase\crashlytics\CrashlyticsRegistrar.java
+// Imports (24):
+//   com.google.firebase.components.ComponentRegistrar
+//   java.util.Arrays
+//   java.util.List
+//   java.util.Map
+//   java.util.concurrent.CountDownLatch
+//   java.util.concurrent.ExecutorService
+//   p000.Agf6HYCC
+//   p000.CWnn3LT3
+//   p000.FUSQDn
+//   p000.LGOwEirfL
+//   p000.P7QN3tBz
+//   p000.QbB3Yj
+//   p000.UkNN4wF
+//   p000.WmKiLjjMF
+//   p000.XpT5l
+//   p000.fUJkroJoT
+//   p000.kc5ja
+//   p000.nlSvfQ9z
+//   p000.oOwmwT
+//   p000.oPISZ
+// Public methods (1):
+//   getComponents
+
+namespace app.crashlytics_registrar
+
+// TODO: implement port of CrashlyticsRegistrar
+pub fn placeholder() -> u64 { 0 }

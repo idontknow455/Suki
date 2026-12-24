@@ -2,16 +2,16 @@ package com.tsuki.mai.p006ui;
 
 import android.content.Context;
 import android.content.SharedPreferences;
-import p000.SpeIa36AK;
-import p000.V5wTnZ;
-import p000.lpDEzQ097;
+import support.SupportCgcjahsiim_3c7454;
+import support.SupportUgssdblux_75f6ef;
+import support.SupportA05t2pmh_c9af92;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class MoveStyleManager {
     public static volatile String CGCJaHsiIM = "tsuki";
     public static volatile boolean GNJJJSAf;
     public static final MoveStyleManager VjuiSz15 = new MoveStyleManager();
-    public static volatile V5wTnZ gF9zmS4;
+    public static volatile SupportUgssdblux_75f6ef gF9zmS4;
 
     public static final String CGCJaHsiIM(Context context) {
         MoveStyleManager moveStyleManager = VjuiSz15;
@@ -63,21 +63,21 @@ public final class MoveStyleManager {
     }
 
     public static final boolean observeIsTransformStyle() {
-        return SpeIa36AK.GNJJJSAf(CGCJaHsiIM(null), "transform");
+        return SupportCgcjahsiim_3c7454.GNJJJSAf(CGCJaHsiIM(null), "transform");
     }
 
-    public final V5wTnZ GNJJJSAf() {
-        V5wTnZ v5wTnZNz1TwXGk = gF9zmS4;
+    public final SupportUgssdblux_75f6ef GNJJJSAf() {
+        SupportUgssdblux_75f6ef v5wTnZNz1TwXGk = gF9zmS4;
         if (v5wTnZNz1TwXGk == null) {
             synchronized (this) {
                 v5wTnZNz1TwXGk = gF9zmS4;
                 if (v5wTnZNz1TwXGk == null) {
-                    v5wTnZNz1TwXGk = lpDEzQ097.Nz1TwXGk(CGCJaHsiIM);
+                    v5wTnZNz1TwXGk = SupportA05t2pmh_c9af92.Nz1TwXGk(CGCJaHsiIM);
                     gF9zmS4 = v5wTnZNz1TwXGk;
                 }
             }
         }
-        SpeIa36AK.CGCJaHsiIM(v5wTnZNz1TwXGk);
+        SupportCgcjahsiim_3c7454.CGCJaHsiIM(v5wTnZNz1TwXGk);
         return v5wTnZNz1TwXGk;
     }
 
@@ -94,7 +94,7 @@ public final class MoveStyleManager {
             if (contextGF9zmS4 != null) {
                 try {
                     SharedPreferences sharedPreferences = contextGF9zmS4.getSharedPreferences("tsuki_settings", 0);
-                    if (SpeIa36AK.GNJJJSAf(sharedPreferences != null ? sharedPreferences.getString("tsuki_move_style", "tsuki") : null, "transform")) {
+                    if (SupportCgcjahsiim_3c7454.GNJJJSAf(sharedPreferences != null ? sharedPreferences.getString("tsuki_move_style", "tsuki") : null, "transform")) {
                         str = "transform";
                     }
                 } catch (Throwable unused) {

@@ -5,10 +5,10 @@ import com.google.mediapipe.framework.MediaPipeException;
 import com.google.mediapipe.proto.CalculatorOptionsProto;
 import com.google.mediapipe.proto.CalculatorProto;
 import com.google.mediapipe.tasks.core.TaskOptions;
-import com.google.protobuf.Any;
+import com.google.protobuf.Suki_ed36a1;
 import java.util.ArrayList;
 import java.util.List;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.w0AmcI;
 
 /* JADX INFO: loaded from: classes2.dex */
@@ -22,7 +22,7 @@ public abstract class TaskInfo<T extends TaskOptions> {
             if (!taskInfoAutoBuild.taskGraphName().isEmpty() && !taskInfoAutoBuild.inputStreams().isEmpty() && !taskInfoAutoBuild.outputStreams().isEmpty()) {
                 return taskInfoAutoBuild;
             }
-            hLre3N.wZgCypW("Task graph's name, input streams, and output streams should be non-empty.");
+            NetworkCallback_dd8298.wZgCypW("Task graph's name, input streams, and output streams should be non-empty.");
             return null;
         }
 
@@ -58,7 +58,7 @@ public abstract class TaskInfo<T extends TaskOptions> {
     public CalculatorProto.CalculatorGraphConfig generateGraphConfig() {
         CalculatorProto.CalculatorGraphConfig.Builder builderNewBuilder = CalculatorProto.CalculatorGraphConfig.newBuilder();
         CalculatorOptionsProto.CalculatorOptions calculatorOptionsConvertToCalculatorOptionsProto = taskOptions().convertToCalculatorOptionsProto();
-        Any anyConvertToAnyProto = taskOptions().convertToAnyProto();
+        Suki_ed36a1 anyConvertToAnyProto = taskOptions().convertToAnyProto();
         if (!((calculatorOptionsConvertToCalculatorOptionsProto == null) ^ (anyConvertToAnyProto == null))) {
             w0AmcI.AAWjF6fH(taskOptions().getClass(), "Only one of convertTo*Proto() method should be implemented for ", MediaPipeException.StatusCode.INVALID_ARGUMENT.ordinal());
             return null;

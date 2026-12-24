@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.LuminarTools
+// Source: src\com\tsuki\mai\tools\LuminarTools.java
+// Imports (37):
+//   android.app.Activity
+//   android.app.AlertDialog
+//   android.app.Dialog
+//   android.content.Context
+//   android.content.DialogInterface
+//   android.content.SharedPreferences
+//   android.graphics.Bitmap
+//   android.graphics.Typeface
+//   android.graphics.drawable.ColorDrawable
+//   android.graphics.drawable.GradientDrawable
+//   android.media.MediaMetadataRetriever
+//   android.os.Build
+//   android.os.Handler
+//   android.os.Looper
+//   android.text.TextUtils
+//   android.util.TypedValue
+//   android.view.View
+//   android.view.Window
+//   android.widget.EditText
+//   android.widget.FrameLayout
+// Public methods (36):
+//   showPanel
+//   ensureInstalled
+//   applySpeed
+//   applyMotionBlur
+//   open
+//   run
+//   showToolsList
+//   onClick
+//   onClick
+//   m73dp
+//   onClick
+//   onClick
+//   keyToTitle
+//   onClick
+//   fmt
+//   onClick
+//   onClick
+//   onClick
+//   onClick
+//   onValue
+//   onValue
+//   onClick
+//   onClick
+//   onClick
+//   mad
+//   blockMad
+//   toRgb
+//   runCadence
+//   run
+//   run
+
+namespace app.luminar_tools
+
+// TODO: implement port of LuminarTools
+pub fn placeholder() -> u64 { 0 }

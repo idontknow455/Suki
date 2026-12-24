@@ -1,0 +1,51 @@
+// Port target: com.tsuki.mai.KfTransformOverlayHelper
+// Source: src\com\tsuki\mai\scripts\KfTransformOverlayHelper.java
+// Imports (19):
+//   android.content.res.Resources
+//   android.graphics.Canvas
+//   android.graphics.Paint
+//   android.graphics.Path
+//   android.graphics.Rect
+//   android.graphics.RectF
+//   android.os.Handler
+//   android.os.Looper
+//   android.view.View
+//   java.lang.reflect.Field
+//   java.lang.reflect.Method
+//   java.util.LinkedHashMap
+//   java.util.List
+//   java.util.Map
+//   java.util.Set
+//   support.SupportEquals_25b4e8
+//   support.SupportF6rokew_5b3fe0
+//   support.SupportEquals_867610
+//   support.SupportInvoke_f2e3f3
+// Public methods (23):
+//   syncGlOverlayFromCompose
+//   getGlOverlaySnapshot
+//   isTransformScrubbing
+//   isTransformPanelOpen
+//   isSnapX
+//   isSnapY
+//   recordPrimaryAnchorOffset
+//   hasActiveGlRenderer
+//   isGlOverlayActive
+//   shouldSkipComposeNullOverlay
+//   onGlOverlayReady
+//   requestGlRender
+//   run
+//   onTransformPanelAttached
+//   onTransformPanelDetached
+//   setTransformScrubbing
+//   onDirectDragMode
+//   endTransformDrag
+//   snapCenterX
+//   snapCenterY
+//   computeDirectDragSnap
+//   drawAmBoundingBox
+//   drawCenterGuides
+
+namespace app.kf_transform_overlay_helper
+
+// TODO: implement port of KfTransformOverlayHelper
+pub fn placeholder() -> u64 { 0 }

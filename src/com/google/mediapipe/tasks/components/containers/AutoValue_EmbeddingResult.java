@@ -2,8 +2,8 @@ package com.google.mediapipe.tasks.components.containers;
 
 import java.util.List;
 import java.util.Optional;
-import p000.hLre3N;
-import p000.v9PYFr2V;
+import support.NetworkCallback_dd8298;
+import support.SupportAawjf6fh_94613f;
 
 /* JADX INFO: loaded from: classes2.dex */
 final class AutoValue_EmbeddingResult extends EmbeddingResult {
@@ -12,14 +12,14 @@ final class AutoValue_EmbeddingResult extends EmbeddingResult {
 
     public AutoValue_EmbeddingResult(List<Embedding> list, Optional<Long> optional) {
         if (list == null) {
-            hLre3N.HFMOOd6dn("Null embeddings");
+            NetworkCallback_dd8298.HFMOOd6dn("Null embeddings");
             throw null;
         }
         this.embeddings = list;
         if (optional != null) {
             this.timestampMs = optional;
         } else {
-            hLre3N.HFMOOd6dn("Null timestampMs");
+            NetworkCallback_dd8298.HFMOOd6dn("Null timestampMs");
             throw null;
         }
     }
@@ -55,6 +55,6 @@ final class AutoValue_EmbeddingResult extends EmbeddingResult {
         StringBuilder sb = new StringBuilder("EmbeddingResult{embeddings=");
         sb.append(this.embeddings);
         sb.append(", timestampMs=");
-        return v9PYFr2V.K9OlLG(sb, this.timestampMs, "}");
+        return SupportAawjf6fh_94613f.K9OlLG(sb, this.timestampMs, "}");
     }
 }

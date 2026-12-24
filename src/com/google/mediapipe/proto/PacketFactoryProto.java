@@ -1,7 +1,7 @@
 package com.google.mediapipe.proto;
 
-import com.google.protobuf.BJ6if9D7;
-import com.google.protobuf.K1RHrz;
+import com.google.protobuf.Suki_930144;
+import com.google.protobuf.Suki_32756f;
 import com.google.protobuf.V1u4irID;
 import java.io.InputStream;
 import java.nio.ByteBuffer;
@@ -269,7 +269,7 @@ public final class PacketFactoryProto {
                     this.memoizedIsInitialized = (byte) (obj == null ? 0 : 1);
                     return null;
                 case 2:
-                    return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0001\u0004\u0000\u0001\u0001Ϫ\u0004\u0000\u0000\u0001\u0001ဈ\u0000\u0002ဈ\u0001\u0003ᐉ\u0003Ϫဈ\u0002", new Object[]{"bitField0_", "packetFactory_", "outputSidePacket_", "options_", "externalOutput_"});
+                    return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0001\u0004\u0000\u0001\u0001ﾏｪ\u0004\u0000\u0000\u0001\u0001痼\u0000\u0002痼\u0001\u0003瘰噂u0003ﾏｪ痼\u0002", new Object[]{"bitField0_", "packetFactory_", "outputSidePacket_", "options_", "externalOutput_"});
                 case 3:
                     return new PacketFactoryConfig();
                 case 4:
@@ -665,7 +665,7 @@ public final class PacketFactoryProto {
         }
     }
 
-    public static final class PacketFactoryOptions extends K1RHrz implements PacketFactoryOptionsOrBuilder {
+    public static final class PacketFactoryOptions extends Suki_32756f implements PacketFactoryOptionsOrBuilder {
         private static final PacketFactoryOptions DEFAULT_INSTANCE;
         private static volatile JXUfVj PARSER;
         private byte memoizedIsInitialized = 2;
@@ -756,7 +756,7 @@ public final class PacketFactoryProto {
             return toBuilder();
         }
 
-        public static final class Builder extends BJ6if9D7 implements PacketFactoryOptionsOrBuilder {
+        public static final class Builder extends Suki_930144 implements PacketFactoryOptionsOrBuilder {
             private Builder() {
                 super(PacketFactoryOptions.DEFAULT_INSTANCE);
             }
@@ -1008,7 +1008,7 @@ public final class PacketFactoryProto {
                     this.memoizedIsInitialized = (byte) (obj == null ? 0 : 1);
                     return null;
                 case 2:
-                    return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0001\u0001\u0000\u0000\u0001\u0001\u0001\u0000\u0001\u0001\u0001Л", new Object[]{"packet_", PacketFactoryConfig.class});
+                    return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0001\u0001\u0000\u0000\u0001\u0001\u0001\u0000\u0001\u0001\u0001ﾐ", new Object[]{"packet_", PacketFactoryConfig.class});
                 case 3:
                     return new PacketManagerConfig();
                 case 4:

@@ -7,7 +7,7 @@ import com.google.mediapipe.tasks.components.containers.NormalizedLandmark;
 import java.util.List;
 import java.util.Optional;
 import p000.cJndfciT;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 
 /* JADX INFO: loaded from: classes2.dex */
 final class AutoValue_HolisticLandmarkerResult extends HolisticLandmarkerResult {
@@ -25,49 +25,49 @@ final class AutoValue_HolisticLandmarkerResult extends HolisticLandmarkerResult 
     public AutoValue_HolisticLandmarkerResult(long j, List<NormalizedLandmark> list, Optional<List<Category>> optional, List<NormalizedLandmark> list2, List<Landmark> list3, Optional<MPImage> optional2, List<NormalizedLandmark> list4, List<Landmark> list5, List<NormalizedLandmark> list6, List<Landmark> list7) {
         this.timestampMs = j;
         if (list == null) {
-            hLre3N.HFMOOd6dn("Null faceLandmarks");
+            NetworkCallback_dd8298.HFMOOd6dn("Null faceLandmarks");
             throw null;
         }
         this.faceLandmarks = list;
         if (optional == null) {
-            hLre3N.HFMOOd6dn("Null faceBlendshapes");
+            NetworkCallback_dd8298.HFMOOd6dn("Null faceBlendshapes");
             throw null;
         }
         this.faceBlendshapes = optional;
         if (list2 == null) {
-            hLre3N.HFMOOd6dn("Null poseLandmarks");
+            NetworkCallback_dd8298.HFMOOd6dn("Null poseLandmarks");
             throw null;
         }
         this.poseLandmarks = list2;
         if (list3 == null) {
-            hLre3N.HFMOOd6dn("Null poseWorldLandmarks");
+            NetworkCallback_dd8298.HFMOOd6dn("Null poseWorldLandmarks");
             throw null;
         }
         this.poseWorldLandmarks = list3;
         if (optional2 == null) {
-            hLre3N.HFMOOd6dn("Null segmentationMask");
+            NetworkCallback_dd8298.HFMOOd6dn("Null segmentationMask");
             throw null;
         }
         this.segmentationMask = optional2;
         if (list4 == null) {
-            hLre3N.HFMOOd6dn("Null leftHandLandmarks");
+            NetworkCallback_dd8298.HFMOOd6dn("Null leftHandLandmarks");
             throw null;
         }
         this.leftHandLandmarks = list4;
         if (list5 == null) {
-            hLre3N.HFMOOd6dn("Null leftHandWorldLandmarks");
+            NetworkCallback_dd8298.HFMOOd6dn("Null leftHandWorldLandmarks");
             throw null;
         }
         this.leftHandWorldLandmarks = list5;
         if (list6 == null) {
-            hLre3N.HFMOOd6dn("Null rightHandLandmarks");
+            NetworkCallback_dd8298.HFMOOd6dn("Null rightHandLandmarks");
             throw null;
         }
         this.rightHandLandmarks = list6;
         if (list7 != null) {
             this.rightHandWorldLandmarks = list7;
         } else {
-            hLre3N.HFMOOd6dn("Null rightHandWorldLandmarks");
+            NetworkCallback_dd8298.HFMOOd6dn("Null rightHandWorldLandmarks");
             throw null;
         }
     }

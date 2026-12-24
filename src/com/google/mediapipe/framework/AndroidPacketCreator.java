@@ -12,7 +12,7 @@ import p000.w0AmcI;
 
 /* JADX INFO: loaded from: classes2.dex */
 public class AndroidPacketCreator extends PacketCreator {
-    public AndroidPacketCreator(Graph graph) {
+    public AndroidPacketCreator(Suki_4cdbd2 graph) {
         super(graph);
     }
 

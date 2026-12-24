@@ -5,7 +5,7 @@ import android.graphics.Paint;
 import android.util.AttributeSet;
 import java.util.ArrayList;
 import java.util.Collections;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.lwH0w;
 import p000.oIZCf2wm;
 import p000.sTjtLM2WD;
@@ -26,7 +26,7 @@ public class CarouselLayoutManager extends sTjtLM2WD {
     public final void Je7HgT(int i) {
         oIZCf2wm oizcf2wm;
         if (i != 0 && i != 1) {
-            hLre3N.wZgCypW(lwH0w.pCMOplmOO(i, "invalid orientation:"));
+            NetworkCallback_dd8298.wZgCypW(lwH0w.pCMOplmOO(i, "invalid orientation:"));
             return;
         }
         v4d9lUot v4d9luot = this.ezDzCv6;
@@ -35,7 +35,7 @@ public class CarouselLayoutManager extends sTjtLM2WD {
                 oizcf2wm = new oIZCf2wm(0, 0);
             } else {
                 if (i != 1) {
-                    hLre3N.wZgCypW("invalid orientation");
+                    NetworkCallback_dd8298.wZgCypW("invalid orientation");
                     return;
                 }
                 oizcf2wm = new oIZCf2wm(1, 0);

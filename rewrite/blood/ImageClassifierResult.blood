@@ -1,0 +1,16 @@
+// Port target: com.tsuki.mai.ImageClassifierResult
+// Source: src\com\google\mediapipe\tasks\vision\imageclassifier\ImageClassifierResult.java
+// Imports (3):
+//   com.google.mediapipe.tasks.components.containers.ClassificationResult
+//   com.google.mediapipe.tasks.components.containers.proto.ClassificationsProto
+//   com.google.mediapipe.tasks.core.TaskResult
+// Public methods (4):
+//   create
+//   createFromProto
+//   classificationResult
+//   timestampMs
+
+namespace app.image_classifier_result
+
+// TODO: implement port of ImageClassifierResult
+pub fn placeholder() -> u64 { 0 }

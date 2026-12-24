@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.AzScriptsOverlay
+// Source: src\com\tsuki\mai\scripts\AzScriptsOverlay.java
+// Imports (38):
+//   android.Suki_e1e1d3
+//   android.app.Activity
+//   android.content.Context
+//   android.graphics.Canvas
+//   android.graphics.Color
+//   android.graphics.Paint
+//   android.graphics.Path
+//   android.graphics.Rect
+//   android.graphics.RectF
+//   android.graphics.Typeface
+//   android.graphics.drawable.ColorDrawable
+//   android.graphics.drawable.GradientDrawable
+//   android.os.Build
+//   android.os.Handler
+//   android.os.Looper
+//   android.util.DisplayMetrics
+//   android.util.TypedValue
+//   android.view.MotionEvent
+//   android.view.View
+//   android.view.ViewGroup
+// Public methods (61):
+//   run
+//   run
+//   onEditorMounted
+//   run
+//   onEditorUnmounted
+//   run
+//   isAttached
+//   refreshIfAttached
+//   run
+//   onScriptImported
+//   run
+//   notifySelectionMaybeChanged
+//   run
+//   openDock
+//   run
+//   showToast
+//   run
+//   run
+//   run
+//   run
+//   onLayoutChange
+//   onLayoutChange
+//   onClick
+//   onClick
+//   onScrollChange
+//   onTouch
+//   onTouch
+//   run
+//   compare
+//   onClick
+
+namespace app.az_scripts_overlay
+
+// TODO: implement port of AzScriptsOverlay
+pub fn placeholder() -> u64 { 0 }

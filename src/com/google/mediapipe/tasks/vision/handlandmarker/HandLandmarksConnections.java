@@ -31,7 +31,7 @@ final class HandLandmarksConnections {
         HAND_RING_FINGER_CONNECTIONS = setUnmodifiableSet5;
         Set<Connection> setUnmodifiableSet6 = Collections.unmodifiableSet(new HashSet(Arrays.asList(Connection.create(17, 18), Connection.create(18, 19), Connection.create(19, 20))));
         HAND_PINKY_FINGER_CONNECTIONS = setUnmodifiableSet6;
-        HAND_CONNECTIONS = Collections.unmodifiableSet((Set) Stream.of((Object[]) new Stream[]{setUnmodifiableSet.stream(), setUnmodifiableSet2.stream(), setUnmodifiableSet3.stream(), setUnmodifiableSet4.stream(), setUnmodifiableSet5.stream(), setUnmodifiableSet6.stream()}).flatMap(new X5PRUel()).collect(Collectors.toSet()));
+        HAND_CONNECTIONS = Collections.unmodifiableSet((Set) Stream.of((Object[]) new Stream[]{setUnmodifiableSet.stream(), setUnmodifiableSet2.stream(), setUnmodifiableSet3.stream(), setUnmodifiableSet4.stream(), setUnmodifiableSet5.stream(), setUnmodifiableSet6.stream()}).flatMap(new SupportEzdzcv6_eee0ac()).collect(Collectors.toSet()));
     }
 
     private HandLandmarksConnections() {

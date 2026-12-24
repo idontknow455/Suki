@@ -1,0 +1,19 @@
+// Port target: com.tsuki.mai.KeyframeDragHelper
+// Source: src\com\tsuki\mai\KeyframeDragHelper.java
+// Imports (5):
+//   android.app.Activity
+//   android.view.View
+//   android.view.Window
+//   support.SupportAawjf6fh_221c58
+//   support.SupportCgcjahsiim_3f2a06
+// Public methods (5):
+//   consumeLongPressTimeout
+//   expandTouchPadding
+//   findClosestKeyframe
+//   hapticPulse
+//   markFastLongPress
+
+namespace app.keyframe_drag_helper
+
+// TODO: implement port of KeyframeDragHelper
+pub fn placeholder() -> u64 { 0 }

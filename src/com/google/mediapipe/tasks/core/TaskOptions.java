@@ -6,7 +6,7 @@ import com.google.mediapipe.tasks.core.TaskOptions;
 import com.google.mediapipe.tasks.core.proto.AccelerationProto;
 import com.google.mediapipe.tasks.core.proto.BaseOptionsProto;
 import com.google.mediapipe.tasks.core.proto.ExternalFileProto;
-import com.google.protobuf.Any;
+import com.google.protobuf.Suki_ed36a1;
 import java.nio.ByteBuffer;
 import java.util.Objects;
 import java.util.Optional;
@@ -188,7 +188,7 @@ public abstract class TaskOptions {
         return (BaseOptionsProto.BaseOptions) BaseOptionsProto.BaseOptions.newBuilder().setModelAsset((ExternalFileProto.ExternalFile) builderNewBuilder.build()).setAcceleration((AccelerationProto.Acceleration) builderNewBuilder2.build()).build();
     }
 
-    public Any convertToAnyProto() {
+    public Suki_ed36a1 convertToAnyProto() {
         return null;
     }
 

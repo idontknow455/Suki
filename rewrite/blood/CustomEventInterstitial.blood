@@ -1,0 +1,15 @@
+// Port target: com.tsuki.mai.CustomEventInterstitial
+// Source: src\com\google\android\gms\ads\mediation\customevent\CustomEventInterstitial.java
+// Imports (5):
+//   android.content.Context
+//   android.os.Bundle
+//   p000.E0X4tp5e
+//   p000.L8Hlh
+//   p000.mCO9Zyg
+// Public methods (0):
+
+
+namespace app.custom_event_interstitial
+
+// TODO: implement port of CustomEventInterstitial
+pub fn placeholder() -> u64 { 0 }

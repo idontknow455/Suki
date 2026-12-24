@@ -8,10 +8,10 @@ import p000.gFtJR2g0;
 
 /* JADX INFO: loaded from: classes2.dex */
 public class GraphProfiler {
-    private final Graph mediapipeGraph;
+    private final Suki_4cdbd2 mediapipeGraph;
     private final long nativeProfilerHandle;
 
-    public GraphProfiler(long j, Graph graph) {
+    public GraphProfiler(long j, Suki_4cdbd2 graph) {
         gFtJR2g0.YjE2wtb2("Invalid profiler, tearDown() might have been called already.", j != 0);
         this.nativeProfilerHandle = j;
         this.mediapipeGraph = graph;

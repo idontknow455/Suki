@@ -15,23 +15,23 @@ import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.concurrent.CancellationException;
 import java.util.concurrent.ConcurrentHashMap;
-import p000.BglaSBzKQ;
-import p000.CIEeezFy;
-import p000.DtCPkAhvHS;
-import p000.GZJKf1Pc;
-import p000.HyCS97;
-import p000.KXPxCb4jI;
-import p000.PdJjGqXh;
-import p000.SpeIa36AK;
-import p000.Uu1AN;
-import p000.X5PRUel;
-import p000.Xf9BNCqkM;
-import p000.aCfaIW;
-import p000.b8UgUGh7;
-import p000.i5O1gPzb;
-import p000.ozGmsPj;
-import p000.vOY1MgJ;
-import p000.vwu0TyV;
+import support.SupportAawjf6fh_461551;
+import support.SupportF6rokew_45c9ae;
+import support.SupportG6qht2s_f472d8;
+import support.SupportUgssdblux_a627d9;
+import support.SupportInvoke_e311db;
+import support.SupportEquals_e51b68;
+import support.SupportWzgcypw_642ed9;
+import support.SupportCgcjahsiim_3c7454;
+import support.SupportF6rokew_6e0884;
+import support.SupportEzdzcv6_eee0ac;
+import support.SupportInvoke_0aa894;
+import support.SupportInvoke_c9d11a;
+import support.Support_86d7ec;
+import support.Support_e7be89;
+import support.Support_b3e2fb;
+import support.SupportA05t2pmh_a7e81a;
+import support.SupportEzdzcv6_66d031;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class PreExportAudioHelper {
@@ -90,7 +90,7 @@ public final class PreExportAudioHelper {
         int trackCount = mediaExtractor.getTrackCount();
         for (int i = 0; i < trackCount; i++) {
             String string = mediaExtractor.getTrackFormat(i).getString("mime");
-            if (string != null && DtCPkAhvHS.Zzys6L4(string, str)) {
+            if (string != null && SupportG6qht2s_f472d8.Zzys6L4(string, str)) {
                 return i;
             }
         }
@@ -104,8 +104,8 @@ public final class PreExportAudioHelper {
         int i;
         char c = 2;
         int i2 = 1;
-        HyCS97 hyCS97 = new HyCS97(linkedHashMap, i2, new Uu1AN(new PdJjGqXh(), 7));
-        aCfaIW acfaiw = new aCfaIW(25);
+        SupportInvoke_e311db hyCS97 = new SupportInvoke_e311db(linkedHashMap, i2, new SupportF6rokew_6e0884(new SupportWzgcypw_642ed9(), 7));
+        SupportInvoke_c9d11a acfaiw = new SupportInvoke_c9d11a(25);
         ArrayList arrayList2 = new ArrayList(arrayList.size());
         int size2 = arrayList.size();
         int i3 = 0;
@@ -113,13 +113,13 @@ public final class PreExportAudioHelper {
         while (i4 < size2) {
             Object obj2 = arrayList.get(i4);
             i4++;
-            arrayList2.add(new vwu0TyV((KXPxCb4jI) obj2, j, acfaiw));
+            arrayList2.add(new SupportEzdzcv6_66d031((SupportEquals_e51b68) obj2, j, acfaiw));
         }
         if (arrayList2.isEmpty()) {
             return 0;
         }
-        Xf9BNCqkM xf9BNCqkM = new Xf9BNCqkM(6, arrayList2);
-        X5PRUel x5PRUel = new X5PRUel(file.getAbsolutePath());
+        SupportInvoke_0aa894 xf9BNCqkM = new SupportInvoke_0aa894(6, arrayList2);
+        SupportEzdzcv6_eee0ac x5PRUel = new SupportEzdzcv6_eee0ac(file.getAbsolutePath());
         try {
             float[] fArr = new float[8192];
             short[] sArr = new short[8192];
@@ -148,7 +148,7 @@ public final class PreExportAudioHelper {
                         long j7 = j5;
                         int i11 = i9;
                         int i12 = size3;
-                        if (((vwu0TyV) arrayList2.get(i9)).whjgU(fArr, j6, i10, j7, hyCS97, xf9BNCqkM, fArr2)) {
+                        if (((SupportEzdzcv6_66d031) arrayList2.get(i9)).whjgU(fArr, j6, i10, j7, hyCS97, xf9BNCqkM, fArr2)) {
                             i8 = i6;
                         }
                         i9 = i11 + 1;
@@ -166,7 +166,7 @@ public final class PreExportAudioHelper {
                     while (i14 < i7) {
                         float f4 = f3;
                         float f5 = fArr[i14];
-                        int i15 = ozGmsPj.VjuiSz15;
+                        int i15 = Support_b3e2fb.VjuiSz15;
                         if (Float.isNaN(f5) || Float.isInfinite(f5)) {
                             f5 = f4;
                         } else {
@@ -202,7 +202,7 @@ public final class PreExportAudioHelper {
                     while (i16 < size4) {
                         Object obj3 = arrayList2.get(i16);
                         i16++;
-                        ((vwu0TyV) obj3).f6rOkeW();
+                        ((SupportEzdzcv6_66d031) obj3).f6rOkeW();
                     }
                     x5PRUel.ul9uLJUM();
                     throw th;
@@ -217,7 +217,7 @@ public final class PreExportAudioHelper {
                 while (i19 < size5) {
                     Object obj4 = arrayList2.get(i19);
                     i19++;
-                    ((vwu0TyV) obj4).f6rOkeW();
+                    ((SupportEzdzcv6_66d031) obj4).f6rOkeW();
                 }
                 x5PRUel.ul9uLJUM();
                 return i18;
@@ -230,13 +230,13 @@ public final class PreExportAudioHelper {
                         obj = arrayList2.get(i20);
                         i20++;
                     }
-                } while (((vwu0TyV) obj).pCMOplmOO <= 0);
+                } while (((SupportEzdzcv6_66d031) obj).pCMOplmOO <= 0);
                 size = arrayList2.size();
                 i = 0;
                 while (i < size) {
                     Object obj5 = arrayList2.get(i);
                     i++;
-                    ((vwu0TyV) obj5).f6rOkeW();
+                    ((SupportEzdzcv6_66d031) obj5).f6rOkeW();
                 }
                 x5PRUel.ul9uLJUM();
                 return i18;
@@ -247,7 +247,7 @@ public final class PreExportAudioHelper {
             while (i < size) {
                 Object obj6 = arrayList2.get(i);
                 i++;
-                ((vwu0TyV) obj6).f6rOkeW();
+                ((SupportEzdzcv6_66d031) obj6).f6rOkeW();
             }
             x5PRUel.ul9uLJUM();
             return i18;
@@ -274,14 +274,14 @@ public final class PreExportAudioHelper {
                     try {
                         throw th;
                     } catch (Throwable th2) {
-                        SpeIa36AK.c3kDDFvK3(fileOutputStream, th);
+                        SupportCgcjahsiim_3c7454.c3kDDFvK3(fileOutputStream, th);
                         throw th2;
                     }
                 }
                 try {
                     throw th;
                 } catch (Throwable th3) {
-                    SpeIa36AK.c3kDDFvK3(fileInputStream, th);
+                    SupportCgcjahsiim_3c7454.c3kDDFvK3(fileInputStream, th);
                     throw th3;
                 }
             }
@@ -302,7 +302,7 @@ public final class PreExportAudioHelper {
         for (File file3 : fileArrListFiles) {
             if (file3 != null && file3.isFile()) {
                 String name2 = file3.getName();
-                if (!SpeIa36AK.GNJJJSAf(name2, name) && ((DtCPkAhvHS.Zzys6L4(name2, "TsukiPreview_") && name2.endsWith(".mp4")) || ((DtCPkAhvHS.Zzys6L4(name2, "aud_pre_") && name2.endsWith(".m4a")) || (DtCPkAhvHS.Zzys6L4(name2, "mux_pre_") && name2.endsWith(".mp4"))))) {
+                if (!SupportCgcjahsiim_3c7454.GNJJJSAf(name2, name) && ((SupportG6qht2s_f472d8.Zzys6L4(name2, "TsukiPreview_") && name2.endsWith(".mp4")) || ((SupportG6qht2s_f472d8.Zzys6L4(name2, "aud_pre_") && name2.endsWith(".m4a")) || (SupportG6qht2s_f472d8.Zzys6L4(name2, "mux_pre_") && name2.endsWith(".mp4"))))) {
                     file3.delete();
                 }
             }
@@ -328,10 +328,10 @@ public final class PreExportAudioHelper {
         boolean z2;
         long j2;
         LinkedHashMap linkedHashMap;
-        b8UgUGh7 b8ugugh7Ul9uLJUM;
+        Support_86d7ec b8ugugh7Ul9uLJUM;
         long j3;
-        b8UgUGh7 b8ugugh7;
-        b8UgUGh7 b8ugugh7Ul9uLJUM2;
+        Support_86d7ec b8ugugh7;
+        Support_86d7ec b8ugugh7Ul9uLJUM2;
         Long l;
         long jLongValue;
         boolean z3;
@@ -342,7 +342,7 @@ public final class PreExportAudioHelper {
         while (i < size) {
             Object obj = arrayList.get(i);
             i++;
-            KXPxCb4jI kXPxCb4jI = (KXPxCb4jI) obj;
+            SupportEquals_e51b68 kXPxCb4jI = (SupportEquals_e51b68) obj;
             String str = kXPxCb4jI.f6rOkeW;
             if (str != null) {
                 Long l2 = (Long) map.get(str);
@@ -356,20 +356,20 @@ public final class PreExportAudioHelper {
             }
         }
         long j5 = 0;
-        if (i5O1gPzb.UHRdfFZU > 1) {
+        if (Support_e7be89.UHRdfFZU > 1) {
             long jUptimeMillis = SystemClock.uptimeMillis();
-            if (i5O1gPzb.c3kDDFvK3 <= 0 || jUptimeMillis - i5O1gPzb.c3kDDFvK3 >= 500) {
-                synchronized (i5O1gPzb.VjuiSz15) {
+            if (Support_e7be89.c3kDDFvK3 <= 0 || jUptimeMillis - Support_e7be89.c3kDDFvK3 >= 500) {
+                synchronized (Support_e7be89.VjuiSz15) {
                     long jUptimeMillis2 = SystemClock.uptimeMillis();
-                    if (i5O1gPzb.c3kDDFvK3 <= 0 || jUptimeMillis2 - i5O1gPzb.c3kDDFvK3 >= 500) {
+                    if (Support_e7be89.c3kDDFvK3 <= 0 || jUptimeMillis2 - Support_e7be89.c3kDDFvK3 >= 500) {
                         context2 = context;
                         try {
                             Object systemService = context2.getSystemService("activity");
                             ActivityManager activityManager = systemService instanceof ActivityManager ? (ActivityManager) systemService : null;
                             if (activityManager != null) {
-                                ActivityManager.MemoryInfo memoryInfo = i5O1gPzb.GNJJJSAf;
+                                ActivityManager.MemoryInfo memoryInfo = Support_e7be89.GNJJJSAf;
                                 activityManager.getMemoryInfo(memoryInfo);
-                                long j6 = i5O1gPzb.UHRdfFZU <= 1 ? 167772160L : 230686720L;
+                                long j6 = Support_e7be89.UHRdfFZU <= 1 ? 167772160L : 230686720L;
                                 if (memoryInfo.lowMemory || memoryInfo.availMem - memoryInfo.threshold < j6) {
                                     z = true;
                                 } else {
@@ -380,28 +380,28 @@ public final class PreExportAudioHelper {
                             }
                         } catch (Throwable unused) {
                         }
-                        i5O1gPzb.sJLpDVHI = z;
-                        i5O1gPzb.c3kDDFvK3 = jUptimeMillis2;
+                        Support_e7be89.sJLpDVHI = z;
+                        Support_e7be89.c3kDDFvK3 = jUptimeMillis2;
                         z2 = z;
                     } else {
                         context2 = context;
-                        z2 = i5O1gPzb.sJLpDVHI;
+                        z2 = Support_e7be89.sJLpDVHI;
                     }
                 }
             } else {
-                z2 = i5O1gPzb.sJLpDVHI;
+                z2 = Support_e7be89.sJLpDVHI;
                 context2 = context;
             }
             if (!z2) {
                 j2 = 33554432;
             }
-            GZJKf1Pc.ezDzCv6(context2);
+            SupportUgssdblux_a627d9.ezDzCv6(context2);
             linkedHashMap = new LinkedHashMap();
             for (String str2 : map.keySet()) {
                 if (!Thread.currentThread().isInterrupted()) {
                     throw new CancellationException("Pre-export audio cancelled");
                 }
-                b8ugugh7Ul9uLJUM = GZJKf1Pc.ul9uLJUM(str2);
+                b8ugugh7Ul9uLJUM = SupportUgssdblux_a627d9.ul9uLJUM(str2);
                 if (b8ugugh7Ul9uLJUM == null) {
                     l = (Long) map.get(str2);
                     if (l != null) {
@@ -410,7 +410,7 @@ public final class PreExportAudioHelper {
                         jLongValue = j5;
                     }
                     long j7 = (((((long) 48000) * jLongValue) / 1000) * 102) / 100;
-                    if (SpeIa36AK.GNJJJSAf(map2.get(str2), Boolean.TRUE)) {
+                    if (SupportCgcjahsiim_3c7454.GNJJJSAf(map2.get(str2), Boolean.TRUE)) {
                         j3 = j5;
                         b8ugugh7 = b8ugugh7Ul9uLJUM;
                     } else {
@@ -418,12 +418,12 @@ public final class PreExportAudioHelper {
                         b8ugugh7 = b8ugugh7Ul9uLJUM;
                         z3 = jLongValue > Math.max(30000L, j * 4);
                         if (z3 && jLongValue > j3 && j7 < j2) {
-                            File fileWhjgU = GZJKf1Pc.whjgU(str2);
+                            File fileWhjgU = SupportUgssdblux_a627d9.whjgU(str2);
                             if (fileWhjgU != null) {
-                                GZJKf1Pc.ul9uLJUM.remove(fileWhjgU.getName());
+                                SupportUgssdblux_a627d9.ul9uLJUM.remove(fileWhjgU.getName());
                             }
-                            GZJKf1Pc.l844Z(str2);
-                            b8ugugh7Ul9uLJUM2 = GZJKf1Pc.ul9uLJUM(str2);
+                            SupportUgssdblux_a627d9.l844Z(str2);
+                            b8ugugh7Ul9uLJUM2 = SupportUgssdblux_a627d9.ul9uLJUM(str2);
                         }
                         linkedHashMap.put(str2, b8ugugh7Ul9uLJUM2);
                         j5 = j3;
@@ -444,13 +444,13 @@ public final class PreExportAudioHelper {
         }
         context2 = context;
         j2 = 8388608;
-        GZJKf1Pc.ezDzCv6(context2);
+        SupportUgssdblux_a627d9.ezDzCv6(context2);
         linkedHashMap = new LinkedHashMap();
         while (r7.hasNext()) {
             if (!Thread.currentThread().isInterrupted()) {
                 throw new CancellationException("Pre-export audio cancelled");
             }
-            b8ugugh7Ul9uLJUM = GZJKf1Pc.ul9uLJUM(str2);
+            b8ugugh7Ul9uLJUM = SupportUgssdblux_a627d9.ul9uLJUM(str2);
             if (b8ugugh7Ul9uLJUM == null) {
                 l = (Long) map.get(str2);
                 if (l != null) {
@@ -459,7 +459,7 @@ public final class PreExportAudioHelper {
                     jLongValue = j5;
                 }
                 long j8 = (((((long) 48000) * jLongValue) / 1000) * 102) / 100;
-                if (SpeIa36AK.GNJJJSAf(map2.get(str2), Boolean.TRUE)) {
+                if (SupportCgcjahsiim_3c7454.GNJJJSAf(map2.get(str2), Boolean.TRUE)) {
                     j3 = j5;
                     b8ugugh7 = b8ugugh7Ul9uLJUM;
                     if (jLongValue > Math.max(30000L, j * 4)) {
@@ -491,7 +491,7 @@ public final class PreExportAudioHelper {
     /* JADX WARN: Code duplicated, block: B:146:? A[RETURN, SYNTHETIC] */
     /* JADX WARN: Code duplicated, block: B:76:0x01eb A[Catch: CancellationException -> 0x01e8, all -> 0x025e, TryCatch #6 {CancellationException -> 0x01e8, all -> 0x025e, blocks: (B:69:0x01d7, B:71:0x01dd, B:81:0x01fa, B:83:0x0200, B:86:0x020b, B:76:0x01eb, B:78:0x01f1, B:79:0x01f4), top: B:129:0x01d7 }] */
     /* JADX WARN: Code duplicated, block: B:78:0x01f1 A[Catch: CancellationException -> 0x01e8, all -> 0x025e, TryCatch #6 {CancellationException -> 0x01e8, all -> 0x025e, blocks: (B:69:0x01d7, B:71:0x01dd, B:81:0x01fa, B:83:0x0200, B:86:0x020b, B:76:0x01eb, B:78:0x01f1, B:79:0x01f4), top: B:129:0x01d7 }] */
-    public static final void muxAudioForPreExport(Context context, CIEeezFy cIEeezFy, long j, int i, int i2, int i3, File file) {
+    public static final void muxAudioForPreExport(Context context, SupportF6rokew_45c9ae cIEeezFy, long j, int i, int i2, int i3, File file) {
         File file2;
         String str;
         int i4;
@@ -506,7 +506,7 @@ public final class PreExportAudioHelper {
             concurrentHashMap.put(absolutePath, Boolean.FALSE);
             return;
         }
-        ArrayList arrayListNypfFTf = vOY1MgJ.NypfFTf(cIEeezFy, j);
+        ArrayList arrayListNypfFTf = SupportA05t2pmh_a7e81a.NypfFTf(cIEeezFy, j);
         if (arrayListNypfFTf == null || arrayListNypfFTf.isEmpty()) {
             concurrentHashMap.put(absolutePath, Boolean.FALSE);
             return;
@@ -514,9 +514,9 @@ public final class PreExportAudioHelper {
         long jMax = Math.max(0, i);
         long jMax2 = Math.max(1, i2);
         double dMax = Math.max(1, i3);
-        long jMax3 = Math.max(0L, SpeIa36AK.KFWzVXZUa((jMax * 48000.0d) / dMax));
-        long jMax4 = Math.max(1L, SpeIa36AK.KFWzVXZUa((jMax2 * 48000.0d) / dMax)) + jMax3;
-        long[] jArr = {jMax3, jMax4, Math.max(SpeIa36AK.KFWzVXZUa((Math.max(0L, j) * 48000.0d) / 1000.0d), jMax4)};
+        long jMax3 = Math.max(0L, SupportCgcjahsiim_3c7454.KFWzVXZUa((jMax * 48000.0d) / dMax));
+        long jMax4 = Math.max(1L, SupportCgcjahsiim_3c7454.KFWzVXZUa((jMax2 * 48000.0d) / dMax)) + jMax3;
+        long[] jArr = {jMax3, jMax4, Math.max(SupportCgcjahsiim_3c7454.KFWzVXZUa((Math.max(0L, j) * 48000.0d) / 1000.0d), jMax4)};
         long j2 = jArr[0];
         long j3 = jArr[1];
         long j4 = jArr[2];
@@ -526,7 +526,7 @@ public final class PreExportAudioHelper {
         while (i6 < size) {
             Object obj = arrayListNypfFTf.get(i6);
             i6++;
-            KXPxCb4jI kXPxCb4jI = obj instanceof KXPxCb4jI ? (KXPxCb4jI) obj : null;
+            SupportEquals_e51b68 kXPxCb4jI = obj instanceof SupportEquals_e51b68 ? (SupportEquals_e51b68) obj : null;
             if (kXPxCb4jI != null) {
                 String str2 = kXPxCb4jI.f6rOkeW;
                 if (str2 == null || str2.length() == 0) {
@@ -560,9 +560,9 @@ public final class PreExportAudioHelper {
         File file4 = new File(parentFile, "mux_pre_" + jCurrentTimeMillis + ".mp4");
         double d = (double) i3;
         try {
-            long jMax6 = Math.max(1L, SpeIa36AK.KFWzVXZUa((((double) i2) * 1000000.0d) / d));
+            long jMax6 = Math.max(1L, SupportCgcjahsiim_3c7454.KFWzVXZUa((((double) i2) * 1000000.0d) / d));
             long jMax7 = Math.max(1L, jMax6 / 1000);
-            long jMax8 = Math.max(1L, SpeIa36AK.KFWzVXZUa(1000000.0d / d));
+            long jMax8 = Math.max(1L, SupportCgcjahsiim_3c7454.KFWzVXZUa(1000000.0d / d));
             file2 = file3;
             try {
                 int iUHRdfFZU = UHRdfFZU(arrayList, gF9zmS4(context, arrayList, jMax7), j4, j2, j3, file2);
@@ -595,7 +595,7 @@ public final class PreExportAudioHelper {
                                 if (file4.exists()) {
                                     file4.delete();
                                 }
-                                zCGCJaHsiIM = BglaSBzKQ.YjE2wtb2(str, absolutePath2, absolutePath3);
+                                zCGCJaHsiIM = SupportAawjf6fh_461551.YjE2wtb2(str, absolutePath2, absolutePath3);
                             }
                         } catch (CancellationException e) {
                             e = e;
@@ -612,7 +612,7 @@ public final class PreExportAudioHelper {
                         if (file4.exists()) {
                             file4.delete();
                         }
-                        zCGCJaHsiIM = BglaSBzKQ.YjE2wtb2(str, absolutePath2, absolutePath3);
+                        zCGCJaHsiIM = SupportAawjf6fh_461551.YjE2wtb2(str, absolutePath2, absolutePath3);
                     }
                     if (zCGCJaHsiIM && file4.isFile() && file4.length() > 0) {
                         concurrentHashMap.put(str, Boolean.valueOf(!GKq38MfC(file4, file)));
@@ -667,10 +667,10 @@ public final class PreExportAudioHelper {
         }
     }
 
-    public static final boolean resolveAudioDropped(String str, CIEeezFy cIEeezFy, long j) {
+    public static final boolean resolveAudioDropped(String str, SupportF6rokew_45c9ae cIEeezFy, long j) {
         Boolean bool;
         if (str == null || (bool = (Boolean) VjuiSz15.remove(str)) == null) {
-            return cIEeezFy != null && j > 0 && vOY1MgJ.wG8XtF(cIEeezFy, j);
+            return cIEeezFy != null && j > 0 && SupportA05t2pmh_a7e81a.wG8XtF(cIEeezFy, j);
         }
         return bool.booleanValue();
     }

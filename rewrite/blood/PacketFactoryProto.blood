@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.PacketFactoryProto
+// Source: src\com\google\mediapipe\proto\PacketFactoryProto.java
+// Imports (23):
+//   com.google.protobuf.Suki_930144
+//   com.google.protobuf.Suki_32756f
+//   com.google.protobuf.V1u4irID
+//   java.io.InputStream
+//   java.nio.ByteBuffer
+//   java.util.Collections
+//   java.util.List
+//   p000.G07r1S
+//   p000.JXUfVj
+//   p000.K6SP5uRv
+//   p000.KZyfnzK
+//   p000.MKhzAcm
+//   p000.OHcOk
+//   p000.PckWl
+//   p000.Pya3MTG
+//   p000.bJD8g
+//   p000.fYtANAXOh
+//   p000.iCCvwEy
+//   p000.mm4JTE
+//   p000.ocRHAsFW
+// Public methods (121):
+//   registerAllExtensions
+//   clearExternalOutput
+//   clearOptions
+//   clearOutputSidePacket
+//   clearPacketFactory
+//   getDefaultInstance
+//   mergeOptions
+//   newBuilder
+//   parseDelimitedFrom
+//   parseFrom
+//   parser
+//   setExternalOutput
+//   setExternalOutputBytes
+//   setOptions
+//   setOutputSidePacket
+//   setOutputSidePacketBytes
+//   setPacketFactory
+//   setPacketFactoryBytes
+//   dynamicMethod
+//   getExternalOutput
+//   getExternalOutputBytes
+//   getOptions
+//   getOutputSidePacket
+//   getOutputSidePacketBytes
+//   getPacketFactory
+//   getPacketFactoryBytes
+//   hasExternalOutput
+//   hasOptions
+//   hasOutputSidePacket
+//   hasPacketFactory
+
+namespace app.packet_factory_proto
+
+// TODO: implement port of PacketFactoryProto
+pub fn placeholder() -> u64 { 0 }

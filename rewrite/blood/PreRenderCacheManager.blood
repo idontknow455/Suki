@@ -1,0 +1,18 @@
+// Port target: com.tsuki.mai.PreRenderCacheManager
+// Source: src\com\tsuki\mai\playback\PreRenderCacheManager.java
+// Imports (6):
+//   java.lang.ref.WeakReference
+//   support.Support_7dc2da
+//   support.SupportEtxmi_6b479a
+//   support.SupportF6rokew_fff4ac
+//   support.ViewImpl_80df23
+//   support.SupportF6rokew_eb63ca
+// Public methods (3):
+//   GNJJJSAf
+//   VjuiSz15
+//   registerEditorRenderer
+
+namespace app.pre_render_cache_manager
+
+// TODO: implement port of PreRenderCacheManager
+pub fn placeholder() -> u64 { 0 }

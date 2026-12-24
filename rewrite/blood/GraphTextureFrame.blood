@@ -1,0 +1,23 @@
+// Port target: com.tsuki.mai.GraphTextureFrame
+// Source: src\com\google\mediapipe\framework\GraphTextureFrame.java
+// Imports (4):
+//   java.util.HashSet
+//   java.util.Set
+//   java.util.logging.Level
+//   p000.jEN8HHPr9
+// Public methods (10):
+//   finalize
+//   getFormat
+//   getHeight
+//   getTextureName
+//   getTimestamp
+//   getWidth
+//   release
+//   retain
+//   supportsRetain
+//   release
+
+namespace app.graph_texture_frame
+
+// TODO: implement port of GraphTextureFrame
+pub fn placeholder() -> u64 { 0 }

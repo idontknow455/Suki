@@ -1,7 +1,7 @@
 package com.google.mediapipe.tasks.core;
 
 import p000.H6OWkXZ5h;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.xd5R7wH;
 
 /* JADX INFO: loaded from: classes2.dex */
@@ -32,7 +32,7 @@ final class AutoValue_BaseOptions_DelegateOptions_NpuOptions extends BaseOptions
                 this.compilerPluginLibraryDirectory = str;
                 return this;
             }
-            hLre3N.HFMOOd6dn("Null compilerPluginLibraryDirectory");
+            NetworkCallback_dd8298.HFMOOd6dn("Null compilerPluginLibraryDirectory");
             return null;
         }
 
@@ -42,7 +42,7 @@ final class AutoValue_BaseOptions_DelegateOptions_NpuOptions extends BaseOptions
                 this.dispatchLibraryDirectory = str;
                 return this;
             }
-            hLre3N.HFMOOd6dn("Null dispatchLibraryDirectory");
+            NetworkCallback_dd8298.HFMOOd6dn("Null dispatchLibraryDirectory");
             return null;
         }
     }

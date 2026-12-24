@@ -41,7 +41,7 @@ import java.util.Optional;
 import java.util.function.Consumer;
 import p000.LQq9BhA;
 import p000.PaLixp;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.v3uGIHuIy;
 
 /* JADX INFO: loaded from: classes2.dex */
@@ -67,11 +67,11 @@ public final class GestureRecognizer extends BaseVisionTaskApi {
                 GestureRecognizerOptions gestureRecognizerOptionsAutoBuild = autoBuild();
                 if (gestureRecognizerOptionsAutoBuild.runningMode() == RunningMode.LIVE_STREAM) {
                     if (!gestureRecognizerOptionsAutoBuild.resultListener().isPresent()) {
-                        hLre3N.wZgCypW("The gesture recognizer is in the live stream mode, a user-defined result listener must be provided in GestureRecognizerOptions.");
+                        NetworkCallback_dd8298.wZgCypW("The gesture recognizer is in the live stream mode, a user-defined result listener must be provided in GestureRecognizerOptions.");
                         return null;
                     }
                 } else if (gestureRecognizerOptionsAutoBuild.resultListener().isPresent()) {
-                    hLre3N.wZgCypW("The gesture recognizer is in the image or the video mode, a user-defined result listener shouldn't be provided in GestureRecognizerOptions.");
+                    NetworkCallback_dd8298.wZgCypW("The gesture recognizer is in the image or the video mode, a user-defined result listener shouldn't be provided in GestureRecognizerOptions.");
                     return null;
                 }
                 return gestureRecognizerOptionsAutoBuild;
@@ -242,7 +242,7 @@ public final class GestureRecognizer extends BaseVisionTaskApi {
 
     private static void validateImageProcessingOptions(ImageProcessingOptions imageProcessingOptions) {
         if (imageProcessingOptions.regionOfInterest().isPresent()) {
-            hLre3N.wZgCypW("GestureRecognizer doesn't support region-of-interest.");
+            NetworkCallback_dd8298.wZgCypW("GestureRecognizer doesn't support region-of-interest.");
         }
     }
 

@@ -1,0 +1,39 @@
+// Port target: com.tsuki.mai.TsukiUiKit
+// Source: src\com\tsuki\mai\p006ui\TsukiUiKit.java
+// Imports (17):
+//   android.Suki_e1e1d3
+//   android.app.Activity
+//   android.app.ActivityThread
+//   android.content.Context
+//   android.content.SharedPreferences
+//   android.graphics.Typeface
+//   android.graphics.drawable.GradientDrawable
+//   android.graphics.drawable.StateListDrawable
+//   android.text.TextUtils
+//   android.util.DisplayMetrics
+//   android.util.TypedValue
+//   android.view.View
+//   android.widget.LinearLayout
+//   android.widget.TextView
+//   java.util.Locale
+//   support.SupportG6qht2s_f472d8
+//   support.SupportCgcjahsiim_3c7454
+// Public methods (13):
+//   CGCJaHsiIM
+//   GKq38MfC
+//   GNJJJSAf
+//   IIZXRTC
+//   PQeTSVc
+//   UHRdfFZU
+//   VjuiSz15
+//   be1UVu8
+//   c3kDDFvK3
+//   computeTimelineBottomClearanceDp
+//   gF9zmS4
+//   sJLpDVHI
+//   setTimelineViewportHeightPx
+
+namespace app.tsuki_ui_kit
+
+// TODO: implement port of TsukiUiKit
+pub fn placeholder() -> u64 { 0 }

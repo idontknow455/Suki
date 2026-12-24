@@ -36,7 +36,7 @@ import java.util.Collections;
 import java.util.List;
 import java.util.Optional;
 import p000.LQq9BhA;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 
 /* JADX INFO: loaded from: classes2.dex */
 public final class ImageEmbedder extends BaseVisionTaskApi {
@@ -58,11 +58,11 @@ public final class ImageEmbedder extends BaseVisionTaskApi {
                 ImageEmbedderOptions imageEmbedderOptionsAutoBuild = autoBuild();
                 if (imageEmbedderOptionsAutoBuild.runningMode() == RunningMode.LIVE_STREAM) {
                     if (!imageEmbedderOptionsAutoBuild.resultListener().isPresent()) {
-                        hLre3N.wZgCypW("The image embedder is in the live stream mode, a user-defined result listener must be provided in the ImageEmbedderOptions.");
+                        NetworkCallback_dd8298.wZgCypW("The image embedder is in the live stream mode, a user-defined result listener must be provided in the ImageEmbedderOptions.");
                         return null;
                     }
                 } else if (imageEmbedderOptionsAutoBuild.resultListener().isPresent()) {
-                    hLre3N.wZgCypW("The image embedder is in the image or video mode, a user-defined result listener shouldn't be provided in ImageEmbedderOptions.");
+                    NetworkCallback_dd8298.wZgCypW("The image embedder is in the image or video mode, a user-defined result listener shouldn't be provided in ImageEmbedderOptions.");
                     return null;
                 }
                 return imageEmbedderOptionsAutoBuild;

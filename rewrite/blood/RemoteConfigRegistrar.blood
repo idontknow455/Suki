@@ -1,0 +1,30 @@
+// Port target: com.tsuki.mai.RemoteConfigRegistrar
+// Source: src\com\google\firebase\remoteconfig\RemoteConfigRegistrar.java
+// Imports (20):
+//   android.content.Context
+//   com.google.firebase.components.ComponentRegistrar
+//   java.util.Arrays
+//   java.util.List
+//   java.util.concurrent.ScheduledExecutorService
+//   p000.Agf6HYCC
+//   p000.CWnn3LT3
+//   p000.FUSQDn
+//   p000.LGOwEirfL
+//   p000.P7QN3tBz
+//   p000.T03oww
+//   p000.VduczD
+//   p000.ao9g51FtR
+//   p000.fUJkroJoT
+//   p000.favAhDHu
+//   p000.kc5ja
+//   p000.oOwmwT
+//   p000.oPISZ
+//   p000.viSpF
+//   p000.xAHeaZ
+// Public methods (1):
+//   getComponents
+
+namespace app.remote_config_registrar
+
+// TODO: implement port of RemoteConfigRegistrar
+pub fn placeholder() -> u64 { 0 }

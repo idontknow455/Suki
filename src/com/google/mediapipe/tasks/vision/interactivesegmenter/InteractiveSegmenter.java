@@ -37,7 +37,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Optional;
 import p000.LQq9BhA;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.w0AmcI;
 
 /* JADX INFO: loaded from: classes2.dex */
@@ -113,7 +113,7 @@ public final class InteractiveSegmenter extends BaseVisionTaskApi {
             return (RegionOfInterestProto.RegionOfInterest) builderNewBuilder.setKeypoint(RegionOfInterestProto.Point.newBuilder().setX(regionOfInterest.keypoint.mo13x()).setY(regionOfInterest.keypoint.mo14y())).build();
         }
         if (regionOfInterest.scribble == null) {
-            hLre3N.wZgCypW("RegionOfInterest does not include a valid user interaction");
+            NetworkCallback_dd8298.wZgCypW("RegionOfInterest does not include a valid user interaction");
             return null;
         }
         RegionOfInterestProto.Scribble.Builder builderNewBuilder2 = RegionOfInterestProto.Scribble.newBuilder();
@@ -125,7 +125,7 @@ public final class InteractiveSegmenter extends BaseVisionTaskApi {
 
     public static InteractiveSegmenter createFromOptions(Context context, final InteractiveSegmenterOptions interactiveSegmenterOptions) {
         if (!interactiveSegmenterOptions.outputConfidenceMasks() && !interactiveSegmenterOptions.outputCategoryMask()) {
-            hLre3N.wZgCypW("At least one of `outputConfidenceMasks` and `outputCategoryMask` must be set.");
+            NetworkCallback_dd8298.wZgCypW("At least one of `outputConfidenceMasks` and `outputCategoryMask` must be set.");
             return null;
         }
         ArrayList arrayList = new ArrayList();
@@ -248,7 +248,7 @@ public final class InteractiveSegmenter extends BaseVisionTaskApi {
 
     private static void validateImageProcessingOptions(ImageProcessingOptions imageProcessingOptions) {
         if (imageProcessingOptions.regionOfInterest().isPresent()) {
-            hLre3N.wZgCypW("InteractiveSegmenter doesn't support region-of-interest.");
+            NetworkCallback_dd8298.wZgCypW("InteractiveSegmenter doesn't support region-of-interest.");
         }
     }
 

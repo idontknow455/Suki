@@ -1,7 +1,7 @@
 package com.google.mediapipe.proto;
 
-import com.google.protobuf.BJ6if9D7;
-import com.google.protobuf.K1RHrz;
+import com.google.protobuf.Suki_930144;
+import com.google.protobuf.Suki_32756f;
 import com.google.protobuf.V1u4irID;
 import java.io.InputStream;
 import java.nio.ByteBuffer;
@@ -404,7 +404,7 @@ public final class PacketGeneratorProto {
                     this.memoizedIsInitialized = (byte) (obj == null ? 0 : 1);
                     return null;
                 case 2:
-                    return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0001\u0006\u0000\u0001\u0001ϫ\u0006\u0000\u0004\u0001\u0001ဈ\u0000\u0002\u001a\u0003\u001a\u0004ᐉ\u0001Ϫ\u001aϫ\u001a", new Object[]{"bitField0_", "packetGenerator_", "inputSidePacket_", "outputSidePacket_", "options_", "externalInput_", "externalOutput_"});
+                    return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0001\u0006\u0000\u0001\u0001ﾏｫ\u0006\u0000\u0004\u0001\u0001痼\u0000\u0002\u001a\u0003\u001a\u0004瘰噂u0001ﾏｪ\u001aﾏｫ\u001a", new Object[]{"bitField0_", "packetGenerator_", "inputSidePacket_", "outputSidePacket_", "options_", "externalInput_", "externalOutput_"});
                 case 3:
                     return new PacketGeneratorConfig();
                 case 4:
@@ -985,7 +985,7 @@ public final class PacketGeneratorProto {
     }
 
     @Deprecated
-    public static final class PacketGeneratorOptions extends K1RHrz implements PacketGeneratorOptionsOrBuilder {
+    public static final class PacketGeneratorOptions extends Suki_32756f implements PacketGeneratorOptionsOrBuilder {
         private static final PacketGeneratorOptions DEFAULT_INSTANCE;
         public static final int MERGE_FIELDS_FIELD_NUMBER = 1;
         private static volatile JXUfVj PARSER;
@@ -1045,7 +1045,7 @@ public final class PacketGeneratorProto {
                     this.memoizedIsInitialized = (byte) (obj == null ? 0 : 1);
                     return null;
                 case 2:
-                    return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0001\u0001\u0000\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0001ဇ\u0000", new Object[]{"bitField0_", "mergeFields_"});
+                    return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0001\u0001\u0000\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0001痼Ⅸu0000", new Object[]{"bitField0_", "mergeFields_"});
                 case 3:
                     return new PacketGeneratorOptions();
                 case 4:
@@ -1101,7 +1101,7 @@ public final class PacketGeneratorProto {
             return toBuilder();
         }
 
-        public static final class Builder extends BJ6if9D7 implements PacketGeneratorOptionsOrBuilder {
+        public static final class Builder extends Suki_930144 implements PacketGeneratorOptionsOrBuilder {
             private Builder() {
                 super(PacketGeneratorOptions.DEFAULT_INSTANCE);
             }

@@ -41,7 +41,7 @@ import java.util.Set;
 import p000.LQq9BhA;
 import p000.PaLixp;
 import p000.grbZuTFxR;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 
 /* JADX INFO: loaded from: classes2.dex */
 public final class FaceLandmarker extends BaseVisionTaskApi {
@@ -74,11 +74,11 @@ public final class FaceLandmarker extends BaseVisionTaskApi {
                 FaceLandmarkerOptions faceLandmarkerOptionsAutoBuild = autoBuild();
                 if (faceLandmarkerOptionsAutoBuild.runningMode() == RunningMode.LIVE_STREAM) {
                     if (!faceLandmarkerOptionsAutoBuild.resultListener().isPresent()) {
-                        hLre3N.wZgCypW("The face landmarker is in the live stream mode, a user-defined result listener must be provided in FaceLandmarkerOptions.");
+                        NetworkCallback_dd8298.wZgCypW("The face landmarker is in the live stream mode, a user-defined result listener must be provided in FaceLandmarkerOptions.");
                         return null;
                     }
                 } else if (faceLandmarkerOptionsAutoBuild.resultListener().isPresent()) {
-                    hLre3N.wZgCypW("The face landmarker is in the image or the video mode, a user-defined result listener shouldn't be provided in FaceLandmarkerOptions.");
+                    NetworkCallback_dd8298.wZgCypW("The face landmarker is in the image or the video mode, a user-defined result listener shouldn't be provided in FaceLandmarkerOptions.");
                     return null;
                 }
                 return faceLandmarkerOptionsAutoBuild;
@@ -252,7 +252,7 @@ public final class FaceLandmarker extends BaseVisionTaskApi {
 
     private static void validateImageProcessingOptions(ImageProcessingOptions imageProcessingOptions) {
         if (imageProcessingOptions.regionOfInterest().isPresent()) {
-            hLre3N.wZgCypW("FaceLandmarker doesn't support region-of-interest.");
+            NetworkCallback_dd8298.wZgCypW("FaceLandmarker doesn't support region-of-interest.");
         }
     }
 

@@ -3,7 +3,7 @@ package com.google.p005ai.edge.litert;
 import java.util.List;
 import p000.Da39ps;
 import p000.iSrlW8ZYG;
-import p000.kpF3wsvz;
+import support.NetworkCallback_011370;
 import p000.rFNUJbAal;
 import p000.vgE25n5N;
 import p000.xYdseCv;
@@ -64,7 +64,7 @@ public final class TensorType {
             return false;
         }
         TensorType tensorType = (TensorType) obj;
-        return this.elementType == tensorType.elementType && kpF3wsvz.efpUr(this.layout, tensorType.layout);
+        return this.elementType == tensorType.elementType && NetworkCallback_011370.efpUr(this.layout, tensorType.layout);
     }
 
     public final ElementType getElementType() {
@@ -140,7 +140,7 @@ public final class TensorType {
                 return false;
             }
             Layout layout = (Layout) obj;
-            return kpF3wsvz.efpUr(this.dimensions, layout.dimensions) && kpF3wsvz.efpUr(this.strides, layout.strides);
+            return NetworkCallback_011370.efpUr(this.dimensions, layout.dimensions) && NetworkCallback_011370.efpUr(this.strides, layout.strides);
         }
 
         public final List<Integer> getDimensions() {

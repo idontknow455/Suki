@@ -1,0 +1,21 @@
+// Port target: com.tsuki.mai.ByteBufferExtractor
+// Source: src\com\google\mediapipe\framework\image\ByteBufferExtractor.java
+// Imports (6):
+//   android.graphics.Bitmap
+//   java.nio.ByteBuffer
+//   java.nio.ByteOrder
+//   java.util.Locale
+//   support.NetworkCallback_dd8298
+//   p000.lwH0w
+// Public methods (6):
+//   create
+//   buffer
+//   format
+//   extract
+//   extractInRecommendedFormat
+//   extract
+
+namespace app.byte_buffer_extractor
+
+// TODO: implement port of ByteBufferExtractor
+pub fn placeholder() -> u64 { 0 }

@@ -1,0 +1,17 @@
+// Port target: com.tsuki.mai.GraphProfiler
+// Source: src\com\google\mediapipe\framework\GraphProfiler.java
+// Imports (5):
+//   com.google.mediapipe.proto.CalculatorProfileProto
+//   java.util.ArrayList
+//   java.util.List
+//   p000.Fjel5
+//   p000.gFtJR2g0
+// Public methods (3):
+//   pause
+//   reset
+//   resume
+
+namespace app.graph_profiler
+
+// TODO: implement port of GraphProfiler
+pub fn placeholder() -> u64 { 0 }

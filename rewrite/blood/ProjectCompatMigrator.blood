@@ -1,0 +1,26 @@
+// Port target: com.tsuki.mai.ProjectCompatMigrator
+// Source: src\com\tsuki\mai\compat\ProjectCompatMigrator.java
+// Imports (12):
+//   java.util.ArrayList
+//   java.util.HashSet
+//   java.util.Iterator
+//   java.util.LinkedHashMap
+//   java.util.List
+//   java.util.Map
+//   support.SupportF6rokew_8c6358
+//   support.SupportF6rokew_45c9ae
+//   support.SupportG6qht2s_f472d8
+//   support.SupportWhjgu_76cf8f
+//   support.SupportCgcjahsiim_3c7454
+//   support.SupportCgcjahsiim_c76828
+// Public methods (5):
+//   CGCJaHsiIM
+//   GNJJJSAf
+//   VjuiSz15
+//   gF9zmS4
+//   migrateLoadedProject
+
+namespace app.project_compat_migrator
+
+// TODO: implement port of ProjectCompatMigrator
+pub fn placeholder() -> u64 { 0 }

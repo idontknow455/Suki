@@ -5,7 +5,7 @@ import com.google.mediapipe.tasks.components.containers.Landmark;
 import com.google.mediapipe.tasks.components.containers.NormalizedLandmark;
 import java.util.List;
 import p000.cJndfciT;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 
 /* JADX INFO: loaded from: classes2.dex */
 final class AutoValue_GestureRecognizerResult extends GestureRecognizerResult {
@@ -18,24 +18,24 @@ final class AutoValue_GestureRecognizerResult extends GestureRecognizerResult {
     public AutoValue_GestureRecognizerResult(long j, List<List<NormalizedLandmark>> list, List<List<Landmark>> list2, List<List<Category>> list3, List<List<Category>> list4) {
         this.timestampMs = j;
         if (list == null) {
-            hLre3N.HFMOOd6dn("Null landmarks");
+            NetworkCallback_dd8298.HFMOOd6dn("Null landmarks");
             throw null;
         }
         this.landmarks = list;
         if (list2 == null) {
-            hLre3N.HFMOOd6dn("Null worldLandmarks");
+            NetworkCallback_dd8298.HFMOOd6dn("Null worldLandmarks");
             throw null;
         }
         this.worldLandmarks = list2;
         if (list3 == null) {
-            hLre3N.HFMOOd6dn("Null handedness");
+            NetworkCallback_dd8298.HFMOOd6dn("Null handedness");
             throw null;
         }
         this.handedness = list3;
         if (list4 != null) {
             this.gestures = list4;
         } else {
-            hLre3N.HFMOOd6dn("Null gestures");
+            NetworkCallback_dd8298.HFMOOd6dn("Null gestures");
             throw null;
         }
     }

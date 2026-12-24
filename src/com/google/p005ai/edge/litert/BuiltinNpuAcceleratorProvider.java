@@ -1,8 +1,8 @@
 package com.google.p005ai.edge.litert;
 
 import android.content.Context;
-import p000.RHta768t;
-import p000.Skjdi;
+import support.SupportTostring_a86e5b;
+import support.Support_205ba0;
 import p000.xYdseCv;
 
 /* JADX INFO: loaded from: classes.dex */
@@ -18,8 +18,8 @@ public final class BuiltinNpuAcceleratorProvider implements NpuAcceleratorProvid
     }
 
     @Override // com.google.p005ai.edge.litert.NpuAcceleratorProvider
-    public Object downloadLibrary(Skjdi skjdi) {
-        return RHta768t.f6rOkeW;
+    public Object downloadLibrary(Support_205ba0 skjdi) {
+        return SupportTostring_a86e5b.f6rOkeW;
     }
 
     @Override // com.google.p005ai.edge.litert.NpuAcceleratorProvider

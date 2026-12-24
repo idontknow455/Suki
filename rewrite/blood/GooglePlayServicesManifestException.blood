@@ -1,0 +1,11 @@
+// Port target: com.tsuki.mai.GooglePlayServicesManifestException
+// Source: src\com\google\android\gms\common\GooglePlayServicesManifestException.java
+// Imports (0):
+
+// Public methods (0):
+
+
+namespace app.google_play_services_manifest_exception
+
+// TODO: implement port of GooglePlayServicesManifestException
+pub fn placeholder() -> u64 { 0 }

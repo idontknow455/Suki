@@ -23,26 +23,26 @@ import p000.L8WylxF6;
 import p000.LyJpA2v7m;
 import p000.MeRGqQgH;
 import p000.Neb3bh;
-import p000.OeH2scV0n;
-import p000.QTFpCLH;
+import support.Support_7dc2da;
+import support.SupportEquals_de7c31;
 import p000.QU1NFV;
-import p000.RG1xsfDXV;
-import p000.RHta768t;
-import p000.Skjdi;
+import support.SupportAawjf6fh_635ea6;
+import support.SupportTostring_a86e5b;
+import support.Support_205ba0;
 import p000.V45C58;
 import p000.VEpzW;
 import p000.W7okzA;
-import p000.XG3j23Tea;
-import p000.ahYTF0COw;
+import support.SupportA05t2pmh_3b707e;
+import support.ViewClickListener_5f63a4;
 import p000.cHVQD;
 import p000.cqCa4kJ;
-import p000.dLG4I;
+import support.Support_c5689e;
 import p000.fPHcPXCO;
 import p000.fa1;
 import p000.gFQ2LE;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.kkE67MZZm;
-import p000.kpF3wsvz;
+import support.NetworkCallback_011370;
 import p000.l9r0jK;
 import p000.merbN6e;
 import p000.nOrPDso;
@@ -55,7 +55,7 @@ import p000.ta9b140V;
 import p000.u1BoCh0wm;
 import p000.w42;
 import p000.xYdseCv;
-import p000.xc1;
+import support.SupportAawjf6fh_913689;
 import p000.xd5R7wH;
 
 /* JADX INFO: loaded from: classes2.dex */
@@ -81,7 +81,7 @@ public final class AiPackModelProvider implements ModelProvider {
         this.modelPath = str2;
         this.accelerators = set;
         synchronized (rFNUJbAal.class) {
-            synchronized (XG3j23Tea.class) {
+            synchronized (SupportA05t2pmh_3b707e.class) {
                 cqca4kj = (cqCa4kJ) ((VEpzW) merbN6e.LyrUgTu(context).AAWjF6fH).ezDzCv6();
             }
             rzxh6a5 = new rZXh6A5();
@@ -95,9 +95,9 @@ public final class AiPackModelProvider implements ModelProvider {
     public final void unregisterListenerAndResume(Neb3bh neb3bh, gFQ2LE gfq2le, Exception exc) {
         ((rZXh6A5) this.aiPackManager).VqSO4Lt(gfq2le);
         if (exc != null) {
-            neb3bh.resumeWith(new QTFpCLH(exc));
+            neb3bh.resumeWith(new SupportEquals_de7c31(exc));
         } else {
-            neb3bh.resumeWith(RHta768t.f6rOkeW);
+            neb3bh.resumeWith(SupportTostring_a86e5b.f6rOkeW);
         }
     }
 
@@ -110,19 +110,19 @@ public final class AiPackModelProvider implements ModelProvider {
 
     /* JADX WARN: Type inference failed for: r15v2, types: [com.google.ai.edge.litert.deployment.AiPackModelProvider$download$2$listener$1, java.lang.Object] */
     @Override // com.google.p005ai.edge.litert.ModelProvider
-    public Object download(Skjdi skjdi) {
+    public Object download(Support_205ba0 skjdi) {
         w42 w42VarF6rOkeW;
         if (isReady()) {
-            return RHta768t.f6rOkeW;
+            return SupportTostring_a86e5b.f6rOkeW;
         }
-        final fPHcPXCO fphcpxco = new fPHcPXCO(1, ahYTF0COw.HyZdy(skjdi));
+        final fPHcPXCO fphcpxco = new fPHcPXCO(1, ViewClickListener_5f63a4.HyZdy(skjdi));
         fphcpxco.rj2oTU();
         final ?? r15 = new gFQ2LE() { // from class: com.google.ai.edge.litert.deployment.AiPackModelProvider$download$2$listener$1
             @Override // p000.iuuWtA
             public void onStateUpdate(HswGe03K hswGe03K) {
                 hswGe03K.getClass();
                 oZ6wXW oz6wxw = (oZ6wXW) hswGe03K;
-                if (kpF3wsvz.efpUr(oz6wxw.f6rOkeW, this.this$0.aiPackName)) {
+                if (NetworkCallback_011370.efpUr(oz6wxw.f6rOkeW, this.this$0.aiPackName)) {
                     String unused = this.this$0.aiPackName;
                     int i = oz6wxw.whjgU;
                     if (i == 0) {
@@ -158,7 +158,7 @@ public final class AiPackModelProvider implements ModelProvider {
             ((HashMap) rzxh6a5.AAWjF6fH).put(r15, w7okzA);
         }
         pbhU3q pbhu3q = this.aiPackManager;
-        List<String> listLjzdkTaiR = xc1.LjzdkTaiR(this.aiPackName);
+        List<String> listLjzdkTaiR = SupportAawjf6fh_913689.LjzdkTaiR(this.aiPackName);
         cqCa4kJ cqca4kj = (cqCa4kJ) ((rZXh6A5) pbhu3q).ADIKda;
         HashMap mapK9OlLG = cqca4kj.f6rOkeW.K9OlLG();
         ArrayList arrayList = new ArrayList(listLjzdkTaiR);
@@ -175,7 +175,7 @@ public final class AiPackModelProvider implements ModelProvider {
             bundle.putStringArrayList("pack_names", new ArrayList<>(listLjzdkTaiR));
             bundle.putLong("total_bytes_to_download", 0L);
             bundle.putLong("bytes_downloaded", 0L);
-            w42VarF6rOkeW = RG1xsfDXV.wZgCypW(DAUK5.f6rOkeW(bundle, cqca4kj.l844Z, cqca4kj.UgSSdblux));
+            w42VarF6rOkeW = SupportAawjf6fh_635ea6.wZgCypW(DAUK5.f6rOkeW(bundle, cqca4kj.l844Z, cqca4kj.UgSSdblux));
         } else {
             w42VarF6rOkeW = ((MeRGqQgH) cqca4kj.pCMOplmOO.ezDzCv6()).f6rOkeW(arrayList, mapK9OlLG);
         }
@@ -189,19 +189,19 @@ public final class AiPackModelProvider implements ModelProvider {
                 this.this$0.unregisterListenerAndResume(fphcpxco, r15, exc);
             }
         });
-        fphcpxco.O6GpiiET(new dLG4I() { // from class: com.google.ai.edge.litert.deployment.AiPackModelProvider$download$2$2
+        fphcpxco.O6GpiiET(new Support_c5689e() { // from class: com.google.ai.edge.litert.deployment.AiPackModelProvider$download$2$2
             public final void invoke(Throwable th) {
                 ((rZXh6A5) this.this$0.aiPackManager).VqSO4Lt(r15);
             }
 
-            @Override // p000.dLG4I
+            @Override // support.Support_c5689e
             public /* bridge */ /* synthetic */ Object invoke(Object obj) {
                 invoke((Throwable) obj);
-                return RHta768t.f6rOkeW;
+                return SupportTostring_a86e5b.f6rOkeW;
             }
         });
         Object objVqSO4Lt = fphcpxco.VqSO4Lt();
-        return objVqSO4Lt == cHVQD.ADIKda ? objVqSO4Lt : RHta768t.f6rOkeW;
+        return objVqSO4Lt == cHVQD.ADIKda ? objVqSO4Lt : SupportTostring_a86e5b.f6rOkeW;
     }
 
     @Override // com.google.p005ai.edge.litert.ModelProvider
@@ -379,7 +379,7 @@ public final class AiPackModelProvider implements ModelProvider {
                 String str2 = v45c58AAWjF6fH.whjgU;
                 String str3 = v45c58AAWjF6fH.ezDzCv6;
                 if (str2 == null) {
-                    hLre3N.HFMOOd6dn("STORAGE_FILES location path must be non-null");
+                    NetworkCallback_dd8298.HFMOOd6dn("STORAGE_FILES location path must be non-null");
                     return false;
                 }
                 u1boch0wm = new u1BoCh0wm(0, str2, str3);
@@ -407,7 +407,7 @@ public final class AiPackModelProvider implements ModelProvider {
     }
 
     /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
-    public AiPackModelProvider(Context context, String str, String str2, OeH2scV0n oeH2scV0n) {
+    public AiPackModelProvider(Context context, String str, String str2, Support_7dc2da oeH2scV0n) {
         this(context, str, str2, (Set<? extends Accelerator>) oeH2scV0n.f6rOkeW());
         context.getClass();
         str.getClass();

@@ -229,7 +229,7 @@ public abstract class AbstractAdViewAdapter implements MediationBannerAdapter, M
 
     @Override // com.google.android.gms.ads.mediation.MediationInterstitialAdapter
     public void requestInterstitialAd(Context context, MCtRct mCtRct, Bundle bundle, L8Hlh l8Hlh, Bundle bundle2) {
-        u0UCnMtVZ.f6rOkeW(context, getAdUnitId(bundle), buildAdRequest(context, l8Hlh, bundle2, bundle), new X5PRUel(this, mCtRct));
+        u0UCnMtVZ.f6rOkeW(context, getAdUnitId(bundle), buildAdRequest(context, l8Hlh, bundle2, bundle), new SupportEzdzcv6_eee0ac(this, mCtRct));
     }
 
     /* JADX WARN: Code duplicated, block: B:33:0x00b8  */

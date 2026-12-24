@@ -1,7 +1,7 @@
 package com.google.mediapipe.proto;
 
-import com.google.protobuf.BJ6if9D7;
-import com.google.protobuf.K1RHrz;
+import com.google.protobuf.Suki_930144;
+import com.google.protobuf.Suki_32756f;
 import com.google.protobuf.V1u4irID;
 import java.io.InputStream;
 import java.nio.ByteBuffer;
@@ -84,7 +84,7 @@ public final class MediaPipeOptionsProto {
     public static void registerAllExtensions(MKhzAcm mKhzAcm) {
     }
 
-    public static final class MediaPipeOptions extends K1RHrz implements MediaPipeOptionsOrBuilder {
+    public static final class MediaPipeOptions extends Suki_32756f implements MediaPipeOptionsOrBuilder {
         private static final MediaPipeOptions DEFAULT_INSTANCE;
         private static volatile JXUfVj PARSER;
         private byte memoizedIsInitialized = 2;
@@ -175,7 +175,7 @@ public final class MediaPipeOptionsProto {
             return toBuilder();
         }
 
-        public static final class Builder extends BJ6if9D7 implements MediaPipeOptionsOrBuilder {
+        public static final class Builder extends Suki_930144 implements MediaPipeOptionsOrBuilder {
             private Builder() {
                 super(MediaPipeOptions.DEFAULT_INSTANCE);
             }

@@ -1,0 +1,34 @@
+// Port target: com.tsuki.mai.Suki_930144
+// Source: src\com\google\protobuf\Suki_930144.java
+// Imports (12):
+//   java.util.ArrayList
+//   java.util.Iterator
+//   java.util.List
+//   p000.E0uO4B
+//   p000.G07r1S
+//   p000.PckWl
+//   p000.c6VIEU
+//   support.NetworkCallback_dd8298
+//   p000.iicFlsFGM
+//   p000.lEQ3MlMC
+//   p000.ocRHAsFW
+//   p000.tobfIrTQ
+// Public methods (13):
+//   addExtension
+//   buildPartial
+//   clearExtension
+//   copyOnWriteInternal
+//   ezDzCv6
+//   getExtension
+//   getExtensionCount
+//   hasExtension
+//   internalSetExtensionSet
+//   setExtension
+//   whjgU
+//   getExtension
+//   setExtension
+
+namespace app.suki_930144
+
+// TODO: implement port of Suki_930144
+pub fn placeholder() -> u64 { 0 }

@@ -9,16 +9,16 @@ import android.util.SparseIntArray;
 import android.util.TypedValue;
 import android.view.View;
 import android.view.ViewConfiguration;
-import com.tsuki.mai.R;
+import com.tsuki.mai.Suki_e1e1d3;
 import java.util.ArrayList;
 import p000.AW12RYq0k;
 import p000.Mz0A957;
 import p000.ODfsaj;
 import p000.TFD5kq17D;
 import p000.XrnpDMR1C;
-import p000.an1;
+import support.SupportA05t2pmh_da8547;
 import p000.b22;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.zMKNSE0bB;
 
 /* JADX INFO: loaded from: classes2.dex */
@@ -45,13 +45,13 @@ public class BottomSheetBehavior<V extends View> extends b22 {
         this.IexGxNR = 4;
         new ArrayList();
         new SparseIntArray();
-        context.getResources().getDimensionPixelSize(R.dimen.mtrl_min_touch_target_size);
+        context.getResources().getDimensionPixelSize(Suki_e1e1d3.dimen.mtrl_min_touch_target_size);
         TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, XrnpDMR1C.f6rOkeW);
         if (typedArrayObtainStyledAttributes.hasValue(3)) {
-            this.YjE2wtb2 = (!typedArrayObtainStyledAttributes.hasValue(3) || (resourceId = typedArrayObtainStyledAttributes.getResourceId(3, 0)) == 0 || (colorStateListRDKpR1 = an1.rDKpR1(context, resourceId)) == null) ? typedArrayObtainStyledAttributes.getColorStateList(3) : colorStateListRDKpR1;
+            this.YjE2wtb2 = (!typedArrayObtainStyledAttributes.hasValue(3) || (resourceId = typedArrayObtainStyledAttributes.getResourceId(3, 0)) == 0 || (colorStateListRDKpR1 = SupportA05t2pmh_da8547.rDKpR1(context, resourceId)) == null) ? typedArrayObtainStyledAttributes.getColorStateList(3) : colorStateListRDKpR1;
         }
         if (typedArrayObtainStyledAttributes.hasValue(21)) {
-            this.JDp16 = zMKNSE0bB.whjgU(context, attributeSet, R.attr.bottomSheetStyle, R.style.Widget_Design_BottomSheet_Modal).f6rOkeW();
+            this.JDp16 = zMKNSE0bB.whjgU(context, attributeSet, Suki_e1e1d3.attr.bottomSheetStyle, Suki_e1e1d3.style.Widget_Design_BottomSheet_Modal).f6rOkeW();
         }
         zMKNSE0bB zmknse0bb = this.JDp16;
         if (zmknse0bb != null) {
@@ -68,7 +68,7 @@ public class BottomSheetBehavior<V extends View> extends b22 {
                 }
             } else {
                 TypedValue typedValue = new TypedValue();
-                context.getTheme().resolveAttribute(android.R.attr.colorBackground, typedValue, true);
+                context.getTheme().resolveAttribute(android.Suki_e1e1d3.attr.colorBackground, typedValue, true);
                 this.wG8XtF.setTint(typedValue.data);
             }
         }
@@ -111,14 +111,14 @@ public class BottomSheetBehavior<V extends View> extends b22 {
         typedArrayObtainStyledAttributes.getInt(10, 0);
         float f = typedArrayObtainStyledAttributes.getFloat(7, 0.5f);
         if (f <= 0.0f || f >= 1.0f) {
-            hLre3N.wZgCypW("ratio must be a float value between 0 and 1");
+            NetworkCallback_dd8298.wZgCypW("ratio must be a float value between 0 and 1");
             throw null;
         }
         TypedValue typedValuePeekValue2 = typedArrayObtainStyledAttributes.peekValue(5);
         if (typedValuePeekValue2 == null || typedValuePeekValue2.type != 16) {
             int dimensionPixelOffset = typedArrayObtainStyledAttributes.getDimensionPixelOffset(5, 0);
             if (dimensionPixelOffset < 0) {
-                hLre3N.wZgCypW("offset must be greater than or equal to 0");
+                NetworkCallback_dd8298.wZgCypW("offset must be greater than or equal to 0");
                 throw null;
             }
             this.j8bBm6Bc = dimensionPixelOffset;
@@ -126,7 +126,7 @@ public class BottomSheetBehavior<V extends View> extends b22 {
         } else {
             int i3 = typedValuePeekValue2.data;
             if (i3 < 0) {
-                hLre3N.wZgCypW("offset must be greater than or equal to 0");
+                NetworkCallback_dd8298.wZgCypW("offset must be greater than or equal to 0");
                 throw null;
             }
             this.j8bBm6Bc = i3;

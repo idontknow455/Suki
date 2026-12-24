@@ -4,10 +4,10 @@ import javax.annotation.Nullable;
 
 /* JADX INFO: loaded from: classes2.dex */
 public class SurfaceOutput {
-    private Graph mediapipeGraph;
+    private Suki_4cdbd2 mediapipeGraph;
     private Packet surfaceHolderPacket;
 
-    public SurfaceOutput(Graph graph, Packet packet) {
+    public SurfaceOutput(Suki_4cdbd2 graph, Packet packet) {
         this.mediapipeGraph = graph;
         this.surfaceHolderPacket = packet;
     }

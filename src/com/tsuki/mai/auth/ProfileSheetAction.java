@@ -1,20 +1,20 @@
 package com.tsuki.mai.auth;
 
 import android.content.Context;
-import p000.OeH2scV0n;
-import p000.RHta768t;
+import support.Support_7dc2da;
+import support.SupportTostring_a86e5b;
 
 /* JADX INFO: loaded from: classes3.dex */
-public final class ProfileSheetAction implements OeH2scV0n {
+public final class ProfileSheetAction implements Support_7dc2da {
     public final Context context;
 
     public ProfileSheetAction(Context context) {
         this.context = context;
     }
 
-    @Override // p000.OeH2scV0n
+    @Override // support.Support_7dc2da
     public final Object f6rOkeW() {
         TelegramGateOverlay.showAccountSheet(this.context);
-        return RHta768t.f6rOkeW;
+        return SupportTostring_a86e5b.f6rOkeW;
     }
 }

@@ -8,7 +8,7 @@ import java.util.Arrays;
 import p000.C0362di;
 import p000.H6OWkXZ5h;
 import p000.NmSZyOoG;
-import p000.fr1;
+import support.SupportAawjf6fh_8b5e3d;
 import p000.mkhcLAB;
 import p000.vxl0oNhg;
 import p000.y40;
@@ -122,12 +122,12 @@ public final class Status extends vxl0oNhg implements ReflectedParcelable {
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        int iRDKpR1 = fr1.rDKpR1(parcel, 20293);
-        fr1.wDcZsq(parcel, 1, 4);
+        int iRDKpR1 = SupportAawjf6fh_8b5e3d.rDKpR1(parcel, 20293);
+        SupportAawjf6fh_8b5e3d.wDcZsq(parcel, 1, 4);
         parcel.writeInt(this.ADIKda);
-        fr1.O6GpiiET(parcel, 2, this.AAWjF6fH);
-        fr1.rGxYDgGQl(parcel, 3, this.QVd7WzeM, i);
-        fr1.rGxYDgGQl(parcel, 4, this.ETXmI, i);
-        fr1.Nz1TwXGk(parcel, iRDKpR1);
+        SupportAawjf6fh_8b5e3d.O6GpiiET(parcel, 2, this.AAWjF6fH);
+        SupportAawjf6fh_8b5e3d.rGxYDgGQl(parcel, 3, this.QVd7WzeM, i);
+        SupportAawjf6fh_8b5e3d.rGxYDgGQl(parcel, 4, this.ETXmI, i);
+        SupportAawjf6fh_8b5e3d.Nz1TwXGk(parcel, iRDKpR1);
     }
 }

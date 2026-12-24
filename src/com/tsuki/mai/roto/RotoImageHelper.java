@@ -6,14 +6,14 @@ import android.graphics.Matrix;
 import android.media.ExifInterface;
 import java.util.Locale;
 import org.mozilla.javascript.Context;
-import p000.XaeDjnlqw;
+import support.Support_3d0196;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class RotoImageHelper {
     private static final Long ZERO_LONG = 0L;
 
     /* JADX WARN: Code duplicated, block: B:46:0x00c0  */
-    public static XaeDjnlqw decodeImageToFrame(String str) {
+    public static Support_3d0196 decodeImageToFrame(String str) {
         int i;
         Bitmap bitmap;
         if (str == null) {
@@ -89,7 +89,7 @@ public final class RotoImageHelper {
             int[] iArr = new int[width2 * height2];
             bitmap.getPixels(iArr, 0, width2, 0, 0, width2, height2);
             bitmap.recycle();
-            return new XaeDjnlqw(iArr, width2, height2);
+            return new Support_3d0196(iArr, width2, height2);
         } catch (Throwable th2) {
             return null;
         }

@@ -13,7 +13,7 @@ import p000.MKhzAcm;
 import p000.OHcOk;
 import p000.Pya3MTG;
 import p000.fYtANAXOh;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.iCCvwEy;
 import p000.mm4JTE;
 import p000.ocRHAsFW;
@@ -343,7 +343,7 @@ public final class GpuOriginProto {
                 if (this != UNRECOGNIZED) {
                     return this.value;
                 }
-                hLre3N.wZgCypW("Can't get the number of an unknown enum value.");
+                NetworkCallback_dd8298.wZgCypW("Can't get the number of an unknown enum value.");
                 return 0;
             }
 

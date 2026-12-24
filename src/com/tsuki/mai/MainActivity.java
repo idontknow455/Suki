@@ -20,67 +20,67 @@ import com.tsuki.mai.tools.LuminarTools;
 import java.io.File;
 import java.lang.ref.WeakReference;
 import java.util.HashSet;
-import p000.AbstractC1066uz;
-import p000.Ac1xaIjt9;
-import p000.BfODZc;
+import support.SupportAawjf6fh_c3b515;
+import support.Support_4b3cd7;
+import support.SupportA05t2pmh_485400;
 import p000.C1140wz;
-import p000.CgX6wQj;
-import p000.D6XXVv2Lc;
-import p000.FrFCZD;
-import p000.Hd3XeHM;
-import p000.I5TUgJER;
-import p000.IR1o9YFUW;
-import p000.KOgUSif;
-import p000.KVd62hH5;
+import support.SupportVjuisz15_385db8;
+import support.SupportHfmood6dn_e3b0f0;
+import support.SupportA05t2pmh_43dce3;
+import support.Support_125995;
+import support.SupportEtxmi_0ad8ed;
+import support.SupportValueof_ac2982;
+import support.RunnableTask_fc9528;
+import support.SupportL844z_94e18d;
 import p000.KfScriptEditorBridge;
 import p000.LFDtkYYx;
-import p000.LNEFTzcq1G;
-import p000.LP68i51;
-import p000.Mw1GEbyG;
-import p000.NYQxJsd;
+import support.RunnableTask_ad25cb;
+import support.SupportEquals_9f59ce;
+import support.SupportClose_5590b1;
+import support.SupportClose_f79fca;
 import p000.QKMLIJF3;
-import p000.Skjdi;
-import p000.SpeIa36AK;
-import p000.TPDmsCDd;
-import p000.XG3j23Tea;
-import p000.YNwxC7nU;
-import p000.YRGtOdXc;
-import p000.ZrEd35;
-import p000.bW8tfPp;
-import p000.c3510L;
-import p000.dsWbGlE;
-import p000.f3UpLYpsfx;
-import p000.gSRIzyH7;
-import p000.gUgBW1mY;
-import p000.gYBOG;
-import p000.gYOzq72AO;
-import p000.hLre3N;
-import p000.hVmNpvfJju;
-import p000.i5O1gPzb;
-import p000.jTFKwsnk9;
-import p000.jsGAsd;
-import p000.kg2B870dM;
-import p000.kpF3wsvz;
-import p000.mkTB6dO;
-import p000.mr6Lo5i;
-import p000.nbQfuPv;
-import p000.nxVuPiezEV;
-import p000.nz7Qygf;
-import p000.qaKvrPKX;
-import p000.qlRWsjUfy;
+import support.Support_205ba0;
+import support.SupportCgcjahsiim_3c7454;
+import support.SupportF6rokew_cc6f42;
+import support.SupportA05t2pmh_3b707e;
+import support.SupportF6rokew_f27e74;
+import support.ViewClickListener_c7dba1;
+import support.SupportUgssdblux_0a7f2d;
+import support.SupportAawjf6fh_69b418;
+import support.Support_7f8f8d;
+import support.SupportCreate_72158d;
+import support.ViewClickListener_7c92b1;
+import support.RunnableTask_7d166c;
+import support.NetworkCallback_2ac33d;
+import support.SupportUgssdblux_cdbc66;
+import support.SupportJdp16_a28fab;
+import support.NetworkCallback_dd8298;
+import support.RunnableTask_8a617f;
+import support.Support_e7be89;
+import support.SupportCgcjahsiim_8e8a49;
+import support.SupportF6rokew_23f20d;
+import support.SupportAawjf6fh_019c81;
+import support.NetworkCallback_011370;
+import support.SupportCgcjahsiim_3f2a06;
+import support.SupportAawjf6fh_a91eb1;
+import support.RunnableTask_a8c552;
+import support.Support_02af34;
+import support.SupportEzdzcv6_b7adf3;
+import support.SupportAawjf6fh_694279;
+import support.SupportOnconfigurationchang_6e848e;
 import p000.qv0;
-import p000.r20;
-import p000.rQxAQQ;
-import p000.rcvRrKq;
-import p000.rfDOEE8y6;
-import p000.rlfZEZGe;
-import p000.s4NUsDJA4;
-import p000.sBdI1DoRUZ;
-import p000.t1WXl4G;
-import p000.ts1;
-import p000.xc1;
-import p000.ypkVH;
-import p000.zB4Pml1Uz;
+import support.SupportA05t2pmh_9846f2;
+import support.SupportF6rokew_d49f70;
+import support.SupportK9ollg_c44464;
+import support.ViewClickListener_4eff5e;
+import support.HandlerImpl_fcf564;
+import support.SupportA05t2pmh_b33f7c;
+import support.SupportCgcjahsiim_623f71;
+import support.SupportHfmood6dn_cb52b9;
+import support.SupportLjzdktair_ea712e;
+import support.SupportAawjf6fh_913689;
+import support.SupportF6rokew_bb5aaf;
+import support.Support_082aa7;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class MainActivity extends TsukiMainBase {
@@ -90,28 +90,28 @@ public final class MainActivity extends TsukiMainBase {
             Thread.sleep(3500L);
         } catch (Throwable unused) {
         }
-        new KOgUSif(file, 1).run();
+        new RunnableTask_fc9528(file, 1).run();
     }
 
-    @Override // com.tsuki.mai.TsukiMainBase, p000.tFO73nW, android.app.Activity
+    @Override // com.tsuki.mai.TsukiMainBase, support.Activity_390153, android.app.Activity
     public final void onActivityResult(int i, int i2, Intent intent) {
         Uri data;
         super.onActivityResult(i, i2, intent);
         if (KfScriptEditorBridge.onActivityResult(this, i, i2, intent)) {
             return;
         }
-        Dialog dialog = jTFKwsnk9.VjuiSz15;
+        Dialog dialog = SupportCgcjahsiim_8e8a49.VjuiSz15;
         if (i != 24446 || i2 != -1 || intent == null || (data = intent.getData()) == null) {
             return;
         }
-        Activity activityGF9zmS4 = mkTB6dO.gF9zmS4();
+        Activity activityGF9zmS4 = SupportCgcjahsiim_3f2a06.gF9zmS4();
         if (activityGF9zmS4 != null) {
-            jTFKwsnk9.gF9zmS4(activityGF9zmS4, TsukiUiKit.GKq38MfC(null) ? "Mengimpor effect suite .kfpack..." : "Importing .kfpack effect suite...");
+            SupportCgcjahsiim_8e8a49.gF9zmS4(activityGF9zmS4, TsukiUiKit.GKq38MfC(null) ? "Mengimpor effect suite .kfpack..." : "Importing .kfpack effect suite...");
         }
-        new Thread(new LNEFTzcq1G(6, data)).start();
+        new Thread(new RunnableTask_ad25cb(6, data)).start();
     }
 
-    @Override // com.tsuki.mai.TsukiMainBase, p000.tFO73nW, android.app.Activity
+    @Override // com.tsuki.mai.TsukiMainBase, support.Activity_390153, android.app.Activity
     public final void onCreate(Bundle bundle) {
         int i;
         Uri data;
@@ -119,7 +119,7 @@ public final class MainActivity extends TsukiMainBase {
         super.onCreate(bundle);
         KfScriptEditorBridge.bindActivity(this);
         Context applicationContext = getApplicationContext();
-        sBdI1DoRUZ.GKq38MfC(applicationContext);
+        SupportCgcjahsiim_623f71.GKq38MfC(applicationContext);
         ThemeColorManager themeColorManager = ThemeColorManager.VjuiSz15;
         synchronized (ThemeColorManager.class) {
             ThemeColorManager themeColorManager2 = ThemeColorManager.VjuiSz15;
@@ -131,8 +131,8 @@ public final class MainActivity extends TsukiMainBase {
         }
         int i3 = 2;
         int i4 = 0;
-        Skjdi skjdi = null;
-        if (!i5O1gPzb.CGCJaHsiIM || applicationContext != null) {
+        Support_205ba0 skjdi = null;
+        if (!Support_e7be89.CGCJaHsiIM || applicationContext != null) {
             try {
                 Math.max(1, Runtime.getRuntime().availableProcessors());
             } catch (Throwable unused) {
@@ -147,9 +147,9 @@ public final class MainActivity extends TsukiMainBase {
                         long j = memoryInfo.totalMem;
                         boolean zIsLowRamDevice = activityManager.isLowRamDevice();
                         if (j > 0) {
-                            i5O1gPzb.GKq38MfC = j;
+                            Support_e7be89.GKq38MfC = j;
                         }
-                        long j2 = i5O1gPzb.GKq38MfC;
+                        long j2 = Support_e7be89.GKq38MfC;
                         if (zIsLowRamDevice || (j2 > 0 && j2 < 3774873600L)) {
                             i = 0;
                         } else if (j2 < 5368709120L) {
@@ -157,21 +157,21 @@ public final class MainActivity extends TsukiMainBase {
                         } else {
                             i = j2 < 7516192768L ? 2 : 3;
                         }
-                        i5O1gPzb.UHRdfFZU = i;
-                        i5O1gPzb.CGCJaHsiIM = true;
+                        Support_e7be89.UHRdfFZU = i;
+                        Support_e7be89.CGCJaHsiIM = true;
                     }
                 } catch (Throwable unused2) {
                 }
-                if (!i5O1gPzb.gF9zmS4) {
-                    synchronized (i5O1gPzb.VjuiSz15) {
-                        if (!i5O1gPzb.gF9zmS4) {
+                if (!Support_e7be89.gF9zmS4) {
+                    synchronized (Support_e7be89.VjuiSz15) {
+                        if (!Support_e7be89.gF9zmS4) {
                             Context applicationContext2 = applicationContext.getApplicationContext();
                             if (applicationContext2 == null) {
                                 applicationContext2 = applicationContext;
                             }
                             try {
-                                applicationContext2.registerComponentCallbacks(new qlRWsjUfy());
-                                i5O1gPzb.gF9zmS4 = true;
+                                applicationContext2.registerComponentCallbacks(new SupportOnconfigurationchang_6e848e());
+                                Support_e7be89.gF9zmS4 = true;
                             } catch (Throwable unused3) {
                             }
                         }
@@ -185,22 +185,22 @@ public final class MainActivity extends TsukiMainBase {
             context = this;
         }
         FrameStepManager.CGCJaHsiIM = context;
-        YRGtOdXc.sJLpDVHI(this);
-        mkTB6dO.GKq38MfC(this);
+        ViewClickListener_c7dba1.sJLpDVHI(this);
+        SupportCgcjahsiim_3f2a06.GKq38MfC(this);
         Intent intent = getIntent();
-        if (intent != null && (data = intent.getData()) != null && mkTB6dO.c3kDDFvK3(this, data)) {
-            jTFKwsnk9.gF9zmS4(this, "Importing plugin suite...");
-            new Thread(new LNEFTzcq1G(6, data)).start();
+        if (intent != null && (data = intent.getData()) != null && SupportCgcjahsiim_3f2a06.c3kDDFvK3(this, data)) {
+            SupportCgcjahsiim_8e8a49.gF9zmS4(this, "Importing plugin suite...");
+            new Thread(new RunnableTask_ad25cb(6, data)).start();
         }
-        xc1.ADIKda = AuthConfig.APP_VERSION;
-        xc1.AAWjF6fH = 46;
-        xc1.QVd7WzeM = "2026-12-12";
-        Thread.setDefaultUncaughtExceptionHandler(new rlfZEZGe(applicationContext, Thread.getDefaultUncaughtExceptionHandler()));
-        r20.wZgCypW = applicationContext;
-        if (r20.K9OlLG == null) {
+        SupportAawjf6fh_913689.ADIKda = AuthConfig.APP_VERSION;
+        SupportAawjf6fh_913689.AAWjF6fH = 46;
+        SupportAawjf6fh_913689.QVd7WzeM = "2026-12-12";
+        Thread.setDefaultUncaughtExceptionHandler(new HandlerImpl_fcf564(applicationContext, Thread.getDefaultUncaughtExceptionHandler()));
+        SupportA05t2pmh_9846f2.wZgCypW = applicationContext;
+        if (SupportA05t2pmh_9846f2.K9OlLG == null) {
             SharedPreferences sharedPreferences = applicationContext.getSharedPreferences("tsuki_settings", 0);
             String string = sharedPreferences.getString("gpuRenderer", null);
-            if (string == null || FrFCZD.M2b6zB(string)) {
+            if (string == null || SupportA05t2pmh_43dce3.M2b6zB(string)) {
                 string = null;
             }
             if (string != null) {
@@ -212,72 +212,72 @@ public final class MainActivity extends TsukiMainBase {
                 if (string3 == null) {
                     string3 = "";
                 }
-                r20.K9OlLG = new LP68i51(string, string2, string3);
+                SupportA05t2pmh_9846f2.K9OlLG = new SupportEquals_9f59ce(string, string2, string3);
             }
         }
-        HashSet hashSet = jsGAsd.f6rOkeW;
-        mr6Lo5i mr6lo5i = mr6Lo5i.f6rOkeW;
+        HashSet hashSet = SupportF6rokew_23f20d.f6rOkeW;
+        SupportAawjf6fh_a91eb1 mr6lo5i = SupportAawjf6fh_a91eb1.f6rOkeW;
         File file = new File(getCacheDir(), "waveforms");
-        mr6Lo5i.ADIKda = file;
-        mr6Lo5i.HFMOOd6dn.execute(new KOgUSif(file, i4));
-        gYBOG gybog = gYBOG.f6rOkeW;
+        SupportAawjf6fh_a91eb1.ADIKda = file;
+        SupportAawjf6fh_a91eb1.HFMOOd6dn.execute(new RunnableTask_fc9528(file, i4));
+        SupportUgssdblux_cdbc66 gybog = SupportUgssdblux_cdbc66.f6rOkeW;
         File file2 = new File(getCacheDir(), "filmstrips");
-        gYBOG.AAWjF6fH = file2;
-        gYBOG.pCMOplmOO.execute(new KOgUSif(file2, i3));
-        File file3 = D6XXVv2Lc.f6rOkeW;
+        SupportUgssdblux_cdbc66.AAWjF6fH = file2;
+        SupportUgssdblux_cdbc66.pCMOplmOO.execute(new RunnableTask_fc9528(file2, i3));
+        File file3 = SupportHfmood6dn_e3b0f0.f6rOkeW;
         File file4 = new File(getCacheDir(), "optimized");
         File file5 = new File(file4, "v2");
-        D6XXVv2Lc.f6rOkeW = file5;
-        D6XXVv2Lc.ul9uLJUM.execute(new gSRIzyH7(file4, 16, file5));
-        rQxAQQ rqxaqqJFnKp = XG3j23Tea.jFnKp(applicationContext);
-        SpeIa36AK.CGCJaHsiIM(rqxaqqJFnKp);
+        SupportHfmood6dn_e3b0f0.f6rOkeW = file5;
+        SupportHfmood6dn_e3b0f0.ul9uLJUM.execute(new RunnableTask_7d166c(file4, 16, file5));
+        SupportF6rokew_d49f70 rqxaqqJFnKp = SupportA05t2pmh_3b707e.jFnKp(applicationContext);
+        SupportCgcjahsiim_3c7454.CGCJaHsiIM(rqxaqqJFnKp);
         File cacheDir = applicationContext.getCacheDir();
-        SpeIa36AK.CGCJaHsiIM(cacheDir);
+        SupportCgcjahsiim_3c7454.CGCJaHsiIM(cacheDir);
         File filesDir = applicationContext.getFilesDir();
-        SpeIa36AK.CGCJaHsiIM(filesDir);
-        Ac1xaIjt9.f6rOkeW = new QKMLIJF3(rqxaqqJFnKp, cacheDir, filesDir);
-        if (!(kg2B870dM.ezDzCv6 instanceof KVd62hH5)) {
-            kg2B870dM.ezDzCv6 = new KVd62hH5(rqxaqqJFnKp);
+        SupportCgcjahsiim_3c7454.CGCJaHsiIM(filesDir);
+        Support_4b3cd7.f6rOkeW = new QKMLIJF3(rqxaqqJFnKp, cacheDir, filesDir);
+        if (!(SupportAawjf6fh_019c81.ezDzCv6 instanceof SupportL844z_94e18d)) {
+            SupportAawjf6fh_019c81.ezDzCv6 = new SupportL844z_94e18d(rqxaqqJFnKp);
         }
         LuminarTools.ensureInstalled(this);
-        t1WXl4G.whjgU.ul9uLJUM(this);
-        bW8tfPp bw8tfpp = nz7Qygf.f6rOkeW;
-        gUgBW1mY gugbw1my = nz7Qygf.AAWjF6fH;
+        SupportHfmood6dn_cb52b9.whjgU.ul9uLJUM(this);
+        SupportAawjf6fh_69b418 bw8tfpp = SupportEzdzcv6_b7adf3.f6rOkeW;
+        NetworkCallback_2ac33d gugbw1my = SupportEzdzcv6_b7adf3.AAWjF6fH;
         gugbw1my.DeqBrqJkz();
         try {
-            if (nz7Qygf.ADIKda == null) {
+            if (SupportEzdzcv6_b7adf3.ADIKda == null) {
                 SharedPreferences sharedPreferences2 = applicationContext.getSharedPreferences("tsuki_entitlements", 0);
-                nz7Qygf.ADIKda = new qv0(sharedPreferences2);
-                nz7Qygf.l844Z = true;
+                SupportEzdzcv6_b7adf3.ADIKda = new qv0(sharedPreferences2);
+                SupportEzdzcv6_b7adf3.l844Z = true;
                 String string4 = sharedPreferences2.getString("pro_receipt", null);
                 String string5 = string4 != null ? sharedPreferences2.getString("pro_signature", null) : null;
-                nz7Qygf.UgSSdblux = (string4 == null || string5 == null) ? new zB4Pml1Uz("tsuki_pro_receipt", "tsuki_pro_signature") : new zB4Pml1Uz(string4, string5);
-                nz7Qygf.HFMOOd6dn.AAWjF6fH(null, Long.valueOf(sharedPreferences2.getLong("verified_at", 0L)));
-                nz7Qygf.ezDzCv6();
+                SupportEzdzcv6_b7adf3.UgSSdblux = (string4 == null || string5 == null) ? new Support_082aa7("tsuki_pro_receipt", "tsuki_pro_signature") : new Support_082aa7(string4, string5);
+                SupportEzdzcv6_b7adf3.HFMOOd6dn.AAWjF6fH(null, Long.valueOf(sharedPreferences2.getLong("verified_at", 0L)));
+                SupportEzdzcv6_b7adf3.ezDzCv6();
             }
             gugbw1my.A05T2PMh();
-            ZrEd35 zrEd35 = ZrEd35.f6rOkeW;
-            if (ZrEd35.ezDzCv6 == null) {
-                NYQxJsd nYQxJsd = c3510L.f6rOkeW;
-                kpF3wsvz.udFZ2CUi(ZrEd35.whjgU, Mw1GEbyG.QVd7WzeM, null, new LFDtkYYx(applicationContext, skjdi, i4), 2);
-                ypkVH ypkvh = new ypkVH(applicationContext);
+            SupportUgssdblux_0a7f2d zrEd35 = SupportUgssdblux_0a7f2d.f6rOkeW;
+            if (SupportUgssdblux_0a7f2d.ezDzCv6 == null) {
+                SupportClose_f79fca nYQxJsd = Support_7f8f8d.f6rOkeW;
+                NetworkCallback_011370.udFZ2CUi(SupportUgssdblux_0a7f2d.whjgU, SupportClose_5590b1.QVd7WzeM, null, new LFDtkYYx(applicationContext, skjdi, i4), 2);
+                SupportF6rokew_bb5aaf ypkvh = new SupportF6rokew_bb5aaf(applicationContext);
                 ypkvh.ezDzCv6 = zrEd35;
-                gYOzq72AO gyozq72ao = new gYOzq72AO(i3);
+                SupportJdp16_a28fab gyozq72ao = new SupportJdp16_a28fab(i3);
                 ypkvh.f6rOkeW = gyozq72ao;
                 ypkvh.ul9uLJUM = true;
-                ZrEd35 zrEd36 = ypkvh.ezDzCv6;
+                SupportUgssdblux_0a7f2d zrEd36 = ypkvh.ezDzCv6;
                 if (zrEd36 == null) {
-                    hLre3N.wZgCypW("Please provide a valid listener for purchases updates.");
+                    NetworkCallback_dd8298.wZgCypW("Please provide a valid listener for purchases updates.");
                     return;
                 }
-                rcvRrKq c1140wz = ypkvh.f6rOkeW() ? new C1140wz(gyozq72ao, applicationContext, zrEd36, ypkvh) : new rcvRrKq(gyozq72ao, applicationContext, zrEd36, ypkvh);
-                ZrEd35.ezDzCv6 = c1140wz;
-                ZrEd35.ul9uLJUM.AAWjF6fH(null, IR1o9YFUW.ADIKda);
-                c1140wz.ul9uLJUM(new ts1(12));
+                SupportK9ollg_c44464 c1140wz = ypkvh.f6rOkeW() ? new C1140wz(gyozq72ao, applicationContext, zrEd36, ypkvh) : new SupportK9ollg_c44464(gyozq72ao, applicationContext, zrEd36, ypkvh);
+                SupportUgssdblux_0a7f2d.ezDzCv6 = c1140wz;
+                SupportUgssdblux_0a7f2d.ul9uLJUM.AAWjF6fH(null, SupportValueof_ac2982.ADIKda);
+                c1140wz.ul9uLJUM(new SupportLjzdktair_ea712e(12));
             }
-            CgX6wQj.VjuiSz15();
-            if (TPDmsCDd.ezDzCv6.compareAndSet(false, true)) {
-                Thread thread = new Thread(new LNEFTzcq1G(i2, getFilesDir()), "orphan-file-sweep");
+            SupportVjuisz15_385db8.VjuiSz15();
+            if (SupportF6rokew_cc6f42.ezDzCv6.compareAndSet(false, true)) {
+                Thread thread = new Thread(new RunnableTask_ad25cb(i2, getFilesDir()), "orphan-file-sweep");
                 thread.setDaemon(true);
                 thread.setPriority(1);
                 thread.start();
@@ -285,107 +285,107 @@ public final class MainActivity extends TsukiMainBase {
             if (bundle == null) {
                 Intent intent2 = getIntent();
                 Uri data2 = intent2 != null ? intent2.getData() : null;
-                if (data2 == null || !mkTB6dO.c3kDDFvK3(this, data2)) {
+                if (data2 == null || !SupportCgcjahsiim_3f2a06.c3kDDFvK3(this, data2)) {
                     ETXmI(intent2);
                 }
             }
-            I5TUgJER i5TUgJER = AbstractC1066uz.whjgU;
-            View childAt = ((ViewGroup) getWindow().getDecorView().findViewById(android.R.id.content)).getChildAt(0);
-            YNwxC7nU yNwxC7nU = childAt instanceof YNwxC7nU ? (YNwxC7nU) childAt : null;
+            SupportEtxmi_0ad8ed i5TUgJER = SupportAawjf6fh_c3b515.whjgU;
+            View childAt = ((ViewGroup) getWindow().getDecorView().findViewById(android.Suki_e1e1d3.id.content)).getChildAt(0);
+            SupportF6rokew_f27e74 yNwxC7nU = childAt instanceof SupportF6rokew_f27e74 ? (SupportF6rokew_f27e74) childAt : null;
             if (yNwxC7nU != null) {
                 yNwxC7nU.setParentCompositionContext(null);
                 if (CreditsBridge.safeLaunch(this, yNwxC7nU, i5TUgJER)) {
-                    f3UpLYpsfx.VjuiSz15(this);
+                    ViewClickListener_7c92b1.VjuiSz15(this);
                     return;
                 } else {
                     finish();
                     return;
                 }
             }
-            YNwxC7nU yNwxC7nU2 = new YNwxC7nU(this);
+            SupportF6rokew_f27e74 yNwxC7nU2 = new SupportF6rokew_f27e74(this);
             yNwxC7nU2.setParentCompositionContext(null);
             if (!CreditsBridge.safeLaunch(this, yNwxC7nU2, i5TUgJER)) {
                 finish();
                 return;
             }
             View decorView = getWindow().getDecorView();
-            if (BfODZc.YjE2wtb2(decorView) == null) {
-                decorView.setTag(R.id.view_tree_lifecycle_owner, this);
+            if (SupportA05t2pmh_485400.YjE2wtb2(decorView) == null) {
+                decorView.setTag(Suki_e1e1d3.id.view_tree_lifecycle_owner, this);
             }
-            if (s4NUsDJA4.AAWjF6fH(decorView) == null) {
-                decorView.setTag(R.id.view_tree_view_model_store_owner, this);
+            if (SupportA05t2pmh_b33f7c.AAWjF6fH(decorView) == null) {
+                decorView.setTag(Suki_e1e1d3.id.view_tree_view_model_store_owner, this);
             }
-            if (qaKvrPKX.yzolvGg(decorView) == null) {
-                decorView.setTag(R.id.view_tree_saved_state_registry_owner, this);
+            if (SupportAawjf6fh_694279.yzolvGg(decorView) == null) {
+                decorView.setTag(Suki_e1e1d3.id.view_tree_saved_state_registry_owner, this);
             }
-            setContentView(yNwxC7nU2, Hd3XeHM.f6rOkeW);
-            f3UpLYpsfx.VjuiSz15(this);
+            setContentView(yNwxC7nU2, Support_125995.f6rOkeW);
+            ViewClickListener_7c92b1.VjuiSz15(this);
         } catch (Throwable th) {
             gugbw1my.A05T2PMh();
             throw th;
         }
     }
 
-    @Override // com.tsuki.mai.TsukiMainBase, p000.tFO73nW, android.app.Activity
+    @Override // com.tsuki.mai.TsukiMainBase, support.Activity_390153, android.app.Activity
     public final void onNewIntent(Intent intent) {
         super.onNewIntent(intent);
         setIntent(intent);
         Uri data = intent.getData();
-        if (data == null || !mkTB6dO.c3kDDFvK3(this, data)) {
+        if (data == null || !SupportCgcjahsiim_3f2a06.c3kDDFvK3(this, data)) {
             ETXmI(intent);
             return;
         }
         Uri data2 = intent.getData();
-        if (data2 != null && mkTB6dO.c3kDDFvK3(this, data2)) {
-            jTFKwsnk9.gF9zmS4(this, "Importing plugin suite...");
-            new Thread(new LNEFTzcq1G(6, data2)).start();
+        if (data2 != null && SupportCgcjahsiim_3f2a06.c3kDDFvK3(this, data2)) {
+            SupportCgcjahsiim_8e8a49.gF9zmS4(this, "Importing plugin suite...");
+            new Thread(new RunnableTask_ad25cb(6, data2)).start();
         }
     }
 
     @Override // android.app.Activity
     public final void onPause() {
         super.onPause();
-        f3UpLYpsfx.IIZXRTC = true;
-        f3UpLYpsfx.sJLpDVHI.removeCallbacks(f3UpLYpsfx.PQeTSVc);
+        ViewClickListener_7c92b1.IIZXRTC = true;
+        ViewClickListener_7c92b1.sJLpDVHI.removeCallbacks(ViewClickListener_7c92b1.PQeTSVc);
     }
 
     @Override // android.app.Activity
     public final void onResume() {
-        nxVuPiezEV nxvupiezev;
+        Support_02af34 nxvupiezev;
         int i = 2;
         super.onResume();
-        mkTB6dO mktb6do = mkTB6dO.VjuiSz15;
-        mkTB6dO.GNJJJSAf = new WeakReference(this);
-        mkTB6dO.CGCJaHsiIM = getApplicationContext();
+        SupportCgcjahsiim_3f2a06 mktb6do = SupportCgcjahsiim_3f2a06.VjuiSz15;
+        SupportCgcjahsiim_3f2a06.GNJJJSAf = new WeakReference(this);
+        SupportCgcjahsiim_3f2a06.CGCJaHsiIM = getApplicationContext();
         if (!isFinishing()) {
             if (!CreditsBridge.safeResumeGate(this)) {
                 finish();
                 return;
             }
-            nxVuPiezEV nxvupiezev2 = nxVuPiezEV.be1UVu8;
+            Support_02af34 nxvupiezev2 = Support_02af34.be1UVu8;
             if (nxvupiezev2 == null) {
-                synchronized (nxVuPiezEV.class) {
-                    nxvupiezev = nxVuPiezEV.be1UVu8;
+                synchronized (Support_02af34.class) {
+                    nxvupiezev = Support_02af34.be1UVu8;
                     if (nxvupiezev == null) {
-                        nxvupiezev = new nxVuPiezEV(this);
-                        nxVuPiezEV.be1UVu8 = nxvupiezev;
+                        nxvupiezev = new Support_02af34(this);
+                        Support_02af34.be1UVu8 = nxvupiezev;
                     }
                 }
                 nxvupiezev2 = nxvupiezev;
             }
-            YRGtOdXc.c3kDDFvK3(this, nxvupiezev2.sJLpDVHI);
-            nbQfuPv nbqfupv = new nbQfuPv(this, 2);
+            ViewClickListener_c7dba1.c3kDDFvK3(this, nxvupiezev2.sJLpDVHI);
+            RunnableTask_a8c552 nbqfupv = new RunnableTask_a8c552(this, 2);
             if (System.currentTimeMillis() - nxvupiezev2.gF9zmS4 >= 60000) {
-                nxvupiezev2.UHRdfFZU.execute(new hVmNpvfJju(5, nxvupiezev2, nbqfupv));
+                nxvupiezev2.UHRdfFZU.execute(new RunnableTask_8a617f(5, nxvupiezev2, nbqfupv));
             } else {
-                nxvupiezev2.GKq38MfC.post(new rfDOEE8y6(nbqfupv, nxvupiezev2.sJLpDVHI));
+                nxvupiezev2.GKq38MfC.post(new ViewClickListener_4eff5e(nbqfupv, nxvupiezev2.sJLpDVHI));
             }
         }
-        f3UpLYpsfx.VjuiSz15(this);
-        ZrEd35 zrEd35 = ZrEd35.f6rOkeW;
-        if (ZrEd35.ezDzCv6 == null) {
+        ViewClickListener_7c92b1.VjuiSz15(this);
+        SupportUgssdblux_0a7f2d zrEd35 = SupportUgssdblux_0a7f2d.f6rOkeW;
+        if (SupportUgssdblux_0a7f2d.ezDzCv6 == null) {
             return;
         }
-        kpF3wsvz.udFZ2CUi(ZrEd35.whjgU, null, null, new dsWbGlE(i, null, i), 3);
+        NetworkCallback_011370.udFZ2CUi(SupportUgssdblux_0a7f2d.whjgU, null, null, new SupportCreate_72158d(i, null, i), 3);
     }
 }

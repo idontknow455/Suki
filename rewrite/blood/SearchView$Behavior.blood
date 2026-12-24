@@ -1,0 +1,13 @@
+// Port target: com.tsuki.mai.SearchView$Behavior
+// Source: src\com\google\android\material\search\SearchView$Behavior.java
+// Imports (3):
+//   android.content.Context
+//   android.util.AttributeSet
+//   p000.b22
+// Public methods (0):
+
+
+namespace app.search_view$_behavior
+
+// TODO: implement port of SearchView$Behavior
+pub fn placeholder() -> u64 { 0 }

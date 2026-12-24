@@ -1,0 +1,11 @@
+// Port target: com.tsuki.mai.TrialStatus
+// Source: src\com\pairip\licensecheck\TrialStatus.java
+// Imports (0):
+
+// Public methods (1):
+//   getStatusCode
+
+namespace app.trial_status
+
+// TODO: implement port of TrialStatus
+pub fn placeholder() -> u64 { 0 }

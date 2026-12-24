@@ -1,0 +1,27 @@
+// Port target: com.tsuki.mai.NormalizedLandmark
+// Source: src\com\google\mediapipe\tasks\components\containers\NormalizedLandmark.java
+// Imports (6):
+//   com.google.mediapipe.formats.proto.LandmarkProto
+//   java.util.ArrayList
+//   java.util.Iterator
+//   java.util.List
+//   java.util.Objects
+//   java.util.Optional
+// Public methods (12):
+//   create
+//   createFromProto
+//   createListFromProto
+//   equals
+//   hashCode
+//   presence
+//   toString
+//   visibility
+//   mo15x
+//   mo16y
+//   mo17z
+//   create
+
+namespace app.normalized_landmark
+
+// TODO: implement port of NormalizedLandmark
+pub fn placeholder() -> u64 { 0 }

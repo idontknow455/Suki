@@ -7,8 +7,8 @@ import com.google.mediapipe.tasks.core.OutputHandler;
 import com.google.mediapipe.tasks.vision.core.RunningMode;
 import java.util.List;
 import java.util.Optional;
-import p000.hLre3N;
-import p000.v9PYFr2V;
+import support.NetworkCallback_dd8298;
+import support.SupportAawjf6fh_94613f;
 import p000.xd5R7wH;
 
 /* JADX INFO: loaded from: classes2.dex */
@@ -59,7 +59,7 @@ final class AutoValue_ImageClassifier_ImageClassifierOptions extends ImageClassi
                 this.baseOptions = baseOptions;
                 return this;
             }
-            hLre3N.HFMOOd6dn("Null baseOptions");
+            NetworkCallback_dd8298.HFMOOd6dn("Null baseOptions");
             return null;
         }
 
@@ -69,7 +69,7 @@ final class AutoValue_ImageClassifier_ImageClassifierOptions extends ImageClassi
                 this.categoryAllowlist = list;
                 return this;
             }
-            hLre3N.HFMOOd6dn("Null categoryAllowlist");
+            NetworkCallback_dd8298.HFMOOd6dn("Null categoryAllowlist");
             return null;
         }
 
@@ -79,7 +79,7 @@ final class AutoValue_ImageClassifier_ImageClassifierOptions extends ImageClassi
                 this.categoryDenylist = list;
                 return this;
             }
-            hLre3N.HFMOOd6dn("Null categoryDenylist");
+            NetworkCallback_dd8298.HFMOOd6dn("Null categoryDenylist");
             return null;
         }
 
@@ -113,7 +113,7 @@ final class AutoValue_ImageClassifier_ImageClassifierOptions extends ImageClassi
                 this.runningMode = runningMode;
                 return this;
             }
-            hLre3N.HFMOOd6dn("Null runningMode");
+            NetworkCallback_dd8298.HFMOOd6dn("Null runningMode");
             return null;
         }
 
@@ -216,6 +216,6 @@ final class AutoValue_ImageClassifier_ImageClassifierOptions extends ImageClassi
         sb.append(", resultListener=");
         sb.append(this.resultListener);
         sb.append(", errorListener=");
-        return v9PYFr2V.K9OlLG(sb, this.errorListener, "}");
+        return SupportAawjf6fh_94613f.K9OlLG(sb, this.errorListener, "}");
     }
 }

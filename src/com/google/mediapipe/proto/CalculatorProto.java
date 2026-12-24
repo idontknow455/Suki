@@ -1,6 +1,6 @@
 package com.google.mediapipe.proto;
 
-import com.google.protobuf.Any;
+import com.google.protobuf.Suki_ed36a1;
 import com.google.protobuf.V1u4irID;
 import java.io.InputStream;
 import java.nio.ByteBuffer;
@@ -20,7 +20,7 @@ import p000.WA6ok9;
 import p000.bJD8g;
 import p000.cfsmx7;
 import p000.fYtANAXOh;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.iCCvwEy;
 import p000.j3GneCiq;
 import p000.mm4JTE;
@@ -83,11 +83,11 @@ public final class CalculatorProto {
 
         List<ExecutorConfig> getExecutorList();
 
-        Any getGraphOptions(int i);
+        Suki_ed36a1 getGraphOptions(int i);
 
         int getGraphOptionsCount();
 
-        List<Any> getGraphOptionsList();
+        List<Suki_ed36a1> getGraphOptionsList();
 
         String getInputSidePacket(int i);
 
@@ -440,11 +440,11 @@ public final class CalculatorProto {
 
             OHcOk getNameBytes();
 
-            Any getNodeOptions(int i);
+            Suki_ed36a1 getNodeOptions(int i);
 
             int getNodeOptionsCount();
 
-            List<Any> getNodeOptionsList();
+            List<Suki_ed36a1> getNodeOptionsList();
 
             String getOptionValue(int i);
 
@@ -508,7 +508,7 @@ public final class CalculatorProto {
         }
 
         /* JADX INFO: Access modifiers changed from: private */
-        public void addAllGraphOptions(Iterable<? extends Any> iterable) {
+        public void addAllGraphOptions(Iterable<? extends Suki_ed36a1> iterable) {
             ensureGraphOptionsIsMutable();
             K6SP5uRv.addAll(iterable, this.graphOptions_);
         }
@@ -569,7 +569,7 @@ public final class CalculatorProto {
         }
 
         /* JADX INFO: Access modifiers changed from: private */
-        public void addGraphOptions(Any any) {
+        public void addGraphOptions(Suki_ed36a1 any) {
             any.getClass();
             ensureGraphOptionsIsMutable();
             this.graphOptions_.add(any);
@@ -968,7 +968,7 @@ public final class CalculatorProto {
         }
 
         /* JADX INFO: Access modifiers changed from: private */
-        public void setGraphOptions(int i, Any any) {
+        public void setGraphOptions(int i, Suki_ed36a1 any) {
             any.getClass();
             ensureGraphOptionsIsMutable();
             this.graphOptions_.set(i, any);
@@ -1115,7 +1115,7 @@ public final class CalculatorProto {
                     this.memoizedIsInitialized = (byte) (obj == null ? 0 : 1);
                     return null;
                 case 2:
-                    return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0000\u0014\u0000\u0001\u0001Ϫ\u0014\u0000\n\b\u0001Л\u0006Л\u0007Л\b\u0004\tЛ\nȚ\u000b\u0004\fᐉ\u0001\rᐉ\u0002\u000eЛ\u000fȚ\u0010Ț\u0011Ț\u0012ဉ\u0003\u0013Ȉ\u0014Ȉ\u0015\u0007\u0016ဉ\u0000ϩᐉ\u0004Ϫ\u001b", new Object[]{"bitField0_", "node_", Node.class, "packetFactory_", PacketFactoryProto.PacketFactoryConfig.class, "packetGenerator_", PacketGeneratorProto.PacketGeneratorConfig.class, "numThreads_", "statusHandler_", StatusHandlerProto.StatusHandlerConfig.class, "inputStream_", "maxQueueSize_", "inputStreamHandler_", "outputStreamHandler_", "executor_", ExecutorConfig.class, "outputStream_", "inputSidePacket_", "outputSidePacket_", "profilerConfig_", "package_", "type_", "reportDeadlock_", "runtimeInfo_", "options_", "graphOptions_", Any.class});
+                    return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0000\u0014\u0000\u0001\u0001ﾏｪ\u0014\u0000\n\b\u0001ﾐ媾u0006ﾐ媾u0007ﾐ媾b\u0004\tﾐ媾nﾈ喀u000b\u0004\f瘰噂u0001\r瘰噂u0002\u000eﾐ媾u000fﾈ喀u0010ﾈ喀u0011ﾈ喀u0012痼噂u0003\u0013ﾈ\u0014ﾈ\u0015\u0007\u0016痼噂u0000ﾏｩ瘰噂u0004ﾏｪ\u001b", new Object[]{"bitField0_", "node_", Node.class, "packetFactory_", PacketFactoryProto.PacketFactoryConfig.class, "packetGenerator_", PacketGeneratorProto.PacketGeneratorConfig.class, "numThreads_", "statusHandler_", StatusHandlerProto.StatusHandlerConfig.class, "inputStream_", "maxQueueSize_", "inputStreamHandler_", "outputStreamHandler_", "executor_", ExecutorConfig.class, "outputStream_", "inputSidePacket_", "outputSidePacket_", "profilerConfig_", "package_", "type_", "reportDeadlock_", "runtimeInfo_", "options_", "graphOptions_", Suki_ed36a1.class});
                 case 3:
                     return new CalculatorGraphConfig();
                 case 4:
@@ -1175,8 +1175,8 @@ public final class CalculatorProto {
         }
 
         @Override // com.google.mediapipe.proto.CalculatorProto.CalculatorGraphConfigOrBuilder
-        public Any getGraphOptions(int i) {
-            return (Any) this.graphOptions_.get(i);
+        public Suki_ed36a1 getGraphOptions(int i) {
+            return (Suki_ed36a1) this.graphOptions_.get(i);
         }
 
         @Override // com.google.mediapipe.proto.CalculatorProto.CalculatorGraphConfigOrBuilder
@@ -1185,7 +1185,7 @@ public final class CalculatorProto {
         }
 
         @Override // com.google.mediapipe.proto.CalculatorProto.CalculatorGraphConfigOrBuilder
-        public List<Any> getGraphOptionsList() {
+        public List<Suki_ed36a1> getGraphOptionsList() {
             return this.graphOptions_;
         }
 
@@ -1550,7 +1550,7 @@ public final class CalculatorProto {
             }
 
             /* JADX INFO: Access modifiers changed from: private */
-            public void addAllNodeOptions(Iterable<? extends Any> iterable) {
+            public void addAllNodeOptions(Iterable<? extends Suki_ed36a1> iterable) {
                 ensureNodeOptionsIsMutable();
                 K6SP5uRv.addAll(iterable, this.nodeOptions_);
             }
@@ -1623,7 +1623,7 @@ public final class CalculatorProto {
             }
 
             /* JADX INFO: Access modifiers changed from: private */
-            public void addNodeOptions(Any any) {
+            public void addNodeOptions(Suki_ed36a1 any) {
                 any.getClass();
                 ensureNodeOptionsIsMutable();
                 this.nodeOptions_.add(any);
@@ -1991,7 +1991,7 @@ public final class CalculatorProto {
             }
 
             /* JADX INFO: Access modifiers changed from: private */
-            public void setNodeOptions(int i, Any any) {
+            public void setNodeOptions(int i, Suki_ed36a1 any) {
                 any.getClass();
                 ensureNodeOptionsIsMutable();
                 this.nodeOptions_.set(i, any);
@@ -2055,7 +2055,7 @@ public final class CalculatorProto {
                         this.memoizedIsInitialized = (byte) (obj == null ? 0 : 1);
                         return null;
                     case 2:
-                        return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0000\u0012\u0000\u0001\u0001ϭ\u0012\u0000\b\u0003\u0001Ȉ\u0002Ȉ\u0003Ț\u0004Ț\u0005Ț\u0006Ț\u0007ᐉ\u0000\b\u001b\t\u0004\n\u0004\u000bᐉ\u0001\fᐉ\u0002\r\u001b\u000eȈ\u000fဉ\u0003\u0010\u0004\u0011ȚϭȚ", new Object[]{"bitField0_", "name_", "calculator_", "inputStream_", "outputStream_", "inputSidePacket_", "outputSidePacket_", "options_", "nodeOptions_", Any.class, "sourceLayer_", "bufferSizeHint_", "inputStreamHandler_", "outputStreamHandler_", "inputStreamInfo_", InputStreamInfo.class, "executor_", "profilerConfig_", "maxInFlight_", "optionValue_", "externalInput_"});
+                        return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0000\u0012\u0000\u0001\u0001ﾏｭ\u0012\u0000\b\u0003\u0001ﾈ\u0002ﾈ\u0003ﾈ喀u0004ﾈ喀u0005ﾈ喀u0006ﾈ喀u0007瘰噂u0000\b\u001b\t\u0004\n\u0004\u000b瘰噂u0001\f瘰噂u0002\r\u001b\u000eﾈ\u000f痼噂u0003\u0010\u0004\u0011ﾈ墹ｭﾈ", new Object[]{"bitField0_", "name_", "calculator_", "inputStream_", "outputStream_", "inputSidePacket_", "outputSidePacket_", "options_", "nodeOptions_", Suki_ed36a1.class, "sourceLayer_", "bufferSizeHint_", "inputStreamHandler_", "outputStreamHandler_", "inputStreamInfo_", InputStreamInfo.class, "executor_", "profilerConfig_", "maxInFlight_", "optionValue_", "externalInput_"});
                     case 3:
                         return new Node();
                     case 4:
@@ -2221,8 +2221,8 @@ public final class CalculatorProto {
             }
 
             @Override // com.google.mediapipe.proto.CalculatorProto.CalculatorGraphConfig.NodeOrBuilder
-            public Any getNodeOptions(int i) {
-                return (Any) this.nodeOptions_.get(i);
+            public Suki_ed36a1 getNodeOptions(int i) {
+                return (Suki_ed36a1) this.nodeOptions_.get(i);
             }
 
             @Override // com.google.mediapipe.proto.CalculatorProto.CalculatorGraphConfig.NodeOrBuilder
@@ -2231,7 +2231,7 @@ public final class CalculatorProto {
             }
 
             @Override // com.google.mediapipe.proto.CalculatorProto.CalculatorGraphConfig.NodeOrBuilder
-            public List<Any> getNodeOptionsList() {
+            public List<Suki_ed36a1> getNodeOptionsList() {
                 return this.nodeOptions_;
             }
 
@@ -2387,7 +2387,7 @@ public final class CalculatorProto {
                     return this;
                 }
 
-                public Builder addAllNodeOptions(Iterable<? extends Any> iterable) {
+                public Builder addAllNodeOptions(Iterable<? extends Suki_ed36a1> iterable) {
                     copyOnWrite();
                     ((Node) this.instance).addAllNodeOptions(iterable);
                     return this;
@@ -2750,7 +2750,7 @@ public final class CalculatorProto {
                 }
 
                 @Override // com.google.mediapipe.proto.CalculatorProto.CalculatorGraphConfig.NodeOrBuilder
-                public Any getNodeOptions(int i) {
+                public Suki_ed36a1 getNodeOptions(int i) {
                     return ((Node) this.instance).getNodeOptions(i);
                 }
 
@@ -2760,7 +2760,7 @@ public final class CalculatorProto {
                 }
 
                 @Override // com.google.mediapipe.proto.CalculatorProto.CalculatorGraphConfig.NodeOrBuilder
-                public List<Any> getNodeOptionsList() {
+                public List<Suki_ed36a1> getNodeOptionsList() {
                     return Collections.unmodifiableList(((Node) this.instance).getNodeOptionsList());
                 }
 
@@ -3101,7 +3101,7 @@ public final class CalculatorProto {
                     return super.mergeFrom(bArr);
                 }
 
-                public Builder addNodeOptions(int i, Any any) {
+                public Builder addNodeOptions(int i, Suki_ed36a1 any) {
                     copyOnWrite();
                     ((Node) this.instance).addNodeOptions(i, any);
                     return this;
@@ -3112,7 +3112,7 @@ public final class CalculatorProto {
                     return super.mergeFrom(bArr, i, i2);
                 }
 
-                public Builder setNodeOptions(int i, Any any) {
+                public Builder setNodeOptions(int i, Suki_ed36a1 any) {
                     copyOnWrite();
                     ((Node) this.instance).setNodeOptions(i, any);
                     return this;
@@ -3129,7 +3129,7 @@ public final class CalculatorProto {
                     return this;
                 }
 
-                public Builder addNodeOptions(Any any) {
+                public Builder addNodeOptions(Suki_ed36a1 any) {
                     copyOnWrite();
                     ((Node) this.instance).addNodeOptions(any);
                     return this;
@@ -3217,7 +3217,7 @@ public final class CalculatorProto {
             }
 
             /* JADX INFO: Access modifiers changed from: private */
-            public void addNodeOptions(int i, Any any) {
+            public void addNodeOptions(int i, Suki_ed36a1 any) {
                 any.getClass();
                 ensureNodeOptionsIsMutable();
                 this.nodeOptions_.add(i, any);
@@ -3259,7 +3259,7 @@ public final class CalculatorProto {
                 return this;
             }
 
-            public Builder addAllGraphOptions(Iterable<? extends Any> iterable) {
+            public Builder addAllGraphOptions(Iterable<? extends Suki_ed36a1> iterable) {
                 copyOnWrite();
                 ((CalculatorGraphConfig) this.instance).addAllGraphOptions(iterable);
                 return this;
@@ -3561,7 +3561,7 @@ public final class CalculatorProto {
             }
 
             @Override // com.google.mediapipe.proto.CalculatorProto.CalculatorGraphConfigOrBuilder
-            public Any getGraphOptions(int i) {
+            public Suki_ed36a1 getGraphOptions(int i) {
                 return ((CalculatorGraphConfig) this.instance).getGraphOptions(i);
             }
 
@@ -3571,7 +3571,7 @@ public final class CalculatorProto {
             }
 
             @Override // com.google.mediapipe.proto.CalculatorProto.CalculatorGraphConfigOrBuilder
-            public List<Any> getGraphOptionsList() {
+            public List<Suki_ed36a1> getGraphOptionsList() {
                 return Collections.unmodifiableList(((CalculatorGraphConfig) this.instance).getGraphOptionsList());
             }
 
@@ -4074,7 +4074,7 @@ public final class CalculatorProto {
                 return super.mergeFrom(bArr);
             }
 
-            public Builder addGraphOptions(int i, Any any) {
+            public Builder addGraphOptions(int i, Suki_ed36a1 any) {
                 copyOnWrite();
                 ((CalculatorGraphConfig) this.instance).addGraphOptions(i, any);
                 return this;
@@ -4085,7 +4085,7 @@ public final class CalculatorProto {
                 return super.mergeFrom(bArr, i, i2);
             }
 
-            public Builder setGraphOptions(int i, Any any) {
+            public Builder setGraphOptions(int i, Suki_ed36a1 any) {
                 copyOnWrite();
                 ((CalculatorGraphConfig) this.instance).setGraphOptions(i, any);
                 return this;
@@ -4102,7 +4102,7 @@ public final class CalculatorProto {
                 return this;
             }
 
-            public Builder addGraphOptions(Any any) {
+            public Builder addGraphOptions(Suki_ed36a1 any) {
                 copyOnWrite();
                 ((CalculatorGraphConfig) this.instance).addGraphOptions(any);
                 return this;
@@ -4295,7 +4295,7 @@ public final class CalculatorProto {
         }
 
         /* JADX INFO: Access modifiers changed from: private */
-        public void addGraphOptions(int i, Any any) {
+        public void addGraphOptions(int i, Suki_ed36a1 any) {
             any.getClass();
             ensureGraphOptionsIsMutable();
             this.graphOptions_.add(i, any);
@@ -4465,7 +4465,7 @@ public final class CalculatorProto {
                     this.memoizedIsInitialized = (byte) (obj == null ? 0 : 1);
                     return null;
                 case 2:
-                    return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0000\u0003\u0000\u0001\u0001\u0003\u0003\u0000\u0000\u0001\u0001Ȉ\u0002Ȉ\u0003ᐉ\u0000", new Object[]{"bitField0_", "name_", "type_", "options_"});
+                    return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0000\u0003\u0000\u0001\u0001\u0003\u0003\u0000\u0000\u0001\u0001ﾈ\u0002ﾈ\u0003瘰噂u0000", new Object[]{"bitField0_", "name_", "type_", "options_"});
                 case 3:
                     return new ExecutorConfig();
                 case 4:
@@ -5295,7 +5295,7 @@ public final class CalculatorProto {
                 case 1:
                     return null;
                 case 2:
-                    return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0000\u0005\u0000\u0000\u0001Ϫ\u0005\u0000\u0002\u0000\u0001Ȉ\u0002Ț\u0003\f\u0004ȈϪȚ", new Object[]{"name_", "sidePacketName_", "inputType_", "fileName_", "externalInputName_"});
+                    return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0000\u0005\u0000\u0000\u0001ﾏｪ\u0005\u0000\u0002\u0000\u0001ﾈ\u0002ﾈ喀u0003\f\u0004ﾈ委ｪﾈ", new Object[]{"name_", "sidePacketName_", "inputType_", "fileName_", "externalInputName_"});
                 case 3:
                     return new InputCollection();
                 case 4:
@@ -5781,7 +5781,7 @@ public final class CalculatorProto {
                 if (this != UNRECOGNIZED) {
                     return this.value;
                 }
-                hLre3N.wZgCypW("Can't get the number of an unknown enum value.");
+                NetworkCallback_dd8298.wZgCypW("Can't get the number of an unknown enum value.");
                 return 0;
             }
 
@@ -6302,7 +6302,7 @@ public final class CalculatorProto {
                 case 1:
                     return null;
                 case 2:
-                    return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0000\u0002\u0000\u0000\u0001\u0002\u0002\u0000\u0000\u0000\u0001Ȉ\u0002\u0007", new Object[]{"tagIndex_", "backEdge_"});
+                    return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0000\u0002\u0000\u0000\u0001\u0002\u0002\u0000\u0000\u0000\u0001ﾈ\u0002\u0007", new Object[]{"tagIndex_", "backEdge_"});
                 case 3:
                     return new InputStreamInfo();
                 case 4:
@@ -6865,7 +6865,7 @@ public final class CalculatorProto {
                 case 1:
                     return null;
                 case 2:
-                    return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0000\u0012\u0000\u0000\u0001\u0012\u0012\u0000\u0001\u0000\u0001\u0002\u0002\u0002\u0003\u0007\u0004\u0007\u0005\u0007\u0006\u0007\u0007\u0002\b'\tȈ\n\u0004\u000b\u0002\f\u0002\r\u0007\u000e\u0004\u000f\u0007\u0010\u0007\u0011\u0007\u0012Ȉ", new Object[]{"histogramIntervalSizeUsec_", "numHistogramIntervals_", "enableInputOutputLatency_", "enableProfiler_", "enableStreamLatency_", "usePacketTimestampForAddedPacket_", "traceLogCapacity_", "traceEventTypesDisabled_", "traceLogPath_", "traceLogCount_", "traceLogIntervalUsec_", "traceLogMarginUsec_", "traceLogDurationEvents_", "traceLogIntervalCount_", "traceLogDisabled_", "traceEnabled_", "traceLogInstantEvents_", "calculatorFilter_"});
+                    return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0000\u0012\u0000\u0000\u0001\u0012\u0012\u0000\u0001\u0000\u0001\u0002\u0002\u0002\u0003\u0007\u0004\u0007\u0005\u0007\u0006\u0007\u0007\u0002\b'\tﾈ\n\u0004\u000b\u0002\f\u0002\r\u0007\u000e\u0004\u000f\u0007\u0010\u0007\u0011\u0007\u0012ﾈ", new Object[]{"histogramIntervalSizeUsec_", "numHistogramIntervals_", "enableInputOutputLatency_", "enableProfiler_", "enableStreamLatency_", "usePacketTimestampForAddedPacket_", "traceLogCapacity_", "traceEventTypesDisabled_", "traceLogPath_", "traceLogCount_", "traceLogIntervalUsec_", "traceLogMarginUsec_", "traceLogDurationEvents_", "traceLogIntervalCount_", "traceLogDisabled_", "traceEnabled_", "traceLogInstantEvents_", "calculatorFilter_"});
                 case 3:
                     return new ProfilerConfig();
                 case 4:

@@ -8,15 +8,15 @@ import android.view.View;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 import androidx.compose.p003ui.platform.AndroidCompositionLocals_androidKt;
-import p000.A9wpCYS;
-import p000.BglaSBzKQ;
-import p000.FIgRr;
-import p000.I5TUgJER;
-import p000.LfhsKXJ5T;
-import p000.SpeIa36AK;
-import p000.d1j8kzvbl;
+import support.SupportUhkhm3qdn_117c78;
+import support.SupportAawjf6fh_461551;
+import support.Support_67dc41;
+import support.SupportEtxmi_0ad8ed;
+import support.SupportInvoke_fa2edf;
+import support.SupportCgcjahsiim_3c7454;
+import support.SupportEzdzcv6_cbba2d;
 import p000.jEnp78SJ3y;
-import p000.pfq6gPyJW1;
+import support.ViewClickListener_2b635c;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class MoveStyleSettingsCompose {
@@ -40,7 +40,7 @@ public final class MoveStyleSettingsCompose {
         LinearLayout.LayoutParams layoutParams = new LinearLayout.LayoutParams(-1, -2);
         layoutParams.bottomMargin = (int) (i2 * f);
         linearLayout2.setLayoutParams(layoutParams);
-        linearLayout2.setOnClickListener(new pfq6gPyJW1(context, str2, dialog));
+        linearLayout2.setOnClickListener(new ViewClickListener_2b635c(context, str2, dialog));
         LinearLayout linearLayout3 = new LinearLayout(context);
         linearLayout3.setOrientation(1);
         linearLayout3.setLayoutParams(new LinearLayout.LayoutParams(0, -2, 1.0f));
@@ -89,27 +89,27 @@ public final class MoveStyleSettingsCompose {
         linearLayout.addView(linearLayout2);
     }
 
-    public static final void renderSection(int i, A9wpCYS a9wpCYS) {
+    public static final void renderSection(int i, SupportUhkhm3qdn_117c78 a9wpCYS) {
         a9wpCYS.tGbU5au(1517470529);
         if (a9wpCYS.EdgpIq(i & 1, i != 0)) {
             Object objQVd7WzeM = a9wpCYS.QVd7WzeM(AndroidCompositionLocals_androidKt.whjgU);
-            SpeIa36AK.gF9zmS4(objQVd7WzeM, "null cannot be cast to non-null type android.content.Context");
+            SupportCgcjahsiim_3c7454.gF9zmS4(objQVd7WzeM, "null cannot be cast to non-null type android.content.Context");
             Context context = (Context) objQVd7WzeM;
             Object objNypfFTf = a9wpCYS.NypfFTf();
-            if (objNypfFTf == FIgRr.f6rOkeW) {
-                objNypfFTf = new I5TUgJER(new jEnp78SJ3y(context), true, 1121458597);
+            if (objNypfFTf == Support_67dc41.f6rOkeW) {
+                objNypfFTf = new SupportEtxmi_0ad8ed(new jEnp78SJ3y(context), true, 1121458597);
                 a9wpCYS.IlzY9q(objNypfFTf);
-            } else if (objNypfFTf instanceof I5TUgJER) {
-                ((I5TUgJER) objNypfFTf).QVd7WzeM = new jEnp78SJ3y(context);
+            } else if (objNypfFTf instanceof SupportEtxmi_0ad8ed) {
+                ((SupportEtxmi_0ad8ed) objNypfFTf).QVd7WzeM = new jEnp78SJ3y(context);
             }
-            SpeIa36AK.gF9zmS4(objNypfFTf, "null cannot be cast to non-null type defpackage.I5TUgJER");
-            BglaSBzKQ.QVd7WzeM("Move Style", (I5TUgJER) objNypfFTf, a9wpCYS, 48);
+            SupportCgcjahsiim_3c7454.gF9zmS4(objNypfFTf, "null cannot be cast to non-null type defpackage.SupportEtxmi_0ad8ed");
+            SupportAawjf6fh_461551.QVd7WzeM("Move Style", (SupportEtxmi_0ad8ed) objNypfFTf, a9wpCYS, 48);
         } else {
             a9wpCYS.VIhQS3();
         }
-        d1j8kzvbl d1j8kzvblVarV1apS = a9wpCYS.v1apS();
+        SupportEzdzcv6_cbba2d d1j8kzvblVarV1apS = a9wpCYS.v1apS();
         if (d1j8kzvblVarV1apS != null) {
-            d1j8kzvblVarV1apS.ul9uLJUM = new LfhsKXJ5T(i);
+            d1j8kzvblVarV1apS.ul9uLJUM = new SupportInvoke_fa2edf(i);
         }
     }
 }

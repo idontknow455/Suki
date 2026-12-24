@@ -1,6 +1,6 @@
 package com.tsuki.mai.p006ui;
 
-import android.R;
+import android.Suki_e1e1d3;
 import android.app.Activity;
 import android.app.ActivityThread;
 import android.content.Context;
@@ -15,8 +15,8 @@ import android.view.View;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 import java.util.Locale;
-import p000.DtCPkAhvHS;
-import p000.SpeIa36AK;
+import support.SupportG6qht2s_f472d8;
+import support.SupportCgcjahsiim_3c7454;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class TsukiUiKit {
@@ -61,10 +61,10 @@ public final class TsukiUiKit {
                     SharedPreferences sharedPreferences = context.getSharedPreferences("tsuki_settings", 0);
                     string = sharedPreferences != null ? sharedPreferences.getString("language", null) : null;
                     if (string != null) {
-                        lowerCase = DtCPkAhvHS.YlnM712G(string).toString().toLowerCase(Locale.ROOT);
-                        SpeIa36AK.UHRdfFZU(lowerCase, "toLowerCase(...)");
-                        if (lowerCase.length() > 0 && !SpeIa36AK.oS1pctgTVU("system", "auto", "default", "device").contains(lowerCase)) {
-                            return !lowerCase.equals("id") || lowerCase.equals("in") || lowerCase.equals("indonesian") || DtCPkAhvHS.Zzys6L4(lowerCase, "id-") || DtCPkAhvHS.Zzys6L4(lowerCase, "id_") || DtCPkAhvHS.Zzys6L4(lowerCase, "in-") || DtCPkAhvHS.Zzys6L4(lowerCase, "in_");
+                        lowerCase = SupportG6qht2s_f472d8.YlnM712G(string).toString().toLowerCase(Locale.ROOT);
+                        SupportCgcjahsiim_3c7454.UHRdfFZU(lowerCase, "toLowerCase(...)");
+                        if (lowerCase.length() > 0 && !SupportCgcjahsiim_3c7454.oS1pctgTVU("system", "auto", "default", "device").contains(lowerCase)) {
+                            return !lowerCase.equals("id") || lowerCase.equals("in") || lowerCase.equals("indonesian") || SupportG6qht2s_f472d8.Zzys6L4(lowerCase, "id-") || SupportG6qht2s_f472d8.Zzys6L4(lowerCase, "id_") || SupportG6qht2s_f472d8.Zzys6L4(lowerCase, "in-") || SupportG6qht2s_f472d8.Zzys6L4(lowerCase, "in_");
                         }
                     }
                 }
@@ -75,8 +75,8 @@ public final class TsukiUiKit {
             if (sharedPreferences2 != null) {
             }
             if (string != null) {
-                lowerCase = DtCPkAhvHS.YlnM712G(string).toString().toLowerCase(Locale.ROOT);
-                SpeIa36AK.UHRdfFZU(lowerCase, "toLowerCase(...)");
+                lowerCase = SupportG6qht2s_f472d8.YlnM712G(string).toString().toLowerCase(Locale.ROOT);
+                SupportCgcjahsiim_3c7454.UHRdfFZU(lowerCase, "toLowerCase(...)");
                 if (lowerCase.length() > 0) {
                     if (lowerCase.equals("id")) {
                     }
@@ -84,7 +84,7 @@ public final class TsukiUiKit {
             }
         }
         String language = Locale.getDefault().getLanguage();
-        return DtCPkAhvHS.G6qHT2S(language, "id") || DtCPkAhvHS.G6qHT2S(language, "in");
+        return SupportG6qht2s_f472d8.G6qHT2S(language, "id") || SupportG6qht2s_f472d8.G6qHT2S(language, "in");
     }
 
     public static final View GNJJJSAf(Activity activity, DisplayMetrics displayMetrics) {
@@ -114,7 +114,7 @@ public final class TsukiUiKit {
     }
 
     public static final int UHRdfFZU(DisplayMetrics displayMetrics, float f) {
-        return SpeIa36AK.DPcYq08IPM(TypedValue.applyDimension(1, f, displayMetrics));
+        return SupportCgcjahsiim_3c7454.DPcYq08IPM(TypedValue.applyDimension(1, f, displayMetrics));
     }
 
     public static final StateListDrawable VjuiSz15(int i, int i2) {
@@ -125,7 +125,7 @@ public final class TsukiUiKit {
         GradientDrawable gradientDrawable2 = new GradientDrawable();
         gradientDrawable2.setShape(1);
         gradientDrawable2.setColor(i);
-        stateListDrawable.addState(new int[]{R.attr.state_pressed}, gradientDrawable);
+        stateListDrawable.addState(new int[]{Suki_e1e1d3.attr.state_pressed}, gradientDrawable);
         stateListDrawable.addState(new int[0], gradientDrawable2);
         return stateListDrawable;
     }
@@ -225,8 +225,8 @@ public final class TsukiUiKit {
         if (i3 != 0) {
             gradientDrawable3.setStroke(iMax, i3);
         }
-        stateListDrawable.addState(new int[]{R.attr.state_pressed}, gradientDrawable);
-        stateListDrawable.addState(new int[]{R.attr.state_focused}, gradientDrawable2);
+        stateListDrawable.addState(new int[]{Suki_e1e1d3.attr.state_pressed}, gradientDrawable);
+        stateListDrawable.addState(new int[]{Suki_e1e1d3.attr.state_focused}, gradientDrawable2);
         stateListDrawable.addState(new int[0], gradientDrawable3);
         return stateListDrawable;
     }

@@ -1,0 +1,17 @@
+// Port target: com.tsuki.mai.RotoOpacitySliderHelper
+// Source: src\com\tsuki\mai\RotoOpacitySliderHelper.java
+// Imports (7):
+//   androidx.compose.foundation.layout.Suki_32756f
+//   androidx.compose.foundation.layout.LayoutWeightElement
+//   androidx.compose.p003ui.viewinterop.SupportEzdzcv6_eee0ac
+//   support.SupportUhkhm3qdn_117c78
+//   support.SupportF6rokew_26d7e9
+//   support.SupportInvoke_876163
+//   support.SupportInvoke_bd8fe8
+// Public methods (1):
+//   renderRotoSlider
+
+namespace app.roto_opacity_slider_helper
+
+// TODO: implement port of RotoOpacitySliderHelper
+pub fn placeholder() -> u64 { 0 }

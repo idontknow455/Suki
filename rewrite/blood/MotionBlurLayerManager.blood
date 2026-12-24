@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.MotionBlurLayerManager
+// Source: src\com\tsuki\mai\playback\MotionBlurLayerManager.java
+// Imports (44):
+//   java.lang.ref.WeakReference
+//   java.util.ArrayList
+//   java.util.HashSet
+//   java.util.Iterator
+//   java.util.LinkedHashMap
+//   java.util.List
+//   java.util.Map
+//   java.util.Set
+//   java.util.WeakHashMap
+//   java.util.concurrent.ConcurrentHashMap
+//   support.RunnableTask_1abf78
+//   support.SupportF6rokew_45c9ae
+//   support.SupportG6qht2s_f472d8
+//   p000.G5BExk
+//   support.SupportAawjf6fh_b1c1dc
+//   p000.JSgGb7
+//   support.SupportUycxz1sk_15df10
+//   support.SupportAddall_f52505
+//   support.Support_4cf088
+//   support.Support_7dc2da
+// Public methods (44):
+//   CGCJaHsiIM
+//   DPcYq08IPM
+//   G6qHT2S
+//   GEi5BTC
+//   GKq38MfC
+//   GNJJJSAf
+//   IIZXRTC
+//   KFWzVXZUa
+//   OoSFfuaRsz
+//   PQeTSVc
+//   Pklcmu2
+//   RgszFzzQd
+//   TmbWSdE
+//   UHRdfFZU
+//   UycxZ1sk
+//   VjuiSz15
+//   Zzys6L4
+//   b41aE3Xw6x
+//   be1UVu8
+//   beginPreviewFrameShutter
+//   bt1LRXd93
+//   c3kDDFvK3
+//   captureShutterState
+//   f7PKgqLlb0
+//   filterAndScaleVelocityMap
+//   gF9zmS4
+//   getEffectiveMaxShutter
+//   getLayerShutterConfigHash
+//   getLayerShutterForRenderer
+//   hwGIq43
+
+namespace app.motion_blur_layer_manager
+
+// TODO: implement port of MotionBlurLayerManager
+pub fn placeholder() -> u64 { 0 }

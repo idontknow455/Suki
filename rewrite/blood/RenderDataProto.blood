@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.RenderDataProto
+// Source: src\com\google\mediapipe\util\proto\RenderDataProto.java
+// Imports (24):
+//   com.google.protobuf.V1u4irID
+//   java.io.InputStream
+//   java.nio.ByteBuffer
+//   java.util.Collections
+//   java.util.List
+//   org.mozilla.javascript.Token
+//   p000.G07r1S
+//   p000.GfFprWvyJ
+//   p000.JXUfVj
+//   p000.K6SP5uRv
+//   p000.KKZpE3
+//   p000.KZyfnzK
+//   p000.MKhzAcm
+//   p000.OHcOk
+//   p000.Pya3MTG
+//   p000.bJD8g
+//   p000.fYtANAXOh
+//   p000.iCCvwEy
+//   p000.mm4JTE
+//   p000.ocRHAsFW
+// Public methods (943):
+//   registerAllExtensions
+//   clearArrow
+//   clearColor
+//   clearData
+//   clearFilledOval
+//   clearFilledRectangle
+//   clearFilledRoundedRectangle
+//   clearGradientLine
+//   clearLine
+//   clearOval
+//   clearPoint
+//   clearRectangle
+//   clearRoundedRectangle
+//   clearSceneTag
+//   clearScribble
+//   clearText
+//   clearThickness
+//   getDefaultInstance
+//   mergeArrow
+//   mergeColor
+//   mergeFilledOval
+//   mergeFilledRectangle
+//   mergeFilledRoundedRectangle
+//   mergeGradientLine
+//   mergeLine
+//   mergeOval
+//   mergePoint
+//   mergeRectangle
+//   mergeRoundedRectangle
+//   mergeScribble
+
+namespace app.render_data_proto
+
+// TODO: implement port of RenderDataProto
+pub fn placeholder() -> u64 { 0 }

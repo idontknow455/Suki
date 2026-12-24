@@ -1,0 +1,30 @@
+// Port target: com.tsuki.mai.FirebaseInstallationsRegistrar
+// Source: src\com\google\firebase\installations\FirebaseInstallationsRegistrar.java
+// Imports (21):
+//   com.google.firebase.components.ComponentRegistrar
+//   java.util.Arrays
+//   java.util.List
+//   java.util.concurrent.Executor
+//   java.util.concurrent.ExecutorService
+//   p000.Agf6HYCC
+//   p000.CWnn3LT3
+//   p000.FUSQDn
+//   p000.H9416mMY
+//   p000.LGOwEirfL
+//   p000.N1NvM
+//   p000.P7QN3tBz
+//   p000.VduczD
+//   p000.WmKiLjjMF
+//   p000.gp59EoWi
+//   support.NetworkCallback_dd8298
+//   p000.oOwmwT
+//   p000.oPISZ
+//   p000.t78RT
+//   p000.xAHeaZ
+// Public methods (1):
+//   getComponents
+
+namespace app.firebase_installations_registrar
+
+// TODO: implement port of FirebaseInstallationsRegistrar
+pub fn placeholder() -> u64 { 0 }

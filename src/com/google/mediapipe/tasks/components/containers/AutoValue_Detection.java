@@ -3,8 +3,8 @@ package com.google.mediapipe.tasks.components.containers;
 import android.graphics.RectF;
 import java.util.List;
 import java.util.Optional;
-import p000.hLre3N;
-import p000.v9PYFr2V;
+import support.NetworkCallback_dd8298;
+import support.SupportAawjf6fh_94613f;
 
 /* JADX INFO: loaded from: classes2.dex */
 final class AutoValue_Detection extends Detection {
@@ -14,19 +14,19 @@ final class AutoValue_Detection extends Detection {
 
     public AutoValue_Detection(List<Category> list, RectF rectF, Optional<List<NormalizedKeypoint>> optional) {
         if (list == null) {
-            hLre3N.HFMOOd6dn("Null categories");
+            NetworkCallback_dd8298.HFMOOd6dn("Null categories");
             throw null;
         }
         this.categories = list;
         if (rectF == null) {
-            hLre3N.HFMOOd6dn("Null boundingBox");
+            NetworkCallback_dd8298.HFMOOd6dn("Null boundingBox");
             throw null;
         }
         this.boundingBox = rectF;
         if (optional != null) {
             this.keypoints = optional;
         } else {
-            hLre3N.HFMOOd6dn("Null keypoints");
+            NetworkCallback_dd8298.HFMOOd6dn("Null keypoints");
             throw null;
         }
     }
@@ -69,6 +69,6 @@ final class AutoValue_Detection extends Detection {
         sb.append(", boundingBox=");
         sb.append(this.boundingBox);
         sb.append(", keypoints=");
-        return v9PYFr2V.K9OlLG(sb, this.keypoints, "}");
+        return SupportAawjf6fh_94613f.K9OlLG(sb, this.keypoints, "}");
     }
 }

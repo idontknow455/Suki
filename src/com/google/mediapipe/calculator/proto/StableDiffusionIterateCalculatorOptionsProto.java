@@ -21,7 +21,7 @@ import p000.Tvb8DEyK;
 import p000.c6VIEU;
 import p000.fYtANAXOh;
 import p000.gKV7BFuV;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.iCCvwEy;
 import p000.mm4JTE;
 import p000.ocRHAsFW;
@@ -395,7 +395,7 @@ public final class StableDiffusionIterateCalculatorOptionsProto {
                 case 1:
                     return null;
                 case 2:
-                    return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0001\f\u0000\u0001\u0001\f\f\u0001\u0000\u0000\u0001ဋ\u0000\u0002င\u0001\u0003င\u0002\u0004ဈ\u0003\u0005င\u0006\u0006ဇ\u0007\u0007᠌\b\b᠌\t\tဈ\u0004\n2\u000bခ\n\fင\u0005", new Object[]{"bitField0_", "baseSeed_", "outputImageWidth_", "outputImageHeight_", "fileFolder_", "showEveryNIteration_", "emitEmptyPacket_", "clPriorityHint_", ClPriorityHint.internalGetVerifier(), "modelType_", ModelType.internalGetVerifier(), "loraFileFolder_", "loraWeightsLayerMapping_", LoraWeightsLayerMappingDefaultEntryHolder.defaultEntry, "pluginsStrength_", "loraRank_"});
+                    return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0001\f\u0000\u0001\u0001\f\f\u0001\u0000\u0000\u0001痼欺u0000\u0002痼Ыu0001\u0003痼Ыu0002\u0004痼\u0003\u0005痼Ыu0006\u0006痼Ⅸu0007\u0007癶圭b\b癶圭t\t痼\u0004\n2\u000b痼―n\f痼Ыu0005", new Object[]{"bitField0_", "baseSeed_", "outputImageWidth_", "outputImageHeight_", "fileFolder_", "showEveryNIteration_", "emitEmptyPacket_", "clPriorityHint_", ClPriorityHint.internalGetVerifier(), "modelType_", ModelType.internalGetVerifier(), "loraFileFolder_", "loraWeightsLayerMapping_", LoraWeightsLayerMappingDefaultEntryHolder.defaultEntry, "pluginsStrength_", "loraRank_"});
                 case 3:
                     return new StableDiffusionIterateCalculatorOptions();
                 case 4:
@@ -502,7 +502,7 @@ public final class StableDiffusionIterateCalculatorOptionsProto {
             if (gkv7bfuvInternalGetLoraWeightsLayerMapping.containsKey(str)) {
                 return ((Long) gkv7bfuvInternalGetLoraWeightsLayerMapping.get(str)).longValue();
             }
-            hLre3N.whjgU();
+            NetworkCallback_dd8298.whjgU();
             return 0L;
         }
 
@@ -775,7 +775,7 @@ public final class StableDiffusionIterateCalculatorOptionsProto {
                 if (loraWeightsLayerMappingMap.containsKey(str)) {
                     return loraWeightsLayerMappingMap.get(str).longValue();
                 }
-                hLre3N.whjgU();
+                NetworkCallback_dd8298.whjgU();
                 return 0L;
             }
 

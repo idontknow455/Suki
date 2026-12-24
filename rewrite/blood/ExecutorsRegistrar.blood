@@ -1,0 +1,30 @@
+// Port target: com.tsuki.mai.ExecutorsRegistrar
+// Source: src\com\google\firebase\concurrent\ExecutorsRegistrar.java
+// Imports (20):
+//   com.google.firebase.components.ComponentRegistrar
+//   java.util.Arrays
+//   java.util.Collections
+//   java.util.HashSet
+//   java.util.List
+//   java.util.concurrent.Executor
+//   java.util.concurrent.ExecutorService
+//   java.util.concurrent.ScheduledExecutorService
+//   p000.Agf6HYCC
+//   p000.FUSQDn
+//   p000.IbZHUkiv
+//   p000.Jk8VOc9D
+//   p000.LGOwEirfL
+//   p000.WmKiLjjMF
+//   support.NetworkCallback_dd8298
+//   p000.oOwmwT
+//   p000.pw0CC5f
+//   p000.tpdBX5TzA
+//   p000.uMhJuZ1D
+//   p000.xd5R7wH
+// Public methods (1):
+//   getComponents
+
+namespace app.executors_registrar
+
+// TODO: implement port of ExecutorsRegistrar
+pub fn placeholder() -> u64 { 0 }

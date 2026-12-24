@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.ObjectDetectorOptionsProto
+// Source: src\com\google\mediapipe\tasks\vision\objectdetector\proto\ObjectDetectorOptionsProto.java
+// Imports (24):
+//   com.google.mediapipe.proto.CalculatorOptionsProto
+//   com.google.mediapipe.tasks.core.proto.BaseOptionsProto
+//   com.google.protobuf.V1u4irID
+//   java.io.InputStream
+//   java.nio.ByteBuffer
+//   java.util.Collections
+//   java.util.List
+//   p000.G07r1S
+//   p000.Hbh8MYh
+//   p000.JXUfVj
+//   p000.K6SP5uRv
+//   p000.KZyfnzK
+//   p000.MKhzAcm
+//   p000.OHcOk
+//   p000.Pya3MTG
+//   p000.bJD8g
+//   p000.c6VIEU
+//   p000.fYtANAXOh
+//   p000.iCCvwEy
+//   p000.mm4JTE
+// Public methods (107):
+//   registerAllExtensions
+//   addAllCategoryAllowlist
+//   addAllCategoryDenylist
+//   addCategoryAllowlist
+//   addCategoryAllowlistBytes
+//   addCategoryDenylist
+//   addCategoryDenylistBytes
+//   clearBaseOptions
+//   clearCategoryAllowlist
+//   clearCategoryDenylist
+//   clearDisplayNamesLocale
+//   clearMaxResults
+//   clearMinSuppressionThreshold
+//   clearMulticlassNms
+//   clearScoreThreshold
+//   getDefaultInstance
+//   mergeBaseOptions
+//   newBuilder
+//   parseDelimitedFrom
+//   parseFrom
+//   parser
+//   setBaseOptions
+//   setCategoryAllowlist
+//   setCategoryDenylist
+//   setDisplayNamesLocale
+//   setDisplayNamesLocaleBytes
+//   setMaxResults
+//   setMinSuppressionThreshold
+//   setMulticlassNms
+//   setScoreThreshold
+
+namespace app.object_detector_options_proto
+
+// TODO: implement port of ObjectDetectorOptionsProto
+pub fn placeholder() -> u64 { 0 }

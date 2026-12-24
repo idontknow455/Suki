@@ -9,11 +9,11 @@ import android.os.IBinder;
 import android.util.Log;
 import android.view.Window;
 import android.view.WindowManager;
-import com.tsuki.mai.R;
+import com.tsuki.mai.Suki_e1e1d3;
 import java.util.HashMap;
 import p000.BwRocq;
 import p000.C0566j3;
-import p000.RG1xsfDXV;
+import support.SupportAawjf6fh_635ea6;
 import p000.b12;
 import p000.b22;
 import p000.tdjJqA9;
@@ -69,7 +69,7 @@ public class HsdpShimActivity extends Activity {
         } else {
             map = null;
         }
-        ((tdjJqA9) b12VarJe7HgT).f6rOkeW(stringExtra, stringExtra3, windowToken, RG1xsfDXV.kYyJL6z(this, getResources().getConfiguration().screenWidthDp), RG1xsfDXV.wDcZsq(this), booleanExtra, new BwRocq(this, stringExtra, stringExtra2, map, false));
+        ((tdjJqA9) b12VarJe7HgT).f6rOkeW(stringExtra, stringExtra3, windowToken, SupportAawjf6fh_635ea6.kYyJL6z(this, getResources().getConfiguration().screenWidthDp), SupportAawjf6fh_635ea6.wDcZsq(this), booleanExtra, new BwRocq(this, stringExtra, stringExtra2, map, false));
     }
 
     @Override // android.app.Activity, android.view.Window.Callback
@@ -87,7 +87,7 @@ public class HsdpShimActivity extends Activity {
     @Override // android.app.Activity
     public final void onCreate(Bundle bundle) {
         super.onCreate(bundle);
-        setContentView(R.layout.hsdp_shim_activity);
+        setContentView(Suki_e1e1d3.layout.hsdp_shim_activity);
         Window window = getWindow();
         window.setLayout(-1, -1);
         if (Build.VERSION.SDK_INT >= 28) {

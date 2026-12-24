@@ -1,0 +1,26 @@
+// Port target: com.tsuki.mai.GestureRecognizerResult
+// Source: src\com\google\mediapipe\tasks\vision\gesturerecognizer\GestureRecognizerResult.java
+// Imports (10):
+//   com.google.mediapipe.formats.proto.ClassificationProto
+//   com.google.mediapipe.formats.proto.LandmarkProto
+//   com.google.mediapipe.tasks.components.containers.Category
+//   com.google.mediapipe.tasks.components.containers.Landmark
+//   com.google.mediapipe.tasks.components.containers.NormalizedLandmark
+//   com.google.mediapipe.tasks.core.TaskResult
+//   java.util.ArrayList
+//   java.util.Collections
+//   java.util.Iterator
+//   java.util.List
+// Public methods (7):
+//   create
+//   gestures
+//   handedness
+//   handednesses
+//   landmarks
+//   timestampMs
+//   worldLandmarks
+
+namespace app.gesture_recognizer_result
+
+// TODO: implement port of GestureRecognizerResult
+pub fn placeholder() -> u64 { 0 }

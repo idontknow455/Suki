@@ -1,0 +1,11 @@
+// Port target: com.tsuki.mai.LicenseCheckException
+// Source: src\com\pairip\licensecheck\LicenseCheckException.java
+// Imports (0):
+
+// Public methods (0):
+
+
+namespace app.license_check_exception
+
+// TODO: implement port of LicenseCheckException
+pub fn placeholder() -> u64 { 0 }

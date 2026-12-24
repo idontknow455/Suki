@@ -5,7 +5,7 @@ import android.os.Parcelable;
 import com.google.android.gms.common.internal.ReflectedParcelable;
 import p000.C0362di;
 import p000.Nah0nt;
-import p000.fr1;
+import support.SupportAawjf6fh_8b5e3d;
 import p000.vxl0oNhg;
 
 /* JADX INFO: loaded from: classes.dex */
@@ -40,10 +40,10 @@ public final class Scope extends vxl0oNhg implements ReflectedParcelable {
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        int iRDKpR1 = fr1.rDKpR1(parcel, 20293);
-        fr1.wDcZsq(parcel, 1, 4);
+        int iRDKpR1 = SupportAawjf6fh_8b5e3d.rDKpR1(parcel, 20293);
+        SupportAawjf6fh_8b5e3d.wDcZsq(parcel, 1, 4);
         parcel.writeInt(this.ADIKda);
-        fr1.O6GpiiET(parcel, 2, this.AAWjF6fH);
-        fr1.Nz1TwXGk(parcel, iRDKpR1);
+        SupportAawjf6fh_8b5e3d.O6GpiiET(parcel, 2, this.AAWjF6fH);
+        SupportAawjf6fh_8b5e3d.Nz1TwXGk(parcel, iRDKpR1);
     }
 }

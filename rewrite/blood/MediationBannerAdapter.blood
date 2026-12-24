@@ -1,0 +1,17 @@
+// Port target: com.tsuki.mai.MediationBannerAdapter
+// Source: src\com\google\android\gms\ads\mediation\MediationBannerAdapter.java
+// Imports (7):
+//   android.content.Context
+//   android.os.Bundle
+//   android.view.View
+//   p000.L8Hlh
+//   p000.bItHZD
+//   p000.bbMhSW
+//   p000.e0gonnJC
+// Public methods (0):
+
+
+namespace app.mediation_banner_adapter
+
+// TODO: implement port of MediationBannerAdapter
+pub fn placeholder() -> u64 { 0 }

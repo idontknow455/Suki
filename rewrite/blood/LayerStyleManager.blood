@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.LayerStyleManager
+// Source: src\com\tsuki\mai\style\LayerStyleManager.java
+// Imports (36):
+//   com.tsuki.mai.playback.FrameStepManager
+//   com.tsuki.mai.playback.MotionBlurLayerManager
+//   com.tsuki.mai.playback.PreRenderCacheManager
+//   java.util.ArrayList
+//   java.util.Collections
+//   java.util.HashMap
+//   java.util.Iterator
+//   java.util.LinkedHashMap
+//   java.util.List
+//   java.util.Map
+//   java.util.concurrent.ConcurrentHashMap
+//   java.util.concurrent.atomic.AtomicInteger
+//   org.json.JSONArray
+//   org.json.JSONObject
+//   support.Support_dd467b
+//   support.SupportG6qht2s_f472d8
+//   support.SupportAawjf6fh_fb1e82
+//   support.SupportAawjf6fh_b1c1dc
+//   support.SupportAawjf6fh_19f52c
+//   support.Support_7dc2da
+// Public methods (39):
+//   CGCJaHsiIM
+//   DPcYq08IPM
+//   G6qHT2S
+//   GEi5BTC
+//   GKq38MfC
+//   GNJJJSAf
+//   IIZXRTC
+//   KFWzVXZUa
+//   OoSFfuaRsz
+//   PQeTSVc
+//   Pklcmu2
+//   RgszFzzQd
+//   TmbWSdE
+//   UHRdfFZU
+//   UycxZ1sk
+//   VjuiSz15
+//   appendLayerStyleEffects
+//   b41aE3Xw6x
+//   be1UVu8
+//   c3kDDFvK3
+//   f7PKgqLlb0
+//   gF9zmS4
+//   getEffectOverscanX
+//   getEffectOverscanY
+//   getGlobalStyleVersion
+//   getLayerStyleHash
+//   hwGIq43
+//   iAaOLnv
+//   loadLayerStylesFromProjectJson
+//   mergeRenderRevision
+
+namespace app.layer_style_manager
+
+// TODO: implement port of LayerStyleManager
+pub fn placeholder() -> u64 { 0 }

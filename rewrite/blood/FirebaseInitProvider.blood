@@ -1,0 +1,29 @@
+// Port target: com.tsuki.mai.FirebaseInitProvider
+// Source: src\com\google\firebase\provider\FirebaseInitProvider.java
+// Imports (13):
+//   android.content.ContentProvider
+//   android.content.ContentValues
+//   android.content.Context
+//   android.content.pm.ProviderInfo
+//   android.database.Cursor
+//   android.net.Uri
+//   android.os.SystemClock
+//   java.util.concurrent.atomic.AtomicBoolean
+//   p000.Nah0nt
+//   p000.OpEyN
+//   p000.Y2LQdvT
+//   p000.xAHeaZ
+//   p000.xd5R7wH
+// Public methods (7):
+//   attachInfo
+//   delete
+//   getType
+//   insert
+//   onCreate
+//   query
+//   update
+
+namespace app.firebase_init_provider
+
+// TODO: implement port of FirebaseInitProvider
+pub fn placeholder() -> u64 { 0 }

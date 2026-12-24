@@ -5,18 +5,18 @@ import java.util.Iterator;
 import java.util.Set;
 import org.mozilla.javascript.Token;
 import p000.A8MsDJ;
-import p000.HZG6iE9;
+import support.Support_340a26;
 import p000.L8WylxF6;
-import p000.RHta768t;
-import p000.Skjdi;
+import support.SupportTostring_a86e5b;
+import support.Support_205ba0;
 import p000.ZoQjxgQI;
 import p000.cHVQD;
 import p000.fQrfCTWK;
 import p000.gFtJR2g0;
 import p000.h2YQEP;
-import p000.kg2B870dM;
+import support.SupportAawjf6fh_019c81;
 import p000.ml5g8EE;
-import p000.s6jImW7A;
+import support.SupportAawjf6fh_730b25;
 import p000.umLoksz;
 import p000.xYdseCv;
 import p000.xd5R7wH;
@@ -36,7 +36,7 @@ public final class ModelSelector {
         int label;
         /* synthetic */ Object result;
 
-        public C01051(Skjdi skjdi) {
+        public C01051(Support_205ba0 skjdi) {
             super(skjdi);
         }
 
@@ -50,24 +50,24 @@ public final class ModelSelector {
 
     /* JADX INFO: renamed from: com.google.ai.edge.litert.ModelSelector$selectModelFuture$1 */
     @A8MsDJ(m0c = "com.google.ai.edge.litert.ModelSelector$selectModelFuture$1", m1f = "ModelProvider.kt", m2l = {Token.TO_DOUBLE}, m3m = "invokeSuspend", m4v = 2)
-    public static final class C01061 extends ml5g8EE implements HZG6iE9 {
+    public static final class C01061 extends ml5g8EE implements Support_340a26 {
         final /* synthetic */ Environment $env;
         int label;
 
         /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        public C01061(Environment environment, Skjdi skjdi) {
+        public C01061(Environment environment, Support_205ba0 skjdi) {
             super(2, skjdi);
             this.$env = environment;
         }
 
         @Override // p000.NiMjmtpSR
-        public final Skjdi create(Object obj, Skjdi skjdi) {
+        public final Support_205ba0 create(Object obj, Support_205ba0 skjdi) {
             return ModelSelector.this.new C01061(this.$env, skjdi);
         }
 
-        @Override // p000.HZG6iE9
-        public final Object invoke(umLoksz umloksz, Skjdi skjdi) {
-            return ((C01061) create(umloksz, skjdi)).invokeSuspend(RHta768t.f6rOkeW);
+        @Override // support.Support_340a26
+        public final Object invoke(umLoksz umloksz, Support_205ba0 skjdi) {
+            return ((C01061) create(umloksz, skjdi)).invokeSuspend(SupportTostring_a86e5b.f6rOkeW);
         }
 
         @Override // p000.NiMjmtpSR
@@ -75,13 +75,13 @@ public final class ModelSelector {
             int i = this.label;
             if (i != 0) {
                 if (i == 1) {
-                    s6jImW7A.rGxYDgGQl(obj);
+                    SupportAawjf6fh_730b25.rGxYDgGQl(obj);
                     return obj;
                 }
                 xd5R7wH.UgSSdblux("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
-            s6jImW7A.rGxYDgGQl(obj);
+            SupportAawjf6fh_730b25.rGxYDgGQl(obj);
             ModelSelector modelSelector = ModelSelector.this;
             Environment environment = this.$env;
             this.label = 1;
@@ -184,7 +184,7 @@ public final class ModelSelector {
     /*
         Code decompiled incorrectly, please refer to instructions dump.
     */
-    public final Object selectModel(Environment environment, Skjdi skjdi) {
+    public final Object selectModel(Environment environment, Support_205ba0 skjdi) {
         C01051 c01051;
         ?? r12;
         ?? r1;
@@ -223,7 +223,7 @@ public final class ModelSelector {
         try {
             try {
                 if (r5 == 0) {
-                    s6jImW7A.rGxYDgGQl(obj);
+                    SupportAawjf6fh_730b25.rGxYDgGQl(obj);
                     Set<Accelerator> availableAccelerators = environment.getAvailableAccelerators();
                     Iterator it3 = this.modelProviders.iterator();
                     do {
@@ -478,7 +478,7 @@ public final class ModelSelector {
                             return null;
                         }
                         modelProvider4 = (ModelProvider) c01051.L$0;
-                        s6jImW7A.rGxYDgGQl(obj);
+                        SupportAawjf6fh_730b25.rGxYDgGQl(obj);
                         modelProvider3 = modelProvider4;
                         return ensureModelFileAvailable(modelProvider3);
                     }
@@ -486,7 +486,7 @@ public final class ModelSelector {
                     r2 = (ModelProvider) c01051.L$1;
                     r3 = (Set) c01051.L$0;
                     try {
-                        s6jImW7A.rGxYDgGQl(obj);
+                        SupportAawjf6fh_730b25.rGxYDgGQl(obj);
                         r2 = r2;
                         r3 = r3;
                         return ensureModelFileAvailable(modelProvider2);
@@ -528,7 +528,7 @@ public final class ModelSelector {
                 }
                 ModelProvider modelProvider6 = (ModelProvider) c01051.L$1;
                 Set set = (Set) c01051.L$0;
-                s6jImW7A.rGxYDgGQl(obj);
+                SupportAawjf6fh_730b25.rGxYDgGQl(obj);
                 r5 = set;
                 environment = modelProvider6;
                 return ensureModelFileAvailable(environment);
@@ -545,7 +545,7 @@ public final class ModelSelector {
     public final h2YQEP selectModelFuture(Environment environment, fQrfCTWK fqrfctwk) {
         environment.getClass();
         fqrfctwk.getClass();
-        return gFtJR2g0.UhKhm3qDn(kg2B870dM.K9OlLG(fqrfctwk.HFMOOd6dn()), new C01061(environment, null));
+        return gFtJR2g0.UhKhm3qDn(SupportAawjf6fh_019c81.K9OlLG(fqrfctwk.HFMOOd6dn()), new C01061(environment, null));
     }
 
     public static final class Companion {

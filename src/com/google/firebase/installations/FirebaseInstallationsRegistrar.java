@@ -15,7 +15,7 @@ import p000.P7QN3tBz;
 import p000.VduczD;
 import p000.WmKiLjjMF;
 import p000.gp59EoWi;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.oOwmwT;
 import p000.oPISZ;
 import p000.t78RT;
@@ -39,7 +39,7 @@ public class FirebaseInstallationsRegistrar implements ComponentRegistrar {
         lGOwEirfLWhjgU.whjgU(new CWnn3LT3(0, 1, N1NvM.class));
         lGOwEirfLWhjgU.whjgU(new CWnn3LT3(new oOwmwT(WmKiLjjMF.class, ExecutorService.class), 1, 0));
         lGOwEirfLWhjgU.whjgU(new CWnn3LT3(new oOwmwT(Agf6HYCC.class, Executor.class), 1, 0));
-        lGOwEirfLWhjgU.wZgCypW = new hLre3N(9);
+        lGOwEirfLWhjgU.wZgCypW = new NetworkCallback_dd8298(9);
         FUSQDn fUSQDnEzDzCv6 = lGOwEirfLWhjgU.ezDzCv6();
         t78RT t78rt = new t78RT(i);
         LGOwEirfL lGOwEirfLWhjgU2 = FUSQDn.whjgU(t78RT.class);

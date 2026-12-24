@@ -3,7 +3,7 @@ package com.google.mediapipe.tasks.core;
 import android.content.Context;
 import com.google.mediapipe.framework.AndroidAssetUtil;
 import com.google.mediapipe.framework.AndroidPacketCreator;
-import com.google.mediapipe.framework.Graph;
+import com.google.mediapipe.framework.Suki_4cdbd2;
 import com.google.mediapipe.framework.MediaPipeException;
 import com.google.mediapipe.framework.Packet;
 import com.google.mediapipe.proto.CalculatorProto;
@@ -19,7 +19,7 @@ public class TaskRunner implements AutoCloseable {
     private static final String TAG = "TaskRunner";
     private static final long TIMESATMP_UNITS_PER_SECOND = 1000000;
     private ErrorListener errorListener;
-    private final Graph graph;
+    private final Suki_4cdbd2 graph;
     private final AtomicBoolean graphStarted;
     private long lastSeenTimestamp;
     private final ModelResourcesCache modelResourcesCache;
@@ -27,7 +27,7 @@ public class TaskRunner implements AutoCloseable {
     private final AndroidPacketCreator packetCreator;
     private final TasksStatsLogger statsLogger;
 
-    private TaskRunner(Graph graph, ModelResourcesCache modelResourcesCache, OutputHandler<? extends TaskResult, ?> outputHandler, TasksStatsLogger tasksStatsLogger) {
+    private TaskRunner(Suki_4cdbd2 graph, ModelResourcesCache modelResourcesCache, OutputHandler<? extends TaskResult, ?> outputHandler, TasksStatsLogger tasksStatsLogger) {
         AtomicBoolean atomicBoolean = new AtomicBoolean(false);
         this.graphStarted = atomicBoolean;
         this.lastSeenTimestamp = Long.MIN_VALUE;
@@ -78,7 +78,7 @@ public class TaskRunner implements AutoCloseable {
     public static TaskRunner create(Context context, TaskInfo<? extends TaskOptions> taskInfo, OutputHandler<? extends TaskResult, ?> outputHandler) {
         TasksStatsLogger tasksStatsLoggerCreate = TasksStatsLoggerFactory.create(context, taskInfo.taskName(), taskInfo.taskRunningModeName());
         AndroidAssetUtil.initializeNativeAssetManager(context);
-        Graph graph = new Graph();
+        Suki_4cdbd2 graph = new Suki_4cdbd2();
         graph.loadBinaryGraph(taskInfo.generateGraphConfig());
         ModelResourcesCache modelResourcesCache = new ModelResourcesCache();
         graph.setServiceObject(new ModelResourcesCacheService(), modelResourcesCache);

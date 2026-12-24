@@ -1,0 +1,24 @@
+// Port target: com.tsuki.mai.AppTextureFrame
+// Source: src\com\google\mediapipe\framework\AppTextureFrame.java
+// Imports (0):
+
+// Public methods (14):
+//   finalize
+//   getFormat
+//   getHeight
+//   getInUse
+//   getTextureName
+//   getTimestamp
+//   getWidth
+//   isNotYetReleased
+//   release
+//   setInUse
+//   setTimestamp
+//   waitUntilReleased
+//   waitUntilReleasedWithGpuSync
+//   release
+
+namespace app.app_texture_frame
+
+// TODO: implement port of AppTextureFrame
+pub fn placeholder() -> u64 { 0 }

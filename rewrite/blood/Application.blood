@@ -1,0 +1,11 @@
+// Port target: com.tsuki.mai.Application
+// Source: src\com\pairip\application\Application.java
+// Imports (1):
+//   android.content.Context
+// Public methods (0):
+
+
+namespace app.application
+
+// TODO: implement port of Application
+pub fn placeholder() -> u64 { 0 }

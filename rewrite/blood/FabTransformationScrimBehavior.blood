@@ -1,0 +1,12 @@
+// Port target: com.tsuki.mai.FabTransformationScrimBehavior
+// Source: src\com\google\android\material\transformation\FabTransformationScrimBehavior.java
+// Imports (2):
+//   android.content.Context
+//   android.util.AttributeSet
+// Public methods (0):
+
+
+namespace app.fab_transformation_scrim_behavior
+
+// TODO: implement port of FabTransformationScrimBehavior
+pub fn placeholder() -> u64 { 0 }

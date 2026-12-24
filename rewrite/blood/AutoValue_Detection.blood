@@ -1,0 +1,20 @@
+// Port target: com.tsuki.mai.AutoValue_Detection
+// Source: src\com\google\mediapipe\tasks\components\containers\AutoValue_Detection.java
+// Imports (5):
+//   android.graphics.RectF
+//   java.util.List
+//   java.util.Optional
+//   support.NetworkCallback_dd8298
+//   support.SupportAawjf6fh_94613f
+// Public methods (6):
+//   boundingBox
+//   categories
+//   equals
+//   hashCode
+//   keypoints
+//   toString
+
+namespace app.auto_value__detection
+
+// TODO: implement port of AutoValue_Detection
+pub fn placeholder() -> u64 { 0 }

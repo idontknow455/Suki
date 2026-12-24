@@ -1,0 +1,22 @@
+// Port target: com.tsuki.mai.Detection
+// Source: src\com\google\mediapipe\tasks\components\containers\Detection.java
+// Imports (7):
+//   android.graphics.RectF
+//   com.google.mediapipe.formats.proto.DetectionProto
+//   com.google.mediapipe.formats.proto.LocationDataProto
+//   java.util.ArrayList
+//   java.util.Collections
+//   java.util.List
+//   java.util.Optional
+// Public methods (6):
+//   create
+//   createFromProto
+//   boundingBox
+//   categories
+//   keypoints
+//   create
+
+namespace app.detection
+
+// TODO: implement port of Detection
+pub fn placeholder() -> u64 { 0 }

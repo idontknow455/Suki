@@ -1,7 +1,7 @@
 package com.google.mediapipe.tasks.vision.imageembedder;
 
 import com.google.mediapipe.tasks.components.containers.EmbeddingResult;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.x81uH1X;
 
 /* JADX INFO: loaded from: classes2.dex */
@@ -11,7 +11,7 @@ final class AutoValue_ImageEmbedderResult extends ImageEmbedderResult {
 
     public AutoValue_ImageEmbedderResult(EmbeddingResult embeddingResult, long j) {
         if (embeddingResult == null) {
-            hLre3N.HFMOOd6dn("Null embeddingResult");
+            NetworkCallback_dd8298.HFMOOd6dn("Null embeddingResult");
             throw null;
         }
         this.embeddingResult = embeddingResult;

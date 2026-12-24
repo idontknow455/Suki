@@ -1,0 +1,25 @@
+// Port target: com.tsuki.mai.FaceLandmarkerResult
+// Source: src\com\google\mediapipe\tasks\vision\facelandmarker\FaceLandmarkerResult.java
+// Imports (11):
+//   com.google.mediapipe.formats.proto.ClassificationProto
+//   com.google.mediapipe.formats.proto.LandmarkProto
+//   com.google.mediapipe.formats.proto.MatrixDataProto
+//   com.google.mediapipe.tasks.components.containers.Category
+//   com.google.mediapipe.tasks.components.containers.NormalizedLandmark
+//   com.google.mediapipe.tasks.core.TaskResult
+//   java.util.ArrayList
+//   java.util.Collections
+//   java.util.Iterator
+//   java.util.List
+//   java.util.Optional
+// Public methods (5):
+//   create
+//   faceBlendshapes
+//   faceLandmarks
+//   facialTransformationMatrixes
+//   timestampMs
+
+namespace app.face_landmarker_result
+
+// TODO: implement port of FaceLandmarkerResult
+pub fn placeholder() -> u64 { 0 }

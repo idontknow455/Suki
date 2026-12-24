@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.TsukiPresetEffectsHelper
+// Source: src\com\tsuki\mai\clipboard\TsukiPresetEffectsHelper.java
+// Imports (136):
+//   android.Suki_e1e1d3
+//   android.app.Activity
+//   android.app.Dialog
+//   android.content.Context
+//   android.content.ContextWrapper
+//   android.graphics.Typeface
+//   android.graphics.drawable.ColorDrawable
+//   android.os.Handler
+//   android.os.Looper
+//   android.text.TextUtils
+//   android.util.DisplayMetrics
+//   android.util.TypedValue
+//   android.view.View
+//   android.view.ViewGroup
+//   android.view.Window
+//   android.view.WindowManager
+//   android.widget.FrameLayout
+//   android.widget.LinearLayout
+//   android.widget.ScrollView
+//   android.widget.TextView
+// Public methods (75):
+//   C2fDXoB
+//   CGCJaHsiIM
+//   DPcYq08IPM
+//   G6qHT2S
+//   GEi5BTC
+//   GKq38MfC
+//   GNJJJSAf
+//   IIZXRTC
+//   J0iYPhGf3
+//   KFWzVXZUa
+//   OoSFfuaRsz
+//   PQeTSVc
+//   Pklcmu2
+//   RgszFzzQd
+//   RsPcH7B
+//   TmbWSdE
+//   UHRdfFZU
+//   UycxZ1sk
+//   VjuiSz15
+//   YlnM712G
+//   ZpsnwqfzIQ
+//   Zzys6L4
+//   b41aE3Xw6x
+//   be1UVu8
+//   beginEffectClipMapping
+//   beginLayerKeyframeMapping
+//   bindEditorLiveRefs
+//   bindEffectEditorLayer
+//   bindPresetMenu
+//   bindSheetCoreA
+
+namespace app.tsuki_preset_effects_helper
+
+// TODO: implement port of TsukiPresetEffectsHelper
+pub fn placeholder() -> u64 { 0 }

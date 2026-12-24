@@ -1,0 +1,14 @@
+// Port target: com.tsuki.mai.FabTransformationBehavior
+// Source: src\com\google\android\material\transformation\FabTransformationBehavior.java
+// Imports (4):
+//   android.content.Context
+//   android.graphics.Rect
+//   android.graphics.RectF
+//   android.util.AttributeSet
+// Public methods (0):
+
+
+namespace app.fab_transformation_behavior
+
+// TODO: implement port of FabTransformationBehavior
+pub fn placeholder() -> u64 { 0 }

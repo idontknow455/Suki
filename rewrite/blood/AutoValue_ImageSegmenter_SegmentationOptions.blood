@@ -1,0 +1,18 @@
+// Port target: com.tsuki.mai.AutoValue_ImageSegmenter_SegmentationOptions
+// Source: src\com\google\mediapipe\tasks\vision\imagesegmenter\AutoValue_ImageSegmenter_SegmentationOptions.java
+// Imports (3):
+//   com.google.mediapipe.tasks.vision.core.ImageProcessingOptions
+//   support.NetworkCallback_dd8298
+//   p000.xd5R7wH
+// Public methods (6):
+//   equals
+//   hashCode
+//   imageProcessingOptions
+//   outputHeight
+//   outputWidth
+//   toString
+
+namespace app.auto_value__image_segmenter__segmentation_options
+
+// TODO: implement port of AutoValue_ImageSegmenter_SegmentationOptions
+pub fn placeholder() -> u64 { 0 }

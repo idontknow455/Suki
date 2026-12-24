@@ -5,8 +5,8 @@ import com.google.mediapipe.tasks.components.containers.Landmark;
 import com.google.mediapipe.tasks.components.containers.NormalizedLandmark;
 import java.util.List;
 import java.util.Optional;
-import p000.hLre3N;
-import p000.v9PYFr2V;
+import support.NetworkCallback_dd8298;
+import support.SupportAawjf6fh_94613f;
 
 /* JADX INFO: loaded from: classes2.dex */
 final class AutoValue_PoseLandmarkerResult extends PoseLandmarkerResult {
@@ -18,19 +18,19 @@ final class AutoValue_PoseLandmarkerResult extends PoseLandmarkerResult {
     public AutoValue_PoseLandmarkerResult(long j, List<List<NormalizedLandmark>> list, List<List<Landmark>> list2, Optional<List<MPImage>> optional) {
         this.timestampMs = j;
         if (list == null) {
-            hLre3N.HFMOOd6dn("Null landmarks");
+            NetworkCallback_dd8298.HFMOOd6dn("Null landmarks");
             throw null;
         }
         this.landmarks = list;
         if (list2 == null) {
-            hLre3N.HFMOOd6dn("Null worldLandmarks");
+            NetworkCallback_dd8298.HFMOOd6dn("Null worldLandmarks");
             throw null;
         }
         this.worldLandmarks = list2;
         if (optional != null) {
             this.segmentationMasks = optional;
         } else {
-            hLre3N.HFMOOd6dn("Null segmentationMasks");
+            NetworkCallback_dd8298.HFMOOd6dn("Null segmentationMasks");
             throw null;
         }
     }
@@ -76,7 +76,7 @@ final class AutoValue_PoseLandmarkerResult extends PoseLandmarkerResult {
         sb.append(", worldLandmarks=");
         sb.append(this.worldLandmarks);
         sb.append(", segmentationMasks=");
-        return v9PYFr2V.K9OlLG(sb, this.segmentationMasks, "}");
+        return SupportAawjf6fh_94613f.K9OlLG(sb, this.segmentationMasks, "}");
     }
 
     @Override // com.google.mediapipe.tasks.vision.poselandmarker.PoseLandmarkerResult

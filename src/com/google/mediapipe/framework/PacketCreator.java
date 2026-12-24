@@ -4,13 +4,13 @@ import java.nio.ByteBuffer;
 import java.nio.FloatBuffer;
 import p000.BvM6dqV;
 import p000.fYtANAXOh;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.lwH0w;
 
 /* JADX INFO: loaded from: classes2.dex */
 public class PacketCreator {
     private static final int GL_RGBA = 6408;
-    protected Graph mediapipeGraph;
+    protected Suki_4cdbd2 mediapipeGraph;
 
     public enum SyncMode {
         NO_SYNC(0),
@@ -24,7 +24,7 @@ public class PacketCreator {
         }
     }
 
-    public PacketCreator(Graph graph) {
+    public PacketCreator(Suki_4cdbd2 graph) {
         this.mediapipeGraph = graph;
     }
 
@@ -33,7 +33,7 @@ public class PacketCreator {
         if (i4 == i) {
             return;
         }
-        hLre3N.wZgCypW(lwH0w.AAWjF6fH("Please check the audio data size, has to be num_channels * num_samples * 2 = ", i4, " but was ", i));
+        NetworkCallback_dd8298.wZgCypW(lwH0w.AAWjF6fH("Please check the audio data size, has to be num_channels * num_samples * 2 = ", i4, " but was ", i));
     }
 
     private native long nativeCreateAudioPacket(long j, byte[] bArr, int i, int i2, int i3);
@@ -104,7 +104,7 @@ public class PacketCreator {
             return Packet.create(nativeCreateAudioPacketDirect(this.mediapipeGraph.getNativeHandle(), byteBuffer.slice(), i, i2));
         }
         if (!byteBuffer.hasArray()) {
-            hLre3N.wZgCypW("Data must be either a direct byte buffer or be backed by a byte array.");
+            NetworkCallback_dd8298.wZgCypW("Data must be either a direct byte buffer or be backed by a byte array.");
             return null;
         }
         return Packet.create(nativeCreateAudioPacket(this.mediapipeGraph.getNativeHandle(), byteBuffer.array(), byteBuffer.position() + byteBuffer.arrayOffset(), i, i2));
@@ -179,7 +179,7 @@ public class PacketCreator {
                 i5 = 4 * (((i * 3) + 3) / 4);
             } else {
                 if (i3 != 1) {
-                    hLre3N.wZgCypW(lwH0w.pCMOplmOO(i3, "Channels should be: 1, 3, or 4, but is "));
+                    NetworkCallback_dd8298.wZgCypW(lwH0w.pCMOplmOO(i3, "Channels should be: 1, 3, or 4, but is "));
                     return null;
                 }
                 i4 = i;

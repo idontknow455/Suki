@@ -1,0 +1,22 @@
+// Port target: com.tsuki.mai.JobInfoSchedulerService
+// Source: src\com\google\android\datatransport\runtime\scheduling\jobscheduling\JobInfoSchedulerService.java
+// Imports (11):
+//   android.app.job.JobParameters
+//   android.app.job.JobService
+//   android.util.Base64
+//   java.util.concurrent.Executor
+//   p000.HJNK3PWbq
+//   support.RunnableTask_7d166c
+//   p000.jQytd8o
+//   support.SupportAdikda_6280bb
+//   p000.nq7dCf
+//   p000.qiHTQ
+//   support.SupportEtxmi_ab47e1
+// Public methods (2):
+//   onStartJob
+//   onStopJob
+
+namespace app.job_info_scheduler_service
+
+// TODO: implement port of JobInfoSchedulerService
+pub fn placeholder() -> u64 { 0 }

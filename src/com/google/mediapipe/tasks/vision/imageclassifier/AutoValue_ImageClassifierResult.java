@@ -1,7 +1,7 @@
 package com.google.mediapipe.tasks.vision.imageclassifier;
 
 import com.google.mediapipe.tasks.components.containers.ClassificationResult;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.x81uH1X;
 
 /* JADX INFO: loaded from: classes2.dex */
@@ -11,7 +11,7 @@ final class AutoValue_ImageClassifierResult extends ImageClassifierResult {
 
     public AutoValue_ImageClassifierResult(ClassificationResult classificationResult, long j) {
         if (classificationResult == null) {
-            hLre3N.HFMOOd6dn("Null classificationResult");
+            NetworkCallback_dd8298.HFMOOd6dn("Null classificationResult");
             throw null;
         }
         this.classificationResult = classificationResult;

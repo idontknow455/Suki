@@ -6,15 +6,15 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-import p000.DtCPkAhvHS;
-import p000.M4FSz2N1fE;
-import p000.RVOPG4v9f;
-import p000.SpeIa36AK;
-import p000.YEM40JkT;
-import p000.YcwJX2lV;
-import p000.btPX4QfKz;
-import p000.mkTB6dO;
-import p000.w818mUF;
+import support.SupportG6qht2s_f472d8;
+import support.Support_1c669a;
+import support.Support_dbadaf;
+import support.SupportCgcjahsiim_3c7454;
+import support.SupportCgcjahsiim_c76828;
+import support.Support_fc5c8d;
+import support.Support_e72be8;
+import support.SupportCgcjahsiim_3f2a06;
+import support.SupportCgcjahsiim_4fe41c;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class SuiteRegistrar {
@@ -23,9 +23,9 @@ public final class SuiteRegistrar {
     public static List VjuiSz15;
     public static final HashMap gF9zmS4 = new HashMap();
     public static final HashMap UHRdfFZU = new HashMap();
-    public static final Set GKq38MfC = SpeIa36AK.oS1pctgTVU("Custom", "Warna", "Distorsi", "Stilisasi", "Blur", "Simulasi", "Generator", "Gerak");
+    public static final Set GKq38MfC = SupportCgcjahsiim_3c7454.oS1pctgTVU("Custom", "Warna", "Distorsi", "Stilisasi", "Blur", "Simulasi", "Generator", "Gerak");
 
-    public static final synchronized void CGCJaHsiIM(RVOPG4v9f rVOPG4v9f) {
+    public static final synchronized void CGCJaHsiIM(Support_dbadaf rVOPG4v9f) {
         if (rVOPG4v9f != null) {
             try {
                 if (VjuiSz15()) {
@@ -51,7 +51,7 @@ public final class SuiteRegistrar {
                                 if (!list.isEmpty()) {
                                     Iterator it3 = list.iterator();
                                     while (it3.hasNext()) {
-                                        if (DtCPkAhvHS.RgszFzzQd(string, (String) it3.next())) {
+                                        if (SupportG6qht2s_f472d8.RgszFzzQd(string, (String) it3.next())) {
                                             it2.remove();
                                             break;
                                         }
@@ -73,7 +73,7 @@ public final class SuiteRegistrar {
         }
     }
 
-    public static final synchronized void GNJJJSAf(RVOPG4v9f rVOPG4v9f) {
+    public static final synchronized void GNJJJSAf(Support_dbadaf rVOPG4v9f) {
         List listBe1UVu8;
         if (rVOPG4v9f != null) {
             try {
@@ -91,7 +91,7 @@ public final class SuiteRegistrar {
                         return;
                     }
                     String str = rVOPG4v9f.GKq38MfC;
-                    if (SpeIa36AK.GNJJJSAf(str, "Tsuki Ultimate 520 Pro FX Suite") || SpeIa36AK.GNJJJSAf(rVOPG4v9f.UHRdfFZU, "tsuki_ultimate_520_pro_suite")) {
+                    if (SupportCgcjahsiim_3c7454.GNJJJSAf(str, "Tsuki Ultimate 520 Pro FX Suite") || SupportCgcjahsiim_3c7454.GNJJJSAf(rVOPG4v9f.UHRdfFZU, "tsuki_ultimate_520_pro_suite")) {
                         str = "520 Pro FX";
                         rVOPG4v9f.GKq38MfC = "520 Pro FX";
                     }
@@ -105,7 +105,7 @@ public final class SuiteRegistrar {
                     while (i < size) {
                         Object obj = arrayList3.get(i);
                         i++;
-                        M4FSz2N1fE m4FSz2N1fE = (M4FSz2N1fE) obj;
+                        Support_1c669a m4FSz2N1fE = (Support_1c669a) obj;
                         String str2 = "suite_" + rVOPG4v9f.UHRdfFZU + '_' + m4FSz2N1fE.CGCJaHsiIM;
                         ArrayList arrayList4 = m4FSz2N1fE.UHRdfFZU;
                         ArrayList arrayList5 = new ArrayList();
@@ -115,7 +115,7 @@ public final class SuiteRegistrar {
                             Object obj2 = arrayList4.get(i2);
                             i2++;
                             String str3 = str;
-                            Object objGNJJJSAf = w818mUF.GNJJJSAf((YcwJX2lV) obj2);
+                            Object objGNJJJSAf = SupportCgcjahsiim_4fe41c.GNJJJSAf((Support_fc5c8d) obj2);
                             if (objGNJJJSAf != null) {
                                 arrayList5.add(objGNJJJSAf);
                             }
@@ -123,17 +123,17 @@ public final class SuiteRegistrar {
                         }
                         String str4 = str;
                         if (m4FSz2N1fE.GKq38MfC.isEmpty()) {
-                            listBe1UVu8 = YEM40JkT.be1UVu8(w818mUF.CGCJaHsiIM(m4FSz2N1fE.GNJJJSAf));
+                            listBe1UVu8 = SupportCgcjahsiim_c76828.be1UVu8(SupportCgcjahsiim_4fe41c.CGCJaHsiIM(m4FSz2N1fE.GNJJJSAf));
                         } else {
                             ArrayList arrayList6 = m4FSz2N1fE.GKq38MfC;
-                            SpeIa36AK.GKq38MfC(arrayList6, "<this>");
+                            SupportCgcjahsiim_3c7454.GKq38MfC(arrayList6, "<this>");
                             ArrayList arrayList7 = new ArrayList(arrayList6.size());
                             int size3 = arrayList6.size();
                             int i3 = 0;
                             while (i3 < size3) {
                                 Object obj3 = arrayList6.get(i3);
                                 i3++;
-                                arrayList7.add(w818mUF.CGCJaHsiIM((String) obj3));
+                                arrayList7.add(SupportCgcjahsiim_4fe41c.CGCJaHsiIM((String) obj3));
                                 arrayList6 = arrayList6;
                             }
                             listBe1UVu8 = arrayList7;
@@ -145,7 +145,7 @@ public final class SuiteRegistrar {
                         if (!list.contains(str5)) {
                             list.add(str5);
                         }
-                        Object objVjuiSz15 = w818mUF.VjuiSz15(str2, m4FSz2N1fE.gF9zmS4, str5, arrayList5, listBe1UVu8);
+                        Object objVjuiSz15 = SupportCgcjahsiim_4fe41c.VjuiSz15(str2, m4FSz2N1fE.gF9zmS4, str5, arrayList5, listBe1UVu8);
                         arrayList.add(objVjuiSz15);
                         map.put(str2, objVjuiSz15);
                         HashMap map2 = UHRdfFZU;
@@ -171,16 +171,16 @@ public final class SuiteRegistrar {
             GNJJJSAf = arrayList;
             CGCJaHsiIM = map;
             if (list == null || (list instanceof ArrayList)) {
-                if (list == null || (list instanceof btPX4QfKz)) {
+                if (list == null || (list instanceof Support_e72be8)) {
                     list = null;
                 }
                 VjuiSz15 = list;
             } else {
                 ArrayList arrayList2 = new ArrayList(list);
                 VjuiSz15 = arrayList2;
-                w818mUF.GKq38MfC(arrayList2);
+                SupportCgcjahsiim_4fe41c.GKq38MfC(arrayList2);
             }
-            mkTB6dO.IIZXRTC();
+            SupportCgcjahsiim_3f2a06.IIZXRTC();
         } catch (Throwable th) {
             throw th;
         }

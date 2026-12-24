@@ -1,0 +1,34 @@
+// Port target: com.tsuki.mai.ConfigFetchHttpClient
+// Source: src\com\google\firebase\remoteconfig\internal\ConfigFetchHttpClient.java
+// Imports (32):
+//   android.content.Context
+//   android.content.pm.PackageInfo
+//   android.content.pm.PackageManager
+//   android.os.Build
+//   java.io.BufferedOutputStream
+//   java.io.BufferedReader
+//   java.io.IOException
+//   java.io.InputStreamReader
+//   java.net.HttpURLConnection
+//   java.net.URL
+//   java.text.SimpleDateFormat
+//   java.util.Date
+//   java.util.HashMap
+//   java.util.Locale
+//   java.util.Map
+//   java.util.Objects
+//   java.util.TimeZone
+//   java.util.concurrent.TimeUnit
+//   java.util.regex.Matcher
+//   java.util.regex.Pattern
+// Public methods (5):
+//   ezDzCv6
+//   ul9uLJUM
+//   f6rOkeW
+//   fetch
+//   whjgU
+
+namespace app.config_fetch_http_client
+
+// TODO: implement port of ConfigFetchHttpClient
+pub fn placeholder() -> u64 { 0 }

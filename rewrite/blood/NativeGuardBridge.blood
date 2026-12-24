@@ -1,0 +1,12 @@
+// Port target: com.tsuki.mai.NativeGuardBridge
+// Source: src\com\tsuki\mai\security\NativeGuardBridge.java
+// Imports (0):
+
+// Public methods (2):
+//   nativeGetConfig
+//   nativeVerify
+
+namespace app.native_guard_bridge
+
+// TODO: implement port of NativeGuardBridge
+pub fn placeholder() -> u64 { 0 }

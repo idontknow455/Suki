@@ -1,0 +1,25 @@
+// Port target: com.tsuki.mai.TensorBufferRequirements
+// Source: src\com\google\p005ai\edge\litert\TensorBufferRequirements.java
+// Imports (6):
+//   java.util.ArrayList
+//   java.util.List
+//   p000.cJndfciT
+//   support.NetworkCallback_011370
+//   p000.lwH0w
+//   p000.vgE25n5N
+// Public methods (10):
+//   component1
+//   component2
+//   component3
+//   copy
+//   equals
+//   getBufferSize
+//   getStrides
+//   getSupportedTypes
+//   hashCode
+//   toString
+
+namespace app.tensor_buffer_requirements
+
+// TODO: implement port of TensorBufferRequirements
+pub fn placeholder() -> u64 { 0 }

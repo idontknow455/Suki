@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.AudioClassifierGraphOptionsProto
+// Source: src\com\google\mediapipe\tasks\audio\audioclassifier\proto\AudioClassifierGraphOptionsProto.java
+// Imports (21):
+//   com.google.mediapipe.proto.CalculatorOptionsProto
+//   com.google.mediapipe.tasks.components.processors.proto.ClassifierOptionsProto
+//   com.google.mediapipe.tasks.core.proto.BaseOptionsProto
+//   com.google.protobuf.V1u4irID
+//   java.io.InputStream
+//   java.nio.ByteBuffer
+//   p000.G07r1S
+//   p000.Hbh8MYh
+//   p000.JXUfVj
+//   p000.K6SP5uRv
+//   p000.KZyfnzK
+//   p000.MKhzAcm
+//   p000.OHcOk
+//   p000.Pya3MTG
+//   p000.c6VIEU
+//   p000.fYtANAXOh
+//   p000.iCCvwEy
+//   p000.mm4JTE
+//   p000.ocRHAsFW
+//   p000.u4mgNn
+// Public methods (44):
+//   registerAllExtensions
+//   clearBaseOptions
+//   clearClassifierOptions
+//   clearDefaultInputAudioSampleRate
+//   getDefaultInstance
+//   mergeBaseOptions
+//   mergeClassifierOptions
+//   newBuilder
+//   parseDelimitedFrom
+//   parseFrom
+//   parser
+//   setBaseOptions
+//   setClassifierOptions
+//   setDefaultInputAudioSampleRate
+//   dynamicMethod
+//   getDefaultInputAudioSampleRate
+//   hasBaseOptions
+//   hasClassifierOptions
+//   hasDefaultInputAudioSampleRate
+//   clearBaseOptions
+//   clearClassifierOptions
+//   clearDefaultInputAudioSampleRate
+//   getDefaultInputAudioSampleRate
+//   hasBaseOptions
+//   hasClassifierOptions
+//   hasDefaultInputAudioSampleRate
+//   mergeBaseOptions
+//   mergeClassifierOptions
+//   setBaseOptions
+//   setClassifierOptions
+
+namespace app.audio_classifier_graph_options_proto
+
+// TODO: implement port of AudioClassifierGraphOptionsProto
+pub fn placeholder() -> u64 { 0 }

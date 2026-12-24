@@ -16,7 +16,7 @@ import p000.qV83AYDN7;
 import p000.ySi0j;
 
 /* JADX INFO: loaded from: classes2.dex */
-public abstract class X5PRUel {
+public abstract class SupportEzdzcv6_eee0ac {
     public static int AAWjF6fH(byte[] bArr, int i, ySi0j ysi0j, HRz2F9a hRz2F9a) throws Fjel5 {
         HR4BK hr4bk = (HR4BK) ysi0j;
         int iQLct9R1Ik = qLct9R1Ik(bArr, i, hRz2F9a);
@@ -180,7 +180,7 @@ public abstract class X5PRUel {
     }
 
     public static int O6GpiiET(Object obj, W9I6SzU w9I6SzU, byte[] bArr, int i, int i2, int i3, HRz2F9a hRz2F9a) {
-        int iJ8bBm6Bc = ((teM5N) w9I6SzU).j8bBm6Bc(obj, bArr, i, i2, i3, hRz2F9a);
+        int iJ8bBm6Bc = ((Suki_200dae) w9I6SzU).j8bBm6Bc(obj, bArr, i, i2, i3, hRz2F9a);
         hRz2F9a.QVd7WzeM = obj;
         return iJ8bBm6Bc;
     }

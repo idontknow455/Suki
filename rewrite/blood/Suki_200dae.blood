@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.Suki_200dae
+// Source: src\com\google\protobuf\Suki_200dae.java
+// Imports (58):
+//   java.io.IOException
+//   java.lang.reflect.Field
+//   java.nio.charset.Charset
+//   java.util.Arrays
+//   java.util.Iterator
+//   java.util.List
+//   java.util.Map
+//   java.util.logging.Logger
+//   org.mozilla.javascript.Token
+//   p000.DF2obX7
+//   p000.E0uO4B
+//   p000.El542b1N
+//   p000.FXT1120q4
+//   p000.Fjel5
+//   p000.G4k5UzfPe
+//   p000.HR4BK
+//   p000.HRz2F9a
+//   p000.Hbh8MYh
+//   p000.Hz19lVtV
+//   p000.K6SP5uRv
+// Public methods (49):
+//   ETXmI
+//   EdgpIq
+//   JDp16
+//   O6GpiiET
+//   YjE2wtb2
+//   nxY6Wnl
+//   qLct9R1Ik
+//   rDKpR1
+//   wDcZsq
+//   wG8XtF
+//   yzolvGg
+//   A05T2PMh
+//   AAWjF6fH
+//   ABtCvv
+//   ADIKda
+//   BeCsUfuE
+//   DeqBrqJkz
+//   HFMOOd6dn
+//   HyZdy
+//   IexGxNR
+//   K9OlLG
+//   LjzdkTaiR
+//   LyrUgTu
+//   NypfFTf
+//   Nz1TwXGk
+//   QVd7WzeM
+//   UgSSdblux
+//   UhKhm3qDn
+//   VqSO4Lt
+//   efpUr
+
+namespace app.suki_200dae
+
+// TODO: implement port of Suki_200dae
+pub fn placeholder() -> u64 { 0 }

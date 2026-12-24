@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.KfScriptUi
+// Source: src\com\tsuki\mai\scripts\KfScriptUi.java
+// Imports (57):
+//   android.Suki_e1e1d3
+//   android.app.Activity
+//   android.app.Dialog
+//   android.content.ClipData
+//   android.content.ClipboardManager
+//   android.content.Context
+//   android.content.DialogInterface
+//   android.graphics.Canvas
+//   android.graphics.Paint
+//   android.graphics.Path
+//   android.graphics.RectF
+//   android.graphics.Typeface
+//   android.graphics.drawable.ColorDrawable
+//   android.graphics.drawable.GradientDrawable
+//   android.os.Handler
+//   android.os.Looper
+//   android.text.Editable
+//   android.text.SpannableStringBuilder
+//   android.text.TextUtils
+//   android.text.TextWatcher
+// Public methods (181):
+//   run
+//   toast
+//   run
+//   setStatusBanner
+//   run
+//   showSnackbarMessage
+//   refreshManagerDialog
+//   run
+//   showManagerDialog
+//   run
+//   onClick
+//   onClick
+//   onClick
+//   onApplyWindowInsets
+//   run
+//   onDismiss
+//   onKey
+//   run
+//   run
+//   run
+//   run
+//   run
+//   run
+//   onClick
+//   onClick
+//   onClick
+//   onClick
+//   run
+//   run
+//   onClick
+
+namespace app.kf_script_ui
+
+// TODO: implement port of KfScriptUi
+pub fn placeholder() -> u64 { 0 }

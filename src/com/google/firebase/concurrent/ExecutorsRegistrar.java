@@ -14,7 +14,7 @@ import p000.IbZHUkiv;
 import p000.Jk8VOc9D;
 import p000.LGOwEirfL;
 import p000.WmKiLjjMF;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.oOwmwT;
 import p000.pw0CC5f;
 import p000.tpdBX5TzA;
@@ -62,9 +62,9 @@ public class ExecutorsRegistrar implements ComponentRegistrar {
             IbZHUkiv.rDKpR1(oowmwt6, "Null interface");
         }
         Collections.addAll(hashSet7, oowmwtArr3);
-        FUSQDn fUSQDn3 = new FUSQDn(null, new HashSet(hashSet7), new HashSet(hashSet8), 0, 0, new hLre3N(0), hashSet9);
+        FUSQDn fUSQDn3 = new FUSQDn(null, new HashSet(hashSet7), new HashSet(hashSet8), 0, 0, new NetworkCallback_dd8298(0), hashSet9);
         LGOwEirfL lGOwEirfLF6rOkeW = FUSQDn.f6rOkeW(new oOwmwT(pw0CC5f.class, Executor.class));
-        lGOwEirfLF6rOkeW.wZgCypW = new hLre3N(1);
+        lGOwEirfLF6rOkeW.wZgCypW = new NetworkCallback_dd8298(1);
         return Arrays.asList(fUSQDn, fUSQDn2, fUSQDn3, lGOwEirfLF6rOkeW.ezDzCv6());
     }
 }

@@ -15,7 +15,7 @@ import android.util.Log;
 import org.mozilla.javascript.Token;
 import p000.AbstractC1163xl;
 import p000.BemFWjc;
-import p000.C1164xm;
+import support.RunnableTask_1abf78;
 import p000.SPynTFN;
 import p000.fd0;
 import p000.j00;
@@ -23,7 +23,7 @@ import p000.mu1;
 import p000.nu1;
 import p000.qv1;
 import p000.sv1;
-import p000.v9PYFr2V;
+import support.SupportAawjf6fh_94613f;
 import p000.vt1;
 
 /* JADX INFO: loaded from: classes2.dex */
@@ -31,7 +31,7 @@ public class ProxyBillingActivity extends Activity {
     public boolean AAWjF6fH;
     public ResultReceiver ADIKda;
     public int ETXmI;
-    public C1164xm K9OlLG;
+    public RunnableTask_1abf78 K9OlLG;
     public boolean LyrUgTu;
     public boolean QVd7WzeM;
     public fd0 wZgCypW;
@@ -114,7 +114,7 @@ public class ProxyBillingActivity extends Activity {
             } else {
                 Log.isLoggable("ProxyBillingActivity", 5);
             }
-            if (v9PYFr2V.f6rOkeW(f6rOkeW(intent, i4), 1)) {
+            if (SupportAawjf6fh_94613f.f6rOkeW(f6rOkeW(intent, i4), 1)) {
                 string = intent.getExtras().getString("ALTERNATIVE_BILLING_USER_CHOICE_DATA");
                 if (string != null) {
                     Intent intent2 = new Intent("com.android.vending.billing.ALTERNATIVE_BILLING");
@@ -162,7 +162,7 @@ public class ProxyBillingActivity extends Activity {
             if (true == z || intent.getExtras() == null) {
                 Log.isLoggable("ProxyBillingActivity", 5);
             }
-            if (v9PYFr2V.f6rOkeW(f6rOkeW(intent, i4), 1)) {
+            if (SupportAawjf6fh_94613f.f6rOkeW(f6rOkeW(intent, i4), 1)) {
                 int iF6rOkeW2 = f6rOkeW(intent, i4);
                 long j2 = this.yzolvGg;
                 if (intent == null) {
@@ -263,7 +263,7 @@ public class ProxyBillingActivity extends Activity {
                 mu1VarNccOKIk2y.ul9uLJUM(i);
                 mu1VarNccOKIk2y.ezDzCv6(Build.VERSION.SDK_INT);
                 mu1VarNccOKIk2y.UgSSdblux();
-                this.K9OlLG = new C1164xm(applicationContext, (nu1) mu1VarNccOKIk2y.f6rOkeW());
+                this.K9OlLG = new RunnableTask_1abf78(applicationContext, (nu1) mu1VarNccOKIk2y.f6rOkeW());
             }
             synchronized (this) {
                 try {
@@ -283,7 +283,7 @@ public class ProxyBillingActivity extends Activity {
                 } catch (NoSuchMethodError | RuntimeException e) {
                     this.wZgCypW = null;
                     boolean z = e instanceof NoSuchMethodError;
-                    C1164xm c1164xm = this.K9OlLG;
+                    RunnableTask_1abf78 c1164xm = this.K9OlLG;
                     if (z) {
                         qv1 qv1VarK9OlLG = sv1.K9OlLG();
                         qv1VarK9OlLG.whjgU();

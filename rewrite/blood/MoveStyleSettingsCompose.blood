@@ -1,0 +1,28 @@
+// Port target: com.tsuki.mai.MoveStyleSettingsCompose
+// Source: src\com\tsuki\mai\p006ui\MoveStyleSettingsCompose.java
+// Imports (17):
+//   android.app.Dialog
+//   android.content.Context
+//   android.graphics.Typeface
+//   android.graphics.drawable.GradientDrawable
+//   android.view.View
+//   android.widget.LinearLayout
+//   android.widget.TextView
+//   androidx.compose.p003ui.platform.AndroidCompositionLocals_androidKt
+//   support.SupportUhkhm3qdn_117c78
+//   support.SupportAawjf6fh_461551
+//   support.Support_67dc41
+//   support.SupportEtxmi_0ad8ed
+//   support.SupportInvoke_fa2edf
+//   support.SupportCgcjahsiim_3c7454
+//   support.SupportEzdzcv6_cbba2d
+//   p000.jEnp78SJ3y
+//   support.ViewClickListener_2b635c
+// Public methods (2):
+//   VjuiSz15
+//   renderSection
+
+namespace app.move_style_settings_compose
+
+// TODO: implement port of MoveStyleSettingsCompose
+pub fn placeholder() -> u64 { 0 }

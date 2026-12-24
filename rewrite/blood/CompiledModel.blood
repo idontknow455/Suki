@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.CompiledModel
+// Source: src\com\google\p005ai\edge\litert\CompiledModel.java
+// Imports (22):
+//   android.content.res.AssetManager
+//   java.util.ArrayList
+//   java.util.Arrays
+//   java.util.Collection
+//   java.util.Iterator
+//   java.util.LinkedHashMap
+//   java.util.List
+//   java.util.Map
+//   java.util.Set
+//   org.mozilla.javascript.Token
+//   p000.BVWVeKmIb
+//   p000.Da39ps
+//   p000.H6OWkXZ5h
+//   p000.L8WylxF6
+//   p000.LQieKsISC
+//   p000.P70L5
+//   p000.g29xUFQ
+//   support.NetworkCallback_011370
+//   p000.rFNUJbAal
+//   p000.vughN
+// Public methods (169):
+//   create
+//   nativeCreateFromAsset
+//   nativeCreateFromFile
+//   nativeCreateInputBuffer
+//   nativeCreateInputBuffers
+//   nativeCreateInputBuffersBySignature
+//   nativeCreateOutputBuffer
+//   nativeCreateOutputBuffers
+//   nativeCreateOutputBuffersBySignature
+//   nativeDestroy
+//   nativeGetInputBufferRequirements
+//   nativeGetInputTensorType
+//   nativeGetOutputBufferRequirements
+//   nativeGetOutputTensorType
+//   nativeRun
+//   nativeRunBySignature
+//   nativeRunBySignatureWithMap
+//   createInputBuffer
+//   createInputBuffers
+//   createOutputBuffer
+//   createOutputBuffers
+//   destroy
+//   getInputBufferRequirements
+//   getInputTensorType
+//   getOutputBufferRequirements
+//   getOutputTensorType
+//   run
+//   getCPU
+//   m7x2217bc0b
+//   getCpuOptions
+
+namespace app.compiled_model
+
+// TODO: implement port of CompiledModel
+pub fn placeholder() -> u64 { 0 }

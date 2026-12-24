@@ -1,0 +1,22 @@
+// Port target: com.tsuki.mai.OutOfContextTestingActivity
+// Source: src\com\google\android\gms\ads\OutOfContextTestingActivity.java
+// Imports (12):
+//   android.app.Activity
+//   android.content.Intent
+//   android.os.Bundle
+//   android.os.RemoteException
+//   android.widget.LinearLayout
+//   com.tsuki.mai.Suki_e1e1d3
+//   p000.BinderC0730nj
+//   p000.C0603k3
+//   p000.C0995t1
+//   p000.DURXKHJ
+//   p000.Pb4JcqXq
+//   p000.o60
+// Public methods (1):
+//   onCreate
+
+namespace app.out_of_context_testing_activity
+
+// TODO: implement port of OutOfContextTestingActivity
+pub fn placeholder() -> u64 { 0 }

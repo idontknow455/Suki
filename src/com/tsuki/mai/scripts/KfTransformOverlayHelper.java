@@ -15,10 +15,10 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-import p000.ixiNe;
-import p000.jAL4kp1Rj;
-import p000.xIoW1C;
-import p000.zv7qKb1;
+import support.SupportEquals_25b4e8;
+import support.SupportF6rokew_5b3fe0;
+import support.SupportEquals_867610;
+import support.SupportInvoke_f2e3f3;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class KfTransformOverlayHelper {
@@ -95,8 +95,8 @@ public final class KfTransformOverlayHelper {
     private static final float[] CORNER_Y = new float[4];
 
     public static void syncGlOverlayFromCompose(Object obj) {
-        if (obj != null && (obj instanceof zv7qKb1)) {
-            zv7qKb1 zv7qkb1 = (zv7qKb1) obj;
+        if (obj != null && (obj instanceof SupportInvoke_f2e3f3)) {
+            SupportInvoke_f2e3f3 zv7qkb1 = (SupportInvoke_f2e3f3) obj;
             Set<?> set = zv7qkb1.rj2oTU;
             String str = zv7qkb1.qLct9R1Ik;
             boolean z = zv7qkb1.K9OlLG;
@@ -105,12 +105,12 @@ public final class KfTransformOverlayHelper {
             Map<?, ?> map = zv7qkb1.j8bBm6Bc;
             Map<?, ?> map2 = zv7qkb1.Nz1TwXGk;
             LinkedHashMap linkedHashMap = zv7qkb1.nccOKIk2y;
-            xIoW1C xiow1c = zv7qkb1.ADIKda;
-            ixiNe ixine = zv7qkb1.IexGxNR;
+            SupportEquals_867610 xiow1c = zv7qkb1.ADIKda;
+            SupportEquals_25b4e8 ixine = zv7qkb1.IexGxNR;
             List<?> list = zv7qkb1.BeCsUfuE;
             List<?> list2 = zv7qkb1.VqSO4Lt;
             boolean z4 = zv7qkb1.jFnKp;
-            jAL4kp1Rj jal4kp1rj = zv7qkb1.JDp16;
+            SupportF6rokew_5b3fe0 jal4kp1rj = zv7qkb1.JDp16;
             Map<?, ?> map3 = zv7qkb1.HyZdy;
             long j = zv7qkb1.u7AVZt5;
             GlOverlaySnapshot glOverlaySnapshot = sGlSnapshot;
@@ -197,27 +197,27 @@ public final class KfTransformOverlayHelper {
         sRefInit = true;
         try {
             ClassLoader classLoader = KfTransformOverlayHelper.class.getClassLoader();
-            mMutableStateFactory = Class.forName("lpDEzQ097", false, classLoader).getMethod("Nz1TwXGk", Object.class);
-            Class<?> cls = Class.forName("V5wTnZ", false, classLoader);
+            mMutableStateFactory = Class.forName("SupportA05t2pmh_c9af92", false, classLoader).getMethod("Nz1TwXGk", Object.class);
+            Class<?> cls = Class.forName("SupportUgssdblux_75f6ef", false, classLoader);
             mStateGet = cls.getMethod("getValue", new Class[0]);
             mStateSet = cls.getMethod("setValue", Object.class);
-            mDrawScopeContext = Class.forName("GH189hEdB", false, classLoader).getMethod("krCyMP", new Class[0]);
+            mDrawScopeContext = Class.forName("Support_9a0988", false, classLoader).getMethod("krCyMP", new Class[0]);
             mDrawContextCanvas = Class.forName("un0", false, classLoader).getMethod("rGxYDgGQl", new Class[0]);
             fAndroidCanvas = Class.forName("YU2hfiI", false, classLoader).getField("f6rOkeW");
-            fOffsetPacked = Class.forName("GXIrryl0", false, classLoader).getField("f6rOkeW");
-            fLayerContent = Class.forName("wrznDVW", false, classLoader).getField("ul9uLJUM");
-            cShapeContent = Class.forName("dqe5KkZ", false, classLoader);
+            fOffsetPacked = Class.forName("SupportAawjf6fh_8e9b58", false, classLoader).getField("f6rOkeW");
+            fLayerContent = Class.forName("SupportWhjgu_4e0584", false, classLoader).getField("ul9uLJUM");
+            cShapeContent = Class.forName("SupportF6rokew_965d9a", false, classLoader);
             fShapeType = cShapeContent.getField("f6rOkeW");
             fShapeWidth = cShapeContent.getField("l844Z");
             fShapeHeight = cShapeContent.getField("UgSSdblux");
             fShapeCornerRadius = cShapeContent.getField("HFMOOd6dn");
             fShapePointCount = cShapeContent.getField("pCMOplmOO");
             fShapeInnerRatio = cShapeContent.getField("ADIKda");
-            fActiveGlRenderer = Class.forName("YsU7tp", false, classLoader).getField("f6rOkeW");
-            fGlRendererYh = Class.forName("qcMlACWN", false, classLoader).getField("wZgCypW");
-            fYhRequester = Class.forName("Yh9SB1", false, classLoader).getField("ezDzCv6");
-            mRequestRender = Class.forName("tw5kSC8X", false, classLoader).getMethod("ul9uLJUM", new Class[0]);
-            Class<?> cls2 = Class.forName("zv7qKb1", false, classLoader);
+            fActiveGlRenderer = Class.forName("SupportF6rokew_fff4ac", false, classLoader).getField("f6rOkeW");
+            fGlRendererYh = Class.forName("ViewImpl_80df23", false, classLoader).getField("wZgCypW");
+            fYhRequester = Class.forName("SupportEtxmi_6b479a", false, classLoader).getField("ezDzCv6");
+            mRequestRender = Class.forName("SupportF6rokew_eb63ca", false, classLoader).getMethod("ul9uLJUM", new Class[0]);
+            Class<?> cls2 = Class.forName("SupportInvoke_f2e3f3", false, classLoader);
             fZvComp = cls2.getField("ADIKda");
             fZvShowNulls = cls2.getField("wZgCypW");
             fZvShowBoxes = cls2.getField("K9OlLG");

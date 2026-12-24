@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.ColorProto
+// Source: src\com\google\mediapipe\util\proto\ColorProto.java
+// Imports (22):
+//   com.google.protobuf.V1u4irID
+//   java.io.InputStream
+//   java.nio.ByteBuffer
+//   java.util.Collections
+//   java.util.Map
+//   p000.G07r1S
+//   p000.Hbh8MYh
+//   p000.JXUfVj
+//   p000.K6SP5uRv
+//   p000.KZyfnzK
+//   p000.MKhzAcm
+//   p000.OHcOk
+//   p000.Pya3MTG
+//   p000.Tvb8DEyK
+//   p000.fYtANAXOh
+//   p000.gKV7BFuV
+//   support.NetworkCallback_dd8298
+//   p000.iCCvwEy
+//   p000.mm4JTE
+//   p000.ocRHAsFW
+// Public methods (76):
+//   registerAllExtensions
+//   clearB
+//   clearG
+//   clearR
+//   getDefaultInstance
+//   newBuilder
+//   parseDelimitedFrom
+//   parseFrom
+//   parser
+//   setB
+//   setG
+//   setR
+//   dynamicMethod
+//   getB
+//   getG
+//   getR
+//   hasB
+//   hasG
+//   hasR
+//   clearB
+//   clearG
+//   clearR
+//   getB
+//   getG
+//   getR
+//   hasB
+//   hasG
+//   hasR
+//   setB
+//   setG
+
+namespace app.color_proto
+
+// TODO: implement port of ColorProto
+pub fn placeholder() -> u64 { 0 }

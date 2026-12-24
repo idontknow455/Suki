@@ -1,0 +1,36 @@
+// Port target: com.tsuki.mai.ProxyBillingActivity
+// Source: src\com\android\billingclient\api\ProxyBillingActivity.java
+// Imports (25):
+//   android.app.Activity
+//   android.app.ActivityOptions
+//   android.app.PendingIntent
+//   android.content.Context
+//   android.content.Intent
+//   android.content.IntentFilter
+//   android.content.IntentSender
+//   android.content.pm.PackageManager
+//   android.os.Build
+//   android.os.Bundle
+//   android.os.ResultReceiver
+//   android.util.Log
+//   org.mozilla.javascript.Token
+//   p000.AbstractC1163xl
+//   p000.BemFWjc
+//   support.RunnableTask_1abf78
+//   p000.SPynTFN
+//   p000.fd0
+//   p000.j00
+//   p000.mu1
+// Public methods (7):
+//   f6rOkeW
+//   ezDzCv6
+//   onActivityResult
+//   onCreate
+//   onDestroy
+//   onSaveInstanceState
+//   whjgU
+
+namespace app.proxy_billing_activity
+
+// TODO: implement port of ProxyBillingActivity
+pub fn placeholder() -> u64 { 0 }

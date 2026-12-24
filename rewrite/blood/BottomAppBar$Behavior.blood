@@ -1,0 +1,14 @@
+// Port target: com.tsuki.mai.BottomAppBar$Behavior
+// Source: src\com\google\android\material\bottomappbar\BottomAppBar$Behavior.java
+// Imports (4):
+//   android.content.Context
+//   android.graphics.Rect
+//   android.util.AttributeSet
+//   com.google.android.material.behavior.HideBottomViewOnScrollBehavior
+// Public methods (0):
+
+
+namespace app.bottom_app_bar$_behavior
+
+// TODO: implement port of BottomAppBar$Behavior
+pub fn placeholder() -> u64 { 0 }

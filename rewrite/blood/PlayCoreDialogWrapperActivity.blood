@@ -1,0 +1,18 @@
+// Port target: com.tsuki.mai.PlayCoreDialogWrapperActivity
+// Source: src\com\google\android\play\core\common\PlayCoreDialogWrapperActivity.java
+// Imports (6):
+//   android.app.Activity
+//   android.app.PendingIntent
+//   android.content.Intent
+//   android.content.IntentSender
+//   android.os.Bundle
+//   android.os.ResultReceiver
+// Public methods (3):
+//   onActivityResult
+//   onCreate
+//   onSaveInstanceState
+
+namespace app.play_core_dialog_wrapper_activity
+
+// TODO: implement port of PlayCoreDialogWrapperActivity
+pub fn placeholder() -> u64 { 0 }

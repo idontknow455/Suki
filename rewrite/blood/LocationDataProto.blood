@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.LocationDataProto
+// Source: src\com\google\mediapipe\formats\proto\LocationDataProto.java
+// Imports (24):
+//   com.google.mediapipe.formats.annotation.proto.RasterizationProto
+//   com.google.protobuf.V1u4irID
+//   java.io.InputStream
+//   java.nio.ByteBuffer
+//   java.util.Collections
+//   java.util.List
+//   p000.G07r1S
+//   p000.GfFprWvyJ
+//   p000.JXUfVj
+//   p000.K6SP5uRv
+//   p000.KKZpE3
+//   p000.KZyfnzK
+//   p000.MKhzAcm
+//   p000.OHcOk
+//   p000.Pya3MTG
+//   p000.bJD8g
+//   p000.fYtANAXOh
+//   p000.iCCvwEy
+//   p000.mm4JTE
+//   p000.ocRHAsFW
+// Public methods (281):
+//   registerAllExtensions
+//   addAllRelativeKeypoints
+//   addRelativeKeypoints
+//   clearBoundingBox
+//   clearFormat
+//   clearMask
+//   clearRelativeBoundingBox
+//   clearRelativeKeypoints
+//   getDefaultInstance
+//   mergeBoundingBox
+//   mergeMask
+//   mergeRelativeBoundingBox
+//   newBuilder
+//   parseDelimitedFrom
+//   parseFrom
+//   parser
+//   removeRelativeKeypoints
+//   setBoundingBox
+//   setFormat
+//   setMask
+//   setRelativeBoundingBox
+//   setRelativeKeypoints
+//   dynamicMethod
+//   getBoundingBox
+//   getFormat
+//   getMask
+//   getRelativeBoundingBox
+//   getRelativeKeypoints
+//   getRelativeKeypointsCount
+//   getRelativeKeypointsList
+
+namespace app.location_data_proto
+
+// TODO: implement port of LocationDataProto
+pub fn placeholder() -> u64 { 0 }

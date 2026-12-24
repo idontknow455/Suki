@@ -1,0 +1,53 @@
+// Port target: com.tsuki.mai.CalculatorOptionsProto
+// Source: src\com\google\mediapipe\proto\CalculatorOptionsProto.java
+// Imports (18):
+//   com.google.protobuf.Suki_930144
+//   com.google.protobuf.Suki_32756f
+//   com.google.protobuf.V1u4irID
+//   java.io.InputStream
+//   java.nio.ByteBuffer
+//   p000.JXUfVj
+//   p000.K6SP5uRv
+//   p000.KZyfnzK
+//   p000.MKhzAcm
+//   p000.OHcOk
+//   p000.PckWl
+//   p000.Pya3MTG
+//   p000.fYtANAXOh
+//   p000.iCCvwEy
+//   p000.mm4JTE
+//   p000.ocRHAsFW
+//   p000.u4mgNn
+//   p000.xd5R7wH
+// Public methods (26):
+//   registerAllExtensions
+//   clearMergeFields
+//   getDefaultInstance
+//   newBuilder
+//   parseDelimitedFrom
+//   parseFrom
+//   parser
+//   setMergeFields
+//   dynamicMethod
+//   getMergeFields
+//   hasMergeFields
+//   clearMergeFields
+//   getMergeFields
+//   hasMergeFields
+//   setMergeFields
+//   newBuilder
+//   parseDelimitedFrom
+//   parseFrom
+//   parseFrom
+//   parseFrom
+//   parseFrom
+//   parseFrom
+//   parseFrom
+//   parseFrom
+//   parseFrom
+//   parseFrom
+
+namespace app.calculator_options_proto
+
+// TODO: implement port of CalculatorOptionsProto
+pub fn placeholder() -> u64 { 0 }

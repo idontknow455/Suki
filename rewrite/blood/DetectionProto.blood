@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.DetectionProto
+// Source: src\com\google\mediapipe\formats\proto\DetectionProto.java
+// Imports (24):
+//   com.google.protobuf.V1u4irID
+//   java.io.InputStream
+//   java.nio.ByteBuffer
+//   java.util.Collections
+//   java.util.List
+//   p000.G07r1S
+//   p000.JXUfVj
+//   p000.K6SP5uRv
+//   p000.KZyfnzK
+//   p000.MKhzAcm
+//   p000.OHcOk
+//   p000.Pya3MTG
+//   p000.SSVn6U
+//   p000.WA6ok9
+//   p000.bJD8g
+//   p000.cfsmx7
+//   p000.fYtANAXOh
+//   p000.iCCvwEy
+//   p000.mm4JTE
+//   p000.ocRHAsFW
+// Public methods (225):
+//   registerAllExtensions
+//   addAllAssociatedDetections
+//   addAllDisplayName
+//   addAllLabel
+//   addAllLabelId
+//   addAllScore
+//   addAssociatedDetections
+//   addDisplayName
+//   addDisplayNameBytes
+//   addLabel
+//   addLabelBytes
+//   addLabelId
+//   addScore
+//   clearAssociatedDetections
+//   clearDetectionId
+//   clearDisplayName
+//   clearFeatureTag
+//   clearLabel
+//   clearLabelId
+//   clearLocationData
+//   clearScore
+//   clearTimestampUsec
+//   clearTrackId
+//   getDefaultInstance
+//   mergeLocationData
+//   newBuilder
+//   parseDelimitedFrom
+//   parseFrom
+//   parser
+//   removeAssociatedDetections
+
+namespace app.detection_proto
+
+// TODO: implement port of DetectionProto
+pub fn placeholder() -> u64 { 0 }

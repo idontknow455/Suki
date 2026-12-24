@@ -1,0 +1,13 @@
+// Port target: com.tsuki.mai.NativeIdentity
+// Source: src\com\tsuki\mai\core\nativeverify\NativeIdentity.java
+// Imports (2):
+//   android.content.Context
+//   support.SupportEquals_de7c31
+// Public methods (2):
+//   ezDzCv6
+//   f6rOkeW
+
+namespace app.native_identity
+
+// TODO: implement port of NativeIdentity
+pub fn placeholder() -> u64 { 0 }

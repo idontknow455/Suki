@@ -1,0 +1,13 @@
+// Port target: com.tsuki.mai.ModelResourcesCache
+// Source: src\com\google\mediapipe\tasks\core\ModelResourcesCache.java
+// Imports (1):
+//   java.util.concurrent.atomic.AtomicBoolean
+// Public methods (3):
+//   getNativeHandle
+//   isHandleValid
+//   release
+
+namespace app.model_resources_cache
+
+// TODO: implement port of ModelResourcesCache
+pub fn placeholder() -> u64 { 0 }

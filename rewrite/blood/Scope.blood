@@ -1,0 +1,20 @@
+// Port target: com.tsuki.mai.Scope
+// Source: src\com\google\android\gms\common\api\Scope.java
+// Imports (7):
+//   android.os.Parcel
+//   android.os.Parcelable
+//   com.google.android.gms.common.internal.ReflectedParcelable
+//   p000.C0362di
+//   p000.Nah0nt
+//   support.SupportAawjf6fh_8b5e3d
+//   p000.vxl0oNhg
+// Public methods (4):
+//   equals
+//   hashCode
+//   toString
+//   writeToParcel
+
+namespace app.scope
+
+// TODO: implement port of Scope
+pub fn placeholder() -> u64 { 0 }

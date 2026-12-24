@@ -1,0 +1,14 @@
+// Port target: com.tsuki.mai.GraphGlSyncToken
+// Source: src\com\google\mediapipe\framework\GraphGlSyncToken.java
+// Imports (0):
+
+// Public methods (4):
+//   nativeToken
+//   release
+//   waitOnCpu
+//   waitOnGpu
+
+namespace app.graph_gl_sync_token
+
+// TODO: implement port of GraphGlSyncToken
+pub fn placeholder() -> u64 { 0 }

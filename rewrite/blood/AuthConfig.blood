@@ -1,0 +1,12 @@
+// Port target: com.tsuki.mai.AuthConfig
+// Source: src\com\tsuki\mai\auth\AuthConfig.java
+// Imports (1):
+//   android.content.Context
+// Public methods (2):
+//   getWorkerBaseUrl
+//   getFallbackBotUsername
+
+namespace app.auth_config
+
+// TODO: implement port of AuthConfig
+pub fn placeholder() -> u64 { 0 }

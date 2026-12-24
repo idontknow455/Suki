@@ -1,0 +1,15 @@
+// Port target: com.tsuki.mai.Suki_64871b
+// Source: src\com\google\android\material\floatingactionbutton\Suki_64871b.java
+// Imports (5):
+//   android.content.Context
+//   android.content.res.TypedArray
+//   android.util.AttributeSet
+//   p000.XrnpDMR1C
+//   p000.b22
+// Public methods (0):
+
+
+namespace app.suki_64871b
+
+// TODO: implement port of Suki_64871b
+pub fn placeholder() -> u64 { 0 }

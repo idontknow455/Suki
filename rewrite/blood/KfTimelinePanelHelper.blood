@@ -1,0 +1,44 @@
+// Port target: com.tsuki.mai.KfTimelinePanelHelper
+// Source: src\com\tsuki\mai\scripts\KfTimelinePanelHelper.java
+// Imports (27):
+//   android.app.Activity
+//   android.content.res.Resources
+//   android.graphics.Canvas
+//   android.graphics.DashPathEffect
+//   android.graphics.Paint
+//   android.graphics.Path
+//   android.graphics.RectF
+//   android.graphics.Typeface
+//   android.os.Handler
+//   android.os.Looper
+//   android.os.SystemClock
+//   android.util.DisplayMetrics
+//   android.util.TypedValue
+//   android.view.Choreographer
+//   android.view.View
+//   android.view.Window
+//   com.tsuki.mai.p006ui.TsukiUiKit
+//   java.lang.ref.WeakReference
+//   java.lang.reflect.Field
+//   java.lang.reflect.Method
+// Public methods (15):
+//   compare
+//   run
+//   doFrame
+//   doFrame
+//   recordColumnBounds
+//   updatePickWhipAutoScroll
+//   stopPickWhipAutoScroll
+//   ensureReflection
+//   ensurePaints
+//   getEffectiveBottom
+//   applyRangeToY
+//   activateSwitchDrag
+//   cancelSwitchDrag
+//   onViewportPointerEvent
+//   drawPickWhipOverlay
+
+namespace app.kf_timeline_panel_helper
+
+// TODO: implement port of KfTimelinePanelHelper
+pub fn placeholder() -> u64 { 0 }

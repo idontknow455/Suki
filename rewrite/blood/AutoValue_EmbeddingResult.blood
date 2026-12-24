@@ -1,0 +1,18 @@
+// Port target: com.tsuki.mai.AutoValue_EmbeddingResult
+// Source: src\com\google\mediapipe\tasks\components\containers\AutoValue_EmbeddingResult.java
+// Imports (4):
+//   java.util.List
+//   java.util.Optional
+//   support.NetworkCallback_dd8298
+//   support.SupportAawjf6fh_94613f
+// Public methods (5):
+//   embeddings
+//   equals
+//   hashCode
+//   timestampMs
+//   toString
+
+namespace app.auto_value__embedding_result
+
+// TODO: implement port of AutoValue_EmbeddingResult
+pub fn placeholder() -> u64 { 0 }

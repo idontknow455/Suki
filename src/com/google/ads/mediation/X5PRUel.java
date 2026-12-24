@@ -15,11 +15,11 @@ import p000.s90;
 import p000.u0UCnMtVZ;
 
 /* JADX INFO: loaded from: classes2.dex */
-public final class X5PRUel extends JeXLXLO {
+public final class SupportEzdzcv6_eee0ac extends JeXLXLO {
     public final MCtRct ETXmI;
     public final AbstractAdViewAdapter QVd7WzeM;
 
-    public X5PRUel(AbstractAdViewAdapter abstractAdViewAdapter, MCtRct mCtRct) {
+    public SupportEzdzcv6_eee0ac(AbstractAdViewAdapter abstractAdViewAdapter, MCtRct mCtRct) {
         this.QVd7WzeM = abstractAdViewAdapter;
         this.ETXmI = mCtRct;
     }

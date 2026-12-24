@@ -1,7 +1,7 @@
 package com.google.p005ai.edge.litert;
 
 import android.os.Build;
-import p000.FrFCZD;
+import support.SupportA05t2pmh_43dce3;
 import p000.T2AXuk0;
 
 /* JADX INFO: loaded from: classes.dex */
@@ -58,14 +58,14 @@ public interface NpuCompatibilityChecker {
             }
             String str2 = Build.SOC_MANUFACTURER;
             str2.getClass();
-            String string = FrFCZD.KGq6Kc274(str2).toString();
+            String string = SupportA05t2pmh_43dce3.KGq6Kc274(str2).toString();
             String str3 = Build.SOC_MODEL;
             str3.getClass();
-            String string2 = FrFCZD.KGq6Kc274(str3).toString();
+            String string2 = SupportA05t2pmh_43dce3.KGq6Kc274(str3).toString();
             String str4 = Build.HARDWARE;
-            if (!"Google".equalsIgnoreCase(string) && !FrFCZD.UhKhm3qDn(string2, "Tensor", true)) {
+            if (!"Google".equalsIgnoreCase(string) && !SupportA05t2pmh_43dce3.UhKhm3qDn(string2, "Tensor", true)) {
                 str4.getClass();
-                if (!FrFCZD.UhKhm3qDn(str4, "tensor", true)) {
+                if (!SupportA05t2pmh_43dce3.UhKhm3qDn(str4, "tensor", true)) {
                     return false;
                 }
             }
@@ -79,7 +79,7 @@ public interface NpuCompatibilityChecker {
             }
             String str = Build.SOC_MANUFACTURER;
             str.getClass();
-            String string = FrFCZD.KGq6Kc274(str).toString();
+            String string = SupportA05t2pmh_43dce3.KGq6Kc274(str).toString();
             return "Mediatek".equalsIgnoreCase(string) || "MTK".equalsIgnoreCase(string);
         }
 
@@ -90,7 +90,7 @@ public interface NpuCompatibilityChecker {
             }
             String str = Build.SOC_MANUFACTURER;
             str.getClass();
-            String string = FrFCZD.KGq6Kc274(str).toString();
+            String string = SupportA05t2pmh_43dce3.KGq6Kc274(str).toString();
             return "Qualcomm".equalsIgnoreCase(string) || "QTI".equalsIgnoreCase(string);
         }
 
@@ -101,7 +101,7 @@ public interface NpuCompatibilityChecker {
             }
             String str = Build.SOC_MANUFACTURER;
             str.getClass();
-            String string = FrFCZD.KGq6Kc274(str).toString();
+            String string = SupportA05t2pmh_43dce3.KGq6Kc274(str).toString();
             string.getClass();
             return T2AXuk0.DeqBrqJkz(0, 0, 7, string, "Samsung", true) || "Exynos".equalsIgnoreCase(string);
         }

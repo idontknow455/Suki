@@ -1,0 +1,29 @@
+// Port target: com.tsuki.mai.AssetCache
+// Source: src\com\google\mediapipe\framework\AssetCache.java
+// Imports (13):
+//   android.content.Context
+//   android.content.pm.PackageManager
+//   android.content.res.AssetManager
+//   android.text.TextUtils
+//   java.io.File
+//   java.io.FileOutputStream
+//   java.io.IOException
+//   java.io.InputStream
+//   java.util.logging.Level
+//   javax.annotation.Nullable
+//   p000.VNma8S
+//   p000.jEN8HHPr9
+//   p000.w0AmcI
+// Public methods (7):
+//   create
+//   getAssetCache
+//   purgeCache
+//   getAbsolutePathFromAsset
+//   getAvailableAssets
+//   getDefaultMediaPipeCacheDir
+//   loadAllAssets
+
+namespace app.asset_cache
+
+// TODO: implement port of AssetCache
+pub fn placeholder() -> u64 { 0 }

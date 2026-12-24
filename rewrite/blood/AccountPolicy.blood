@@ -1,0 +1,23 @@
+// Port target: com.tsuki.mai.AccountPolicy
+// Source: src\com\tsuki\mai\auth\AccountPolicy.java
+// Imports (6):
+//   java.time.Instant
+//   java.util.ArrayList
+//   java.util.Collections
+//   java.util.List
+//   org.json.JSONArray
+//   org.json.JSONObject
+// Public methods (8):
+//   fromJson
+//   localOffline
+//   localBannedFallback
+//   isBannedOrSuspended
+//   getGateState
+//   isVerifiedForApp
+//   isFeatureAllowed
+//   getDisplayMessage
+
+namespace app.account_policy
+
+// TODO: implement port of AccountPolicy
+pub fn placeholder() -> u64 { 0 }

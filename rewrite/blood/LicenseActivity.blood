@@ -1,0 +1,21 @@
+// Port target: com.tsuki.mai.LicenseActivity
+// Source: src\com\pairip\licensecheck\LicenseActivity.java
+// Imports (8):
+//   android.app.Activity
+//   android.app.ActivityManager
+//   android.app.ActivityOptions
+//   android.app.AlertDialog
+//   android.app.PendingIntent
+//   android.content.DialogInterface
+//   android.os.Build
+//   android.util.Log
+// Public methods (4):
+//   onStart
+//   run
+//   run
+//   onClick
+
+namespace app.license_activity
+
+// TODO: implement port of LicenseActivity
+pub fn placeholder() -> u64 { 0 }

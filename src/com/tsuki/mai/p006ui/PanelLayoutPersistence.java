@@ -9,11 +9,11 @@ import android.util.DisplayMetrics;
 import java.util.Collections;
 import java.util.Map;
 import java.util.WeakHashMap;
-import p000.SpeIa36AK;
-import p000.YEM40JkT;
-import p000.bqjV57Y;
-import p000.f3UpLYpsfx;
-import p000.varqfz4;
+import support.SupportCgcjahsiim_3c7454;
+import support.SupportCgcjahsiim_c76828;
+import support.Support_17ea2d;
+import support.ViewClickListener_7c92b1;
+import support.SupportF6rokew_8629ba;
 import p000.zoc2E;
 
 /* JADX INFO: loaded from: classes3.dex */
@@ -29,7 +29,7 @@ public final class PanelLayoutPersistence {
         Resources resources;
         Configuration configuration;
         try {
-            return varqfz4.f6rOkeW();
+            return SupportF6rokew_8629ba.f6rOkeW();
         } catch (Throwable unused) {
             try {
                 Context contextUHRdfFZU = UHRdfFZU();
@@ -42,7 +42,7 @@ public final class PanelLayoutPersistence {
 
     public static Context UHRdfFZU() {
         try {
-            Activity activityGKq38MfC = f3UpLYpsfx.GKq38MfC();
+            Activity activityGKq38MfC = ViewClickListener_7c92b1.GKq38MfC();
             if (activityGKq38MfC != null) {
                 return activityGKq38MfC;
             }
@@ -125,14 +125,14 @@ public final class PanelLayoutPersistence {
         if (f <= 0.0f || Math.abs(f) > Float.MAX_VALUE) {
             return null;
         }
-        return new zoc2E(YEM40JkT.gF9zmS4(f, 250.0f, 640.0f));
+        return new zoc2E(SupportCgcjahsiim_c76828.gF9zmS4(f, 250.0f, 640.0f));
     }
 
     public static final void saveLandscapeRightWidthDp(float f) {
         if (Math.abs(f) > Float.MAX_VALUE || f <= 0.0f) {
             return;
         }
-        float fGF9zmS4 = YEM40JkT.gF9zmS4(f, 250.0f, 640.0f);
+        float fGF9zmS4 = SupportCgcjahsiim_c76828.gF9zmS4(f, 250.0f, 640.0f);
         CGCJaHsiIM = fGF9zmS4;
         GNJJJSAf = true;
         gF9zmS4("tsuki_panel_land_right_width_dp", fGF9zmS4);
@@ -158,7 +158,7 @@ public final class PanelLayoutPersistence {
     }
 
     /* JADX WARN: Code duplicated, block: B:43:0x0095  */
-    public static final void syncPreviewHeight(bqjV57Y bqjv57y) {
+    public static final void syncPreviewHeight(Support_17ea2d bqjv57y) {
         int i;
         int i2;
         int i3;
@@ -205,7 +205,7 @@ public final class PanelLayoutPersistence {
             if (f3 < f4) {
                 f3 = f4;
             }
-            int iDPcYq08IPM = SpeIa36AK.DPcYq08IPM(YEM40JkT.gF9zmS4(f, f2, f3) * fVjuiSz15);
+            int iDPcYq08IPM = SupportCgcjahsiim_3c7454.DPcYq08IPM(SupportCgcjahsiim_c76828.gF9zmS4(f, f2, f3) * fVjuiSz15);
             if (iDPcYq08IPM < 1) {
                 iDPcYq08IPM = 1;
             }

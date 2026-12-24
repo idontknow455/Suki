@@ -1,0 +1,44 @@
+// Port target: com.tsuki.mai.AbstractAdViewAdapter
+// Source: src\com\google\ads\mediation\AbstractAdViewAdapter.java
+// Imports (52):
+//   android.content.Context
+//   android.os.Bundle
+//   android.os.RemoteException
+//   android.view.View
+//   com.google.android.gms.ads.mediation.MediationBannerAdapter
+//   com.google.android.gms.ads.mediation.MediationInterstitialAdapter
+//   com.google.android.gms.ads.mediation.MediationNativeAdapter
+//   java.util.ArrayList
+//   java.util.HashMap
+//   java.util.HashSet
+//   java.util.Iterator
+//   java.util.Set
+//   p000.AbstractC0752o4
+//   p000.AbstractC1006tc
+//   p000.AbstractC1192yd
+//   p000.B85RScQ1
+//   p000.BinderC0616kg
+//   p000.BinderC0653lg
+//   p000.BinderC0690mg
+//   p000.C0011a5
+// Public methods (15):
+//   buildAdRequest
+//   buildExtrasBundle
+//   getAdUnitId
+//   getBannerView
+//   getInterstitialAd
+//   getVideoController
+//   newAdLoader
+//   onDestroy
+//   onImmersiveModeUpdated
+//   onPause
+//   onResume
+//   requestBannerAd
+//   requestInterstitialAd
+//   requestNativeAd
+//   showInterstitial
+
+namespace app.abstract_ad_view_adapter
+
+// TODO: implement port of AbstractAdViewAdapter
+pub fn placeholder() -> u64 { 0 }

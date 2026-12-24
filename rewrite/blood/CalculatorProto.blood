@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.CalculatorProto
+// Source: src\com\google\mediapipe\proto\CalculatorProto.java
+// Imports (29):
+//   com.google.protobuf.Suki_ed36a1
+//   com.google.protobuf.V1u4irID
+//   java.io.InputStream
+//   java.nio.ByteBuffer
+//   java.util.Collections
+//   java.util.List
+//   p000.G07r1S
+//   p000.GfFprWvyJ
+//   p000.JXUfVj
+//   p000.K6SP5uRv
+//   p000.KKZpE3
+//   p000.KZyfnzK
+//   p000.MKhzAcm
+//   p000.OHcOk
+//   p000.Oh1kh
+//   p000.Pya3MTG
+//   p000.WA6ok9
+//   p000.bJD8g
+//   p000.cfsmx7
+//   p000.fYtANAXOh
+// Public methods (927):
+//   registerAllExtensions
+//   addAllExecutor
+//   addAllGraphOptions
+//   addAllInputSidePacket
+//   addAllInputStream
+//   addAllNode
+//   addAllOutputSidePacket
+//   addAllOutputStream
+//   addAllPacketFactory
+//   addAllPacketGenerator
+//   addAllStatusHandler
+//   addExecutor
+//   addGraphOptions
+//   addInputSidePacket
+//   addInputSidePacketBytes
+//   addInputStream
+//   addInputStreamBytes
+//   addNode
+//   addOutputSidePacket
+//   addOutputSidePacketBytes
+//   addOutputStream
+//   addOutputStreamBytes
+//   addPacketFactory
+//   addPacketGenerator
+//   addStatusHandler
+//   clearExecutor
+//   clearGraphOptions
+//   clearInputSidePacket
+//   clearInputStream
+//   clearInputStreamHandler
+
+namespace app.calculator_proto
+
+// TODO: implement port of CalculatorProto
+pub fn placeholder() -> u64 { 0 }

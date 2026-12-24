@@ -1,7 +1,7 @@
 package com.google.mediapipe.framework.image;
 
 import java.nio.ByteBuffer;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.lwH0w;
 
 /* JADX INFO: loaded from: classes2.dex */
@@ -11,7 +11,7 @@ final class AutoValue_ByteBufferExtractor_Result extends ByteBufferExtractor.Res
 
     public AutoValue_ByteBufferExtractor_Result(ByteBuffer byteBuffer, int i) {
         if (byteBuffer == null) {
-            hLre3N.HFMOOd6dn("Null buffer");
+            NetworkCallback_dd8298.HFMOOd6dn("Null buffer");
             throw null;
         }
         this.buffer = byteBuffer;

@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.KfScriptApi
+// Source: src\com\tsuki\mai\scripts\KfScriptApi.java
+// Imports (29):
+//   android.app.Activity
+//   android.graphics.Bitmap
+//   android.graphics.BitmapFactory
+//   android.media.Image
+//   android.media.MediaCodec
+//   android.media.MediaCrypto
+//   android.media.MediaExtractor
+//   android.media.MediaFormat
+//   android.media.MediaMetadataRetriever
+//   android.net.Uri
+//   android.view.Surface
+//   java.io.File
+//   java.io.FileOutputStream
+//   java.nio.ByteBuffer
+//   java.util.ArrayList
+//   java.util.Arrays
+//   java.util.Comparator
+//   java.util.Iterator
+//   java.util.LinkedHashMap
+//   java.util.List
+// Public methods (73):
+//   buildKf
+//   invoke
+//   invoke
+//   invoke
+//   invoke
+//   invoke
+//   invoke
+//   invoke
+//   invoke
+//   invoke
+//   invoke
+//   invoke
+//   invoke
+//   invoke
+//   invoke
+//   invoke
+//   invoke
+//   invoke
+//   invoke
+//   invoke
+//   invoke
+//   invoke
+//   invoke
+//   invoke
+//   invoke
+//   invoke
+//   invoke
+//   invoke
+//   invoke
+//   invoke
+
+namespace app.kf_script_api
+
+// TODO: implement port of KfScriptApi
+pub fn placeholder() -> u64 { 0 }

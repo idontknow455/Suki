@@ -26,7 +26,7 @@ import p000.c6VIEU;
 import p000.cfsmx7;
 import p000.fYtANAXOh;
 import p000.gKV7BFuV;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.iCCvwEy;
 import p000.mm4JTE;
 import p000.ocRHAsFW;
@@ -268,7 +268,7 @@ public final class TensorsToSegmentationCalculatorOptionsProto {
                 case 1:
                     return null;
                 case 2:
-                    return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0001\u0003\u0000\u0001\u0001\u0003\u0003\u0001\u0000\u0000\u0001ဉ\u0000\u00022\u0003ဉ\u0001", new Object[]{"bitField0_", "segmenterOptions_", "labelItems_", LabelItemsDefaultEntryHolder.defaultEntry, "confidenceMaskOptions_"});
+                    return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0001\u0003\u0000\u0001\u0001\u0003\u0003\u0001\u0000\u0000\u0001痼噂u0000\u00022\u0003痼噂u0001", new Object[]{"bitField0_", "segmenterOptions_", "labelItems_", LabelItemsDefaultEntryHolder.defaultEntry, "confidenceMaskOptions_"});
                 case 3:
                     return new TensorsToSegmentationCalculatorOptions();
                 case 4:
@@ -338,7 +338,7 @@ public final class TensorsToSegmentationCalculatorOptionsProto {
             if (gkv7bfuvInternalGetLabelItems.containsKey(Long.valueOf(j))) {
                 return (LabelMapProto.LabelMapItem) gkv7bfuvInternalGetLabelItems.get(Long.valueOf(j));
             }
-            hLre3N.whjgU();
+            NetworkCallback_dd8298.whjgU();
             return null;
         }
 
@@ -476,7 +476,7 @@ public final class TensorsToSegmentationCalculatorOptionsProto {
                     case 1:
                         return null;
                     case 2:
-                        return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0001\u0003\u0000\u0001\u0001\u0003\u0003\u0000\u0001\u0000\u0001'\u0002ဇ\u0000\u0003᠌\u0001", new Object[]{"bitField0_", "outputChannels_", "pack4_", "outputFormat_", OutputFormat.internalGetVerifier()});
+                        return V1u4irID.newMessageInfo(DEFAULT_INSTANCE, "\u0001\u0003\u0000\u0001\u0001\u0003\u0003\u0000\u0001\u0000\u0001'\u0002痼Ⅸu0000\u0003癶圭u0001", new Object[]{"bitField0_", "outputChannels_", "pack4_", "outputFormat_", OutputFormat.internalGetVerifier()});
                     case 3:
                         return new ConfidenceMaskOptions();
                     case 4:
@@ -952,7 +952,7 @@ public final class TensorsToSegmentationCalculatorOptionsProto {
                 if (labelItemsMap.containsKey(Long.valueOf(j))) {
                     return labelItemsMap.get(Long.valueOf(j));
                 }
-                hLre3N.whjgU();
+                NetworkCallback_dd8298.whjgU();
                 return null;
             }
 

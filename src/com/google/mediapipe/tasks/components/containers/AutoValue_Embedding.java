@@ -2,8 +2,8 @@ package com.google.mediapipe.tasks.components.containers;
 
 import java.util.Arrays;
 import java.util.Optional;
-import p000.hLre3N;
-import p000.v9PYFr2V;
+import support.NetworkCallback_dd8298;
+import support.SupportAawjf6fh_94613f;
 
 /* JADX INFO: loaded from: classes2.dex */
 final class AutoValue_Embedding extends Embedding {
@@ -14,12 +14,12 @@ final class AutoValue_Embedding extends Embedding {
 
     public AutoValue_Embedding(float[] fArr, byte[] bArr, int i, Optional<String> optional) {
         if (fArr == null) {
-            hLre3N.HFMOOd6dn("Null floatEmbedding");
+            NetworkCallback_dd8298.HFMOOd6dn("Null floatEmbedding");
             throw null;
         }
         this.floatEmbedding = fArr;
         if (bArr == null) {
-            hLre3N.HFMOOd6dn("Null quantizedEmbedding");
+            NetworkCallback_dd8298.HFMOOd6dn("Null quantizedEmbedding");
             throw null;
         }
         this.quantizedEmbedding = bArr;
@@ -27,7 +27,7 @@ final class AutoValue_Embedding extends Embedding {
         if (optional != null) {
             this.headName = optional;
         } else {
-            hLre3N.HFMOOd6dn("Null headName");
+            NetworkCallback_dd8298.HFMOOd6dn("Null headName");
             throw null;
         }
     }
@@ -80,6 +80,6 @@ final class AutoValue_Embedding extends Embedding {
         sb.append(", headIndex=");
         sb.append(this.headIndex);
         sb.append(", headName=");
-        return v9PYFr2V.K9OlLG(sb, this.headName, "}");
+        return SupportAawjf6fh_94613f.K9OlLG(sb, this.headName, "}");
     }
 }

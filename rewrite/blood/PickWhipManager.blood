@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.PickWhipManager
+// Source: src\com\tsuki\mai\p006ui\PickWhipManager.java
+// Imports (87):
+//   android.app.Activity
+//   android.os.Handler
+//   android.os.Looper
+//   android.view.View
+//   android.view.Window
+//   android.widget.Toast
+//   androidx.compose.foundation.BorderModifierNodeElement
+//   androidx.compose.foundation.CombinedClickableElement
+//   androidx.compose.foundation.SupportEzdzcv6_eee0ac
+//   androidx.compose.foundation.layout.Suki_930144
+//   androidx.compose.foundation.layout.Suki_32756f
+//   com.tsuki.mai.playback.MotionBlurLayerManager
+//   java.lang.ref.WeakReference
+//   java.util.ArrayList
+//   java.util.HashSet
+//   java.util.List
+//   java.util.Map
+//   java.util.concurrent.ConcurrentHashMap
+//   support.SupportUhkhm3qdn_117c78
+//   support.SupportA05t2pmh_8603db
+// Public methods (44):
+//   CGCJaHsiIM
+//   DPcYq08IPM
+//   G6qHT2S
+//   GEi5BTC
+//   GKq38MfC
+//   GNJJJSAf
+//   IIZXRTC
+//   KFWzVXZUa
+//   OoSFfuaRsz
+//   PQeTSVc
+//   Pklcmu2
+//   RgszFzzQd
+//   TmbWSdE
+//   UHRdfFZU
+//   UycxZ1sk
+//   VjuiSz15
+//   attachBottomOverlayBoundsModifier
+//   attachRowBoundsModifier
+//   attachTimelineViewportModifier
+//   b41aE3Xw6x
+//   be1UVu8
+//   c3kDDFvK3
+//   captureEffectStore
+//   captureLayersList
+//   captureMotionBlurMap
+//   decorateTopBarParentToggleModifier
+//   f7PKgqLlb0
+//   gF9zmS4
+//   getTimelineLeftGutterWidthDp
+//   getToggleClickAction
+
+namespace app.pick_whip_manager
+
+// TODO: implement port of PickWhipManager
+pub fn placeholder() -> u64 { 0 }

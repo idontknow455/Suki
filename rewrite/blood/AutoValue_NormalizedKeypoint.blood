@@ -1,0 +1,15 @@
+// Port target: com.tsuki.mai.AutoValue_NormalizedKeypoint
+// Source: src\com\google\mediapipe\tasks\components\containers\AutoValue_NormalizedKeypoint.java
+// Imports (2):
+//   java.util.Optional
+//   support.NetworkCallback_dd8298
+// Public methods (4):
+//   label
+//   score
+//   mo13x
+//   mo14y
+
+namespace app.auto_value__normalized_keypoint
+
+// TODO: implement port of AutoValue_NormalizedKeypoint
+pub fn placeholder() -> u64 { 0 }

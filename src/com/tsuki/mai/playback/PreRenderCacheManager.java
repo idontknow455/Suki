@@ -1,26 +1,26 @@
 package com.tsuki.mai.playback;
 
 import java.lang.ref.WeakReference;
-import p000.OeH2scV0n;
-import p000.Yh9SB1;
-import p000.YsU7tp;
-import p000.qcMlACWN;
-import p000.tw5kSC8X;
+import support.Support_7dc2da;
+import support.SupportEtxmi_6b479a;
+import support.SupportF6rokew_fff4ac;
+import support.ViewImpl_80df23;
+import support.SupportF6rokew_eb63ca;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class PreRenderCacheManager {
     public static volatile WeakReference VjuiSz15;
 
     public static void GNJJJSAf() {
-        qcMlACWN qcmlacwnVjuiSz15 = VjuiSz15();
+        ViewImpl_80df23 qcmlacwnVjuiSz15 = VjuiSz15();
         if (qcmlacwnVjuiSz15 == null) {
             return;
         }
         try {
-            Yh9SB1 yh9SB1 = qcmlacwnVjuiSz15.wZgCypW;
+            SupportEtxmi_6b479a yh9SB1 = qcmlacwnVjuiSz15.wZgCypW;
             if (yh9SB1 != null) {
                 yh9SB1.K9OlLG++;
-                tw5kSC8X tw5ksc8x = yh9SB1.ezDzCv6;
+                SupportF6rokew_eb63ca tw5ksc8x = yh9SB1.ezDzCv6;
                 if (tw5ksc8x != null) {
                     tw5ksc8x.ul9uLJUM();
                 }
@@ -32,7 +32,7 @@ public final class PreRenderCacheManager {
         } catch (Throwable unused2) {
         }
         try {
-            OeH2scV0n oeH2scV0n = qcmlacwnVjuiSz15.whjgU;
+            Support_7dc2da oeH2scV0n = qcmlacwnVjuiSz15.whjgU;
             if (oeH2scV0n != null) {
                 oeH2scV0n.f6rOkeW();
             }
@@ -40,9 +40,9 @@ public final class PreRenderCacheManager {
         }
     }
 
-    public static final qcMlACWN VjuiSz15() {
+    public static final ViewImpl_80df23 VjuiSz15() {
         try {
-            qcMlACWN qcmlacwn = YsU7tp.f6rOkeW;
+            ViewImpl_80df23 qcmlacwn = SupportF6rokew_fff4ac.f6rOkeW;
             if (qcmlacwn != null) {
                 return qcmlacwn;
             }
@@ -51,7 +51,7 @@ public final class PreRenderCacheManager {
         try {
             WeakReference weakReference = VjuiSz15;
             if (weakReference != null) {
-                return (qcMlACWN) weakReference.get();
+                return (ViewImpl_80df23) weakReference.get();
             }
             return null;
         } catch (Throwable unused2) {
@@ -59,7 +59,7 @@ public final class PreRenderCacheManager {
         }
     }
 
-    public static final void registerEditorRenderer(qcMlACWN qcmlacwn) {
+    public static final void registerEditorRenderer(ViewImpl_80df23 qcmlacwn) {
         if (qcmlacwn != null) {
             VjuiSz15 = new WeakReference(qcmlacwn);
         }

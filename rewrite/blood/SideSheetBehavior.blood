@@ -1,0 +1,26 @@
+// Port target: com.tsuki.mai.SideSheetBehavior
+// Source: src\com\google\android\material\sidesheet\SideSheetBehavior.java
+// Imports (16):
+//   android.content.Context
+//   android.content.res.ColorStateList
+//   android.content.res.TypedArray
+//   android.util.AttributeSet
+//   android.util.TypedValue
+//   android.view.View
+//   android.view.ViewConfiguration
+//   com.tsuki.mai.Suki_e1e1d3
+//   java.util.LinkedHashSet
+//   p000.AW12RYq0k
+//   p000.C0460g6
+//   p000.Mz0A957
+//   p000.XrnpDMR1C
+//   support.SupportA05t2pmh_da8547
+//   p000.b22
+//   p000.zMKNSE0bB
+// Public methods (0):
+
+
+namespace app.side_sheet_behavior
+
+// TODO: implement port of SideSheetBehavior
+pub fn placeholder() -> u64 { 0 }

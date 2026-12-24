@@ -1,0 +1,42 @@
+// Port target: com.tsuki.mai.SecureAuthStore
+// Source: src\com\tsuki\mai\auth\SecureAuthStore.java
+// Imports (15):
+//   android.content.Context
+//   android.content.SharedPreferences
+//   android.security.keystore.KeyGenParameterSpec
+//   android.util.Base64
+//   com.tsuki.mai.p006ui.CreditsBridge
+//   java.nio.ByteBuffer
+//   java.nio.charset.StandardCharsets
+//   java.security.KeyStore
+//   java.util.UUID
+//   javax.crypto.Cipher
+//   javax.crypto.KeyGenerator
+//   javax.crypto.SecretKey
+//   javax.crypto.spec.GCMParameterSpec
+//   org.json.JSONObject
+//   org.mozilla.javascript.Token
+// Public methods (18):
+//   saveAuthTokens
+//   getUid
+//   getIdToken
+//   getRefreshToken
+//   getExpiresAtMs
+//   getLegacyOfflineId
+//   clearLegacyOfflineId
+//   getOrCreatePendingLocalId
+//   saveAuthProviders
+//   hasNonAnonymousProvider
+//   clearAuthSession
+//   savePolicyJson
+//   getCachedPolicyJson
+//   getLastVerifiedAtMs
+//   getLastPolicyFetchMs
+//   setPendingTelegramReturn
+//   isPendingTelegramReturn
+//   clearPolicyCache
+
+namespace app.secure_auth_store
+
+// TODO: implement port of SecureAuthStore
+pub fn placeholder() -> u64 { 0 }

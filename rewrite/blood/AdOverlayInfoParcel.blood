@@ -1,0 +1,32 @@
+// Port target: com.tsuki.mai.AdOverlayInfoParcel
+// Source: src\com\google\android\gms\ads\internal\overlay\AdOverlayInfoParcel.java
+// Imports (40):
+//   android.content.Intent
+//   android.os.Build
+//   android.os.Bundle
+//   android.os.IBinder
+//   android.os.Parcel
+//   android.os.Parcelable
+//   com.google.android.gms.common.internal.ReflectedParcelable
+//   java.util.concurrent.ConcurrentHashMap
+//   java.util.concurrent.TimeUnit
+//   java.util.concurrent.atomic.AtomicLong
+//   p000.AbstractC0626kq
+//   p000.AbstractC1006tc
+//   p000.C0101cm
+//   p000.C0446ft
+//   p000.C0459g5
+//   p000.C0666lt
+//   p000.C0895qc
+//   p000.HgJy4y4c
+//   p000.InterfaceC0764og
+//   p000.InterfaceC0862pg
+// Public methods (3):
+//   f6rOkeW
+//   whjgU
+//   writeToParcel
+
+namespace app.ad_overlay_info_parcel
+
+// TODO: implement port of AdOverlayInfoParcel
+pub fn placeholder() -> u64 { 0 }

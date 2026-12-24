@@ -1,0 +1,12 @@
+// Port target: com.tsuki.mai.MediaImageExtractor
+// Source: src\com\google\mediapipe\framework\image\MediaImageExtractor.java
+// Imports (2):
+//   android.media.Image
+//   support.NetworkCallback_dd8298
+// Public methods (1):
+//   extract
+
+namespace app.media_image_extractor
+
+// TODO: implement port of MediaImageExtractor
+pub fn placeholder() -> u64 { 0 }

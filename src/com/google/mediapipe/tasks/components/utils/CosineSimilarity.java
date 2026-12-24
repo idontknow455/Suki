@@ -1,7 +1,7 @@
 package com.google.mediapipe.tasks.components.utils;
 
 import com.google.mediapipe.tasks.components.containers.Embedding;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 
 /* JADX INFO: loaded from: classes2.dex */
 public class CosineSimilarity {
@@ -15,13 +15,13 @@ public class CosineSimilarity {
         if (embedding.quantizedEmbedding().length > 0 && embedding2.quantizedEmbedding().length > 0) {
             return computeQuantized(embedding.quantizedEmbedding(), embedding2.quantizedEmbedding());
         }
-        hLre3N.wZgCypW("Cannot compute cosine similarity between quantized and float embeddings.");
+        NetworkCallback_dd8298.wZgCypW("Cannot compute cosine similarity between quantized and float embeddings.");
         return 0.0d;
     }
 
     private static double computeFloat(float[] fArr, float[] fArr2) {
         if (fArr.length != fArr2.length) {
-            hLre3N.pCMOplmOO("Cannot compute cosine similarity between embeddings of different sizes (%d vs. %d).", new Object[]{Integer.valueOf(fArr.length), Integer.valueOf(fArr2.length)});
+            NetworkCallback_dd8298.pCMOplmOO("Cannot compute cosine similarity between embeddings of different sizes (%d vs. %d).", new Object[]{Integer.valueOf(fArr.length), Integer.valueOf(fArr2.length)});
             return 0.0d;
         }
         double d = 0.0d;
@@ -37,13 +37,13 @@ public class CosineSimilarity {
         if (d > 0.0d && d3 > 0.0d) {
             return d2 / Math.sqrt(d * d3);
         }
-        hLre3N.wZgCypW("Cannot compute cosine similarity on embedding with 0 norm.");
+        NetworkCallback_dd8298.wZgCypW("Cannot compute cosine similarity on embedding with 0 norm.");
         return 0.0d;
     }
 
     private static double computeQuantized(byte[] bArr, byte[] bArr2) {
         if (bArr.length != bArr2.length) {
-            hLre3N.pCMOplmOO("Cannot compute cosine similarity between embeddings of different sizes (%d vs. %d).", new Object[]{Integer.valueOf(bArr.length), Integer.valueOf(bArr2.length)});
+            NetworkCallback_dd8298.pCMOplmOO("Cannot compute cosine similarity between embeddings of different sizes (%d vs. %d).", new Object[]{Integer.valueOf(bArr.length), Integer.valueOf(bArr2.length)});
             return 0.0d;
         }
         double d = 0.0d;
@@ -59,7 +59,7 @@ public class CosineSimilarity {
         if (d > 0.0d && d3 > 0.0d) {
             return d2 / Math.sqrt(d * d3);
         }
-        hLre3N.wZgCypW("Cannot compute cosine similarity on embedding with 0 norm.");
+        NetworkCallback_dd8298.wZgCypW("Cannot compute cosine similarity on embedding with 0 norm.");
         return 0.0d;
     }
 }

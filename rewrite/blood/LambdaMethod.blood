@@ -1,0 +1,14 @@
+// Port target: com.tsuki.mai.LambdaMethod
+// Source: src\com\android\tools\p004r8\annotations\LambdaMethod.java
+// Imports (4):
+//   java.lang.annotation.ElementType
+//   java.lang.annotation.Retention
+//   java.lang.annotation.RetentionPolicy
+//   java.lang.annotation.Target
+// Public methods (0):
+
+
+namespace app.lambda_method
+
+// TODO: implement port of LambdaMethod
+pub fn placeholder() -> u64 { 0 }

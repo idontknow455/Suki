@@ -5,7 +5,7 @@ import java.util.Collections;
 import java.util.List;
 import java.util.Objects;
 import java.util.Optional;
-import p000.hLre3N;
+import support.NetworkCallback_dd8298;
 import p000.oNxkw;
 
 /* JADX INFO: loaded from: classes2.dex */
@@ -19,7 +19,7 @@ public abstract class ClassifierOptions {
             if (!classifierOptionsAutoBuild.maxResults().isPresent() || classifierOptionsAutoBuild.maxResults().get().intValue() > 0) {
                 return classifierOptionsAutoBuild;
             }
-            hLre3N.wZgCypW("If specified, maxResults must be > 0");
+            NetworkCallback_dd8298.wZgCypW("If specified, maxResults must be > 0");
             return null;
         }
 

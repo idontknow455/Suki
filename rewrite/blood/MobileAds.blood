@@ -1,0 +1,16 @@
+// Port target: com.tsuki.mai.MobileAds
+// Source: src\com\google\android\gms\ads\MobileAds.java
+// Imports (6):
+//   android.os.RemoteException
+//   p000.InterfaceC0671ly
+//   p000.Nah0nt
+//   p000.gh0
+//   p000.s90
+//   p000.yd0
+// Public methods (0):
+
+
+namespace app.mobile_ads
+
+// TODO: implement port of MobileAds
+pub fn placeholder() -> u64 { 0 }

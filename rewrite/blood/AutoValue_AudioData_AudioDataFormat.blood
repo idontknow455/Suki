@@ -1,0 +1,16 @@
+// Port target: com.tsuki.mai.AutoValue_AudioData_AudioDataFormat
+// Source: src\com\google\mediapipe\tasks\components\containers\AutoValue_AudioData_AudioDataFormat.java
+// Imports (2):
+//   p000.H6OWkXZ5h
+//   p000.xd5R7wH
+// Public methods (5):
+//   equals
+//   getNumOfChannels
+//   getSampleRate
+//   hashCode
+//   toString
+
+namespace app.auto_value__audio_data__audio_data_format
+
+// TODO: implement port of AutoValue_AudioData_AudioDataFormat
+pub fn placeholder() -> u64 { 0 }

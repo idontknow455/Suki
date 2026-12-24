@@ -1,0 +1,20 @@
+// Port target: com.tsuki.mai.NormalizedKeypoint
+// Source: src\com\google\mediapipe\tasks\components\containers\NormalizedKeypoint.java
+// Imports (2):
+//   java.util.Objects
+//   java.util.Optional
+// Public methods (9):
+//   create
+//   equals
+//   hashCode
+//   label
+//   score
+//   toString
+//   mo13x
+//   mo14y
+//   create
+
+namespace app.normalized_keypoint
+
+// TODO: implement port of NormalizedKeypoint
+pub fn placeholder() -> u64 { 0 }

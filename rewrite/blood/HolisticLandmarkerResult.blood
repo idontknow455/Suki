@@ -1,0 +1,32 @@
+// Port target: com.tsuki.mai.HolisticLandmarkerResult
+// Source: src\com\google\mediapipe\tasks\vision\holisticlandmarker\HolisticLandmarkerResult.java
+// Imports (11):
+//   com.google.mediapipe.formats.proto.ClassificationProto
+//   com.google.mediapipe.formats.proto.LandmarkProto
+//   com.google.mediapipe.framework.image.MPImage
+//   com.google.mediapipe.tasks.components.containers.Category
+//   com.google.mediapipe.tasks.components.containers.Landmark
+//   com.google.mediapipe.tasks.components.containers.NormalizedLandmark
+//   com.google.mediapipe.tasks.core.TaskResult
+//   java.util.Collections
+//   java.util.List
+//   java.util.Optional
+//   p000.NHyKVyq6j
+// Public methods (12):
+//   create
+//   createEmpty
+//   faceBlendshapes
+//   faceLandmarks
+//   leftHandLandmarks
+//   leftHandWorldLandmarks
+//   poseLandmarks
+//   poseWorldLandmarks
+//   rightHandLandmarks
+//   rightHandWorldLandmarks
+//   segmentationMask
+//   timestampMs
+
+namespace app.holistic_landmarker_result
+
+// TODO: implement port of HolisticLandmarkerResult
+pub fn placeholder() -> u64 { 0 }

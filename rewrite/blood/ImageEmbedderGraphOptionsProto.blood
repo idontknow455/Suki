@@ -1,0 +1,59 @@
+// Port target: com.tsuki.mai.ImageEmbedderGraphOptionsProto
+// Source: src\com\google\mediapipe\tasks\vision\imageembedder\proto\ImageEmbedderGraphOptionsProto.java
+// Imports (21):
+//   com.google.mediapipe.proto.CalculatorOptionsProto
+//   com.google.mediapipe.tasks.components.processors.proto.EmbedderOptionsProto
+//   com.google.mediapipe.tasks.core.proto.BaseOptionsProto
+//   com.google.protobuf.V1u4irID
+//   java.io.InputStream
+//   java.nio.ByteBuffer
+//   p000.G07r1S
+//   p000.Hbh8MYh
+//   p000.JXUfVj
+//   p000.K6SP5uRv
+//   p000.KZyfnzK
+//   p000.MKhzAcm
+//   p000.OHcOk
+//   p000.Pya3MTG
+//   p000.c6VIEU
+//   p000.fYtANAXOh
+//   p000.iCCvwEy
+//   p000.mm4JTE
+//   p000.ocRHAsFW
+//   p000.u4mgNn
+// Public methods (36):
+//   registerAllExtensions
+//   clearBaseOptions
+//   clearEmbedderOptions
+//   getDefaultInstance
+//   mergeBaseOptions
+//   mergeEmbedderOptions
+//   newBuilder
+//   parseDelimitedFrom
+//   parseFrom
+//   parser
+//   setBaseOptions
+//   setEmbedderOptions
+//   dynamicMethod
+//   hasBaseOptions
+//   hasEmbedderOptions
+//   clearBaseOptions
+//   clearEmbedderOptions
+//   hasBaseOptions
+//   hasEmbedderOptions
+//   mergeBaseOptions
+//   mergeEmbedderOptions
+//   setBaseOptions
+//   setEmbedderOptions
+//   setBaseOptions
+//   setEmbedderOptions
+//   newBuilder
+//   parseDelimitedFrom
+//   parseFrom
+//   parseFrom
+//   parseFrom
+
+namespace app.image_embedder_graph_options_proto
+
+// TODO: implement port of ImageEmbedderGraphOptionsProto
+pub fn placeholder() -> u64 { 0 }

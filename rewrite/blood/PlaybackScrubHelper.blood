@@ -1,0 +1,20 @@
+// Port target: com.tsuki.mai.PlaybackScrubHelper
+// Source: src\com\tsuki\mai\playback\PlaybackScrubHelper.java
+// Imports (6):
+//   android.media.AudioTrack
+//   java.lang.ref.WeakReference
+//   java.util.concurrent.atomic.AtomicReference
+//   support.SupportEzdzcv6_f90228
+//   support.SupportAawjf6fh_19f52c
+//   support.SupportF6rokew_7befa3
+// Public methods (5):
+//   VjuiSz15
+//   pauseOnSeek
+//   pausePlaybackIfPlaying
+//   setAudioEngine
+//   setPlaybackController
+
+namespace app.playback_scrub_helper
+
+// TODO: implement port of PlaybackScrubHelper
+pub fn placeholder() -> u64 { 0 }

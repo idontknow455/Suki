@@ -1,0 +1,20 @@
+// Port target: com.tsuki.mai.FaceLandmarksConnections
+// Source: src\com\google\mediapipe\tasks\vision\facelandmarker\FaceLandmarksConnections.java
+// Imports (10):
+//   com.google.mediapipe.tasks.components.containers.Connection
+//   java.util.Arrays
+//   java.util.Collections
+//   java.util.HashSet
+//   java.util.Set
+//   java.util.function.Function
+//   java.util.stream.Collectors
+//   java.util.stream.Stream
+//   org.mozilla.javascript.Context
+//   org.mozilla.javascript.Token
+// Public methods (1):
+//   apply
+
+namespace app.face_landmarks_connections
+
+// TODO: implement port of FaceLandmarksConnections
+pub fn placeholder() -> u64 { 0 }

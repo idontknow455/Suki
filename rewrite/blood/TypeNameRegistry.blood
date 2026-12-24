@@ -1,0 +1,11 @@
+// Port target: com.tsuki.mai.TypeNameRegistry
+// Source: src\com\google\mediapipe\framework\TypeNameRegistry.java
+// Imports (1):
+//   p000.fYtANAXOh
+// Public methods (0):
+
+
+namespace app.type_name_registry
+
+// TODO: implement port of TypeNameRegistry
+pub fn placeholder() -> u64 { 0 }

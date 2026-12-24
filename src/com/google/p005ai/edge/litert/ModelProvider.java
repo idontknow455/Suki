@@ -5,18 +5,18 @@ import java.util.Set;
 import org.mozilla.javascript.Token;
 import p000.A8MsDJ;
 import p000.Da39ps;
-import p000.HZG6iE9;
+import support.Support_340a26;
 import p000.L8WylxF6;
-import p000.RHta768t;
-import p000.Skjdi;
+import support.SupportTostring_a86e5b;
+import support.Support_205ba0;
 import p000.cHVQD;
 import p000.fQrfCTWK;
 import p000.gFtJR2g0;
 import p000.h2YQEP;
-import p000.kg2B870dM;
+import support.SupportAawjf6fh_019c81;
 import p000.ml5g8EE;
 import p000.rFNUJbAal;
-import p000.s6jImW7A;
+import support.SupportAawjf6fh_730b25;
 import p000.umLoksz;
 import p000.xd5R7wH;
 
@@ -36,8 +36,8 @@ public interface ModelProvider {
             acceleratorArr.getClass();
             return new ModelProvider() { // from class: com.google.ai.edge.litert.ModelProvider$Companion$staticModel$1
                 @Override // com.google.p005ai.edge.litert.ModelProvider
-                public Object download(Skjdi skjdi) {
-                    return RHta768t.f6rOkeW;
+                public Object download(Support_205ba0 skjdi) {
+                    return SupportTostring_a86e5b.f6rOkeW;
                 }
 
                 @Override // com.google.p005ai.edge.litert.ModelProvider
@@ -77,28 +77,28 @@ public interface ModelProvider {
 
     /* JADX INFO: renamed from: com.google.ai.edge.litert.ModelProvider$downloadFuture$1 */
     @A8MsDJ(m0c = "com.google.ai.edge.litert.ModelProvider$downloadFuture$1", m1f = "ModelProvider.kt", m2l = {Token.GETVAR}, m3m = "invokeSuspend", m4v = 2)
-    public static final class C01041 extends ml5g8EE implements HZG6iE9 {
+    public static final class C01041 extends ml5g8EE implements Support_340a26 {
         int label;
 
-        public C01041(Skjdi skjdi) {
+        public C01041(Support_205ba0 skjdi) {
             super(2, skjdi);
         }
 
         @Override // p000.NiMjmtpSR
-        public final Skjdi create(Object obj, Skjdi skjdi) {
+        public final Support_205ba0 create(Object obj, Support_205ba0 skjdi) {
             return ModelProvider.this.new C01041(skjdi);
         }
 
-        @Override // p000.HZG6iE9
-        public final Object invoke(umLoksz umloksz, Skjdi skjdi) {
-            return ((C01041) create(umloksz, skjdi)).invokeSuspend(RHta768t.f6rOkeW);
+        @Override // support.Support_340a26
+        public final Object invoke(umLoksz umloksz, Support_205ba0 skjdi) {
+            return ((C01041) create(umloksz, skjdi)).invokeSuspend(SupportTostring_a86e5b.f6rOkeW);
         }
 
         @Override // p000.NiMjmtpSR
         public final Object invokeSuspend(Object obj) {
             int i = this.label;
             if (i == 0) {
-                s6jImW7A.rGxYDgGQl(obj);
+                SupportAawjf6fh_730b25.rGxYDgGQl(obj);
                 ModelProvider modelProvider = ModelProvider.this;
                 this.label = 1;
                 Object objDownload = modelProvider.download(this);
@@ -111,7 +111,7 @@ public interface ModelProvider {
                     xd5R7wH.UgSSdblux("call to 'resume' before 'invoke' with coroutine");
                     return null;
                 }
-                s6jImW7A.rGxYDgGQl(obj);
+                SupportAawjf6fh_730b25.rGxYDgGQl(obj);
             }
             return null;
         }
@@ -121,11 +121,11 @@ public interface ModelProvider {
         return Companion.staticModel(type, str, acceleratorArr);
     }
 
-    Object download(Skjdi skjdi);
+    Object download(Support_205ba0 skjdi);
 
     default h2YQEP downloadFuture(fQrfCTWK fqrfctwk) {
         fqrfctwk.getClass();
-        return gFtJR2g0.UhKhm3qDn(kg2B870dM.K9OlLG(fqrfctwk.HFMOOd6dn()), new C01041(null));
+        return gFtJR2g0.UhKhm3qDn(SupportAawjf6fh_019c81.K9OlLG(fqrfctwk.HFMOOd6dn()), new C01041(null));
     }
 
     Set<Accelerator> getCompatibleAccelerators();

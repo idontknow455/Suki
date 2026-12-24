@@ -1,0 +1,23 @@
+// Port target: com.tsuki.mai.OfflinePingSender
+// Source: src\com\google\android\gms\ads\internal\offline\buffering\OfflinePingSender.java
+// Imports (13):
+//   android.content.Context
+//   android.os.RemoteException
+//   androidx.work.Worker
+//   androidx.work.WorkerParameters
+//   p000.BinderC0730nj
+//   p000.C0603k3
+//   p000.C0995t1
+//   p000.D0BRswPjp
+//   p000.InterfaceC0904ql
+//   p000.KZiv2iC9
+//   p000.Vrbos
+//   p000.qY5ToOl
+//   p000.z3SpmYI
+// Public methods (1):
+//   doWork
+
+namespace app.offline_ping_sender
+
+// TODO: implement port of OfflinePingSender
+pub fn placeholder() -> u64 { 0 }

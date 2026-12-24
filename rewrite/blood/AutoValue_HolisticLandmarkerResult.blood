@@ -1,0 +1,30 @@
+// Port target: com.tsuki.mai.AutoValue_HolisticLandmarkerResult
+// Source: src\com\google\mediapipe\tasks\vision\holisticlandmarker\AutoValue_HolisticLandmarkerResult.java
+// Imports (8):
+//   com.google.mediapipe.framework.image.MPImage
+//   com.google.mediapipe.tasks.components.containers.Category
+//   com.google.mediapipe.tasks.components.containers.Landmark
+//   com.google.mediapipe.tasks.components.containers.NormalizedLandmark
+//   java.util.List
+//   java.util.Optional
+//   p000.cJndfciT
+//   support.NetworkCallback_dd8298
+// Public methods (13):
+//   equals
+//   faceBlendshapes
+//   faceLandmarks
+//   hashCode
+//   leftHandLandmarks
+//   leftHandWorldLandmarks
+//   poseLandmarks
+//   poseWorldLandmarks
+//   rightHandLandmarks
+//   rightHandWorldLandmarks
+//   segmentationMask
+//   timestampMs
+//   toString
+
+namespace app.auto_value__holistic_landmarker_result
+
+// TODO: implement port of AutoValue_HolisticLandmarkerResult
+pub fn placeholder() -> u64 { 0 }

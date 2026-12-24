@@ -1,0 +1,55 @@
+// Port target: com.tsuki.mai.FaceDetector
+// Source: src\com\google\mediapipe\tasks\vision\facedetector\FaceDetector.java
+// Imports (32):
+//   android.content.Context
+//   android.os.ParcelFileDescriptor
+//   com.google.mediapipe.formats.proto.DetectionProto
+//   com.google.mediapipe.framework.AndroidPacketGetter
+//   com.google.mediapipe.framework.Packet
+//   com.google.mediapipe.framework.PacketGetter
+//   com.google.mediapipe.framework.image.BitmapImageBuilder
+//   com.google.mediapipe.framework.image.MPImage
+//   com.google.mediapipe.proto.CalculatorOptionsProto
+//   com.google.mediapipe.tasks.core.BaseOptions
+//   com.google.mediapipe.tasks.core.ErrorListener
+//   com.google.mediapipe.tasks.core.OutputHandler
+//   com.google.mediapipe.tasks.core.TaskInfo
+//   com.google.mediapipe.tasks.core.TaskOptions
+//   com.google.mediapipe.tasks.core.TaskResult
+//   com.google.mediapipe.tasks.core.TaskRunner
+//   com.google.mediapipe.tasks.core.proto.BaseOptionsProto
+//   com.google.mediapipe.tasks.vision.core.BaseVisionTaskApi
+//   com.google.mediapipe.tasks.vision.core.ImageProcessingOptions
+//   com.google.mediapipe.tasks.vision.core.RunningMode
+// Public methods (26):
+//   autoBuild
+//   build
+//   setBaseOptions
+//   setErrorListener
+//   setMinDetectionConfidence
+//   setMinSuppressionThreshold
+//   setResultListener
+//   setRunningMode
+//   builder
+//   baseOptions
+//   errorListener
+//   minDetectionConfidence
+//   minSuppressionThreshold
+//   runningMode
+//   createFromBuffer
+//   createFromFile
+//   createFromOptions
+//   convertToTaskInput
+//   convertToTaskResult
+//   detect
+//   detectAsync
+//   detectForVideo
+//   detectAsync
+//   detect
+//   detectForVideo
+//   createFromFile
+
+namespace app.face_detector
+
+// TODO: implement port of FaceDetector
+pub fn placeholder() -> u64 { 0 }

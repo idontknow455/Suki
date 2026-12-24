@@ -1,0 +1,12 @@
+// Port target: com.tsuki.mai.SkipButtonLongPress
+// Source: src\com\tsuki\mai\playback\SkipButtonLongPress.java
+// Imports (2):
+//   support.Support_7dc2da
+//   support.SupportTostring_a86e5b
+// Public methods (1):
+//   f6rOkeW
+
+namespace app.skip_button_long_press
+
+// TODO: implement port of SkipButtonLongPress
+pub fn placeholder() -> u64 { 0 }

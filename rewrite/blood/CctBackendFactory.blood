@@ -1,0 +1,15 @@
+// Port target: com.tsuki.mai.CctBackendFactory
+// Source: src\com\google\android\datatransport\cct\CctBackendFactory.java
+// Imports (5):
+//   android.content.Context
+//   p000.KOOxifL3
+//   p000.QWwQGN
+//   p000.ojlccscB
+//   p000.vPD1H13q
+// Public methods (1):
+//   create
+
+namespace app.cct_backend_factory
+
+// TODO: implement port of CctBackendFactory
+pub fn placeholder() -> u64 { 0 }
