@@ -1,0 +1,226 @@
+namespace suite
+
+const N: u64 = 1000000
+
+fn data() -> Vec<u64> {
+let v: Vec<u64> = Vec.filled(N, 0)
+let x: u64 = 1
+let i: u64 = 0
+while i < N {
+x = (x * 1103515245 + 12345) % 2147483648
+v[i] = x >> 15
+i += 1
+}
+v
+}
+
+fn t_sieve() -> u64 {
+let c: Vec<u64> = Vec.filled(N, 0)
+let n: u64 = 0
+let i: u64 = 2
+while i < N {
+if c[i] == 0 {
+n += 1
+let k = i * i
+while k < N {
+c[k] = 1
+k += i
+}
+}
+i += 1
+}
+n
+}
+
+fn t_sort() -> u64 {
+let v = data()
+v.sort()
+v[0] + v[N / 2] * 3 + v[N - 1] * 7
+}
+
+fn t_matmul() -> u64 {
+let a = data()
+let s: u64 = 0
+let i: u64 = 0
+while i < 160 {
+let j: u64 = 0
+while j < 160 {
+let t: u64 = 0
+let k: u64 = 0
+while k < 160 {
+t += a[i * 160 + k] * a[k * 160 + j]
+k += 1
+}
+s += t
+j += 1
+}
+i += 1
+}
+s
+}
+
+fn t_fnv_hash() -> u64 {
+let a = data()
+let h: u64 = 1
+let r: u64 = 0
+while r < 8 {
+let i: u64 = 0
+while i < N {
+h = ((h ^ a[i]) * 16777619) & 0xffffffff
+i += 1
+}
+r += 1
+}
+h
+}
+
+fn t_frame_diff() -> u64 {
+let a = data()
+let s: u64 = 0
+let f: u64 = 1
+while f < 40 {
+let i: u64 = 0
+while i < N - 40 {
+let x = a[i + f]
+let y = a[i + f - 1]
+s += if x > y { x - y } else { y - x }
+i += 1
+}
+f += 1
+}
+s
+}
+
+fn t_box_blur() -> u64 {
+let a = data()
+let s: u64 = 0
+let r: u64 = 0
+while r < 8 {
+let i: u64 = 2
+while i < N - 2 {
+s += (a[i - 2] + a[i - 1] + a[i] + a[i + 1] + a[i + 2]) / 5
+i += 1
+}
+r += 1
+}
+s
+}
+
+fn t_alpha_blend() -> u64 {
+let a = data()
+let s: u64 = 0
+let al: u64 = 0
+while al < 20 {
+let i: u64 = 0
+while i < N {
+s += (a[i] * al + a[N - 1 - i] * (20 - al)) / 20
+i += 1
+}
+al += 1
+}
+s
+}
+
+fn t_resize() -> u64 {
+let a = data()
+let s: u64 = 0
+let r: u64 = 0
+while r < 8 {
+let i: u64 = 0
+while i < N {
+let x = i * 3 / 4
+s += (a[x] + a[x + 1]) / 2
+i += 1
+}
+r += 1
+}
+s
+}
+
+fn t_histogram() -> u64 {
+let a = data()
+let h: Vec<u64> = Vec.filled(256, 0)
+let r: u64 = 0
+while r < 8 {
+let i: u64 = 0
+while i < N {
+let b = a[i] & 255
+h[b] += 1
+i += 1
+}
+r += 1
+}
+let s: u64 = 0
+let i: u64 = 0
+while i < 256 {
+s += h[i] * i
+i += 1
+}
+s
+}
+
+fn t_binary_search() -> u64 {
+let v = data()
+v.sort()
+let s: u64 = 0
+let q: u64 = 0
+while q < N {
+let key = (q * 7919) % 65536
+let lo: u64 = 0
+let hi: u64 = N
+while lo < hi {
+let m = (lo + hi) / 2
+if v[m] < key { lo = m + 1 } else { hi = m }
+}
+s += lo
+q += 1
+}
+s
+}
+
+pub fn main() needs { std.sys.Stdio, std.sys.Clock } fails { std.sys.IoError } {
+let r: u64 = 0
+while r < 5 {
+let t_sieve_0 = std.sys.Clock.now()
+let c_sieve = t_sieve()
+let d_sieve = std.sys.Clock.now() - t_sieve_0
+std.sys.Stdio.write_out("sieve ${d_sieve} ${c_sieve}\n")?
+let t_sort_0 = std.sys.Clock.now()
+let c_sort = t_sort()
+let d_sort = std.sys.Clock.now() - t_sort_0
+std.sys.Stdio.write_out("sort ${d_sort} ${c_sort}\n")?
+let t_matmul_0 = std.sys.Clock.now()
+let c_matmul = t_matmul()
+let d_matmul = std.sys.Clock.now() - t_matmul_0
+std.sys.Stdio.write_out("matmul ${d_matmul} ${c_matmul}\n")?
+let t_fnv_hash_0 = std.sys.Clock.now()
+let c_fnv_hash = t_fnv_hash()
+let d_fnv_hash = std.sys.Clock.now() - t_fnv_hash_0
+std.sys.Stdio.write_out("fnv_hash ${d_fnv_hash} ${c_fnv_hash}\n")?
+let t_frame_diff_0 = std.sys.Clock.now()
+let c_frame_diff = t_frame_diff()
+let d_frame_diff = std.sys.Clock.now() - t_frame_diff_0
+std.sys.Stdio.write_out("frame_diff ${d_frame_diff} ${c_frame_diff}\n")?
+let t_box_blur_0 = std.sys.Clock.now()
+let c_box_blur = t_box_blur()
+let d_box_blur = std.sys.Clock.now() - t_box_blur_0
+std.sys.Stdio.write_out("box_blur ${d_box_blur} ${c_box_blur}\n")?
+let t_alpha_blend_0 = std.sys.Clock.now()
+let c_alpha_blend = t_alpha_blend()
+let d_alpha_blend = std.sys.Clock.now() - t_alpha_blend_0
+std.sys.Stdio.write_out("alpha_blend ${d_alpha_blend} ${c_alpha_blend}\n")?
+let t_resize_0 = std.sys.Clock.now()
+let c_resize = t_resize()
+let d_resize = std.sys.Clock.now() - t_resize_0
+std.sys.Stdio.write_out("resize ${d_resize} ${c_resize}\n")?
+let t_histogram_0 = std.sys.Clock.now()
+let c_histogram = t_histogram()
+let d_histogram = std.sys.Clock.now() - t_histogram_0
+std.sys.Stdio.write_out("histogram ${d_histogram} ${c_histogram}\n")?
+let t_binary_search_0 = std.sys.Clock.now()
+let c_binary_search = t_binary_search()
+let d_binary_search = std.sys.Clock.now() - t_binary_search_0
+std.sys.Stdio.write_out("binary_search ${d_binary_search} ${c_binary_search}\n")?
+r += 1
+}
+}
