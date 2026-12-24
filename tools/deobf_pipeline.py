@@ -1,4 +1,4 @@
-﻿import json, os, re, shutil, subprocess, sys, zipfile
+import json, os, re, shutil, subprocess, sys, zipfile
 from pathlib import Path
 
 repo = Path(sys.argv[1]).resolve()

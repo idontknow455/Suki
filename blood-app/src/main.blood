@@ -1,4 +1,4 @@
-﻿namespace app
+namespace app
 
 @derive(Eq)
 pub struct State {

@@ -1,7 +1,9 @@
-* linguist-vendored=false
+*.smali linguist-vendored=true
+*.smali linguist-detectable=false
 archive/** linguist-vendored=true
 deobf/** linguist-vendored=true
 mapping/** linguist-documentation=true
 tools/** linguist-documentation=true
+docs/** linguist-documentation=true
 *.blood linguist-language=Blood
 *.blood linguist-detectable=true

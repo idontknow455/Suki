@@ -1,4 +1,4 @@
-name: Suki Blood APK + Java-vs-Blood Benchmark
+name: Suki Blood Native APK + Java-vs-Blood Benchmark
 on:
   workflow_dispatch:
   push:
@@ -30,12 +30,12 @@ jobs:
         with:
           packages: 'platform-tools'
 
-      - name: Install Android SDK packages and NDK
+      - name: Install Android SDK + NDK
         run: |
           sdkmanager --install "platforms;android-35" "build-tools;35.0.0" "ndk;27.1.12297006"
           echo "ANDROID_NDK_HOME=$ANDROID_SDK_ROOT/ndk/27.1.12297006" >> $GITHUB_ENV
 
-      - name: Install Clang and LLD
+      - name: Install Clang + LLD
         run: |
           sudo apt-get update
           sudo apt-get install -y clang lld
@@ -49,27 +49,34 @@ jobs:
       - name: Scaffold Blood Native app
         run: |
           export PATH="$HOME/.blood/bin:$PATH"
+          npx -y blood-native doctor || true
           npx -y blood-native new suki-app
           cp -r blood-app/src/. suki-app/src/
 
       - name: Build APK
         working-directory: suki-app
         run: |
+          set -euxo pipefail
           npm install --no-audit --no-fund
           npx expo prebuild -p android --no-install
           cd android
           chmod +x gradlew
-          ./gradlew assembleDebug --no-daemon
+          ./gradlew assembleDebug --no-daemon --stacktrace
 
-      - name: Locate APK
-        run: find suki-app -name '*.apk' -print
+      - name: Stage APK
+        run: |
+          set -euxo pipefail
+          mkdir -p dist
+          APK=$(find suki-app -name '*.apk' | head -n 1)
+          test -n "$APK"
+          cp "$APK" dist/suki-blood-native.apk
+          ls -l dist
 
       - uses: actions/upload-artifact@v4
         with:
-          name: suki-blood-apk
-          path: suki-app/**/*.apk
+          name: suki-blood-native-apk
+          path: dist/suki-blood-native.apk
           if-no-files-found: error
-          include-hidden-files: true
 
   benchmark:
     runs-on: ubuntu-latest
@@ -81,7 +88,7 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Install Clang and LLD
+      - name: Install Clang + LLD
         run: |
           sudo apt-get update
           sudo apt-get install -y clang lld
@@ -91,6 +98,8 @@ jobs:
           curl -fsSLO https://github.com/anomalyco/blood/raw/HEAD/tools/install/install.sh
           sh install.sh
           echo "$HOME/.blood/bin" >> $GITHUB_PATH
+          export PATH="$HOME/.blood/bin:$PATH"
+          blood --version || true
 
       - name: Compile Java benchmark
         run: |
@@ -104,8 +113,13 @@ jobs:
           cd blood-bench
           rm -rf benchproj
           blood new benchproj
-          cp src/main.blood benchproj/main.blood
+          if [ -f benchproj/src/main.blood ]; then
+            cp src/main.blood benchproj/src/main.blood
+          else
+            cp src/main.blood benchproj/main.blood
+          fi
           cd benchproj
+          blood check
           blood build benchproj.main -o ../out/blood_bench
 
       - name: Run both and write report

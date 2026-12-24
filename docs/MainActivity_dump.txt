@@ -1,4 +1,4 @@
-﻿=== line 18 ===
+=== line 18 ===
 15: import android.view.View;
 16: import android.view.ViewGroup;
 17: import com.tsuki.mai.auth.AuthConfig;

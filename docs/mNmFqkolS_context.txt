@@ -1,4 +1,4 @@
-﻿=== mNmFqkolS.java lines 960-1020 ===
+=== mNmFqkolS.java lines 960-1020 ===
  960:                                 LEH3aiY lEH3aiYWhjgU = lEH3aiY3.whjgU();
  961:                                 ArrayList arrayList2 = new ArrayList(vughN.nRQYckxJL(arrayList, 10));
  962:                                 int size = arrayList.size();

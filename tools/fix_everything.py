@@ -1,4 +1,4 @@
-﻿import json, re, shutil, sys
+import json, re, shutil, sys
 from pathlib import Path
 
 repo = Path(sys.argv[1]).resolve()

@@ -1,4 +1,4 @@
-﻿name: Suki Blood Build & Test
+name: Suki Blood Build & Test
 on:
   workflow_dispatch:
   push:

@@ -1,4 +1,4 @@
-﻿# Suki (Clean Port Workspace)
+# Suki (Clean Port Workspace)
 
 Deobfuscated reference source extracted for rewriting in Blood.
 

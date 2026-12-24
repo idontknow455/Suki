@@ -1,4 +1,4 @@
-﻿=== mNmFqkolS lines 970-1020 ===
+=== mNmFqkolS lines 970-1020 ===
  970:                                 double[] dArr3 = new double[size2];
  971:                                 for (int i5 = 0; i5 < size2; i5++) {
  972:                                     dArr3[i5] = qouehm2.whjgU(((Number) arrayList.get(i5)).intValue(), iIntValue2);
