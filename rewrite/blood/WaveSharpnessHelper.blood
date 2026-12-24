@@ -1,0 +1,40 @@
+// Rewritten from: src\com\tsuki\mai\p006ui\WaveSharpnessHelper.java
+// Java: com.tsuki.mai.p006ui.WaveSharpnessHelper
+// Kind: pure | imports: 2 | android: 0
+// Rewritten at: 2026-12-24T22:49:48.917059Z
+
+namespace app.wave_sharpness_helper
+
+pub fn clamp_sharpness(f: f64) -> f64 {
+    // TODO: port clampSharpness
+    0.0
+}
+// JAVA: if (Math.abs(f) <= Float.MAX_VALUE) { return Support_c76828.gF9zmS4(f, -1.0f, 1.0f); } return 0.0f;
+
+pub fn compute_sharpness_from_touch_x(f: f64, f2: f64, f3: f64, f4: f64) -> f64 {
+    // TODO: port computeSharpnessFromTouchX
+    0.0
+}
+// JAVA: float f5 = f3 - (f4 * 2.0f); if (f5 < 1.0f) { f5 = 1.0f; } float fGF9zmS4 = (Support_c76828.gF9zmS4(Support_c76828.gF9zmS4(((f - f2) - f4) / f5, 0.0f, 1.0f), 0.0f, 1.0f) * 2.0f) - 1.0f; if (Math.abs(fGF9zmS4) < 0.035f) { return 0.0f; } return Support_c76828.gF9zmS4(fGF9zmS4, -1.0f, 1.0f);
+
+pub fn compute_sharpness_screen_x(f: f64, f2: f64, f3: f64, f4: f64) -> f64 {
+    // TODO: port computeSharpnessScreenX
+    0.0
+}
+// JAVA: float f5 = f3 - (2.0f * f4); if (f5 < 1.0f) { f5 = 1.0f; } return (Support_c76828.gF9zmS4((clampSharpness(f) + 1.0f) * 0.5f, 0.0f, 1.0f) * f5) + f2 + f4;
+
+pub fn eval_oscillate(f: f64, f2: f64, f3: f64, f4: f64) -> f64 {
+    // TODO: port evalOscillate
+    0.0
+}
+// JAVA: float fClampSharpness = clampSharpness(f3); if (Math.abs(fClampSharpness) < 1.0E-4f) { return (1.0f - ((float) Math.cos((((double) f2) * 3.141592653589793d) * ((double) f4)))) * f * 0.5f; } double d = ((double) f2) * 0.5d * ((double) f4); double dFloor = d - Math.floor(d); double d2 = fClampSharpness; double dCGCJaHsiIM = Support_c76828.CGCJaHsiIM((d2 + 1.0d) * 0.5d, 0.012d, 0.988d); return (float ...
+
+pub fn pick_closest_handle(f: f64, f2: f64, f3: f64, z: bool) -> i64 {
+    // TODO: port pickClosestHandle
+    0
+}
+
+pub fn resolve_sample_count(z: bool, f: f64, i: i64) -> i64 {
+    // TODO: port resolveSampleCount
+    0
+}

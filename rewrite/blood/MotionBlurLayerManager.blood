@@ -1,0 +1,214 @@
+// Rewritten from: src\com\tsuki\mai\playback\MotionBlurLayerManager.java
+// Java: com.tsuki.mai.playback.MotionBlurLayerManager
+// Kind: pure | imports: 44 | android: 0
+// Rewritten at: 2026-12-24T22:49:48.921918Z
+
+namespace app.motion_blur_layer_manager
+
+pub struct MotionBlurLayerManagerState {
+    CGCJaHsiIM: any = none,
+    GNJJJSAf: any = none,
+    VjuiSz15: any = none,
+    UHRdfFZU: any = none,
+    GKq38MfC: any = none,
+    c3kDDFvK3: any = none,
+}
+
+pub fn c_g_c_ja_hsi_i_m() -> bool {
+    // TODO: port CGCJaHsiIM
+    false
+}
+// JAVA: Support_d3f392 xuhrwx0hg; Support_90958a l9nrq9; ArrayList arrayListDPcYq08IPM = DPcYq08IPM(); if (!arrayListDPcYq08IPM.isEmpty()) { try { WeakReference weakReference = GNJJJSAf; Set set = null; Object obj = (weakReference == null || (l9nrq9 = (Support_90958a) weakReference.get()) == null) ? null : l9nrq9.yzolvGg; Support_5b3fe0 jal4kp1rj = obj instanceof Support_5b3fe0 ? (Support_5b3fe0) obj : nu ...
+
+pub fn g6q_h_t2_s(obj: any, ndaDDcD: any) -> f64 {
+    // TODO: port G6qHT2S
+    0.0
+}
+// JAVA: Support_90958a l9nrq9; List listVqSO4Lt; ArrayList arrayList = new ArrayList(); try { WeakReference weakReference = GNJJJSAf; if (weakReference != null && (l9nrq9 = (Support_90958a) weakReference.get()) != null) { Object obj = l9nrq9.QVd7WzeM; Support_d4d68a bcoboemnl = obj instanceof Support_d4d68a ? (Support_d4d68a) obj : null; if (bcoboemnl != null) { Object obj2 = l9nrq9.AAWjF6fH; Support_4a4f ...
+
+pub fn g_ei5_b_t_c() {
+    // TODO: port body of GEi5BTC
+}
+
+pub fn g_kq38_mf_c(obj: any) {
+    // TODO: port body of GKq38MfC
+}
+
+pub fn g_n_j_j_j_s_af(arrayList: any, z: bool) {
+    // TODO: port body of GNJJJSAf
+}
+
+pub fn k_f_wz_v_x_z_ua(f: f64) -> bool {
+    // TODO: port KFWzVXZUa
+    false
+}
+
+pub fn oo_s_ffua_rsz(str: str) -> bool {
+    // TODO: port OoSFfuaRsz
+    false
+}
+
+pub fn p_qe_t_s_vc(list: any, set: any) -> any {
+    // TODO: port PQeTSVc
+    none
+}
+
+pub fn pklcmu2(f: f64, f2: f64, f3: f64, f4: f64) -> f64 {
+    // TODO: port Pklcmu2
+    0.0
+}
+
+pub fn rgsz_fzz_qd(obj: any, j: i64, j2: i64, map: any) {
+    // TODO: port body of RgszFzzQd
+}
+// JAVA: Support_d3f392 xuhrwx0hg; Support_90958a l9nrq9; if (str == null) { return false; } Set set = null; try { WeakReference weakReference = CGCJaHsiIM; Support_5b3fe0 jal4kp1rj = weakReference != null ? (Support_5b3fe0) weakReference.get() : null; if (jal4kp1rj != null) { return Support_3c7454.GNJJJSAf(jal4kp1rj.get(str), Boolean.TRUE); } } catch (Throwable unused) { } try { WeakReference weakReferenc ...
+
+pub fn tmb_w_sd_e(obj: any) -> any {
+    // TODO: port TmbWSdE
+    none
+}
+
+pub fn u_h_rdf_f_z_u(l9nrq9: any) {
+    // TODO: port body of UHRdfFZU
+}
+
+pub fn uycx_z1sk(m9fuur: any, m9fuur2: any) -> bool {
+    // TODO: port UycxZ1sk
+    false
+}
+
+pub fn vjui_sz15(str: str, f: any) -> bool {
+    // TODO: port VjuiSz15
+    false
+}
+// JAVA: ndaDDcDBt1LRXd93.c3kDDFvK3 = map;
+
+pub fn zzys6_l4(f: f64) {
+    // TODO: port body of Zzys6L4
+}
+// JAVA: return (Support_4cf088) dha60aas.GNJJJSAf;
+
+pub fn b41a_e3_xw6x(obj: any, ndaDDcD: any) -> f64 {
+    // TODO: port b41aE3Xw6x
+    0.0
+}
+
+pub fn be1_u_vu8(set: any) -> any {
+    // TODO: port be1UVu8
+    none
+}
+
+pub fn begin_preview_frame_shutter(obj: any, f: f64, set: any, j: i64) -> f64 {
+    // TODO: port beginPreviewFrameShutter
+    0.0
+}
+
+pub fn bt1_l_r_xd93(obj: any, f: f64, f2: f64, j: i64, set: any) -> any {
+    // TODO: port bt1LRXd93
+    none
+}
+
+pub fn c3k_d_d_fv_k3(f: f64) -> f64 {
+    // TODO: port c3kDDFvK3
+    0.0
+}
+// JAVA: ndaDDcDBt1LRXd93.GKq38MfC = j2;
+
+pub fn capture_shutter_state(j7erpf: any) {
+    // TODO: port body of captureShutterState
+}
+
+pub fn f7_p_kgq_llb0(f: f64, f2: f64, f3: f64) -> f64 {
+    // TODO: port f7PKgqLlb0
+    0.0
+}
+// JAVA: ndaDDcDBt1LRXd94.GKq38MfC = j2;
+
+pub fn filter_and_scale_velocity_map(obj: any, map: any, map2: any, list: any) -> any {
+    // TODO: port filterAndScaleVelocityMap
+    none
+}
+
+pub fn get_effective_max_shutter(cIEeezFy: any) -> f64 {
+    // TODO: port getEffectiveMaxShutter
+    0.0
+}
+
+pub fn get_layer_shutter_config_hash() -> i64 {
+    // TODO: port getLayerShutterConfigHash
+    0
+}
+
+pub fn get_layer_shutter_for_renderer(obj: any, str: str) -> f64 {
+    // TODO: port getLayerShutterForRenderer
+    0.0
+}
+
+pub fn hw_g_iq43(obj: any) -> any {
+    // TODO: port hwGIq43
+    none
+}
+// JAVA: f10 = 0.0f;
+
+pub fn i_aa_o_lnv() -> f64 {
+    // TODO: port iAaOLnv
+    0.0
+}
+
+pub fn load_layer_shutters_from_project_json(gs0LuPN: any) {
+    // TODO: port body of loadLayerShuttersFromProjectJson
+}
+
+pub fn o_nyrbkj3mb(f: f64, f2: f64, f3: f64) -> f64 {
+    // TODO: port oNyrbkj3mb
+    0.0
+}
+
+pub fn o_s1pctg_t_v_u(obj: any, str: str) -> bool {
+    // TODO: port oS1pctgTVU
+    false
+}
+
+pub fn r_gb_t_xx59_a(obj: any, ndaDDcD: any, map: any, list: any) -> any {
+    // TODO: port rGbTXx59A
+    none
+}
+
+pub fn reb_h_b_o_t7_m(str: str) -> str {
+    // TODO: port rebHBOT7M
+    ""
+}
+
+pub fn s_j_lp_d_v_h_i(f: f64, f2: f64) -> f64 {
+    // TODO: port sJLpDVHI
+    0.0
+}
+
+pub fn unscale_sample_frac(obj: any, wrzndvw: any, f: f64) -> f64 {
+    // TODO: port unscaleSampleFrac
+    0.0
+}
+// JAVA: if (obj instanceof ViewImpl_80df23) { jSgGb7NccOKIk2y = ((ViewImpl_80df23) obj).JDp16; } else if (obj instanceof Support_6b479a) { jSgGb7NccOKIk2y = ((Support_6b479a) obj).nccOKIk2y(); } else { jSgGb7NccOKIk2y = obj instanceof JSgGb7 ? (JSgGb7) obj : null; } if (jSgGb7NccOKIk2y != null) { RunnableTask_1abf78 c1164xmJe7HgT = Support_a7e81a.Je7HgT(list, map, jSgGb7NccOKIk2y.DVehOvVpO(list, map, Supp ...
+
+pub fn update_frame_center_ms(obj: any, j: i64) {
+    // TODO: port body of updateFrameCenterMs
+}
+
+pub fn update_frame_timing(obj: any, j: i64, j2: i64, map: any) {
+    // TODO: port body of updateFrameTiming
+}
+
+pub fn w0_khw_pm_h4(list: any, map: any, j: i64, j2: i64) -> str {
+    // TODO: port w0KhwPmH4
+    ""
+}
+
+pub fn w_mfn_l4_ss(ixine: any, ixine2: any, f: f64) -> any {
+    // TODO: port wMfnL4Ss
+    none
+}
+
+pub fn write_layer_shutters_to_project_json(gs0LuPN: any) {
+    // TODO: port body of writeLayerShuttersToProjectJson
+}
+// JAVA: ndaDDcDTmbWSdE.IIZXRTC = str; ndaDDcDTmbWSdE.be1UVu8 = 0.5f; ndaDDcDTmbWSdE.PQeTSVc = 0.0f;

@@ -1,0 +1,31 @@
+// Rewritten from: src\com\tsuki\mai\tools\ToolIcons.java
+// Java: com.tsuki.mai.tools.ToolIcons
+// Kind: android | imports: 9 | android: 9
+// Rewritten at: 2026-12-24T22:49:48.995845Z
+
+namespace app.tool_icons
+
+pub struct ToolIconsState {
+    ICON_GENERIC: i64 = 0,
+    ICON_LUMINAR: i64 = 0,
+    ICON_NEWTON: i64 = 0,
+    kind: i64 = 0,
+    f125p: any = none,
+}
+
+pub fn tile(context: any, i: i64, i2: i64) -> any {
+    // TODO: port tile
+    none
+}
+// JAVA: int iM74dp = m74dp(context, i2); IconView iconView = new IconView(context, i); GradientDrawable gradientDrawable = new GradientDrawable(); gradientDrawable.setColor(-14999511); gradientDrawable.setCornerRadius(m74dp(context, 10.0f)); gradientDrawable.setStroke(Math.max(1, m74dp(context, 1.0f)), -13880512); iconView.setBackground(gradientDrawable); iconView.setLayoutParams(new LinearLayout.LayoutPa ...
+
+pub fn m74dp(context: any, f: f64) -> i64 {
+    // TODO: port m74dp
+    0
+}
+// JAVA: return (int) TypedValue.applyDimension(1, f, context.getResources().getDisplayMetrics());
+
+pub fn on_draw(canvas: any) {
+    // TODO: port body of onDraw
+}
+// JAVA: super.onDraw(canvas); float width = getWidth(); float height = getHeight(); float fMin = Math.min(width, height); float f = width / 2.0f; float f2 = height / 2.0f; this.f125p.setStrokeWidth(Math.max(1.5f, 0.065f * fMin)); if (this.kind != 1) { int i = this.kind; Paint paint = this.f125p; if (i == 2) { float f3 = f2 - (0.22f * fMin); paint.setAlpha(255); canvas.drawCircle(f, f3, 0.045f * fMin, this ...

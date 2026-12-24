@@ -1,0 +1,30 @@
+// Rewritten from: src\com\tsuki\mai\tools\LuminarEngine.java
+// Java: com.tsuki.mai.tools.LuminarEngine
+// Kind: android | imports: 5 | android: 2
+// Rewritten at: 2026-12-24T22:49:48.989071Z
+
+namespace app.luminar_engine
+
+pub struct LuminarEngineState {
+    handle: i64 = 0,
+}
+
+pub fn create(context: any) -> any {
+    // TODO: port create
+    none
+}
+
+pub fn is_alive() -> bool {
+    return this.handle != 0
+}
+
+pub fn interpolate(bitmap: any, bitmap2: any, f: f64) -> any {
+    // TODO: port interpolate
+    none
+}
+// JAVA: if (this.handle == 0) { return null; } int width = bitmap.getWidth(); int height = bitmap.getHeight(); Bitmap bitmapCopy = bitmap.copy(Bitmap.Config.ARGB_8888, false); Bitmap bitmapCopy2 = bitmap2.copy(Bitmap.Config.ARGB_8888, false); int i = width * height; int[] iArr = new int[i]; int[] iArr2 = new int[i]; bitmapCopy.getPixels(iArr, 0, width, 0, 0, width, height); bitmapCopy2.getPixels(iArr2, 0, ...
+
+pub fn close() {
+    // TODO: port body of close
+}
+// JAVA: if (this.handle != 0) { nativeDestroy(this.handle); this.handle = 0L; }

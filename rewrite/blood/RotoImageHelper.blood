@@ -1,0 +1,26 @@
+// Rewritten from: src\com\tsuki\mai\roto\RotoImageHelper.java
+// Java: com.tsuki.mai.roto.RotoImageHelper
+// Kind: android | imports: 7 | android: 4
+// Rewritten at: 2026-12-24T22:49:48.928748Z
+
+namespace app.roto_image_helper
+
+pub struct RotoImageHelperState {
+    ZERO_LONG: any = none,
+}
+
+pub fn decode_image_to_frame(str: str) -> any {
+    // TODO: port decodeImageToFrame
+    none
+}
+// JAVA: int i; Bitmap bitmap; if (str == null) { return null; } try { int attributeInt = new ExifInterface(str).getAttributeInt("Orientation", 1); if (attributeInt == 6) { i = 90; } else if (attributeInt == 3) { i = Context.VERSION_1_8; } else { i = attributeInt != 8 ? 0 : 270; } } catch (Throwable th) { i = 0; } try { BitmapFactory.Options options = new BitmapFactory.Options(); options.inJustDecodeBounds ...
+
+pub fn get_long_zero() -> any {
+    // TODO: port getLongZero
+    none
+}
+
+pub fn is_image_file(str: str) -> bool {
+    // TODO: port isImageFile
+    false
+}

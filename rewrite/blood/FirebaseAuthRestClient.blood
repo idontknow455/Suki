@@ -1,0 +1,44 @@
+// Rewritten from: src\com\tsuki\mai\auth\FirebaseAuthRestClient.java
+// Java: com.tsuki.mai.auth.FirebaseAuthRestClient
+// Kind: android | imports: 11 | android: 2
+// Rewritten at: 2026-12-24T22:49:48.863551Z
+
+namespace app.firebase_auth_rest_client
+
+pub struct FirebaseAuthRestClientState {
+    TAG: str = "",
+    errorMessage: str = "",
+    idToken: str = "",
+    status: any = none,
+    uid: str = "",
+}
+
+pub fn ensure_valid_session(context: any, secureAuthStore: any, z: bool) -> any {
+    // TODO: port ensureValidSession
+    none
+}
+// JAVA: String uid = secureAuthStore.getUid(); String idToken = secureAuthStore.getIdToken(); String refreshToken = secureAuthStore.getRefreshToken(); long expiresAtMs = secureAuthStore.getExpiresAtMs(); if (!z && uid != null && !uid.isEmpty() && idToken != null && !idToken.isEmpty() && System.currentTimeMillis() < expiresAtMs - 300000) { return new SessionResult(Status.OK, uid, idToken, null); } if (refr ...
+
+pub fn refresh_id_token(secureAuthStore: any, str: str) -> any {
+    // TODO: port refreshIdToken
+    none
+}
+// JAVA: Throwable th; HttpURLConnection httpURLConnection; try { httpURLConnection = (HttpURLConnection) new URL(AuthConfig.TOKEN_URL).openConnection(); try { httpURLConnection.setRequestMethod("POST"); httpURLConnection.setConnectTimeout(12000); httpURLConnection.setReadTimeout(12000); httpURLConnection.setDoOutput(true); httpURLConnection.setRequestProperty("Content-Type", "application/x-www-form-urlenc ...
+
+pub fn sign_in_anonymously(secureAuthStore: any) -> any {
+    // TODO: port signInAnonymously
+    none
+}
+// JAVA: Throwable th; HttpURLConnection httpURLConnection; try { httpURLConnection = (HttpURLConnection) new URL(AuthConfig.SIGN_UP_URL).openConnection(); try { httpURLConnection.setRequestMethod("POST"); httpURLConnection.setConnectTimeout(12000); httpURLConnection.setReadTimeout(12000); httpURLConnection.setDoOutput(true); httpURLConnection.setRequestProperty("Content-Type", "application/json; charset=U ...
+
+pub fn link_email_password(secureAuthStore: any, str: str, str2: str) -> str {
+    // TODO: port linkEmailPassword
+    ""
+}
+// JAVA: th = th5; httpURLConnection = null;
+
+pub fn link_google_id_token(secureAuthStore: any, str: str) -> str {
+    // TODO: port linkGoogleIdToken
+    ""
+}
+// JAVA: th = th5;

@@ -1,0 +1,16 @@
+// Rewritten from: src\com\tsuki\mai\auth\ProfileSheetAction.java
+// Java: com.tsuki.mai.auth.ProfileSheetAction
+// Kind: android | imports: 3 | android: 1
+// Rewritten at: 2026-12-24T22:49:48.864496Z
+
+namespace app.profile_sheet_action
+
+pub struct ProfileSheetActionState {
+    context: any = none,
+}
+
+pub fn f6r_oke_w() -> any {
+    // TODO: port f6rOkeW
+    none
+}
+// JAVA: TelegramGateOverlay.showAccountSheet(this.context); return Support_a86e5b.f6rOkeW;

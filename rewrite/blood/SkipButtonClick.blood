@@ -1,0 +1,26 @@
+// Rewritten from: src\com\tsuki\mai\playback\SkipButtonClick.java
+// Java: com.tsuki.mai.playback.SkipButtonClick
+// Kind: pure | imports: 2 | android: 0
+// Rewritten at: 2026-12-24T22:49:48.926824Z
+
+namespace app.skip_button_click
+
+pub struct SkipButtonClickState {
+    LEFT: any = none,
+    RIGHT: any = none,
+    forward: bool = false,
+    normalAction: any = none,
+    normalEnabled: bool = false,
+}
+
+pub fn get(z: bool, oeH2scV0n: any) -> any {
+    // TODO: port get
+    none
+}
+// JAVA: SkipButtonClick skipButtonClick = z ? RIGHT : LEFT; skipButtonClick.normalAction = oeH2scV0n; return skipButtonClick;
+
+pub fn f6r_oke_w() -> any {
+    // TODO: port f6rOkeW
+    none
+}
+// JAVA: FrameStepManager.onButtonClick(this.forward, this); return Support_a86e5b.f6rOkeW;

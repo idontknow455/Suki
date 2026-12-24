@@ -1,0 +1,77 @@
+// Rewritten from: src\com\tsuki\mai\p006ui\TsukiUiKit.java
+// Java: com.tsuki.mai.p006ui.TsukiUiKit
+// Kind: android | imports: 17 | android: 14
+// Rewritten at: 2026-12-24T22:49:48.915699Z
+
+namespace app.tsuki_ui_kit
+
+pub fn c_g_c_ja_hsi_i_m(context: any, displayMetrics: any, str: str, str2: str, f: f64, f2: f64) -> any {
+    // TODO: port CGCJaHsiIM
+    none
+}
+// JAVA: TextView textView = new TextView(context); textView.setText(str); textView.setContentDescription(str2); textView.setTextColor(UHRdfFZU); textView.setTextSize(2, 14.5f); textView.setTypeface(Typeface.SANS_SERIF, 1); textView.setGravity(17); textView.setSingleLine(true); textView.setEllipsize(TextUtils.TruncateAt.END); textView.setClickable(true); textView.setFocusable(true); int iUHRdfFZU = UHRdfFZ ...
+
+pub fn g_kq38_mf_c(context: any) -> bool {
+    // TODO: port GKq38MfC
+    false
+}
+// JAVA: String string; String lowerCase; if (context == null) { try { context = ActivityThread.currentApplication(); if (context != null) { SharedPreferences sharedPreferences = context.getSharedPreferences("tsuki_settings", 0); string = sharedPreferences != null ? sharedPreferences.getString("language", null) : null; if (string != null) { lowerCase = Support_f472d8.YlnM712G(string).toString().toLowerCase ...
+
+pub fn g_n_j_j_j_s_af(activity: any, displayMetrics: any) -> any {
+    // TODO: port GNJJJSAf
+    none
+}
+// JAVA: View view = new View(activity); view.setBackgroundColor(-14013910); view.setLayoutParams(new LinearLayout.LayoutParams(-1, Math.max(1, UHRdfFZU(displayMetrics, 1.0f)))); return view;
+
+pub fn i_i_z_x_r_t_c(textView: any, displayMetrics: any, i: i64, i2: i64) {
+    // TODO: port body of IIZXRTC
+}
+// JAVA: textView.setTextColor(i2); textView.setTextSize(2, 10.5f); textView.setTypeface(Typeface.SANS_SERIF, 1); textView.setPadding(UHRdfFZU(displayMetrics, 8.0f), UHRdfFZU(displayMetrics, 3.0f), UHRdfFZU(displayMetrics, 8.0f), UHRdfFZU(displayMetrics, 3.0f)); textView.setBackground(c3kDDFvK3(displayMetrics, i, 0, 99.0f, 0.0f));
+
+pub fn p_qe_t_s_vc(displayMetrics: any, i: i64, i2: i64, f: f64) -> any {
+    // TODO: port PQeTSVc
+    none
+}
+// JAVA: GradientDrawable gradientDrawable = new GradientDrawable(); gradientDrawable.setColor(i); float fApplyDimension = TypedValue.applyDimension(1, f, displayMetrics); gradientDrawable.setCornerRadii(new float[]{fApplyDimension, fApplyDimension, fApplyDimension, fApplyDimension, 0.0f, 0.0f, 0.0f, 0.0f}); if (i2 != 0) { gradientDrawable.setStroke(Math.max(1, UHRdfFZU(displayMetrics, 1.0f)), i2); } retur ...
+
+pub fn u_h_rdf_f_z_u(displayMetrics: any, f: f64) -> i64 {
+    // TODO: port UHRdfFZU
+    0
+}
+// JAVA: return Support_3c7454.DPcYq08IPM(TypedValue.applyDimension(1, f, displayMetrics));
+
+pub fn vjui_sz15(i: i64, i2: i64) -> any {
+    // TODO: port VjuiSz15
+    none
+}
+// JAVA: StateListDrawable stateListDrawable = new StateListDrawable(); GradientDrawable gradientDrawable = new GradientDrawable(); gradientDrawable.setShape(1); gradientDrawable.setColor(i2); GradientDrawable gradientDrawable2 = new GradientDrawable(); gradientDrawable2.setShape(1); gradientDrawable2.setColor(i); stateListDrawable.addState(new int[]{R.attr.state_pressed}, gradientDrawable); stateListDrawa ...
+
+pub fn be1_u_vu8(textView: any, displayMetrics: any, z: bool) {
+    // TODO: port body of be1UVu8
+}
+// JAVA: if (z) { textView.setTextColor(UHRdfFZU); textView.setTypeface(Typeface.SANS_SERIF, 1); textView.setBackground(sJLpDVHI(displayMetrics, VjuiSz15, GNJJJSAf, GNJJJSAf, CGCJaHsiIM, 10.0f)); } else { textView.setTextColor(-855310); textView.setTypeface(Typeface.SANS_SERIF, 0); textView.setBackground(sJLpDVHI(displayMetrics, -14540254, -14013910, -14013910, -9276814, 10.0f)); }
+
+pub fn c3k_d_d_fv_k3(displayMetrics: any, i: i64, i2: i64, f: f64, f2: f64) -> any {
+    // TODO: port c3kDDFvK3
+    none
+}
+// JAVA: GradientDrawable gradientDrawable = new GradientDrawable(); gradientDrawable.setColor(i); gradientDrawable.setCornerRadius(TypedValue.applyDimension(1, f, displayMetrics)); if (ThemeColorManager.wMfnL4Ss()) { if (i == VjuiSz15 && (i2 == 0 || f2 <= 0.0f || ThemeColorManager.DPcYq08IPM(i2))) { f2 = 1.0f; } else if (i2 == VjuiSz15 && f2 > 0.0f) { } i2 = -1; } if (i2 != 0 && f2 > 0.0f) { gradientDrawa ...
+
+pub fn compute_timeline_bottom_clearance_dp(f: f64, i: i64, f2: f64, str: str, z: bool) -> f64 {
+    // TODO: port computeTimelineBottomClearanceDp
+    0.0
+}
+
+pub fn g_f9zm_s4(context: any, displayMetrics: any, str: str, str2: str, f: f64, f2: f64) -> any {
+    // TODO: port gF9zmS4
+    none
+}
+
+pub fn s_j_lp_d_v_h_i(displayMetrics: any, i: i64, i2: i64, i3: i64, i4: i64, f: f64) -> any {
+    // TODO: port sJLpDVHI
+    none
+}
+
+pub fn set_timeline_viewport_height_px(i: i64) {
+    // TODO: port body of setTimelineViewportHeightPx
+}

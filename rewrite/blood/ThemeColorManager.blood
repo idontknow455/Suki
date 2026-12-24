@@ -1,0 +1,220 @@
+// Rewritten from: src\com\tsuki\mai\p006ui\ThemeColorManager.java
+// Java: com.tsuki.mai.p006ui.ThemeColorManager
+// Kind: android | imports: 42 | android: 7
+// Rewritten at: 2026-12-24T22:49:48.911384Z
+
+namespace app.theme_color_manager
+
+pub struct ThemeColorManagerState {
+    Pklcmu2: any = none,
+    b41aE3Xw6x: any = none,
+    rGbTXx59A: any = none,
+    VjuiSz15: any = none,
+    f7PKgqLlb0: any = none,
+    oNyrbkj3mb: any = none,
+    Zzys6L4: any = none,
+}
+
+pub fn c_g_c_ja_hsi_i_m() {
+    // TODO: port body of CGCJaHsiIM
+}
+// JAVA: try { long jPklcmu2 = Pklcmu2(GKq38MfC ? -1 : c3kDDFvK3); Support_c2af39.whjgU = new Support_383d85(jPklcmu2, Support_e30dd9.ezDzCv6(jPklcmu2, 0.4f)); } catch (Throwable unused) { }
+
+pub fn d_pc_yq08_i_p_m(i: i64) -> bool {
+    return Math.max(Color.red(i), Math.max(Color.green(i), Color.blue(i))) <= 48
+}
+
+pub fn g6q_h_t2_s(context: any) -> any {
+    // TODO: port G6qHT2S
+    none
+}
+// JAVA: try { Activity activityPCMOplmOO = Support_ff22d9.pCMOplmOO(context); if (activityPCMOplmOO != null) { return activityPCMOplmOO; } } catch (Throwable unused) { } return context instanceof Activity ? (Activity) context : ViewClickListener_7c92b1.GKq38MfC();
+
+pub fn g_ei5_b_t_c(i: i64) -> f64 {
+    return (oS1pctgTVU(((double) Color.blue(i)) / 255.0d) * 0.0722d) + (oS1pctgTVU(((double) Color.green(i)) / 255.0d) * 0.7152d) + (oS1pctgTVU(((double) Color.red(i)) / 255.0d) * 0.2126d)
+}
+
+pub fn g_kq38_mf_c(i: i64, i2: i64, f: f64) -> i64 {
+    // TODO: port GKq38MfC
+    0
+}
+// JAVA: float fGF9zmS4 = Support_c76828.gF9zmS4(f, 0.0f, 1.0f); float f2 = 1.0f - fGF9zmS4; return Color.argb(255, c3kDDFvK3(Support_3c7454.DPcYq08IPM((Color.red(i2) * fGF9zmS4) + (Color.red(i) * f2))), c3kDDFvK3(Support_3c7454.DPcYq08IPM((Color.green(i2) * fGF9zmS4) + (Color.green(i) * f2))), c3kDDFvK3(Support_3c7454.DPcYq08IPM((Color.blue(i2) * fGF9zmS4) + (Color.blue(i) * f2))));
+
+pub fn g_n_j_j_j_s_af() {
+    // TODO: port body of GNJJJSAf
+}
+// JAVA: long jPklcmu2 = Pklcmu2(OoSFfuaRsz); long jPklcmu3 = Pklcmu2(oS1pctgTVU); long jPklcmu4 = Pklcmu2(GKq38MfC(IIZXRTC, -1513240, 0.3f)); rGbTXx59A("uQ1bq0", "f6rOkeW", jPklcmu2); rGbTXx59A("NsY7FF5b", "ezDzCv6", jPklcmu3); rGbTXx59A("D6AMB", "HFMOOd6dn", jPklcmu2); rGbTXx59A("dU0AlgD", "f6rOkeW", jPklcmu2); rGbTXx59A("dU0AlgD", "ezDzCv6", jPklcmu4); rGbTXx59A("zo2DwT", "f6rOkeW", jPklcmu2); rGbTXx59A ...
+
+pub fn i_i_z_x_r_t_c(xxxbs8: any, z: bool, f: f64, f2: f64) -> any {
+    // TODO: port IIZXRTC
+    none
+}
+// JAVA: if (xxxbs8 == null) { xxxbs8 = Support_26d7e9.f6rOkeW; } try { xxxbs8 = Support_eee0ac.LyrUgTu(Suki_32756f.wZgCypW(xxxbs8, f), f2); } catch (Throwable unused) { } if (!z) { return xxxbs8; } VjuiSz15.hwGIq43(); gF9zmS4 = true; try { Support_85cffe tjvwlVarWhjgU = Support_ed8c25.whjgU(f < 40.0f ? 7.0f : 8.0f); Support_1d9714 xxxbs8KYyJL6z = Support_8603db.kYyJL6z(xxxbs8, tjvwlVarWhjgU); if (GKq38MfC ...
+
+pub fn oo_s_ffua_rsz(i: i64) -> bool {
+    // TODO: port OoSFfuaRsz
+    false
+}
+
+pub fn pklcmu2(i: i64) -> i64 {
+    // TODO: port Pklcmu2
+    0
+}
+
+pub fn rgsz_fzz_qd(i: i64) {
+    // TODO: port body of RgszFzzQd
+}
+
+pub fn tmb_w_sd_e(i: i64) -> str {
+    // TODO: port TmbWSdE
+    ""
+}
+
+pub fn u_h_rdf_f_z_u() {
+    // TODO: port body of UHRdfFZU
+}
+
+pub fn uycx_z1sk(context: any) -> i64 {
+    // TODO: port UycxZ1sk
+    0
+}
+// JAVA: return String.format(Locale.US, "#%06X", Arrays.copyOf(new Object[]{Integer.valueOf(i & 16777215)}, 1));
+
+pub fn vjui_sz15() {
+    // TODO: port body of VjuiSz15
+}
+
+pub fn apply_active_card_outline(xxxbs8: any, z: bool) -> any {
+    // TODO: port applyActiveCardOutline
+    none
+}
+
+pub fn apply_active_property_outline(xxxbs8: any, z: bool, qSmcwHoKz: any) -> any {
+    // TODO: port applyActivePropertyOutline
+    none
+}
+
+pub fn apply_active_sub_chip_outline(xxxbs8: any, z: bool, qSmcwHoKz: any) -> any {
+    // TODO: port applyActiveSubChipOutline
+    none
+}
+
+pub fn apply_dark_accent_outline(xxxbs8: any, j: i64, qSmcwHoKz: any) -> any {
+    // TODO: port applyDarkAccentOutline
+    none
+}
+
+pub fn apply_fx_dtet() {
+    // TODO: port body of applyFxDtet
+}
+// JAVA: return xxxbs8;
+
+pub fn apply_hw_i6_aon() {
+    // TODO: port body of applyHwI6Aon
+}
+// JAVA: return xxxbs8;
+
+pub fn apply_wb_h_wj_v_l() {
+    // TODO: port body of applyWbHWjVL
+}
+
+pub fn b41a_e3_xw6x(context: any) -> any {
+    // TODO: port b41aE3Xw6x
+    none
+}
+
+pub fn be1_u_vu8(i: i64, i2: i64) -> i64 {
+    // TODO: port be1UVu8
+    0
+}
+// JAVA: VjuiSz15.hwGIq43(); CGCJaHsiIM();
+
+pub fn bind_waveform_data(str: str, obj: any) {
+    // TODO: port body of bindWaveformData
+}
+// JAVA: return (Context) objInvoke;
+
+pub fn c3k_d_d_fv_k3(i: i64) -> i64 {
+    // TODO: port c3kDDFvK3
+    0
+}
+// JAVA: int iRed = Color.red(i); int iGreen = Color.green(i); int iBlue = Color.blue(i); if (i2 == 1) { if (iRed == iGreen && iGreen == iBlue) { iRed = c3kDDFvK3(iRed + 1); iBlue = c3kDDFvK3(iBlue + 2); } else if (iBlue < 255) { iBlue++; } else { iBlue--; } } else if (iRed == iGreen && iGreen == iBlue) { if (iBlue < 255) { iBlue++; } else { iBlue--; } } return Color.argb(255, iRed, iGreen, iBlue);
+
+pub fn decorate_top_bar_toggle_modifier(xxxbs8: any, z: bool) -> any {
+    // TODO: port decorateTopBarToggleModifier
+    none
+}
+// JAVA: int iRed = Color.red(i); int iGreen = Color.green(i); int iBlue = Color.blue(i); if (i2 == 1) { if (iRed == iGreen && iGreen == iBlue) { iRed = c3kDDFvK3(iRed + 1); iBlue = c3kDDFvK3(iBlue + 2); } else if (iBlue < 255) { iBlue++; } else { iBlue--; } } else if (iRed == iGreen && iGreen == iBlue) { if (iBlue < 255) { iBlue++; } else { iBlue--; } } return Color.argb(255, iRed, iGreen, iBlue);
+
+pub fn draw_dark_accent_circle_outline(gH189hEdB: any, j: i64, f: f64, j2: i64, f2: f64, aE05qdu: any) {
+    // TODO: port body of drawDarkAccentCircleOutline
+}
+// JAVA: iRed = c3kDDFvK3(iRed + 1); iBlue = c3kDDFvK3(iBlue + 2);
+
+pub fn f7_p_kgq_llb0(i: i64, i2: i64) -> i64 {
+    // TODO: port f7PKgqLlb0
+    0
+}
+
+pub fn g_f9zm_s4() {
+    // TODO: port body of gF9zmS4
+}
+
+pub fn get_fixed_tsuki_green_compose_color() -> i64 {
+    // TODO: port getFixedTsukiGreenComposeColor
+    0
+}
+
+pub fn get_on_accent_compose_color() -> i64 {
+    // TODO: port getOnAccentComposeColor
+    0
+}
+// JAVA: if (!GKq38MfC || gH189hEdB == null || j == 16) { return; } int i2 = (int) (j >>> 32); if (OoSFfuaRsz(16777215 & i2)) { float fAlpha = (Color.alpha(i2) / 255.0f) * f; try { long jPklcmu2 = Pklcmu2(-1); if (!(aE05qdu instanceof Support_243012)) { if (fAlpha >= 0.65f) { gH189hEdB.kYyJL6z(jPklcmu2, j2, j3, Math.min(1.0f, fAlpha), rebHBOT7M(gH189hEdB), i); } } else { if (fAlpha < 0.15f) { return; } gH1 ...
+
+pub fn get_parent_menu_selected_bg_compose_color() -> i64 {
+    // TODO: port getParentMenuSelectedBgComposeColor
+    0
+}
+
+pub fn get_top_bar_toggle_active_icon_compose_color() -> i64 {
+    // TODO: port getTopBarToggleActiveIconComposeColor
+    0
+}
+
+pub fn i_aa_o_lnv() -> i64 {
+    // TODO: port iAaOLnv
+    0
+}
+
+pub fn o_s1pctg_t_v_u(d: f64) -> f64 {
+    // TODO: port oS1pctgTVU
+    0.0
+}
+
+pub fn resolve_slider_accent_compose_color(j: i64) -> i64 {
+    // TODO: port resolveSliderAccentComposeColor
+    0
+}
+
+pub fn s_j_lp_d_v_h_i(i: i64) -> i64 {
+    // TODO: port sJLpDVHI
+    0
+}
+
+pub fn w0_khw_pm_h4(xxxbs8: any, i: i64) -> any {
+    // TODO: port w0KhwPmH4
+    none
+}
+
+pub fn w_mfn_l4_ss() -> bool {
+    // TODO: port wMfnL4Ss
+    false
+}
+
+pub fn p_qe_t_s_vc() {
+    // TODO: port body of PQeTSVc
+}
+
+pub fn hw_g_iq43() {
+    return Pklcmu2( - 13750736)
+}

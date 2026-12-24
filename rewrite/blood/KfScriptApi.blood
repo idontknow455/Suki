@@ -1,0 +1,373 @@
+// Rewritten from: src\com\tsuki\mai\scripts\KfScriptApi.java
+// Java: com.tsuki.mai.scripts.KfScriptApi
+// Kind: android | imports: 29 | android: 11
+// Rewritten at: 2026-12-24T22:49:48.951102Z
+
+namespace app.kf_script_api
+
+pub struct KfScriptApiState {
+    FEAT_CH: i64 = 0,
+    FEAT_CW: i64 = 0,
+    FEAT_H: i64 = 0,
+    FEAT_W: i64 = 0,
+}
+
+pub fn build_kf(context: any, scriptable: any, activity: any, editorBackend: any, kfScriptRunner: any) -> any {
+    // TODO: port buildKf
+    none
+}
+// JAVA: ScriptableObject scriptableObjectNewNamespace = KfScriptHost.newNamespace(context, scriptable); ScriptableObject scriptableObjectBuildProject = buildProject(context, scriptable, editorBackend); ScriptableObject scriptableObjectBuildLayers = buildLayers(context, scriptable, editorBackend); ScriptableObject scriptableObjectBuildKeyframes = buildKeyframes(context, scriptable, editorBackend); Scriptab ...
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return Integer.valueOf(editorBackend.getFps());
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return Integer.valueOf(editorBackend.getWidth());
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return Integer.valueOf(editorBackend.getHeight());
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return Double.valueOf(editorBackend.getDurationMs());
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return Double.valueOf(editorBackend.getPlayheadMs());
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return KfScriptApi.lambda$buildProject$5(editorBackend, context2, scriptable2, objArr);
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return KfScriptApi.lambda$buildProject$6(editorBackend, context2, scriptable2, objArr);
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return Double.valueOf(editorBackend.getShutterAngle());
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return Boolean.valueOf(editorBackend.setShutterAngle(KfScriptHost.asFloat(objArr, 0, 180.0f)));
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return KfScriptApi.lambda$buildProject$9(editorBackend, context2, scriptable2, objArr);
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return KfScriptApi.lambda$buildProject$10(editorBackend, context2, scriptable2, objArr);
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return KfScriptHost.toJsValue(context2, scriptable2, editorBackend.listLayers());
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return KfScriptHost.toJsValue(context2, scriptable2, editorBackend.getLayer(KfScriptHost.asString(objArr, 0, "")));
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return KfScriptApi.lambda$buildLayers$13(editorBackend, context2, scriptable2, objArr);
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return KfScriptApi.lambda$buildLayers$14(editorBackend, context2, scriptable2, objArr);
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return editorBackend.duplicateLayer(KfScriptHost.asString(objArr, 0, ""));
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return Boolean.valueOf(editorBackend.removeLayer(KfScriptHost.asString(objArr, 0, "")));
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: EditorBackend editorBackend2 = editorBackend; return editorBackend2.splitLayer(KfScriptHost.asString(objArr, 0, ""), KfScriptHost.asLong(objArr, 1, editorBackend2.getPlayheadMs()));
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return Boolean.valueOf(editorBackend.reorderLayer(KfScriptHost.asString(objArr, 0, ""), KfScriptHost.asInt(objArr, 1, 0)));
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return Boolean.valueOf(editorBackend.renameLayer(KfScriptHost.asString(objArr, 0, ""), KfScriptHost.asString(objArr, 1, "Layer")));
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return Boolean.valueOf(editorBackend.setLayerTiming(KfScriptHost.asString(objArr, 0, ""), KfScriptHost.asLong(objArr, 1, 0L), KfScriptHost.asLong(objArr, 2, 1000L)));
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return Boolean.valueOf(editorBackend.setLayerVisible(KfScriptHost.asString(objArr, 0, ""), KfScriptHost.asBool(objArr, 1, true)));
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return Boolean.valueOf(editorBackend.setLayerMotionBlur(KfScriptHost.asString(objArr, 0, ""), KfScriptHost.asBool(objArr, 1, true)));
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return KfScriptHost.toJsValue(context2, scriptable2, editorBackend.getTransform(KfScriptHost.asString(objArr, 0, "")));
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return Boolean.valueOf(editorBackend.setTransform(KfScriptHost.asString(objArr, 0, ""), KfScriptHost.toFloatMap(KfScriptHost.asScriptable(objArr, 1))));
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return KfScriptHost.toJsValue(context2, scriptable2, editorBackend.listKeyframes(KfScriptHost.asString(objArr, 0, ""), KfScriptHost.asString(objArr, 1, "opacity")));
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return KfScriptApi.lambda$buildKeyframes$26(editorBackend, context2, scriptable2, objArr);
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return KfScriptApi.lambda$buildKeyframes$27(editorBackend, context2, scriptable2, objArr);
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return Boolean.valueOf(editorBackend.removeKeyframe(KfScriptHost.asString(objArr, 0, ""), KfScriptHost.asString(objArr, 1, "opacity"), KfScriptHost.asLong(objArr, 2, 0L)));
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return Boolean.valueOf(editorBackend.clearKeyframes(KfScriptHost.asString(objArr, 0, ""), KfScriptHost.asString(objArr, 1, "opacity")));
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: // from class: com.tsuki.mai.scripts.KfScriptApi$$ExternalSyntheticLambda35 @Override // com.tsuki.mai.scripts.KfScriptHost.JsFn public final Object invoke(Context context2, Scriptable scriptable2, Object[] objArr) { return KfScriptApi.lambda$buildStorage$35(activity, context2, scriptable2, objArr); }
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: // from class: com.tsuki.mai.scripts.KfScriptApi$$ExternalSyntheticLambda37 @Override // com.tsuki.mai.scripts.KfScriptHost.JsFn public final Object invoke(Context context2, Scriptable scriptable2, Object[] objArr) { return KfScriptApi.lambda$buildStorage$37(activity, context2, scriptable2, objArr); }
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: // from class: com.tsuki.mai.scripts.KfScriptApi$$ExternalSyntheticLambda0 @Override // com.tsuki.mai.scripts.KfScriptHost.JsFn public final Object invoke(Context context2, Scriptable scriptable2, Object[] objArr) { return Boolean.valueOf(editorBackend.setSpeed(KfScriptHost.asString(objArr, 0, ""), KfScriptHost.asDouble(objArr, 1, 1.0d))); }
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return KfScriptHost.toJsValue(context2, scriptable2, editorBackend.listKeyframes(KfScriptHost.asString(objArr, 0, ""), "time:remap"));
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: return KfScriptApi.lambda$buildTime$41(editorBackend, context2, scriptable2, objArr);
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: try { if (kfScriptRunner.isCancelled()) { throw new KfScriptHost.ScriptAbortException("Script cancelled", true); } int i6 = i5 + 1; if (i6 != i2) { i = i3; if (i6 % 5 == 0 || i6 == iMax) { } int i7 = iMax; bitmapExtractScaledFrame = extractScaledFrame(mediaMetadataRetrieverOpenRetriever, Math.max(0L, (j - layerInMs) + layerMediaOffsetMs) * 1000, 64); if (bitmapExtractScaledFrame == null) { i3 = i; ...
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: bitmapExtractScaledFrame.recycle(); throw th;
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: arrayList.add(makeRange(jMax3, j2));
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+// JAVA: f = f3;
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+
+pub fn invoke(context2: any, scriptable2: any, objArr: any) -> any {
+    // TODO: port invoke
+    none
+}
+
+pub fn compare(obj: any, obj2: any) -> i64 {
+    // TODO: port compare
+    0
+}

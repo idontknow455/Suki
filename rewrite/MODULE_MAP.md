@@ -1,59 +1,59 @@
-| Class | Package | Java Source | Imports | Android imports | Blood Stub |
-|---|---|---|---:|---:|---|
-| AccountPolicy | com.tsuki.mai.auth | src\com\tsuki\mai\auth\AccountPolicy.java | 6 | 0 | rewrite/blood/AccountPolicy.blood |
-| AccountPolicyManager | com.tsuki.mai.auth | src\com\tsuki\mai\auth\AccountPolicyManager.java | 20 | 6 | rewrite/blood/AccountPolicyManager.blood |
-| AuthConfig | com.tsuki.mai.auth | src\com\tsuki\mai\auth\AuthConfig.java | 1 | 1 | rewrite/blood/AuthConfig.blood |
-| FirebaseAuthRestClient | com.tsuki.mai.auth | src\com\tsuki\mai\auth\FirebaseAuthRestClient.java | 11 | 2 | rewrite/blood/FirebaseAuthRestClient.blood |
-| ProfileSheetAction | com.tsuki.mai.auth | src\com\tsuki\mai\auth\ProfileSheetAction.java | 3 | 1 | rewrite/blood/ProfileSheetAction.blood |
-| SecureAuthStore | com.tsuki.mai.auth | src\com\tsuki\mai\auth\SecureAuthStore.java | 15 | 4 | rewrite/blood/SecureAuthStore.blood |
-| TelegramGateOverlay | com.tsuki.mai.auth | src\com\tsuki\mai\auth\TelegramGateOverlay.java | 26 | 23 | rewrite/blood/TelegramGateOverlay.blood |
-| TsukiPresetEffectsHelper | com.tsuki.mai.clipboard | src\com\tsuki\mai\clipboard\TsukiPresetEffectsHelper.java | 136 | 24 | rewrite/blood/TsukiPresetEffectsHelper.blood |
-| ProjectCompatMigrator | com.tsuki.mai.compat | src\com\tsuki\mai\compat\ProjectCompatMigrator.java | 12 | 0 | rewrite/blood/ProjectCompatMigrator.blood |
-| NativeIdentity | com.tsuki.mai.core.nativeverify | src\com\tsuki\mai\core\nativeverify\NativeIdentity.java | 2 | 1 | rewrite/blood/NativeIdentity.blood |
-| SuiteOnClick | com.tsuki.mai.effects.loader | src\com\tsuki\mai\effects\loader\SuiteOnClick.java | 4 | 0 | rewrite/blood/SuiteOnClick.blood |
-| SuiteRegistrar | com.tsuki.mai.effects.loader | src\com\tsuki\mai\effects\loader\SuiteRegistrar.java | 15 | 0 | rewrite/blood/SuiteRegistrar.blood |
-| ExportCacheManager | com.tsuki.mai.export | src\com\tsuki\mai\export\ExportCacheManager.java | 33 | 1 | rewrite/blood/ExportCacheManager.blood |
-| ExportCodecCompatHelper | com.tsuki.mai.export | src\com\tsuki\mai\export\ExportCodecCompatHelper.java | 47 | 16 | rewrite/blood/ExportCodecCompatHelper.blood |
-| PreExportAudioHelper | com.tsuki.mai.export | src\com\tsuki\mai\export\PreExportAudioHelper.java | 32 | 4 | rewrite/blood/PreExportAudioHelper.blood |
-| KeyframeDragHelper | com.tsuki.mai | src\com\tsuki\mai\KeyframeDragHelper.java | 5 | 3 | rewrite/blood/KeyframeDragHelper.blood |
-| MainActivity | com.tsuki.mai | src\com\tsuki\mai\MainActivity.java | 81 | 11 | rewrite/blood/MainActivity.blood |
-| CreditsBridge | com.tsuki.mai.p006ui | src\com\tsuki\mai\p006ui\CreditsBridge.java | 11 | 8 | rewrite/blood/CreditsBridge.blood |
-| LandscapeIdlePanel | com.tsuki.mai.p006ui | src\com\tsuki\mai\p006ui\LandscapeIdlePanel.java | 51 | 7 | rewrite/blood/LandscapeIdlePanel.blood |
-| MoveStyleManager | com.tsuki.mai.p006ui | src\com\tsuki\mai\p006ui\MoveStyleManager.java | 5 | 2 | rewrite/blood/MoveStyleManager.blood |
-| MoveStyleSettingsCompose | com.tsuki.mai.p006ui | src\com\tsuki\mai\p006ui\MoveStyleSettingsCompose.java | 17 | 8 | rewrite/blood/MoveStyleSettingsCompose.blood |
-| PanelLayoutPersistence | com.tsuki.mai.p006ui | src\com\tsuki\mai\p006ui\PanelLayoutPersistence.java | 15 | 6 | rewrite/blood/PanelLayoutPersistence.blood |
-| PickWhipManager | com.tsuki.mai.p006ui | src\com\tsuki\mai\p006ui\PickWhipManager.java | 87 | 11 | rewrite/blood/PickWhipManager.blood |
-| ThemeColorManager | com.tsuki.mai.p006ui | src\com\tsuki\mai\p006ui\ThemeColorManager.java | 42 | 7 | rewrite/blood/ThemeColorManager.blood |
-| ThemeColorSettingsCompose | com.tsuki.mai.p006ui | src\com\tsuki\mai\p006ui\ThemeColorSettingsCompose.java | 10 | 2 | rewrite/blood/ThemeColorSettingsCompose.blood |
-| TransformMovePanelCompose | com.tsuki.mai.p006ui | src\com\tsuki\mai\p006ui\TransformMovePanelCompose.java | 19 | 8 | rewrite/blood/TransformMovePanelCompose.blood |
-| TsukiUiKit | com.tsuki.mai.p006ui | src\com\tsuki\mai\p006ui\TsukiUiKit.java | 17 | 14 | rewrite/blood/TsukiUiKit.blood |
-| WaveSharpnessHelper | com.tsuki.mai.p006ui | src\com\tsuki\mai\p006ui\WaveSharpnessHelper.java | 2 | 0 | rewrite/blood/WaveSharpnessHelper.blood |
-| FrameStepManager | com.tsuki.mai.playback | src\com\tsuki\mai\playback\FrameStepManager.java | 29 | 10 | rewrite/blood/FrameStepManager.blood |
-| MotionBlurLayerManager | com.tsuki.mai.playback | src\com\tsuki\mai\playback\MotionBlurLayerManager.java | 44 | 0 | rewrite/blood/MotionBlurLayerManager.blood |
-| PlaybackScrubHelper | com.tsuki.mai.playback | src\com\tsuki\mai\playback\PlaybackScrubHelper.java | 6 | 1 | rewrite/blood/PlaybackScrubHelper.blood |
-| PreRenderCacheManager | com.tsuki.mai.playback | src\com\tsuki\mai\playback\PreRenderCacheManager.java | 6 | 0 | rewrite/blood/PreRenderCacheManager.blood |
-| PreviewSyncController | com.tsuki.mai.playback | src\com\tsuki\mai\playback\PreviewSyncController.java | 8 | 0 | rewrite/blood/PreviewSyncController.blood |
-| SkipButtonClick | com.tsuki.mai.playback | src\com\tsuki\mai\playback\SkipButtonClick.java | 2 | 0 | rewrite/blood/SkipButtonClick.blood |
-| SkipButtonLongPress | com.tsuki.mai.playback | src\com\tsuki\mai\playback\SkipButtonLongPress.java | 2 | 0 | rewrite/blood/SkipButtonLongPress.blood |
-| RotoImageHelper | com.tsuki.mai.roto | src\com\tsuki\mai\roto\RotoImageHelper.java | 7 | 4 | rewrite/blood/RotoImageHelper.blood |
-| RotoOpacitySliderHelper | com.tsuki.mai | src\com\tsuki\mai\RotoOpacitySliderHelper.java | 7 | 3 | rewrite/blood/RotoOpacitySliderHelper.blood |
-| AzMarqueeTextView | com.tsuki.mai.scripts | src\com\tsuki\mai\scripts\AzMarqueeTextView.java | 10 | 10 | rewrite/blood/AzMarqueeTextView.blood |
-| AzScriptsOverlay | com.tsuki.mai.scripts | src\com\tsuki\mai\scripts\AzScriptsOverlay.java | 38 | 28 | rewrite/blood/AzScriptsOverlay.blood |
-| EditorBackend | com.tsuki.mai.scripts | src\com\tsuki\mai\scripts\EditorBackend.java | 4 | 2 | rewrite/blood/EditorBackend.blood |
-| KfGlOverlayRenderer | com.tsuki.mai.scripts | src\com\tsuki\mai\scripts\KfGlOverlayRenderer.java | 28 | 4 | rewrite/blood/KfGlOverlayRenderer.blood |
-| KfScriptApi | com.tsuki.mai.scripts | src\com\tsuki\mai\scripts\KfScriptApi.java | 29 | 11 | rewrite/blood/KfScriptApi.blood |
-| KfScriptHost | com.tsuki.mai.scripts | src\com\tsuki\mai\scripts\KfScriptHost.java | 12 | 0 | rewrite/blood/KfScriptHost.blood |
-| KfScriptManager | com.tsuki.mai.scripts | src\com\tsuki\mai\scripts\KfScriptManager.java | 29 | 12 | rewrite/blood/KfScriptManager.blood |
-| KfScriptRunner | com.tsuki.mai.scripts | src\com\tsuki\mai\scripts\KfScriptRunner.java | 13 | 3 | rewrite/blood/KfScriptRunner.blood |
-| KfScriptUi | com.tsuki.mai.scripts | src\com\tsuki\mai\scripts\KfScriptUi.java | 57 | 38 | rewrite/blood/KfScriptUi.blood |
-| KfTimelinePanelHelper | com.tsuki.mai.scripts | src\com\tsuki\mai\scripts\KfTimelinePanelHelper.java | 27 | 16 | rewrite/blood/KfTimelinePanelHelper.blood |
-| KfTransformOverlayHelper | com.tsuki.mai.scripts | src\com\tsuki\mai\scripts\KfTransformOverlayHelper.java | 19 | 9 | rewrite/blood/KfTransformOverlayHelper.blood |
-| ScriptInfo | com.tsuki.mai.scripts | src\com\tsuki\mai\scripts\ScriptInfo.java | 0 | 0 | rewrite/blood/ScriptInfo.blood |
-| NativeGuardBridge | com.tsuki.mai.security | src\com\tsuki\mai\security\NativeGuardBridge.java | 0 | 0 | rewrite/blood/NativeGuardBridge.blood |
-| LayerStyleComposeBridge | com.tsuki.mai.style | src\com\tsuki\mai\style\LayerStyleComposeBridge.java | 8 | 2 | rewrite/blood/LayerStyleComposeBridge.blood |
-| LayerStyleManager | com.tsuki.mai.style | src\com\tsuki\mai\style\LayerStyleManager.java | 36 | 0 | rewrite/blood/LayerStyleManager.blood |
-| LuminarCutFix | com.tsuki.mai.tools | src\com\tsuki\mai\tools\LuminarCutFix.java | 17 | 10 | rewrite/blood/LuminarCutFix.blood |
-| LuminarEngine | com.tsuki.mai.tools | src\com\tsuki\mai\tools\LuminarEngine.java | 5 | 2 | rewrite/blood/LuminarEngine.blood |
-| LuminarPanel | com.tsuki.mai.tools | src\com\tsuki\mai\tools\LuminarPanel.java | 17 | 14 | rewrite/blood/LuminarPanel.blood |
-| LuminarTools | com.tsuki.mai.tools | src\com\tsuki\mai\tools\LuminarTools.java | 37 | 25 | rewrite/blood/LuminarTools.blood |
-| ToolIcons | com.tsuki.mai.tools | src\com\tsuki\mai\tools\ToolIcons.java | 9 | 9 | rewrite/blood/ToolIcons.blood |
+| Class | Package | Kind | Source | Blood |
+|---|---|---|---|---|
+| AccountPolicy | com.tsuki.mai.auth | pure | src\com\tsuki\mai\auth\AccountPolicy.java | rewrite\blood\AccountPolicy.blood |
+| AccountPolicyManager | com.tsuki.mai.auth | android | src\com\tsuki\mai\auth\AccountPolicyManager.java | rewrite\blood\AccountPolicyManager.blood |
+| AuthConfig | com.tsuki.mai.auth | android | src\com\tsuki\mai\auth\AuthConfig.java | rewrite\blood\AuthConfig.blood |
+| AzMarqueeTextView | com.tsuki.mai.scripts | android | src\com\tsuki\mai\scripts\AzMarqueeTextView.java | rewrite\blood\AzMarqueeTextView.blood |
+| AzScriptsOverlay | com.tsuki.mai.scripts | android | src\com\tsuki\mai\scripts\AzScriptsOverlay.java | rewrite\blood\AzScriptsOverlay.blood |
+| CreditsBridge | com.tsuki.mai.p006ui | android | src\com\tsuki\mai\p006ui\CreditsBridge.java | rewrite\blood\CreditsBridge.blood |
+| EditorBackend | com.tsuki.mai.scripts | android | src\com\tsuki\mai\scripts\EditorBackend.java | rewrite\blood\EditorBackend.blood |
+| ExportCacheManager | com.tsuki.mai.export | android | src\com\tsuki\mai\export\ExportCacheManager.java | rewrite\blood\ExportCacheManager.blood |
+| ExportCodecCompatHelper | com.tsuki.mai.export | android | src\com\tsuki\mai\export\ExportCodecCompatHelper.java | rewrite\blood\ExportCodecCompatHelper.blood |
+| FirebaseAuthRestClient | com.tsuki.mai.auth | android | src\com\tsuki\mai\auth\FirebaseAuthRestClient.java | rewrite\blood\FirebaseAuthRestClient.blood |
+| FrameStepManager | com.tsuki.mai.playback | android | src\com\tsuki\mai\playback\FrameStepManager.java | rewrite\blood\FrameStepManager.blood |
+| KeyframeDragHelper | com.tsuki.mai | android | src\com\tsuki\mai\KeyframeDragHelper.java | rewrite\blood\KeyframeDragHelper.blood |
+| KfGlOverlayRenderer | com.tsuki.mai.scripts | android | src\com\tsuki\mai\scripts\KfGlOverlayRenderer.java | rewrite\blood\KfGlOverlayRenderer.blood |
+| KfScriptApi | com.tsuki.mai.scripts | android | src\com\tsuki\mai\scripts\KfScriptApi.java | rewrite\blood\KfScriptApi.blood |
+| KfScriptHost | com.tsuki.mai.scripts | pure | src\com\tsuki\mai\scripts\KfScriptHost.java | rewrite\blood\KfScriptHost.blood |
+| KfScriptManager | com.tsuki.mai.scripts | android | src\com\tsuki\mai\scripts\KfScriptManager.java | rewrite\blood\KfScriptManager.blood |
+| KfScriptRunner | com.tsuki.mai.scripts | android | src\com\tsuki\mai\scripts\KfScriptRunner.java | rewrite\blood\KfScriptRunner.blood |
+| KfScriptUi | com.tsuki.mai.scripts | android | src\com\tsuki\mai\scripts\KfScriptUi.java | rewrite\blood\KfScriptUi.blood |
+| KfTimelinePanelHelper | com.tsuki.mai.scripts | android | src\com\tsuki\mai\scripts\KfTimelinePanelHelper.java | rewrite\blood\KfTimelinePanelHelper.blood |
+| KfTransformOverlayHelper | com.tsuki.mai.scripts | android | src\com\tsuki\mai\scripts\KfTransformOverlayHelper.java | rewrite\blood\KfTransformOverlayHelper.blood |
+| LandscapeIdlePanel | com.tsuki.mai.p006ui | android | src\com\tsuki\mai\p006ui\LandscapeIdlePanel.java | rewrite\blood\LandscapeIdlePanel.blood |
+| LayerStyleComposeBridge | com.tsuki.mai.style | android | src\com\tsuki\mai\style\LayerStyleComposeBridge.java | rewrite\blood\LayerStyleComposeBridge.blood |
+| LayerStyleManager | com.tsuki.mai.style | pure | src\com\tsuki\mai\style\LayerStyleManager.java | rewrite\blood\LayerStyleManager.blood |
+| LuminarCutFix | com.tsuki.mai.tools | android | src\com\tsuki\mai\tools\LuminarCutFix.java | rewrite\blood\LuminarCutFix.blood |
+| LuminarEngine | com.tsuki.mai.tools | android | src\com\tsuki\mai\tools\LuminarEngine.java | rewrite\blood\LuminarEngine.blood |
+| LuminarPanel | com.tsuki.mai.tools | android | src\com\tsuki\mai\tools\LuminarPanel.java | rewrite\blood\LuminarPanel.blood |
+| LuminarTools | com.tsuki.mai.tools | android | src\com\tsuki\mai\tools\LuminarTools.java | rewrite\blood\LuminarTools.blood |
+| MainActivity | com.tsuki.mai | activity | src\com\tsuki\mai\MainActivity.java | rewrite\blood\MainActivity.blood |
+| MotionBlurLayerManager | com.tsuki.mai.playback | pure | src\com\tsuki\mai\playback\MotionBlurLayerManager.java | rewrite\blood\MotionBlurLayerManager.blood |
+| MoveStyleManager | com.tsuki.mai.p006ui | android | src\com\tsuki\mai\p006ui\MoveStyleManager.java | rewrite\blood\MoveStyleManager.blood |
+| MoveStyleSettingsCompose | com.tsuki.mai.p006ui | android | src\com\tsuki\mai\p006ui\MoveStyleSettingsCompose.java | rewrite\blood\MoveStyleSettingsCompose.blood |
+| NativeGuardBridge | com.tsuki.mai.security | pure | src\com\tsuki\mai\security\NativeGuardBridge.java | rewrite\blood\NativeGuardBridge.blood |
+| NativeIdentity | com.tsuki.mai.core.nativeverify | android | src\com\tsuki\mai\core\nativeverify\NativeIdentity.java | rewrite\blood\NativeIdentity.blood |
+| PanelLayoutPersistence | com.tsuki.mai.p006ui | android | src\com\tsuki\mai\p006ui\PanelLayoutPersistence.java | rewrite\blood\PanelLayoutPersistence.blood |
+| PickWhipManager | com.tsuki.mai.p006ui | android | src\com\tsuki\mai\p006ui\PickWhipManager.java | rewrite\blood\PickWhipManager.blood |
+| PlaybackScrubHelper | com.tsuki.mai.playback | android | src\com\tsuki\mai\playback\PlaybackScrubHelper.java | rewrite\blood\PlaybackScrubHelper.blood |
+| PreExportAudioHelper | com.tsuki.mai.export | android | src\com\tsuki\mai\export\PreExportAudioHelper.java | rewrite\blood\PreExportAudioHelper.blood |
+| PreRenderCacheManager | com.tsuki.mai.playback | pure | src\com\tsuki\mai\playback\PreRenderCacheManager.java | rewrite\blood\PreRenderCacheManager.blood |
+| PreviewSyncController | com.tsuki.mai.playback | pure | src\com\tsuki\mai\playback\PreviewSyncController.java | rewrite\blood\PreviewSyncController.blood |
+| ProfileSheetAction | com.tsuki.mai.auth | android | src\com\tsuki\mai\auth\ProfileSheetAction.java | rewrite\blood\ProfileSheetAction.blood |
+| ProjectCompatMigrator | com.tsuki.mai.compat | pure | src\com\tsuki\mai\compat\ProjectCompatMigrator.java | rewrite\blood\ProjectCompatMigrator.blood |
+| RotoImageHelper | com.tsuki.mai.roto | android | src\com\tsuki\mai\roto\RotoImageHelper.java | rewrite\blood\RotoImageHelper.blood |
+| RotoOpacitySliderHelper | com.tsuki.mai | android | src\com\tsuki\mai\RotoOpacitySliderHelper.java | rewrite\blood\RotoOpacitySliderHelper.blood |
+| ScriptInfo | com.tsuki.mai.scripts | pure | src\com\tsuki\mai\scripts\ScriptInfo.java | rewrite\blood\ScriptInfo.blood |
+| SecureAuthStore | com.tsuki.mai.auth | android | src\com\tsuki\mai\auth\SecureAuthStore.java | rewrite\blood\SecureAuthStore.blood |
+| SkipButtonClick | com.tsuki.mai.playback | pure | src\com\tsuki\mai\playback\SkipButtonClick.java | rewrite\blood\SkipButtonClick.blood |
+| SkipButtonLongPress | com.tsuki.mai.playback | pure | src\com\tsuki\mai\playback\SkipButtonLongPress.java | rewrite\blood\SkipButtonLongPress.blood |
+| SuiteOnClick | com.tsuki.mai.effects.loader | pure | src\com\tsuki\mai\effects\loader\SuiteOnClick.java | rewrite\blood\SuiteOnClick.blood |
+| SuiteRegistrar | com.tsuki.mai.effects.loader | pure | src\com\tsuki\mai\effects\loader\SuiteRegistrar.java | rewrite\blood\SuiteRegistrar.blood |
+| TelegramGateOverlay | com.tsuki.mai.auth | android | src\com\tsuki\mai\auth\TelegramGateOverlay.java | rewrite\blood\TelegramGateOverlay.blood |
+| ThemeColorManager | com.tsuki.mai.p006ui | android | src\com\tsuki\mai\p006ui\ThemeColorManager.java | rewrite\blood\ThemeColorManager.blood |
+| ThemeColorSettingsCompose | com.tsuki.mai.p006ui | android | src\com\tsuki\mai\p006ui\ThemeColorSettingsCompose.java | rewrite\blood\ThemeColorSettingsCompose.blood |
+| ToolIcons | com.tsuki.mai.tools | android | src\com\tsuki\mai\tools\ToolIcons.java | rewrite\blood\ToolIcons.blood |
+| TransformMovePanelCompose | com.tsuki.mai.p006ui | android | src\com\tsuki\mai\p006ui\TransformMovePanelCompose.java | rewrite\blood\TransformMovePanelCompose.blood |
+| TsukiPresetEffectsHelper | com.tsuki.mai.clipboard | android | src\com\tsuki\mai\clipboard\TsukiPresetEffectsHelper.java | rewrite\blood\TsukiPresetEffectsHelper.blood |
+| TsukiUiKit | com.tsuki.mai.p006ui | android | src\com\tsuki\mai\p006ui\TsukiUiKit.java | rewrite\blood\TsukiUiKit.blood |
+| WaveSharpnessHelper | com.tsuki.mai.p006ui | pure | src\com\tsuki\mai\p006ui\WaveSharpnessHelper.java | rewrite\blood\WaveSharpnessHelper.blood |

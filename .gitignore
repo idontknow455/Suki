@@ -1,4 +1,4 @@
-ｻｿ*.apk
+ｽｻｽｿ*.apk
 *.zip
 *.so
 recovered/
@@ -10,3 +10,4 @@ __pycache__/
 deobf/
 *.apk
 rosal-out/
+build-tools/

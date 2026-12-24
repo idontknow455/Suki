@@ -1,0 +1,173 @@
+// Rewritten from: src\com\tsuki\mai\style\LayerStyleManager.java
+// Java: com.tsuki.mai.style.LayerStyleManager
+// Kind: pure | imports: 36 | android: 0
+// Rewritten at: 2026-12-24T22:49:48.986022Z
+
+namespace app.layer_style_manager
+
+pub struct LayerStyleManagerState {
+    CGCJaHsiIM: any = none,
+    c3kDDFvK3: any = none,
+    VjuiSz15: any = none,
+    GNJJJSAf: any = none,
+}
+
+pub fn c_g_c_ja_hsi_i_m(str: str, j: i64, z: bool) -> any {
+    // TODO: port CGCJaHsiIM
+    none
+}
+// JAVA: boolean z2; Support_472272 qigpcTxW; Support_2decd9 zzmjorsiHwGIq43 = hwGIq43(str); if (zzmjorsiHwGIq43 == null) { return new Support_472272(false, -16777216, 15.0f, 0.0f, 12.0f, 12.0f, false, 0, -16777216, 0.0f); } synchronized (zzmjorsiHwGIq43) { try { float fGKq38MfC = GKq38MfC(zzmjorsiHwGIq43, "shadow_size", j); float fGKq38MfC2 = GKq38MfC(zzmjorsiHwGIq43, "shadow_alpha", j); float fGKq38MfC3  ...
+
+pub fn d_pc_yq08_i_p_m(str: str) {
+    // TODO: port body of DPcYq08IPM
+}
+// JAVA: Support_2decd9 zzmjorsiHwGIq43; if (VjuiSz15.isEmpty()) { return; } try { Support_19f52c nvu1i76tCGCJaHsiIM = FrameStepManager.CGCJaHsiIM(); if (nvu1i76tCGCJaHsiIM == null || nvu1i76tCGCJaHsiIM.ul9uLJUM == null || nvu1i76tCGCJaHsiIM.pCMOplmOO() || (zzmjorsiHwGIq43 = hwGIq43(wMfnL4Ss(str))) == null || zzmjorsiHwGIq43.PQeTSVc.isEmpty()) { return; } nvu1i76tCGCJaHsiIM.ul9uLJUM.getValue(); } catch (Th ...
+
+pub fn g6q_h_t2_s(str: str, i: i64, z: bool) {
+    // TODO: port body of G6qHT2S
+}
+// JAVA: if (str.length() == 0) { return; } int iMax = Math.max(0, Math.min(2, i)); Support_2decd9 zzmjorsiPQeTSVc = PQeTSVc(str); synchronized (zzmjorsiPQeTSVc) { zzmjorsiPQeTSVc.sJLpDVHI = iMax; if (z && zzmjorsiPQeTSVc.be1UVu8 <= 0.01f) { zzmjorsiPQeTSVc.be1UVu8 = 18.0f; } } iAaOLnv();
+
+pub fn g_ei5_b_t_c(str: str, z: bool) {
+    // TODO: port body of GEi5BTC
+}
+// JAVA: if (str.length() == 0) { return; } Support_2decd9 zzmjorsiPQeTSVc = PQeTSVc(str); synchronized (zzmjorsiPQeTSVc) { if (z) { try { if (zzmjorsiPQeTSVc.be1UVu8 <= 0.01f) { zzmjorsiPQeTSVc.be1UVu8 = 18.0f; } } catch (Throwable th) { throw th; } } zzmjorsiPQeTSVc.c3kDDFvK3 = z; } iAaOLnv();
+
+pub fn g_kq38_mf_c(zzmjorsi: any, str: str, j: i64) -> f64 {
+    // TODO: port GKq38MfC
+    0.0
+}
+// JAVA: List list = (List) zzmjorsi.PQeTSVc.get(str); if (list == null || list.isEmpty()) { return IIZXRTC(zzmjorsi, str); } int size = list.size(); int i = 0; if (j <= ((Support_e0b7b9) list.get(0)).VjuiSz15 || size == 1) { return ((Support_e0b7b9) list.get(0)).GNJJJSAf; } int i2 = size - 1; Support_e0b7b9 v89bSX2BkV = (Support_e0b7b9) list.get(i2); if (j >= v89bSX2BkV.VjuiSz15) { return v89bSX2BkV.GNJJJ ...
+
+pub fn g_n_j_j_j_s_af() {
+    // TODO: port body of GNJJJSAf
+}
+
+pub fn i_i_z_x_r_t_c(zzmjorsi: any, str: str) -> f64 {
+    // TODO: port IIZXRTC
+    0.0
+}
+
+pub fn k_f_wz_v_x_z_ua() {
+    // TODO: port body of KFWzVXZUa
+}
+// JAVA: return zzmjorsi.GKq38MfC;
+
+pub fn oo_s_ffua_rsz(map: any, str: str, f: f64) -> f64 {
+    // TODO: port OoSFfuaRsz
+    0.0
+}
+// JAVA: try { if (CGCJaHsiIM == null) { CGCJaHsiIM = Support_c9af92.Nz1TwXGk(Integer.valueOf(GNJJJSAf.get())); } Support_75f6ef v5wTnZ = CGCJaHsiIM; if (v5wTnZ != null) { v5wTnZ.getValue(); } } catch (Throwable unused) { }
+
+pub fn p_qe_t_s_vc(str: str) -> any {
+    // TODO: port PQeTSVc
+    none
+}
+
+pub fn pklcmu2(str: str, z: bool) {
+    // TODO: port body of Pklcmu2
+}
+
+pub fn u_h_rdf_f_z_u(wrzndvw: any, j: i64) -> any {
+    // TODO: port UHRdfFZU
+    none
+}
+// JAVA: if (str.length() == 0) { return; } Support_2decd9 zzmjorsiPQeTSVc = PQeTSVc(str); synchronized (zzmjorsiPQeTSVc) { if (z) { try { if (zzmjorsiPQeTSVc.gF9zmS4 <= 0.01f) { zzmjorsiPQeTSVc.gF9zmS4 = 75.0f; } } catch (Throwable th) { throw th; } } zzmjorsiPQeTSVc.VjuiSz15 = z; } iAaOLnv();
+
+pub fn uycx_z1sk(j: i64) -> i64 {
+    // TODO: port UycxZ1sk
+    0
+}
+// JAVA: List list = (List) zzmjorsiHwGIq43.PQeTSVc.get(str2); if (list != null && c3kDDFvK3(list, j) >= 0) { z = true; }
+
+pub fn vjui_sz15(str: str, f: f64) -> f64 {
+    // TODO: port VjuiSz15
+    0.0
+}
+// JAVA: String str; Support_2decd9 zzmjorsiHwGIq43; boolean z; if (!VjuiSz15.isEmpty() && wrzndvw != null && (str = wrzndvw.f6rOkeW) != null && (zzmjorsiHwGIq43 = hwGIq43(str)) != null) { Support_dd467b bR5hKZl9 = wrzndvw.ul9uLJUM; boolean z2 = bR5hKZl9 instanceof Support_965d9a; boolean z3 = bR5hKZl9 instanceof Support_2b18f4; if (z2 || z3) { synchronized (zzmjorsiHwGIq43) { try { float fGKq38MfC = GKq38 ...
+
+pub fn append_layer_style_effects(wrzndvw: any, list: any, j: i64) -> any {
+    // TODO: port appendLayerStyleEffects
+    none
+}
+
+pub fn b41a_e3_xw6x(str: str, str2: str, i: i64, j: i64) {
+    // TODO: port body of b41aE3Xw6x
+}
+
+pub fn be1_u_vu8(str: str, str2: str) -> i64 {
+    // TODO: port be1UVu8
+    0
+}
+
+pub fn c3k_d_d_fv_k3(list: any, j: i64) -> i64 {
+    // TODO: port c3kDDFvK3
+    0
+}
+
+pub fn g_f9zm_s4(zzmjorsi: any, str: str, j: i64) -> i64 {
+    // TODO: port gF9zmS4
+    0
+}
+
+pub fn get_effect_overscan_x(xke4AdRM: any, f: f64, f2: f64) -> f64 {
+    // TODO: port getEffectOverscanX
+    0.0
+}
+
+pub fn get_global_style_version() -> i64 {
+    // TODO: port getGlobalStyleVersion
+    0
+}
+
+pub fn get_layer_style_hash(wrzndvw: any, j: i64) -> i64 {
+    // TODO: port getLayerStyleHash
+    0
+}
+// JAVA: List list = (List) zzmjorsiHwGIq43.PQeTSVc.get(str2); size = list != null ? list.size() : 0;
+
+pub fn hw_g_iq43(str: str) -> any {
+    // TODO: port hwGIq43
+    none
+}
+
+pub fn i_aa_o_lnv() {
+    // TODO: port body of iAaOLnv
+}
+// JAVA: List list = (List) zzmjorsi.PQeTSVc.get(str); if (list == null || list.isEmpty()) { if (str.equals("shadow_color")) { return zzmjorsi.GNJJJSAf; } if (str.equals("border_color")) { return zzmjorsi.IIZXRTC; } return -1; } int size = list.size(); if (j <= ((Support_e0b7b9) list.get(0)).VjuiSz15 || size == 1) { return ((Support_e0b7b9) list.get(0)).CGCJaHsiIM | (-16777216); } int i = size - 1; Support ...
+
+pub fn load_layer_styles_from_project_json(gs0LuPN: any) {
+    return v89bSX2BkV.CGCJaHsiIM | ( - 16777216)
+}
+
+pub fn merge_render_revision(i: i64) -> i64 {
+    // TODO: port mergeRenderRevision
+    0
+}
+
+pub fn o_nyrbkj3mb(qcmlacwn: any) {
+    // TODO: port body of oNyrbkj3mb
+}
+
+pub fn o_s1pctg_t_v_u(zzmjorsi: any, str: str, j: i64) {
+    // TODO: port body of oS1pctgTVU
+}
+
+pub fn r_gb_t_xx59_a(str: str, str2: str, f: f64, j: i64, z: bool) {
+    // TODO: port body of rGbTXx59A
+}
+
+pub fn w0_khw_pm_h4(zzmjorsi: any, str: str) -> bool {
+    // TODO: port w0KhwPmH4
+    false
+}
+// JAVA: arrayList.add(new Support_e0b7b9(jSONArrayOptJSONArray2.optInt(1, -16777216), jMax)); str = str2;
+
+pub fn w_mfn_l4_ss(str: str) -> str {
+    // TODO: port wMfnL4Ss
+    ""
+}
+
+pub fn write_layer_styles_to_project_json(gs0LuPN: any) {
+    // TODO: port body of writeLayerStylesToProjectJson
+}

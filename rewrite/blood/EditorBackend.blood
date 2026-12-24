@@ -1,0 +1,6 @@
+// Rewritten from: src\com\tsuki\mai\scripts\EditorBackend.java
+// Java: com.tsuki.mai.scripts.EditorBackend
+// Kind: android | imports: 4 | android: 2
+// Rewritten at: 2026-12-24T22:49:48.942887Z
+
+namespace app.editor_backend

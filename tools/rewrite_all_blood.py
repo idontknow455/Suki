@@ -9,25 +9,29 @@ blood_dir = rewrite / "blood"
 docs = repo / "docs"
 status_path = rewrite / "status.json"
 app_root.mkdir(parents=True, exist_ok=True)
-blood_dir.mkdir(parents=True, exist_ok=True)
 docs.mkdir(parents=True, exist_ok=True)
 
-# ---------- cleanup ----------
+# ---------- cleanup (do NOT wipe blood_dir; we rewrite files in place) ----------
 removed_files = 0
 removed_dirs = 0
 for junk in list(repo.rglob(".DS_Store")) + list(repo.rglob("Thumbs.db")) + list(repo.rglob("*.tmp")):
+    if ".git" in junk.parts: continue
     try: junk.unlink(); removed_files += 1
     except Exception: pass
-for old in list(blood_dir.glob("*.blood")):
-    try: old.unlink(); removed_files += 1
-    except Exception: pass
+
+# ensure blood dir exists AFTER cleanup
+blood_dir.mkdir(parents=True, exist_ok=True)
+
 for d in sorted([p for p in repo.rglob("*") if p.is_dir()], key=lambda p: -len(str(p))):
     if ".git" in d.parts: continue
+    if d == blood_dir or blood_dir in d.parents: continue
     try:
         if not any(d.iterdir()):
             d.rmdir(); removed_dirs += 1
     except Exception:
         pass
+
+blood_dir.mkdir(parents=True, exist_ok=True)  # belt and suspenders
 
 # ---------- java parse ----------
 TYPE_MAP = {
@@ -56,31 +60,22 @@ def strip_generics(t):
     return re.sub(r"<[^<>]*>", "", t)
 
 def find_body(txt, open_paren_idx):
-    # find ')' matching the '(' just before open_paren_idx
-    depth = 0
-    i = open_paren_idx
+    depth = 0; i = open_paren_idx
     while i < len(txt):
-        c = txt[i]
-        if c == "(": depth += 1
-        elif c == ")":
+        if txt[i] == "(": depth += 1
+        elif txt[i] == ")":
             depth -= 1
-            if depth == 0:
-                break
+            if depth == 0: break
         i += 1
     j = i + 1
     while j < len(txt) and txt[j] in " \t\r\n": j += 1
-    if j >= len(txt) or txt[j] != "{":
-        return None, None
-    start = j
-    depth = 0
-    k = j
+    if j >= len(txt) or txt[j] != "{": return None, None
+    start = j; depth = 0; k = j
     while k < len(txt):
-        c = txt[k]
-        if c == "{": depth += 1
-        elif c == "}":
+        if txt[k] == "{": depth += 1
+        elif txt[k] == "}":
             depth -= 1
-            if depth == 0:
-                return start, k
+            if depth == 0: return start, k
         k += 1
     return None, None
 
@@ -88,7 +83,6 @@ def translate_simple_body(body, fields, cls, params):
     b = body.strip()
     pnames = [p[1] for p in params]
     fnames = [f[1] for f in fields]
-    # single return literal
     m = re.fullmatch(r"return\s+(-?\d+[lLfFdD]?)\s*;", b)
     if m: return ("return " + m.group(1).rstrip("lLfFdD"), True)
     m = re.fullmatch(r"return\s+(true|false)\s*;", b)
@@ -105,14 +99,12 @@ def translate_simple_body(body, fields, cls, params):
         return ("self." + safe_id(m.group(1)) + " = " + safe_id(m.group(2)), True)
     m = re.fullmatch(r"return\s+(.+?)\s*([+\-*/])\s*(.+?)\s*;", b)
     if m:
-        a, op, c = m.group(1), m.group(2), m.group(3)
         def tr(x):
             x = x.strip()
             if x in pnames: return safe_id(x)
             if x in fnames: return "self." + safe_id(x)
             return x
-        return (f"return {tr(a)} {op} {tr(c)}", True)
-    # simple boolean compare
+        return (f"return {tr(m.group(1))} {m.group(2)} {tr(m.group(3))}", True)
     m = re.fullmatch(r"return\s+(.+?)\s*(==|!=|<=|>=|<|>)\s*(.+?)\s*;", b)
     if m:
         def tr(x):
@@ -139,7 +131,6 @@ def parse_java(txt, cls):
         if name == cls: continue
         pidx = txt_ng.find("(", m.end(2)-1)
         if pidx < 0: continue
-        # params = between parens
         depth = 0; i = pidx; endp = -1
         while i < len(txt_ng):
             if txt_ng[i] == "(": depth += 1
@@ -156,11 +147,13 @@ def parse_java(txt, cls):
                 parts = p.split()
                 if len(parts) >= 2:
                     params.append((" ".join(parts[:-1]), parts[-1]))
-        # body
         bstart, bend = find_body(txt, pidx)
         body = txt[bstart+1:bend] if bstart is not None else ""
         methods.append((rtype, name, params, body))
     return fields, methods
+
+def utc():
+    return datetime.datetime.now(datetime.UTC).isoformat().replace("+00:00","Z")
 
 # ---------- rewrite ----------
 app_java = sorted(app_root.rglob("*.java")) if app_root.exists() else []
@@ -183,19 +176,18 @@ for f in app_java:
     kind = "pure" if not android_imports else ("activity" if "Activity" in cls_raw or "extends AppCompatActivity" in txt or "extends Activity" in txt else ("fragment" if "Fragment" in cls_raw else "android"))
 
     fields, methods = parse_java(txt, cls_raw)
-
     ns = "app." + snake(cls)
-    lines = []
-    lines.append(f"// Rewritten from: {f.relative_to(repo)}")
-    lines.append(f"// Java: {pkg}.{cls_raw}")
-    lines.append(f"// Kind: {kind} | imports: {len(imports)} | android: {len(android_imports)}")
-    lines.append(f"// Rewritten at: {datetime.datetime.utcnow().isoformat()}Z")
-    lines.append("")
-    lines.append(f"namespace {ns}")
-    lines.append("")
+    lines = [
+        f"// Rewritten from: {f.relative_to(repo)}",
+        f"// Java: {pkg}.{cls_raw}",
+        f"// Kind: {kind} | imports: {len(imports)} | android: {len(android_imports)}",
+        f"// Rewritten at: {utc()}",
+        "",
+        f"namespace {ns}",
+        "",
+    ]
 
-    translated = 0
-    todo = 0
+    translated = 0; todo = 0
 
     if fields:
         lines.append(f"pub struct {cls}State {{")
@@ -207,8 +199,8 @@ for f in app_java:
         lines.append("")
 
     if kind in ("activity","fragment"):
-        lines.append(f"// Android host: port lifecycle via blood-native / Expo module.")
-        lines.append(f"// Java source preserved below for the port.")
+        lines.append("// Android host: port lifecycle via blood-native / Expo module.")
+        lines.append("// Java source preserved below for the port.")
 
     for rtype, name, params, body in methods:
         r_bt = map_type(rtype)
@@ -226,7 +218,7 @@ for f in app_java:
         else:
             if r_bt == "void":
                 lines.append(sig + " {")
-                lines.append(f"    // TODO: port body of {name} (Java body preserved below)")
+                lines.append(f"    // TODO: port body of {name}")
                 lines.append("}")
             elif r_bt == "i64":
                 lines.append(sig + " {\n    // TODO: port " + name + "\n    0\n}")
@@ -238,7 +230,6 @@ for f in app_java:
                 lines.append(sig + ' {\n    // TODO: port ' + name + '\n    ""\n}')
             else:
                 lines.append(sig + " {\n    // TODO: port " + name + "\n    none\n}")
-            # preserve java body if short
             jb = " ".join(body.split())
             if jb:
                 if len(jb) > 400: jb = jb[:400] + " ..."
@@ -246,11 +237,12 @@ for f in app_java:
             todo += 1
         lines.append("")
 
-    if kind in ("activity","fragment") and "android." in " ".join(imports):
+    if kind in ("activity","fragment") and android_imports:
         lines.append("// --- Original Java imports (for port reference) ---")
         for imp in imports[:40]:
             lines.append(f"// import {imp}")
 
+    blood_dir.mkdir(parents=True, exist_ok=True)
     out = blood_dir / f"{cls}.blood"
     out.write_text("\n".join(lines), encoding="utf-8")
     blood_count += 1
@@ -262,9 +254,10 @@ for f in app_java:
         "fields": len(fields), "methods": len(methods),
         "translated": translated, "todo": todo,
         "rewritten": True, "ported": translated > 0 and todo == 0,
-        "rewritten_at": datetime.datetime.utcnow().isoformat() + "Z",
+        "rewritten_at": utc(),
     })
 
+blood_dir.mkdir(parents=True, exist_ok=True)
 (blood_dir / "main.blood").write_text(
     'namespace app\n\npub fn main() {\n    println("Suki rewrite entry")\n}\n',
     encoding="utf-8"
@@ -279,7 +272,7 @@ fully_done = sum(1 for s in status if s["ported"])
 prog = [
     "# Suki Blood rewrite progress",
     "",
-    f"Updated: {datetime.datetime.utcnow().isoformat()}Z",
+    f"Updated: {utc()}",
     f"Classes rewritten: {len(status)}",
     f"Fully translated (0 todo): {fully_done}",
     f"Functions translated: {total_translated}",
@@ -292,13 +285,11 @@ for s in sorted(status, key=lambda x: (x["todo"], x["class"])):
     prog.append(f"| {s['class']} | {s['kind']} | {s['fields']} | {s['methods']} | {s['translated']} | {s['todo']} | {s['blood_stub']} |")
 (rewrite / "PORT_PROGRESS.md").write_text("\n".join(prog), encoding="utf-8")
 
-# MODULE_MAP refresh
 mm = ["| Class | Package | Kind | Source | Blood |", "|---|---|---|---|---|"]
 for s in sorted(status, key=lambda x: x["class"]):
     mm.append(f"| {s['class']} | {s['package']} | {s['kind']} | {s['source']} | {s['blood_stub']} |")
 (rewrite / "MODULE_MAP.md").write_text("\n".join(mm), encoding="utf-8")
 
-# .gitignore hygiene
 gi = repo / ".gitignore"
 g = gi.read_text(errors="ignore") if gi.exists() else ""
 for line in ["deobf/","*.apk","rosal-out/","build-tools/"]:

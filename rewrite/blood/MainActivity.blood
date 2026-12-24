@@ -1,0 +1,65 @@
+// Rewritten from: src\com\tsuki\mai\MainActivity.java
+// Java: com.tsuki.mai.MainActivity
+// Kind: activity | imports: 81 | android: 11
+// Rewritten at: 2026-12-24T22:49:48.894152Z
+
+namespace app.main_activity
+
+// Android host: port lifecycle via blood-native / Expo module.
+// Java source preserved below for the port.
+pub fn g_n_j_j_j_s_af(file: any) {
+    // TODO: port body of GNJJJSAf
+}
+// JAVA: try { Process.setThreadPriority(10); Thread.sleep(3500L); } catch (Throwable unused) { } new RunnableTask_fc9528(file, 1).run();
+
+pub fn on_activity_result(i: i64, i2: i64, intent: any) {
+    // TODO: port body of onActivityResult
+}
+// JAVA: Uri data; super.onActivityResult(i, i2, intent); if (KfScriptEditorBridge.onActivityResult(this, i, i2, intent)) { return; } Dialog dialog = Support_8e8a49.VjuiSz15; if (i != 24446 || i2 != -1 || intent == null || (data = intent.getData()) == null) { return; } Activity activityGF9zmS4 = Support_3f2a06.gF9zmS4(); if (activityGF9zmS4 != null) { Support_8e8a49.gF9zmS4(activityGF9zmS4, TsukiUiKit.GKq3 ...
+
+pub fn on_create(bundle: any) {
+    // TODO: port body of onCreate
+}
+// JAVA: int i; Uri data; int i2 = 3; super.onCreate(bundle); KfScriptEditorBridge.bindActivity(this); Context applicationContext = getApplicationContext(); Support_623f71.GKq38MfC(applicationContext); ThemeColorManager themeColorManager = ThemeColorManager.VjuiSz15; synchronized (ThemeColorManager.class) { ThemeColorManager themeColorManager2 = ThemeColorManager.VjuiSz15; int iUycxZ1sk = ThemeColorManager ...
+
+// --- Original Java imports (for port reference) ---
+// import android.app.Activity
+// import android.app.ActivityManager
+// import android.app.Dialog
+// import android.content.Context
+// import android.content.Intent
+// import android.content.SharedPreferences
+// import android.net.Uri
+// import android.os.Bundle
+// import android.os.Process
+// import android.view.View
+// import android.view.ViewGroup
+// import com.tsuki.mai.auth.AuthConfig
+// import com.tsuki.mai.p006ui.CreditsBridge
+// import com.tsuki.mai.p006ui.ThemeColorManager
+// import com.tsuki.mai.p006ui.TsukiUiKit
+// import com.tsuki.mai.playback.FrameStepManager
+// import com.tsuki.mai.tools.LuminarTools
+// import java.io.File
+// import java.lang.ref.WeakReference
+// import java.util.HashSet
+// import support.Support_c3b515
+// import support.Support_4b3cd7
+// import support.Support_485400
+// import p000.C1140wz
+// import support.Support_385db8
+// import support.Support_e3b0f0
+// import support.Support_43dce3
+// import support.Support_125995
+// import support.Support_0ad8ed
+// import support.Support_ac2982
+// import support.RunnableTask_fc9528
+// import support.Support_94e18d
+// import p000.KfScriptEditorBridge
+// import p000.LFDtkYYx
+// import support.RunnableTask_ad25cb
+// import support.Support_9f59ce
+// import support.Support_5590b1
+// import support.Support_f79fca
+// import p000.QKMLIJF3
+// import support.Support_205ba0

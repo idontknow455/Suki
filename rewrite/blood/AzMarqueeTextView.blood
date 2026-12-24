@@ -1,0 +1,80 @@
+// Rewritten from: src\com\tsuki\mai\scripts\AzMarqueeTextView.java
+// Java: com.tsuki.mai.scripts.AzMarqueeTextView
+// Kind: android | imports: 10 | android: 10
+// Rewritten at: 2026-12-24T22:49:48.930950Z
+
+namespace app.az_marquee_text_view
+
+pub struct AzMarqueeTextViewState {
+    HOLD_START_SEC: f64 = 0.0,
+    RAMP_SEC: f64 = 0.0,
+    SPEED_DP_PER_SEC: f64 = 0.0,
+    bothEdgesShader: any = none,
+    cachedColor: i64 = 0,
+    cachedFadeW: f64 = 0.0,
+    cachedPadL: i64 = 0,
+    cachedPadR: i64 = 0,
+    cachedW: i64 = 0,
+    density: f64 = 0.0,
+    fadeColors: i64 = 0,
+    fadePositions: f64 = 0.0,
+    fontMetrics: any = none,
+    holdElapsedSec: f64 = 0.0,
+    lastFrameMs: i64 = 0,
+    rightOnlyShader: any = none,
+    running: bool = false,
+    scrollElapsedSec: f64 = 0.0,
+    scrollOffset: f64 = 0.0,
+    textWidth: f64 = 0.0,
+    tickRunnable: any = none,
+}
+
+pub fn run() {
+    // TODO: port body of run
+}
+// JAVA: if (AzMarqueeTextView.this.running) { if (!AzMarqueeTextView.this.isAttachedToWindow() || !AzMarqueeTextView.this.isShown() || !AzMarqueeTextView.this.needsMarquee()) { AzMarqueeTextView.this.stopLoop(); return; } long jUptimeMillis = SystemClock.uptimeMillis(); float f = AzMarqueeTextView.this.lastFrameMs > 0 ? (jUptimeMillis - AzMarqueeTextView.this.lastFrameMs) / 1000.0f : 0.016f; AzMarqueeText ...
+
+pub fn compute_gap_px() -> f64 {
+    // TODO: port computeGapPx
+    0.0
+}
+
+pub fn needs_marquee() -> bool {
+    // TODO: port needsMarquee
+    false
+}
+
+pub fn stop_loop() {
+    // TODO: port body of stopLoop
+}
+
+pub fn on_text_changed(charSequence: str, i: i64, i2: i64, i3: i64) {
+    // TODO: port body of onTextChanged
+}
+
+pub fn on_size_changed(i: i64, i2: i64, i3: i64, i4: i64) {
+    // TODO: port body of onSizeChanged
+}
+// JAVA: super.onTextChanged(charSequence, i, i2, i3); resetAndMaybeStart();
+
+pub fn on_attached_to_window() {
+    // TODO: port body of onAttachedToWindow
+}
+
+pub fn on_detached_from_window() {
+    // TODO: port body of onDetachedFromWindow
+}
+
+pub fn on_visibility_changed(view: any, i: i64) {
+    // TODO: port body of onVisibilityChanged
+}
+// JAVA: super.onAttachedToWindow(); resetAndMaybeStart();
+
+pub fn on_window_focus_changed(z: bool) {
+    // TODO: port body of onWindowFocusChanged
+}
+// JAVA: super.onVisibilityChanged(view, i); if (i == 0 && isShown()) { resetAndMaybeStart(); } else { stopLoop(); }
+
+pub fn on_draw(canvas: any) {
+    // TODO: port body of onDraw
+}

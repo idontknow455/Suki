@@ -1,0 +1,11 @@
+// Rewritten from: src\com\tsuki\mai\p006ui\ThemeColorSettingsCompose.java
+// Java: com.tsuki.mai.p006ui.ThemeColorSettingsCompose
+// Kind: android | imports: 10 | android: 2
+// Rewritten at: 2026-12-24T22:49:48.912714Z
+
+namespace app.theme_color_settings_compose
+
+pub fn render_section(i: i64, a9wpCYS: any) {
+    // TODO: port body of renderSection
+}
+// JAVA: a9wpCYS.tGbU5au(1265586713); if (a9wpCYS.EdgpIq(i & 1, i != 0)) { Object objQVd7WzeM = a9wpCYS.QVd7WzeM(AndroidCompositionLocals_androidKt.whjgU); Support_3c7454.gF9zmS4(objQVd7WzeM, "null cannot be cast to non-null type android.content.Context"); Context context = (Context) objQVd7WzeM; ThemeColorManager themeColorManager = ThemeColorManager.VjuiSz15; String str = TsukiUiKit.GKq38MfC(context) ? " ...

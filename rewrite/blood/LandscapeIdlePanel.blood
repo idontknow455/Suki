@@ -1,0 +1,141 @@
+// Rewritten from: src\com\tsuki\mai\p006ui\LandscapeIdlePanel.java
+// Java: com.tsuki.mai.p006ui.LandscapeIdlePanel
+// Kind: android | imports: 51 | android: 7
+// Rewritten at: 2026-12-24T22:49:48.900736Z
+
+namespace app.landscape_idle_panel
+
+pub struct LandscapeIdlePanelState {
+    VjuiSz15: any = none,
+    rebHBOT7M: any = none,
+}
+
+pub fn c_g_c_ja_hsi_i_m() {
+    // TODO: port body of CGCJaHsiIM
+}
+// JAVA: Support_7dc2da oeH2scV0n = (Support_7dc2da) hwGIq43.get(); if (oeH2scV0n == null) { return; } hwGIq43 = new WeakReference(null); try { oeH2scV0n.f6rOkeW(); } catch (Throwable unused) { }
+
+pub fn g_kq38_mf_c(z: bool) {
+    // TODO: port body of GKq38MfC
+}
+// JAVA: if (be1UVu8 != z) { be1UVu8 = z; try { Support_75f6ef v5wTnZ = PQeTSVc; if (v5wTnZ != null) { v5wTnZ.setValue(Boolean.valueOf(z)); } } catch (Throwable unused) { } } if (z) { CGCJaHsiIM(); try { Support_d4d68a bcoboemnl = (Support_d4d68a) UHRdfFZU.get(); if (bcoboemnl != null && bcoboemnl.getValue() != null) { bcoboemnl.setValue(null); } Support_d4d68a bcoboemnl2 = (Support_d4d68a) c3kDDFvK3.get() ...
+
+pub fn g_n_j_j_j_s_af(f: f64) -> any {
+    // TODO: port GNJJJSAf
+    none
+}
+// JAVA: Support_f68b9b ol8hshfc = new Support_f68b9b(); for (int i = 0; i < 16; i++) { double d = (((double) i) / ((double) 16)) * 3.141592653589793d * 2.0d; float fCos = (((float) Math.cos(d)) * 2.0f) + 12.0f; float fSin = (((float) Math.sin(d)) * 2.0f) + f; if (i == 0) { ol8hshfc.AAWjF6fH(fCos, fSin); } else { ol8hshfc.pCMOplmOO(fCos, fSin); } } ol8hshfc.ezDzCv6(); return ol8hshfc;
+
+pub fn u_h_rdf_f_z_u(k0ByhRNIW: any, rminpd: any) -> bool {
+    // TODO: port UHRdfFZU
+    false
+}
+// JAVA: if (rminpd == null) { return false; } if (k0ByhRNIW == Support_a1f196.LyrUgTu || k0ByhRNIW == Support_a1f196.wZgCypW) { return rminpd == Support_705905.TEXT; } if (k0ByhRNIW == Support_a1f196.VqSO4Lt) { return rminpd == Support_705905.SHAPE; } if (k0ByhRNIW == Support_a1f196.K9OlLG) { return rminpd == Support_705905.SOLID; } if (k0ByhRNIW == Support_a1f196.qLct9R1Ik || k0ByhRNIW == Support_a1f196. ...
+
+pub fn vjui_sz15(context: any) -> any {
+    // TODO: port VjuiSz15
+    none
+}
+// JAVA: LandscapeIdlePanel landscapeIdlePanel = VjuiSz15; Bitmap bitmap = GNJJJSAf; if (bitmap != null && !bitmap.isRecycled()) { return bitmap; } if (!CGCJaHsiIM) { synchronized (landscapeIdlePanel) { Bitmap bitmap2 = GNJJJSAf; if (bitmap2 != null && !bitmap2.isRecycled()) { return bitmap2; } if (CGCJaHsiIM) { return null; } CGCJaHsiIM = true; try { InputStream inputStreamOpen = context.getAssets().open( ...
+
+pub fn apply_panel_content_height(xxxbs8: any, f: f64) -> any {
+    // TODO: port applyPanelContentHeight
+    none
+}
+// JAVA: try { return gF9zmS4() ? Suki_32756f.ADIKda(xxxbs8, Float.NaN, f) : Suki_32756f.pCMOplmOO(xxxbs8, f); } catch (Throwable unused) { return Suki_32756f.pCMOplmOO(xxxbs8, f); }
+
+pub fn build_locked_landscape_overlay_modifier(obj: any) -> any {
+    // TODO: port buildLockedLandscapeOverlayModifier
+    none
+}
+// JAVA: Support_26d7e9 ag92vGOx1 = Support_26d7e9.f6rOkeW; Support_3c7454.gF9zmS4(obj, "null cannot be cast to non-null type defpackage.Support_a4fcec"); Support_1d9714 xxxbs8VqSO4Lt = Support_eee0ac.VqSO4Lt(((Support_a4fcec) obj).f6rOkeW(ag92vGOx1, Support_dab2b6.rj2oTU), 0.0f, 0.0f, 77.0f, 0.0f); float f = 360.0f; try { Object value = Support_8629ba.whjgU.getValue(); zoc2E zoc2e = value instanceof zoc2E ...
+
+pub fn capture_active_panel_state(obj: any) {
+    // TODO: port body of captureActivePanelState
+}
+// JAVA: if (obj instanceof Support_d4d68a) { UHRdfFZU = new WeakReference(obj); }
+
+pub fn capture_layers_list(obj: any) {
+    // TODO: port body of captureLayersList
+}
+// JAVA: if (obj instanceof Support_4a4f7d) { sJLpDVHI = new WeakReference(obj); }
+
+pub fn capture_selected_layer_state(obj: any) {
+    // TODO: port body of captureSelectedLayerState
+}
+// JAVA: if (obj instanceof Support_d4d68a) { GKq38MfC = new WeakReference(obj); }
+
+pub fn capture_show_add_shape_state(obj: any) {
+    // TODO: port body of captureShowAddShapeState
+}
+// JAVA: if (obj instanceof Support_d4d68a) { c3kDDFvK3 = new WeakReference(obj); }
+
+pub fn decorate_right_panel_column_modifier(xxxbs8: any) -> any {
+    // TODO: port decorateRightPanelColumnModifier
+    none
+}
+// JAVA: if (!gF9zmS4()) { return xxxbs8; } try { return Suki_32756f.pCMOplmOO(xxxbs8, Support_53f22f.pCMOplmOO()); } catch (Throwable unused) { return xxxbs8; }
+
+pub fn decorate_right_rail_item_modifier(xxxbs8: any, str: str, oeH2scV0n: any) -> any {
+    // TODO: port decorateRightRailItemModifier
+    none
+}
+// JAVA: boolean zF6rOkeW; boolean zGNJJJSAf; String string; int iHashCode; int i; boolean z = false; try { zF6rOkeW = Support_8629ba.f6rOkeW(); } catch (Throwable unused) { zF6rOkeW = false; } if (zF6rOkeW) { Support_a1f196 k0ByhRNIW = null; try { Support_d4d68a bcoboemnl = (Support_d4d68a) UHRdfFZU.get(); Object value = bcoboemnl != null ? bcoboemnl.getValue() : null; if (value instanceof Support_a1f196) ...
+
+pub fn g_f9zm_s4() -> bool {
+    // TODO: port gF9zmS4
+    false
+}
+// JAVA: try { return Support_8629ba.f6rOkeW(); } catch (Throwable unused) { return false; }
+
+pub fn observe_show_layer_options() -> bool {
+    // TODO: port observeShowLayerOptions
+    false
+}
+// JAVA: try { Support_75f6ef v5wTnZNz1TwXGk = PQeTSVc; if (v5wTnZNz1TwXGk == null) { v5wTnZNz1TwXGk = Support_c9af92.Nz1TwXGk(Boolean.valueOf(be1UVu8)); PQeTSVc = v5wTnZNz1TwXGk; } Object value = v5wTnZNz1TwXGk.getValue(); if (value instanceof Boolean) { return ((Boolean) value).booleanValue(); } } catch (Throwable unused) { } return be1UVu8;
+
+pub fn register_curve_close_callback(oeH2scV0n: any) {
+    // TODO: port body of registerCurveCloseCallback
+}
+// JAVA: hwGIq43 = oeH2scV0n != null ? new WeakReference(oeH2scV0n) : new WeakReference(null);
+
+pub fn render(a9wpCYS: any) {
+    // TODO: port body of render
+}
+// JAVA: a9wpCYS.rinpGNjq6(1388412688); androidx.compose.p003ui.viewinterop.Support_eee0ac.f6rOkeW(new Support_3c0529(), Support_26d7e9.f6rOkeW.l844Z(Suki_32756f.ezDzCv6), new Support_0f1a4e(), a9wpCYS, 48, 0); a9wpCYS.VqSO4Lt(false);
+
+pub fn render_landscape_center_spacer(obj: any, a9wpCYS: any) {
+    // TODO: port body of renderLandscapeCenterSpacer
+}
+// JAVA: if (gF9zmS4()) { try { Support_a741e4 jmuqrVar = obj instanceof Support_a741e4 ? (Support_a741e4) obj : null; if (jmuqrVar == null) { jmuqrVar = Support_a741e4.f6rOkeW; } Support_635ea6.l844Z(a9wpCYS, jmuqrVar.f6rOkeW(Support_26d7e9.f6rOkeW, 1.0f, true)); } catch (Throwable unused) { } }
+
+pub fn render_left_rail_layer_options_button(a9wpCYS: any) {
+    // TODO: port body of renderLeftRailLayerOptionsButton
+}
+// JAVA: a9wpCYS.rinpGNjq6(1388412720); boolean zObserveShowLayerOptions = observeShowLayerOptions(); Support_1d9714 xxxbs8IIZXRTC = ThemeColorManager.IIZXRTC(null, zObserveShowLayerOptions, 44.0f, 4.0f); long topBarToggleActiveIconComposeColor = zObserveShowLayerOptions ? ThemeColorManager.getTopBarToggleActiveIconComposeColor() : Support_e30dd9.l844Z; LandscapeIdlePanel landscapeIdlePanel = VjuiSz15; Sup ...
+
+pub fn resolve_curve_column_arrangement(satmbpofb: any) -> any {
+    return satmbpofb
+}
+
+pub fn resolve_curve_graph_modifier(xxxbs8: any) -> any {
+    return xxxbs8
+}
+
+pub fn resolve_curve_presets_arrangement(satmbpofb: any) -> any {
+    // TODO: port resolveCurvePresetsArrangement
+    none
+}
+// JAVA: if (gF9zmS4()) { Support_aa037e satmbpofb2 = w0KhwPmH4; if (satmbpofb2 != null) { return satmbpofb2; } try { Support_713fd1 xckivj = new Support_713fd1(4.0f, false, new Support_5dfd54()); w0KhwPmH4 = xckivj; return xckivj; } catch (Throwable unused) { } } return satmbpofb;
+
+pub fn resolve_inner_curve_canvas_modifier(xxxbs8: any) -> any {
+    // TODO: port resolveInnerCurveCanvasModifier
+    none
+}
+// JAVA: if (!gF9zmS4()) { return xxxbs8; } float f = 360.0f; try { Object value = Support_8629ba.whjgU.getValue(); zoc2E zoc2e = value instanceof zoc2E ? (zoc2E) value : null; if (zoc2e != null) { f = zoc2e.ADIKda; } } catch (Throwable unused) { } float f2 = (f - 77.0f) - 112.0f; if (f2 < 140.0f) { f2 = 140.0f; } try { return Suki_930144.f6rOkeW.f6rOkeW(Suki_32756f.pCMOplmOO(Suki_32756f.UgSSdblux(Support_ ...
+
+pub fn wrap_right_rail_click(oeH2scV0n: any) -> any {
+    // TODO: port wrapRightRailClick
+    none
+}
+// JAVA: CGCJaHsiIM();

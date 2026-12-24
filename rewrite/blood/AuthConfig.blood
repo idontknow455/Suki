@@ -1,0 +1,31 @@
+// Rewritten from: src\com\tsuki\mai\auth\AuthConfig.java
+// Java: com.tsuki.mai.auth.AuthConfig
+// Kind: android | imports: 1 | android: 1
+// Rewritten at: 2026-12-24T22:49:48.861411Z
+
+namespace app.auth_config
+
+pub struct AuthConfigState {
+    APP_BUILD: i64 = 0,
+    APP_VERSION: str = "",
+    DEFAULT_WORKER_URL: str = "",
+    FIREBASE_API_KEY: str = "",
+    IDP_URL: str = "",
+    OVERRIDE_PREFS: str = "",
+    PLATFORM: str = "",
+    SIGN_UP_URL: str = "",
+    TOKEN_URL: str = "",
+    UPDATE_URL: str = "",
+}
+
+pub fn get_worker_base_url(context: any) -> str {
+    // TODO: port getWorkerBaseUrl
+    ""
+}
+// JAVA: if (context != null) { String string = context.getApplicationContext().getSharedPreferences(OVERRIDE_PREFS, 0).getString("worker_url", null); if (isValidHttps(string)) { return trimTrailingSlash(string); } int identifier = context.getResources().getIdentifier("tsuki_worker_url", "string", context.getPackageName()); if (identifier != 0) { String string2 = context.getString(identifier); if (isValidH ...
+
+pub fn get_fallback_bot_username(context: any) -> str {
+    // TODO: port getFallbackBotUsername
+    ""
+}
+// JAVA: String string; if (context == null) { return null; } try { int identifier = context.getResources().getIdentifier("tsuki_telegram_bot", "string", context.getPackageName()); if (identifier != 0 && (string = context.getString(identifier)) != null && !string.trim().isEmpty()) { return string.trim().replace("@", ""); } } catch (Throwable th) { } return null;

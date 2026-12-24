@@ -1,0 +1,57 @@
+// Rewritten from: src\com\tsuki\mai\export\PreExportAudioHelper.java
+// Java: com.tsuki.mai.export.PreExportAudioHelper
+// Kind: android | imports: 32 | android: 4
+// Rewritten at: 2026-12-24T22:49:48.890935Z
+
+namespace app.pre_export_audio_helper
+
+pub struct PreExportAudioHelperState {
+    VjuiSz15: any = none,
+}
+
+pub fn c_g_c_ja_hsi_i_m(r30: any, r31: any, r32: any, r33: i64, r35: i64) -> bool {
+    // TODO: port CGCJaHsiIM
+    false
+}
+// JAVA: /* Method dump skipped, instruction units count: 652 To view this dump add '--comments-level debug' option */ throw new UnsupportedOperationException("Method not decompiled: com.tsuki.mai.export.PreExportAudioHelper.CGCJaHsiIM(java.lang.String, java.lang.String, java.lang.String, long, long):boolean");
+
+pub fn g_kq38_mf_c(file: any, file2: any) -> bool {
+    // TODO: port GKq38MfC
+    false
+}
+
+pub fn g_n_j_j_j_s_af(mediaExtractor: any, str: str) -> i64 {
+    // TODO: port GNJJJSAf
+    0
+}
+// JAVA: int trackCount = mediaExtractor.getTrackCount(); for (int i = 0; i < trackCount; i++) { String string = mediaExtractor.getTrackFormat(i).getString("mime"); if (string != null && Support_f472d8.Zzys6L4(string, str)) { return i; } } return -1;
+
+pub fn u_h_rdf_f_z_u(arrayList: any, linkedHashMap: any, j: i64, j2: i64, j3: i64, file: any) -> i64 {
+    // TODO: port UHRdfFZU
+    0
+}
+
+pub fn vjui_sz15(file: any, file2: any) {
+    // TODO: port body of VjuiSz15
+}
+
+pub fn cleanup_old_pre_exports(file: any, file2: any) {
+    // TODO: port body of cleanupOldPreExports
+}
+// JAVA: Support_3c7454.c3kDDFvK3(fileInputStream, th); throw th3;
+
+pub fn g_f9zm_s4(context: any, arrayList: any, j: i64) -> any {
+    // TODO: port gF9zmS4
+    none
+}
+// JAVA: Context context2; boolean z; boolean z2; long j2; LinkedHashMap linkedHashMap; Support_86d7ec b8ugugh7Ul9uLJUM; long j3; Support_86d7ec b8ugugh7; Support_86d7ec b8ugugh7Ul9uLJUM2; Long l; long jLongValue; boolean z3; HashMap map = new HashMap(); HashMap map2 = new HashMap(); int size = arrayList.size(); int i = 0; while (i < size) { Object obj = arrayList.get(i); i++; Support_e51b68 kXPxCb4jI = (S ...
+
+pub fn mux_audio_for_pre_export(context: any, cIEeezFy: any, j: i64, i: i64, i2: i64, i3: i64, file: any) {
+    // TODO: port body of muxAudioForPreExport
+}
+// JAVA: j2 = 33554432;
+
+pub fn resolve_audio_dropped(str: str, cIEeezFy: any, j: i64) -> bool {
+    // TODO: port resolveAudioDropped
+    false
+}

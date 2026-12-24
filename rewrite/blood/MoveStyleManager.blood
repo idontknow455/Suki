@@ -1,0 +1,44 @@
+// Rewritten from: src\com\tsuki\mai\p006ui\MoveStyleManager.java
+// Java: com.tsuki.mai.p006ui.MoveStyleManager
+// Kind: android | imports: 5 | android: 2
+// Rewritten at: 2026-12-24T22:49:48.902254Z
+
+namespace app.move_style_manager
+
+pub struct MoveStyleManagerState {
+    VjuiSz15: any = none,
+}
+
+pub fn c_g_c_ja_hsi_i_m(context: any) -> str {
+    // TODO: port CGCJaHsiIM
+    ""
+}
+// JAVA: MoveStyleManager moveStyleManager = VjuiSz15; moveStyleManager.VjuiSz15(context); try { Object value = moveStyleManager.GNJJJSAf().getValue(); String str = value instanceof String ? (String) value : null; return str == null ? CGCJaHsiIM : str; } catch (Throwable unused) { return CGCJaHsiIM; }
+
+pub fn u_h_rdf_f_z_u(context: any, str: str) {
+    // TODO: port body of UHRdfFZU
+}
+// JAVA: SharedPreferences sharedPreferences; SharedPreferences.Editor editorEdit; SharedPreferences.Editor editorPutString; String str2 = str.equals("transform") ? "transform" : "tsuki"; synchronized (VjuiSz15) { CGCJaHsiIM = str2; GNJJJSAf = true; try { Context contextGF9zmS4 = gF9zmS4(context); if (contextGF9zmS4 != null && (sharedPreferences = contextGF9zmS4.getSharedPreferences("tsuki_settings", 0)) ! ...
+
+pub fn g_f9zm_s4(context: any) -> any {
+    // TODO: port gF9zmS4
+    none
+}
+// JAVA: if (context != null) { Context applicationContext = context.getApplicationContext(); return applicationContext == null ? context : applicationContext; } try { Object objInvoke = Class.forName("android.app.ActivityThread").getMethod("currentApplication", null).invoke(null, null); if (objInvoke instanceof Context) { return (Context) objInvoke; } } catch (Throwable unused) { } return null;
+
+pub fn observe_is_transform_style() -> bool {
+    // TODO: port observeIsTransformStyle
+    false
+}
+// JAVA: return Support_3c7454.GNJJJSAf(CGCJaHsiIM(null), "transform");
+
+pub fn g_n_j_j_j_s_af() -> any {
+    // TODO: port GNJJJSAf
+    none
+}
+// JAVA: Support_75f6ef v5wTnZNz1TwXGk = gF9zmS4; if (v5wTnZNz1TwXGk == null) { synchronized (this) { v5wTnZNz1TwXGk = gF9zmS4; if (v5wTnZNz1TwXGk == null) { v5wTnZNz1TwXGk = Support_c9af92.Nz1TwXGk(CGCJaHsiIM); gF9zmS4 = v5wTnZNz1TwXGk; } } } Support_3c7454.CGCJaHsiIM(v5wTnZNz1TwXGk); return v5wTnZNz1TwXGk;
+
+pub fn vjui_sz15(context: any) {
+    // TODO: port body of VjuiSz15
+}
+// JAVA: if (GNJJJSAf) { return; } synchronized (this) { if (GNJJJSAf) { return; } Context contextGF9zmS4 = gF9zmS4(context); String str = "tsuki"; if (contextGF9zmS4 != null) { try { SharedPreferences sharedPreferences = contextGF9zmS4.getSharedPreferences("tsuki_settings", 0); if (Support_3c7454.GNJJJSAf(sharedPreferences != null ? sharedPreferences.getString("tsuki_move_style", "tsuki") : null, "transfo ...

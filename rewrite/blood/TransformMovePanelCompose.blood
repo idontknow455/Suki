@@ -1,0 +1,21 @@
+// Rewritten from: src\com\tsuki\mai\p006ui\TransformMovePanelCompose.java
+// Java: com.tsuki.mai.p006ui.TransformMovePanelCompose
+// Kind: android | imports: 19 | android: 8
+// Rewritten at: 2026-12-24T22:49:48.913848Z
+
+namespace app.transform_move_panel_compose
+
+pub fn vjui_sz15(canvas: any, path: any, paint: any, paint2: any, f: f64, f2: f64, f3: f64, z: bool, i: i64, f4: f64) {
+    // TODO: port body of VjuiSz15
+}
+// JAVA: path.reset(); path.moveTo(f, f2 - f3); path.lineTo(f + f3, f2); path.lineTo(f, f2 + f3); path.lineTo(f - f3, f2); path.close(); if (z) { paint.setColor(i); canvas.drawPath(path, paint); } else { paint2.setColor(i); paint2.setStrokeWidth(f4); canvas.drawPath(path, paint2); }
+
+pub fn render(z: bool, z2: bool, z3: bool, obj: any, dlg4i: any, i: i64, dlg4i2: any, i2: i64, dlg4i3: any, i3: i64, dlg4i4: any, i4: i64, dlg4i5: any, i5: i64, dlg4i6: any, oeH2scV0n: any, i6: i64, dlg4i7: any, i7: i64, dlg4i8: any, i8: i64, dlg4i9: any, f: f64, dlg4i10: any, set: any, set2: any, a9wpCYS: any) {
+    // TODO: port body of render
+}
+// JAVA: float f2; Resources resources; Configuration configuration; a9wpCYS.rinpGNjq6(1672082450); try { Activity activityGKq38MfC = ViewClickListener_7c92b1.GKq38MfC(); f2 = (activityGKq38MfC == null || (resources = activityGKq38MfC.getResources()) == null || (configuration = resources.getConfiguration()) == null || configuration.orientation != 2) ? 196.0f : 232.0f; } catch (Throwable unused) { } Support ...
+
+pub fn render_anchor(f: f64, dlg4i: any, f2: f64, dlg4i2: any, hZG6iE9: any, i: i64, i2: i64, i3: i64, set: any, set2: any, dlg4i3: any, a9wpCYS: any) {
+    // TODO: port body of renderAnchor
+}
+// JAVA: float f3; Resources resources; Configuration configuration; a9wpCYS.rinpGNjq6(1672082704); try { Activity activityGKq38MfC = ViewClickListener_7c92b1.GKq38MfC(); f3 = (activityGKq38MfC == null || (resources = activityGKq38MfC.getResources()) == null || (configuration = resources.getConfiguration()) == null || configuration.orientation != 2) ? 172.0f : 184.0f; } catch (Throwable unused) { } Support ...

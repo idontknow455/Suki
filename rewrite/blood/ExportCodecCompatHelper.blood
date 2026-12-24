@@ -1,0 +1,109 @@
+// Rewritten from: src\com\tsuki\mai\export\ExportCodecCompatHelper.java
+// Java: com.tsuki.mai.export.ExportCodecCompatHelper
+// Kind: android | imports: 47 | android: 16
+// Rewritten at: 2026-12-24T22:49:48.888685Z
+
+namespace app.export_codec_compat_helper
+
+pub struct ExportCodecCompatHelperState {
+    VjuiSz15: any = none,
+}
+
+pub fn c_g_c_ja_hsi_i_m(str: str) -> any {
+    // TODO: port CGCJaHsiIM
+    none
+}
+// JAVA: MediaCodecInfo.VideoCapabilities videoCapabilities; long j; MediaCodecInfo.CodecCapabilities codecCapabilities; boolean z; ArrayList arrayList = new ArrayList(); try { MediaCodecInfo[] codecInfos = new MediaCodecList(1).getCodecInfos(); if (codecInfos != null) { for (MediaCodecInfo mediaCodecInfo : codecInfos) { if (mediaCodecInfo != null && mediaCodecInfo.isEncoder()) { try { String[] supportedTy ...
+
+pub fn g_kq38_mf_c(i: i64, i2: i64, i3: i64) -> i64 {
+    // TODO: port GKq38MfC
+    0
+}
+// JAVA: jIntValue = ((long) ((Number) videoCapabilities2.getSupportedHeights().getUpper()).intValue()) * ((long) ((Number) videoCapabilities2.getSupportedWidths().getUpper()).intValue());
+
+pub fn g_n_j_j_j_s_af(i: i64, videoCapabilities: any) -> i64 {
+    // TODO: port GNJJJSAf
+    0
+}
+// JAVA: jIntValue = ((long) ((Number) videoCapabilities2.getSupportedHeights().getUpper()).intValue()) * ((long) ((Number) videoCapabilities2.getSupportedWidths().getUpper()).intValue());
+
+pub fn i_i_z_x_r_t_c(mediaCodec: any, surface: any) {
+    // TODO: port body of IIZXRTC
+}
+// JAVA: videoCapabilities = null;
+
+pub fn p_qe_t_s_vc(list: any, i: i64, i2: i64, i3: i64, i4: i64, i5: i64, i6: i64, str: str, jFQRMx: any, z: bool, thArr: any) -> any {
+    // TODO: port PQeTSVc
+    none
+}
+
+pub fn u_h_rdf_f_z_u(codecCapabilities: any, i: i64, i2: i64, i3: i64) -> any {
+    // TODO: port UHRdfFZU
+    none
+}
+// JAVA: th = th2; zEqualsIgnoreCase = zEqualsIgnoreCase; c = 0; surface = null; thArr[c] = th; IIZXRTC(mediaCodecCreateByCodecName, surface); Log.w("TsukiCodecCompat", "Surface attempt failed: codec=" + str2 + " mode=" + i11 + ' ' + i8 + 'x' + i9 + '@' + i3 + ": " + th.getMessage()); zEqualsIgnoreCase = zEqualsIgnoreCase; i12 = i8; i13 = i9; i7 = i10; it2 = it; iArr = iArr2; c2 = c; num2 = num; i14++;
+
+pub fn be1_u_vu8(gaELp: any, list: any, i: i64, i2: i64, i3: i64, i4: i64, i5: i64, i6: i64, str: str, jFQRMx: any, thArr: any) -> any {
+    // TODO: port be1UVu8
+    none
+}
+
+pub fn c3k_d_d_fv_k3(arrayList: any, str: str) -> any {
+    // TODO: port c3kDDFvK3
+    none
+}
+
+pub fn create_egl_surface(lv1Var: any, gaELp: any) -> any {
+    // TODO: port createEglSurface
+    none
+}
+
+pub fn g_f9zm_s4(arrayList: any, z: bool) -> any {
+    // TODO: port gF9zmS4
+    none
+}
+// JAVA: th = th3; mediaMuxer = null;
+
+pub fn is_encoder_or_media_exception(th: any) -> bool {
+    // TODO: port isEncoderOrMediaException
+    false
+}
+
+pub fn pick_best_avc_encoder() -> any {
+    // TODO: port pickBestAvcEncoder
+    none
+}
+
+pub fn release_session(gaELp: any) {
+    // TODO: port body of releaseSession
+}
+
+pub fn resolve_forced_plan(i: i64, i2: i64, yluyeVar: any) -> any {
+    // TODO: port resolveForcedPlan
+    none
+}
+// JAVA: return objArrPQeTSVc8;
+
+pub fn s_j_lp_d_v_h_i(jFQRMx: any, str: str, i: i64, z: bool, i2: i64, num: any) {
+    // TODO: port body of sJLpDVHI
+}
+
+pub fn should_wrap_as_encoder_exception(th: any) -> bool {
+    // TODO: port shouldWrapAsEncoderException
+    false
+}
+
+pub fn signal_end_of_stream(gaELp: any) {
+    // TODO: port body of signalEndOfStream
+}
+// JAVA: if (z) { Locale locale = Locale.US; String lowerCase = gFbq7Igw4e2.VjuiSz15.toLowerCase(locale); Support_3c7454.UHRdfFZU(lowerCase, "toLowerCase(...)"); boolean zZzys6L4 = Support_f472d8.Zzys6L4(lowerCase, "omx."); String lowerCase2 = gFbq7Igw4e.VjuiSz15.toLowerCase(locale); Support_3c7454.UHRdfFZU(lowerCase2, "toLowerCase(...)"); if (zZzys6L4 != Support_f472d8.Zzys6L4(lowerCase2, "omx.")) { if (z ...
+
+pub fn submit_frame(lv1Var: any, eGLSurface: any, gaELp: any, j: i64) -> bool {
+    // TODO: port submitFrame
+    false
+}
+
+pub fn submit_frame_with_exporter(gaELp: any, lv1Var: any, eGLSurface: any, j: i64) -> bool {
+    // TODO: port submitFrameWithExporter
+    false
+}

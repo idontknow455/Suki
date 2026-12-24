@@ -1,0 +1,72 @@
+// Rewritten from: src\com\tsuki\mai\auth\AccountPolicy.java
+// Java: com.tsuki.mai.auth.AccountPolicy
+// Kind: pure | imports: 6 | android: 0
+// Rewritten at: 2026-12-24T22:49:48.855291Z
+
+namespace app.account_policy
+
+pub struct AccountPolicyState {
+    accountStatus: str = "",
+    authProviders: any = none,
+    botUsername: str = "",
+    customMessage: str = "",
+    issuedAtMs: i64 = 0,
+    offlineLocalMode: bool = false,
+    pendingTelegramUsername: str = "",
+    policyTtlSec: i64 = 0,
+    restrictedFeatures: any = none,
+    restrictionReason: str = "",
+    sessionEpoch: i64 = 0,
+    suspensionExpiresAtMs: i64 = 0,
+    telegramId: str = "",
+    telegramLinked: bool = false,
+    telegramUsername: str = "",
+    uid: str = "",
+    userNumber: i64 = 0,
+    verificationReason: str = "",
+    verificationRequired: bool = false,
+}
+
+pub fn from_json(str: str) -> any {
+    // TODO: port fromJson
+    none
+}
+// JAVA: long epochMilli; try { JSONObject jSONObject = new JSONObject(str); ArrayList arrayList = new ArrayList(); JSONArray jSONArrayOptJSONArray = jSONObject.optJSONArray("restrictedFeatures"); if (jSONArrayOptJSONArray != null) { for (int i = 0; i < jSONArrayOptJSONArray.length(); i++) { String strOptString = jSONArrayOptJSONArray.optString(i, null); if (strOptString != null && !strOptString.isEmpty()) ...
+
+pub fn local_offline(str: str) -> any {
+    // TODO: port localOffline
+    none
+}
+// JAVA: return new AccountPolicy(str, 0L, "ACTIVE", Collections.singletonList("cloud_sync"), "Offline local mode 窶 connect to internet to verify Telegram.", null, 0L, false, null, null, false, null, null, null, Collections.singletonList("offline_local"), 0L, System.currentTimeMillis(), 300L, true);
+
+pub fn local_banned_fallback(str: str) -> any {
+    return new AccountPolicy("", 0L, "BANNED", Collections.emptyList(), str != null ? str : "Your account has been disabled.", str != null ? str : "USER_DISABLED", 0L, false, null, null, false, null, null, null, Collections.emptyList(), 0L, System.currentTimeMillis(), 900L, false)
+}
+
+pub fn is_banned_or_suspended() -> bool {
+    // TODO: port isBannedOrSuspended
+    false
+}
+// JAVA: if ("BANNED".equals(this.accountStatus)) { return true; } if ("SUSPENDED".equals(this.accountStatus)) { return this.suspensionExpiresAtMs == 0 || System.currentTimeMillis() < this.suspensionExpiresAtMs; } return false;
+
+pub fn get_gate_state() -> any {
+    // TODO: port getGateState
+    none
+}
+// JAVA: if (isBannedOrSuspended()) { return GateState.RESTRICTED_LOCK; } if (this.offlineLocalMode) { return GateState.VERIFIED; } if (this.telegramLinked) { return this.verificationRequired ? GateState.REFRESH_REQUIRED : GateState.VERIFIED; } return GateState.LINK_REQUIRED;
+
+pub fn is_verified_for_app() -> bool {
+    return getGateState() == GateState.VERIFIED
+}
+
+pub fn is_feature_allowed(str: str) -> bool {
+    // TODO: port isFeatureAllowed
+    false
+}
+// JAVA: if (isBannedOrSuspended()) { return false; } if (!this.offlineLocalMode && (!this.telegramLinked || this.verificationRequired)) { return false; } if (this.offlineLocalMode && "cloud_sync".equals(str)) { return false; } return !this.restrictedFeatures.contains(str);
+
+pub fn get_display_message(str: str) -> str {
+    // TODO: port getDisplayMessage
+    ""
+}
+// JAVA: if (this.customMessage == null || this.customMessage.trim().isEmpty()) { return (this.restrictionReason == null || this.restrictionReason.trim().isEmpty()) ? str : this.restrictionReason; } return this.customMessage;

@@ -1,0 +1,36 @@
+// Rewritten from: src\com\tsuki\mai\playback\PlaybackScrubHelper.java
+// Java: com.tsuki.mai.playback.PlaybackScrubHelper
+// Kind: android | imports: 6 | android: 1
+// Rewritten at: 2026-12-24T22:49:48.924085Z
+
+namespace app.playback_scrub_helper
+
+pub struct PlaybackScrubHelperState {
+    GNJJJSAf: any = none,
+    VjuiSz15: any = none,
+}
+
+pub fn vjui_sz15() {
+    // TODO: port body of VjuiSz15
+}
+// JAVA: Support_f90228 bRbRmh4; try { WeakReference weakReference = GNJJJSAf; if (weakReference != null && (bRbRmh4 = (Support_f90228) weakReference.get()) != null) { AtomicReference atomicReference = bRbRmh4.ul9uLJUM; if (atomicReference != null) { Object obj = atomicReference.get(); if ((obj instanceof Support_7befa3) && ((Support_7befa3) obj).ezDzCv6) { atomicReference.set(new Support_7befa3(((Support_ ...
+
+pub fn pause_on_seek(nvu1i76t: any) {
+    // TODO: port body of pauseOnSeek
+}
+// JAVA: if (nvu1i76t != null) { try { VjuiSz15 = new WeakReference(nvu1i76t); if (nvu1i76t.pCMOplmOO()) { nvu1i76t.AAWjF6fH(); VjuiSz15(); } } catch (Throwable unused) { } }
+
+pub fn pause_playback_if_playing() {
+    // TODO: port body of pausePlaybackIfPlaying
+}
+// JAVA: try { WeakReference weakReference = VjuiSz15; Support_19f52c nvu1i76t = weakReference != null ? (Support_19f52c) weakReference.get() : null; if (nvu1i76t == null || !nvu1i76t.pCMOplmOO()) { return; } nvu1i76t.AAWjF6fH(); VjuiSz15(); } catch (Throwable unused) { }
+
+pub fn set_audio_engine(obj: any) {
+    // TODO: port body of setAudioEngine
+}
+// JAVA: if (obj instanceof Support_f90228) { GNJJJSAf = new WeakReference(obj); }
+
+pub fn set_playback_controller(obj: any) {
+    // TODO: port body of setPlaybackController
+}
+// JAVA: if (obj instanceof Support_19f52c) { VjuiSz15 = new WeakReference(obj); }

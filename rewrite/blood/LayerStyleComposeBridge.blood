@@ -1,0 +1,16 @@
+// Rewritten from: src\com\tsuki\mai\style\LayerStyleComposeBridge.java
+// Java: com.tsuki.mai.style.LayerStyleComposeBridge
+// Kind: android | imports: 8 | android: 2
+// Rewritten at: 2026-12-24T22:49:48.983321Z
+
+namespace app.layer_style_compose_bridge
+
+pub fn render_shape_style_section(j: i64, a9wpCYS: any, i: i64) {
+    // TODO: port body of renderShapeStyleSection
+}
+// JAVA: LayerStyleManager.KFWzVXZUa(); String strWMfnL4Ss = LayerStyleManager.wMfnL4Ss(null); LayerStyleManager.DPcYq08IPM(strWMfnL4Ss); long jUycxZ1sk = LayerStyleManager.UycxZ1sk(j); Support_eee0ac.f6rOkeW(new Support_35aa3e(strWMfnL4Ss, jUycxZ1sk), Support_26d7e9.f6rOkeW.l844Z(Suki_32756f.ezDzCv6), new Support_ac91aa(strWMfnL4Ss, jUycxZ1sk), a9wpCYS, 48, 0);
+
+pub fn render_text_style_section(str: str, j: i64, a9wpCYS: any, i: i64) {
+    // TODO: port body of renderTextStyleSection
+}
+// JAVA: LayerStyleManager.KFWzVXZUa(); String strWMfnL4Ss = LayerStyleManager.wMfnL4Ss(str); LayerStyleManager.DPcYq08IPM(strWMfnL4Ss); long jUycxZ1sk = LayerStyleManager.UycxZ1sk(j); Support_eee0ac.f6rOkeW(new Support_4918e1(strWMfnL4Ss, jUycxZ1sk), Support_26d7e9.f6rOkeW.l844Z(Suki_32756f.ezDzCv6), new Support_549d0d(strWMfnL4Ss, jUycxZ1sk), a9wpCYS, 48, 0);

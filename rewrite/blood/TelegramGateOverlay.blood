@@ -1,0 +1,137 @@
+// Rewritten from: src\com\tsuki\mai\auth\TelegramGateOverlay.java
+// Java: com.tsuki.mai.auth.TelegramGateOverlay
+// Kind: android | imports: 26 | android: 23
+// Rewritten at: 2026-12-24T22:49:48.868704Z
+
+namespace app.telegram_gate_overlay
+
+pub struct TelegramGateOverlayState {
+    OVERLAY_TAG: str = "",
+    activeActivity: any = none,
+    activeTimer: any = none,
+    lastVerifyCheckMessage: str = "",
+    lastVerifyCheckOk: bool = false,
+    manualCodeVisible: bool = false,
+    pendingCode: str = "",
+    pendingCodeExpiresAtMs: i64 = 0,
+    pendingDeepLink: str = "",
+    rootOverlay: any = none,
+}
+
+pub fn show_or_update(activity: any, accountPolicyManager: any) {
+    // TODO: port body of showOrUpdate
+}
+
+pub fn dismiss(activity: any) {
+    // TODO: port body of dismiss
+}
+// JAVA: ViewGroup decor; View viewFindViewWithTag; ViewGroup viewGroup; cancelTimer(); lastVerifyCheckMessage = null; lastVerifyCheckOk = false; if (rootOverlay != null) { if (rootOverlay.getParent() instanceof ViewGroup) { viewGroup = (ViewGroup) rootOverlay.getParent(); } else { viewGroup = null; } if (viewGroup != null) { viewGroup.removeView(rootOverlay); } rootOverlay = null; } if (activity == null | ...
+
+pub fn on_touch(view: any, motionEvent: any) -> bool {
+    // TODO: port onTouch
+    false
+}
+// JAVA: return TelegramGateOverlay.lambda$buildOverlayFrame$0(view, motionEvent);
+
+pub fn on_key(view: any, i: i64, keyEvent: any) -> bool {
+    // TODO: port onKey
+    false
+}
+// JAVA: return TelegramGateOverlay.lambda$buildOverlayFrame$1(activity, view, i, keyEvent);
+
+pub fn on_click(view: any) {
+    // TODO: port body of onClick
+}
+// JAVA: accountPolicyManager.manualRefreshNow(activity);
+
+pub fn on_click(view: any) {
+    // TODO: port body of onClick
+}
+// JAVA: accountPolicyManager.enterOfflineLocalMode();
+
+pub fn on_tick(j: i64) {
+    // TODO: port body of onTick
+}
+// JAVA: textView.setText("Unlocks in " + TelegramGateOverlay.formatDuration(j));
+
+pub fn on_finish() {
+    // TODO: port body of onFinish
+}
+// JAVA: textView.setText("Suspension expired 窶 checking..."); accountPolicyManager2.manualRefreshNow(activity2);
+
+pub fn on_click(view: any) {
+    // TODO: port body of onClick
+}
+// JAVA: TelegramGateOverlay.lambda$renderRestrictedLock$5(textViewMakeGhostButton, accountPolicyManager2, activity2, view);
+
+pub fn on_complete(z: bool, str: str) {
+    // TODO: port body of onComplete
+}
+// JAVA: TelegramGateOverlay.lambda$renderRestrictedLock$4(textView, activity, z, str);
+
+pub fn on_click(view: any) {
+    // TODO: port body of onClick
+}
+
+pub fn on_click(view: any) {
+    // TODO: port body of onClick
+}
+
+pub fn on_click(view: any) {
+    // TODO: port body of onClick
+}
+
+pub fn on_click(view: any) {
+    // TODO: port body of onClick
+}
+// JAVA: // from class: com.tsuki.mai.auth.TelegramGateOverlay.21 @Override // android.view.View.OnClickListener public final void onClick(View view) { TelegramGateOverlay.lambda$renderTelegramVerify$6(activity, view); }
+
+pub fn on_click(view: any) {
+    // TODO: port body of onClick
+}
+// JAVA: TelegramGateOverlay.lambda$renderTelegramVerify$7(activity, accountPolicy, accountPolicyManager, view);
+
+pub fn on_success(str: str, str2: str, str3: str, j: i64) {
+    // TODO: port body of onSuccess
+}
+
+pub fn on_error(str: str) {
+    // TODO: port body of onError
+}
+
+pub fn on_complete(z: bool, str: str) {
+    // TODO: port body of onComplete
+}
+
+pub fn confirm_sign_out(activity: any, accountPolicyManager: any) {
+    // TODO: port body of confirmSignOut
+}
+
+pub fn on_click(dialogInterface: any, i: i64) {
+    // TODO: port body of onClick
+}
+
+pub fn bind_pending_code_ui(activity: any, z: bool, str: str, j: i64, linearLayout: any, textView: any, textView2: any) {
+    // TODO: port body of bindPendingCodeUi
+}
+
+pub fn on_click(view: any) {
+    // TODO: port body of onClick
+}
+
+pub fn on_tick(j2: i64) {
+    // TODO: port body of onTick
+}
+
+pub fn on_finish() {
+    // TODO: port body of onFinish
+}
+
+pub fn show_feature_restricted_dialog(activity: any, str: str, str2: str) {
+    // TODO: port body of showFeatureRestrictedDialog
+}
+
+pub fn show_account_sheet(context: any) {
+    // TODO: port body of showAccountSheet
+}
+// JAVA: // from class: com.tsuki.mai.auth.TelegramGateOverlay.5 @Override // android.content.DialogInterface.OnClickListener public final void onClick(DialogInterface dialogInterface, int i) { accountPolicyManager.signOutAndReset(activity); }
