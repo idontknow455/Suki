@@ -1,0 +1,5 @@
+﻿package suki
+
+pub fn info() -> String {
+  return "Suki — Blood Native Rewrite by idontknow455"
+}

@@ -1,0 +1,10 @@
+﻿namespace suki.tests
+
+import suki.extensions.new_feature
+import suki.extensions.add_custom_tool
+
+pub fn test_extensions() -> Bool {
+  let ok = add_custom_tool("VoxNexus-Translator")
+  assert(ok)
+  return ok
+}
