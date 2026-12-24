@@ -23,89 +23,89 @@ pub struct KfScriptRunnerState {
     sScriptCache: any = none,
 }
 
-pub fn remove_eldest_entry(entry: any) -> bool {
+pub fn remove_eldest_entry(s: KfScriptRunnerState, entry: any) -> bool {
     return size() > 24
 }
 
-pub fn ensure_worker_rhino(atomicBoolean: any) -> any {
+pub fn ensure_worker_rhino(s: KfScriptRunnerState, atomicBoolean: any) -> any {
     // TODO: port ensureWorkerRhino
     none
 }
 // JAVA: if (sSharedContext == null) { sSharedContext = SHARED_HOST.enter(atomicBoolean); sSealedStd = sSharedContext.initSafeStandardObjects(null, true); } else { SHARED_HOST.resetBudget(atomicBoolean); } return sSharedContext;
 
-pub fn prewarm() {
+pub fn prewarm(s: KfScriptRunnerState) {
     // TODO: port body of prewarm
 }
 // JAVA: ensureWorkerHandler().post(new Runnable() { // from class: com.tsuki.mai.scripts.KfScriptRunner$$ExternalSyntheticLambda3 @Override // java.lang.Runnable public final void run() { KfScriptRunner.ensureWorkerRhino(new AtomicBoolean(false)); } });
 
-pub fn run() {
+pub fn run(s: KfScriptRunnerState) {
     // TODO: port body of run
 }
 // JAVA: KfScriptRunner.ensureWorkerRhino(new AtomicBoolean(false));
 
-pub fn get_active() -> any {
+pub fn get_active(s: KfScriptRunnerState) -> any {
     // TODO: port getActive
     none
 }
 
-pub fn get_script_info() -> any {
-    return self.info
+pub fn get_script_info(s: KfScriptRunnerState) -> any {
+    return s.info
 }
 
-pub fn get_dock_host() -> any {
-    return self.dockHost
+pub fn get_dock_host(s: KfScriptRunnerState) -> any {
+    return s.dockHost
 }
 
-pub fn is_cancelled() -> bool {
+pub fn is_cancelled(s: KfScriptRunnerState) -> bool {
     // TODO: port isCancelled
     false
 }
 // JAVA: return this.cancelled.get();
 
-pub fn is_closed() -> bool {
+pub fn is_closed(s: KfScriptRunnerState) -> bool {
     // TODO: port isClosed
     false
 }
 
-pub fn cancel() {
+pub fn cancel(s: KfScriptRunnerState) {
     // TODO: port body of cancel
 }
 
-pub fn notify_selection_changed() {
+pub fn notify_selection_changed(s: KfScriptRunnerState) {
     // TODO: port body of notifySelectionChanged
 }
 // JAVA: KfScriptUi.ScriptPanelSession scriptPanelSession = this.activePanel; if (scriptPanelSession != null && !this.closed.get()) { scriptPanelSession.triggerOnExpand(); }
 
-pub fn post_callback(callable: any) {
+pub fn post_callback(s: KfScriptRunnerState, callable: any) {
     // TODO: port body of postCallback
 }
 
-pub fn run() {
+pub fn run(s: KfScriptRunnerState) {
     // TODO: port body of run
 }
 // JAVA: this.f$0.m427lambda$postCallback$1$comtsukitsukiscriptsKfScriptRunner(callable);
 
-pub fn run() {
+pub fn run(s: KfScriptRunnerState) {
     // TODO: port body of run
 }
 // JAVA: scriptPanelSession.dismissQuietly();
 
-pub fn run() {
+pub fn run(s: KfScriptRunnerState) {
     // TODO: port body of run
 }
 // JAVA: this.f$0.m429lambda$start$3$comtsukitsukiscriptsKfScriptRunner();
 
-pub fn run() {
+pub fn run(s: KfScriptRunnerState) {
     // TODO: port body of run
 }
 // JAVA: this.f$0.m428lambda$start$2$comtsukitsukiscriptsKfScriptRunner();
 
-pub fn run() {
+pub fn run(s: KfScriptRunnerState) {
     // TODO: port body of run
 }
 // JAVA: this.f$0.m425lambda$handleError$4$comtsukitsukiscriptsKfScriptRunner(message);
 
-pub fn run() {
+pub fn run(s: KfScriptRunnerState) {
     // TODO: port body of run
 }
 // JAVA: this.f$0.m426lambda$handleError$5$comtsukitsukiscriptsKfScriptRunner(error);

@@ -1,4 +1,4 @@
-﻿name: Suki Blood APK + Java-vs-Blood Benchmark
+name: Suki Blood APK + Java-vs-Blood Benchmark
 on:
   workflow_dispatch:
   push:
@@ -19,28 +19,31 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          node-version: '22.13'
 
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
 
-      - uses: android-actions/setup-android@v4
+      - uses: android-actions/setup-android@v3
         with:
           packages: 'platform-tools'
 
-      - name: Install Clang, LLD and Android NDK
+      - name: Install Android SDK packages and NDK
+        run: |
+          sdkmanager --install "platforms;android-35" "build-tools;35.0.0" "ndk;27.1.12297006"
+          echo "ANDROID_NDK_HOME=$ANDROID_SDK_ROOT/ndk/27.1.12297006" >> $GITHUB_ENV
+
+      - name: Install Clang and LLD
         run: |
           sudo apt-get update
           sudo apt-get install -y clang lld
-          sdkmanager --install "ndk;27.1.12297006" "platforms;android-35" "build-tools;35.0.0"
-          echo "ANDROID_NDK_HOME=$ANDROID_SDK_ROOT/ndk/27.1.12297006" >> $GITHUB_ENV
 
-      - name: Install Blood 0.0.20
+      - name: Install Blood
         run: |
           curl -fsSLO https://github.com/anomalyco/blood/raw/HEAD/tools/install/install.sh
-          sh install.sh --version 0.0.20
+          sh install.sh
           echo "$HOME/.blood/bin" >> $GITHUB_PATH
 
       - name: Scaffold Blood Native app
@@ -48,21 +51,25 @@ jobs:
           export PATH="$HOME/.blood/bin:$PATH"
           npx -y blood-native new suki-app
           cp -r blood-app/src/. suki-app/src/
-          npx -y blood-native doctor
 
       - name: Build APK
         working-directory: suki-app
         run: |
           npm install --no-audit --no-fund
-          npx expo prebuild --platform android --no-install
+          npx expo prebuild -p android --no-install
           cd android
           chmod +x gradlew
           ./gradlew assembleDebug --no-daemon
 
+      - name: Locate APK
+        run: find suki-app -name '*.apk' -print
+
       - uses: actions/upload-artifact@v4
         with:
           name: suki-blood-apk
-          path: suki-app/android/app/build/outputs/apk/debug/app-debug.apk
+          path: suki-app/**/*.apk
+          if-no-files-found: error
+          include-hidden-files: true
 
   benchmark:
     runs-on: ubuntu-latest
@@ -79,10 +86,10 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y clang lld
 
-      - name: Install Blood 0.0.20
+      - name: Install Blood
         run: |
           curl -fsSLO https://github.com/anomalyco/blood/raw/HEAD/tools/install/install.sh
-          sh install.sh --version 0.0.20
+          sh install.sh
           echo "$HOME/.blood/bin" >> $GITHUB_PATH
 
       - name: Compile Java benchmark
@@ -110,3 +117,4 @@ jobs:
           path: |
             blood-bench/benchmark.md
             blood-bench/benchmark.json
+          if-no-files-found: error
