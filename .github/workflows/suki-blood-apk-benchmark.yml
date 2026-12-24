@@ -49,8 +49,7 @@ jobs:
       - name: Scaffold Blood Native app
         run: |
           export PATH="$HOME/.blood/bin:$PATH"
-          npx -y blood-native doctor || true
-          npx -y blood-native new suki-app
+          npx -y blood-native@0.1.1 new suki-app
           cp -r blood-app/src/. suki-app/src/
 
       - name: Build APK
@@ -58,10 +57,11 @@ jobs:
         run: |
           set -euxo pipefail
           npm install --no-audit --no-fund
+          npm test
           npx expo prebuild -p android --no-install
           cd android
           chmod +x gradlew
-          ./gradlew assembleDebug --no-daemon --stacktrace
+          ./gradlew assembleRelease --no-daemon --stacktrace
 
       - name: Stage APK
         run: |

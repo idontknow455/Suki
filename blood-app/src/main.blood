@@ -10,13 +10,13 @@ pub enum Msg {
     Add,
 }
 
-pub fn on(mut s: State, move msg: Msg, mut cmds: native.Cmds) {
+pub fn on(mut s: State, move msg: Msg, mut cmds: native.Cmds<Msg>) {
     match move msg {
         .Add => { s.count += 1 }
     }
 }
 
-pub fn draw(s: State, mut v: native.View) {
+pub fn draw(s: State, mut v: native.View<Msg>) {
     v.col("page", native.Style { flex: 1.0, justify: .Center, padding: 24.0, gap: 12.0 }) {
         v => v.text("count", "${s.count}", native.Style { font_size: 64.0, weight: .Bold })
              v.button("add", "Add", .Add, native.Style { padding: 16.0 })

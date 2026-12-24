@@ -1,0 +1,7 @@
+namespace app
+
+test "add counts up" {
+    let t = native.Test.open<State, Msg>(State {}, draw, on)
+    t.tap("page/add")
+    assert t.text("page/count") == "1"
+}
