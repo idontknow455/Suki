@@ -44,3 +44,5 @@ pub fn event(handle: u64, kind: u32, mods: u32, a: i32, b: i32, t_ns: u64, reduc
 
 @export("blood_android_snapshot")
 pub fn save(handle: u64, out: u64, cap: u64) -> u64 { 0 }
+
+pub fn main() {}
