@@ -1,4 +1,4 @@
-﻿*.apk
+ｻｿ*.apk
 *.zip
 *.so
 recovered/
@@ -7,3 +7,6 @@ suki-cleaned/
 suki-renamed/
 base_model/
 __pycache__/
+deobf/
+*.apk
+rosal-out/
