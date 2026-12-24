@@ -1,0 +1,13 @@
+﻿namespace benchproj
+
+fn fib(n: u64) -> u64 {
+    if n < 2 { n } else { fib(n - 1) + fib(n - 2) }
+}
+
+pub fn main() needs { std.sys.Stdio } fails { std.sys.IoError } {
+    let acc: u64 = 0
+    for i in 0..20 {
+        acc = acc + fib(40)
+    }
+    std.sys.Stdio.write_out("${acc}\n")?
+}

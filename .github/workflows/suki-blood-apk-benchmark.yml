@@ -11,6 +11,9 @@ on:
 jobs:
   build-apk:
     runs-on: ubuntu-latest
+    env:
+      CI: true
+      EXPO_NO_TELEMETRY: 1
     steps:
       - uses: actions/checkout@v4
 
@@ -25,20 +28,27 @@ jobs:
 
       - uses: android-actions/setup-android@v3
 
+      - name: Install NDK 27.1.12297006
+        run: |
+          sdkmanager --install "ndk;27.1.12297006"
+          echo "ANDROID_NDK_HOME=$ANDROID_SDK_ROOT/ndk/27.1.12297006" >> $GITHUB_ENV
+
       - name: Install Blood
         run: |
           curl -fsSLO https://github.com/anomalyco/blood/raw/HEAD/tools/install/install.sh
           sh install.sh
           echo "$HOME/.blood/bin" >> $GITHUB_PATH
 
-      - name: Scaffold real Blood Android project & build APK (no ADB)
+      - name: Scaffold Blood Native app
         run: |
           export PATH="$HOME/.blood/bin:$PATH"
-          npx -y blood-native doctor || true
           npx -y blood-native new suki-app
-          cp -r blood-app/src/* suki-app/src/ || true
-          cp blood-app/app.json suki-app/app.json || true
-          cd suki-app
+          cp -r blood-app/src/. suki-app/src/
+
+      - name: Build APK
+        working-directory: suki-app
+        run: |
+          npm install --no-audit --no-fund
           npx expo prebuild -p android --no-install
           cd android
           chmod +x gradlew
@@ -70,48 +80,60 @@ jobs:
           mkdir -p blood-bench/out
           javac -d blood-bench/out blood-bench/JavaBench.java
 
-      - name: Build Blood benchmark (native, optimized default)
+      - name: Build Blood benchmark
         run: |
           export PATH="$HOME/.blood/bin:$PATH"
           cd blood-bench
           blood new benchproj
           cp src/main.blood benchproj/main.blood
           cd benchproj
-          blood build main.blood -o ../out/blood_bench
+          blood build benchproj.main -o ../out/blood_bench
 
-      - name: Run both on same GitHub runner and generate report
+      - name: Run both and write report
         run: |
           python3 - <<'PY'
-          import subprocess, time, json, platform
-          N = 5
-          java = [f"java -cp blood-bench/out JavaBench 34" for _ in range(N)]
-          blood = ["./blood-bench/out/blood_bench" for _ in range(N)]
-          def measure(cmds):
-              times=[]
-              for c in cmds:
-                  t=time.perf_counter()
-                  r=subprocess.run(c, shell=True, capture_output=True, text=True)
-                  times.append(time.perf_counter()-t)
-                  out=r.stdout.strip()
-              return times, out
-          jt, jout = measure(java)
-          bt, bout = measure(blood)
-          jmed=sorted(jt)[N//2]; bmed=sorted(bt)[N//2]
+          import subprocess, time, json, platform, statistics
+
+          N = 7
+          java_cmd = ["java", "-cp", "blood-bench/out", "JavaBench"]
+          blood_cmd = ["./blood-bench/out/blood_bench"]
+
+          def run(cmd):
+              t0 = time.perf_counter()
+              r = subprocess.run(cmd, capture_output=True, text=True, check=True)
+              return time.perf_counter() - t0, r.stdout.strip()
+
+          jt, bt = [], []
+          jout = bout = None
+          for _ in range(N):
+              dt, jout = run(java_cmd); jt.append(dt)
+              dt, bout = run(blood_cmd); bt.append(dt)
+
+          if jout != bout:
+              raise SystemExit(f"checksum mismatch: java={jout} blood={bout}")
+
+          jmed = statistics.median(jt)
+          bmed = statistics.median(bt)
           report = f"""# Suki Java vs Blood benchmark
 Runner: {platform.platform()}
-Workload: fib(34) recursive integer benchmark
-Runs: {N}
-Output checksum: Java={jout} | Blood={bout}
+Workload: 20 × recursive fib(40) per process
+Runs: {N} interleaved
+Checksum: {jout} (both)
 
 | Implementation | Median seconds | Best seconds |
 |---|---:|---:|
 | Java (JVM) | {jmed:.4f} | {min(jt):.4f} |
 | Blood native | {bmed:.4f} | {min(bt):.4f} |
 
-Speedup (Java / Blood): {jmed/bmed:.2f}x
+Speedup (Java / Blood): {jmed / bmed:.2f}x
 """
-          open("blood-bench/benchmark.md","w").write(report)
-          json.dump({"java_median":jmed,"blood_median":bmed,"speedup":jmed/bmed,"java_runs":jt,"blood_runs":bt}, open("blood-bench/benchmark.json","w"), indent=2)
+          open("blood-bench/benchmark.md", "w").write(report)
+          json.dump({
+              "java_median": jmed, "blood_median": bmed,
+              "speedup": jmed / bmed,
+              "java_runs": jt, "blood_runs": bt,
+              "checksum": jout
+          }, open("blood-bench/benchmark.json", "w"), indent=2)
           print(report)
           PY
 
