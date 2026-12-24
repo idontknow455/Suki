@@ -1,0 +1,123 @@
+﻿name: Suki Blood APK + Java-vs-Blood Benchmark
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'blood-app/**'
+      - 'blood-bench/**'
+      - '.github/workflows/suki-blood-apk-benchmark.yml'
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: android-actions/setup-android@v3
+
+      - name: Install Blood
+        run: |
+          curl -fsSLO https://github.com/anomalyco/blood/raw/HEAD/tools/install/install.sh
+          sh install.sh
+          echo "$HOME/.blood/bin" >> $GITHUB_PATH
+
+      - name: Scaffold real Blood Android project & build APK (no ADB)
+        run: |
+          export PATH="$HOME/.blood/bin:$PATH"
+          npx -y blood-native doctor || true
+          npx -y blood-native new suki-app
+          cp -r blood-app/src/* suki-app/src/ || true
+          cp blood-app/app.json suki-app/app.json || true
+          cd suki-app
+          npx expo prebuild -p android --no-install
+          cd android
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: suki-blood-apk
+          path: suki-app/android/app/build/outputs/apk/debug/app-debug.apk
+
+  benchmark:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Install Blood
+        run: |
+          curl -fsSLO https://github.com/anomalyco/blood/raw/HEAD/tools/install/install.sh
+          sh install.sh
+          echo "$HOME/.blood/bin" >> $GITHUB_PATH
+
+      - name: Compile Java benchmark
+        run: |
+          mkdir -p blood-bench/out
+          javac -d blood-bench/out blood-bench/JavaBench.java
+
+      - name: Build Blood benchmark (native, optimized default)
+        run: |
+          export PATH="$HOME/.blood/bin:$PATH"
+          cd blood-bench
+          blood new benchproj
+          cp src/main.blood benchproj/main.blood
+          cd benchproj
+          blood build main.blood -o ../out/blood_bench
+
+      - name: Run both on same GitHub runner and generate report
+        run: |
+          python3 - <<'PY'
+          import subprocess, time, json, platform
+          N = 5
+          java = [f"java -cp blood-bench/out JavaBench 34" for _ in range(N)]
+          blood = ["./blood-bench/out/blood_bench" for _ in range(N)]
+          def measure(cmds):
+              times=[]
+              for c in cmds:
+                  t=time.perf_counter()
+                  r=subprocess.run(c, shell=True, capture_output=True, text=True)
+                  times.append(time.perf_counter()-t)
+                  out=r.stdout.strip()
+              return times, out
+          jt, jout = measure(java)
+          bt, bout = measure(blood)
+          jmed=sorted(jt)[N//2]; bmed=sorted(bt)[N//2]
+          report = f"""# Suki Java vs Blood benchmark
+Runner: {platform.platform()}
+Workload: fib(34) recursive integer benchmark
+Runs: {N}
+Output checksum: Java={jout} | Blood={bout}
+
+| Implementation | Median seconds | Best seconds |
+|---|---:|---:|
+| Java (JVM) | {jmed:.4f} | {min(jt):.4f} |
+| Blood native | {bmed:.4f} | {min(bt):.4f} |
+
+Speedup (Java / Blood): {jmed/bmed:.2f}x
+"""
+          open("blood-bench/benchmark.md","w").write(report)
+          json.dump({"java_median":jmed,"blood_median":bmed,"speedup":jmed/bmed,"java_runs":jt,"blood_runs":bt}, open("blood-bench/benchmark.json","w"), indent=2)
+          print(report)
+          PY
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: suki-benchmark-report
+          path: |
+            blood-bench/benchmark.md
+            blood-bench/benchmark.json

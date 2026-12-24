@@ -1,0 +1,5 @@
+﻿// Replace this with your ported Suki UI/logic using blood-native.
+// Reference original app classes from src/com/tsuki/mai/.
+pub fn main() {
+    println("Suki Blood app")
+}
