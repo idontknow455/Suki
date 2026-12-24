@@ -6,7 +6,7 @@ import android.content.SharedPreferences;
 import android.graphics.Color;
 import androidx.compose.foundation.BorderModifierNodeElement;
 import androidx.compose.foundation.layout.Suki_32756f;
-import androidx.compose.foundation.layout.SupportEzdzcv6_eee0ac;
+import androidx.compose.foundation.layout.Support_eee0ac;
 import java.lang.reflect.Field;
 import java.util.Arrays;
 import java.util.Collections;
@@ -15,32 +15,32 @@ import java.util.Map;
 import java.util.WeakHashMap;
 import java.util.concurrent.ConcurrentHashMap;
 import support.Support_734111;
-import support.SupportA05t2pmh_8603db;
-import support.SupportF6rokew_26d7e9;
-import support.SupportAawjf6fh_e30dd9;
+import support.Support_8603db;
+import support.Support_26d7e9;
+import support.Support_e30dd9;
 import support.Support_9a0988;
-import support.SupportEzdzcv6_5fa930;
+import support.Support_5fa930;
 import support.Support_428db6;
-import support.SupportEquals_383d85;
-import support.SupportCgcjahsiim_3c7454;
-import support.SupportEquals_d69b16;
-import support.SupportAawjf6fh_53f22f;
-import support.SupportCgcjahsiim_c76828;
-import support.SupportA05t2pmh_da8547;
-import support.SupportAawjf6fh_ff22d9;
+import support.Support_383d85;
+import support.Support_3c7454;
+import support.Support_d69b16;
+import support.Support_53f22f;
+import support.Support_c76828;
+import support.Support_da8547;
+import support.Support_ff22d9;
 import support.ViewClickListener_7c92b1;
-import support.SupportEzdzcv6_ed8c25;
+import support.Support_ed8c25;
 import support.Support_8c5676;
-import support.SupportEquals_a1e75b;
+import support.Support_a1e75b;
 import support.Support_c2af39;
 import support.ViewClickListener_4eff5e;
-import support.SupportEquals_243012;
+import support.Support_243012;
 import support.Support_ee28e7;
-import support.SupportWhjgu_85cffe;
-import support.SupportF6rokew_947720;
-import support.SupportA05t2pmh_a6ff8b;
+import support.Support_85cffe;
+import support.Support_947720;
+import support.Support_a6ff8b;
 import support.Support_1d9714;
-import support.SupportEquals_9d2b29;
+import support.Support_9d2b29;
 import support.Support_47ebd7;
 
 /* JADX INFO: loaded from: classes3.dex */
@@ -48,7 +48,7 @@ public final class ThemeColorManager {
     public static volatile boolean CGCJaHsiIM = false;
     public static volatile int DPcYq08IPM = -2500135;
     public static volatile boolean G6qHT2S = false;
-    public static volatile SupportEquals_243012 GEi5BTC = null;
+    public static volatile Support_243012 GEi5BTC = null;
     public static volatile boolean GKq38MfC = false;
     public static volatile boolean GNJJJSAf = false;
     public static volatile int IIZXRTC = -1;
@@ -59,7 +59,7 @@ public final class ThemeColorManager {
     public static volatile float RgszFzzQd = -1.0f;
     public static volatile int TmbWSdE = -3355444;
     public static volatile int UHRdfFZU = -1;
-    public static volatile SupportEquals_d69b16 UycxZ1sk = null;
+    public static volatile Support_d69b16 UycxZ1sk = null;
     public static Class b41aE3Xw6x = null;
     public static volatile int be1UVu8 = -12763843;
     public static volatile int c3kDDFvK3 = -1;
@@ -80,7 +80,7 @@ public final class ThemeColorManager {
     public static void CGCJaHsiIM() {
         try {
             long jPklcmu2 = Pklcmu2(GKq38MfC ? -1 : c3kDDFvK3);
-            Support_c2af39.whjgU = new SupportEquals_383d85(jPklcmu2, SupportAawjf6fh_e30dd9.ezDzCv6(jPklcmu2, 0.4f));
+            Support_c2af39.whjgU = new Support_383d85(jPklcmu2, Support_e30dd9.ezDzCv6(jPklcmu2, 0.4f));
         } catch (Throwable unused) {
         }
     }
@@ -91,7 +91,7 @@ public final class ThemeColorManager {
 
     public static Activity G6qHT2S(Context context) {
         try {
-            Activity activityPCMOplmOO = SupportAawjf6fh_ff22d9.pCMOplmOO(context);
+            Activity activityPCMOplmOO = Support_ff22d9.pCMOplmOO(context);
             if (activityPCMOplmOO != null) {
                 return activityPCMOplmOO;
             }
@@ -105,9 +105,9 @@ public final class ThemeColorManager {
     }
 
     public static final int GKq38MfC(int i, int i2, float f) {
-        float fGF9zmS4 = SupportCgcjahsiim_c76828.gF9zmS4(f, 0.0f, 1.0f);
+        float fGF9zmS4 = Support_c76828.gF9zmS4(f, 0.0f, 1.0f);
         float f2 = 1.0f - fGF9zmS4;
-        return Color.argb(255, c3kDDFvK3(SupportCgcjahsiim_3c7454.DPcYq08IPM((Color.red(i2) * fGF9zmS4) + (Color.red(i) * f2))), c3kDDFvK3(SupportCgcjahsiim_3c7454.DPcYq08IPM((Color.green(i2) * fGF9zmS4) + (Color.green(i) * f2))), c3kDDFvK3(SupportCgcjahsiim_3c7454.DPcYq08IPM((Color.blue(i2) * fGF9zmS4) + (Color.blue(i) * f2))));
+        return Color.argb(255, c3kDDFvK3(Support_3c7454.DPcYq08IPM((Color.red(i2) * fGF9zmS4) + (Color.red(i) * f2))), c3kDDFvK3(Support_3c7454.DPcYq08IPM((Color.green(i2) * fGF9zmS4) + (Color.green(i) * f2))), c3kDDFvK3(Support_3c7454.DPcYq08IPM((Color.blue(i2) * fGF9zmS4) + (Color.blue(i) * f2))));
     }
 
     public static void GNJJJSAf() {
@@ -130,10 +130,10 @@ public final class ThemeColorManager {
 
     public static final Support_1d9714 IIZXRTC(Support_1d9714 xxxbs8, boolean z, float f, float f2) {
         if (xxxbs8 == null) {
-            xxxbs8 = SupportF6rokew_26d7e9.f6rOkeW;
+            xxxbs8 = Support_26d7e9.f6rOkeW;
         }
         try {
-            xxxbs8 = SupportEzdzcv6_eee0ac.LyrUgTu(Suki_32756f.wZgCypW(xxxbs8, f), f2);
+            xxxbs8 = Support_eee0ac.LyrUgTu(Suki_32756f.wZgCypW(xxxbs8, f), f2);
         } catch (Throwable unused) {
         }
         if (!z) {
@@ -142,12 +142,12 @@ public final class ThemeColorManager {
         VjuiSz15.hwGIq43();
         gF9zmS4 = true;
         try {
-            SupportWhjgu_85cffe tjvwlVarWhjgU = SupportEzdzcv6_ed8c25.whjgU(f < 40.0f ? 7.0f : 8.0f);
-            Support_1d9714 xxxbs8KYyJL6z = SupportA05t2pmh_8603db.kYyJL6z(xxxbs8, tjvwlVarWhjgU);
+            Support_85cffe tjvwlVarWhjgU = Support_ed8c25.whjgU(f < 40.0f ? 7.0f : 8.0f);
+            Support_1d9714 xxxbs8KYyJL6z = Support_8603db.kYyJL6z(xxxbs8, tjvwlVarWhjgU);
             if (GKq38MfC) {
-                xxxbs8 = androidx.compose.foundation.SupportEzdzcv6_eee0ac.whjgU(xxxbs8KYyJL6z, Pklcmu2(-14671836), tjvwlVarWhjgU).l844Z(new BorderModifierNodeElement(1.5f, new SupportEquals_d69b16(Pklcmu2(-1)), tjvwlVarWhjgU));
+                xxxbs8 = androidx.compose.foundation.Support_eee0ac.whjgU(xxxbs8KYyJL6z, Pklcmu2(-14671836), tjvwlVarWhjgU).l844Z(new BorderModifierNodeElement(1.5f, new Support_d69b16(Pklcmu2(-1)), tjvwlVarWhjgU));
             } else {
-                xxxbs8 = KFWzVXZUa(c3kDDFvK3) ? xxxbs8KYyJL6z.l844Z(new BorderModifierNodeElement(1.5f, new SupportEquals_d69b16(Pklcmu2(-1)), tjvwlVarWhjgU)) : androidx.compose.foundation.SupportEzdzcv6_eee0ac.whjgU(xxxbs8KYyJL6z, Pklcmu2(GKq38MfC(-15461354, c3kDDFvK3, 0.22f)), tjvwlVarWhjgU).l844Z(new BorderModifierNodeElement(1.5f, new SupportEquals_d69b16(Pklcmu2(c3kDDFvK3)), tjvwlVarWhjgU));
+                xxxbs8 = KFWzVXZUa(c3kDDFvK3) ? xxxbs8KYyJL6z.l844Z(new BorderModifierNodeElement(1.5f, new Support_d69b16(Pklcmu2(-1)), tjvwlVarWhjgU)) : androidx.compose.foundation.Support_eee0ac.whjgU(xxxbs8KYyJL6z, Pklcmu2(GKq38MfC(-15461354, c3kDDFvK3, 0.22f)), tjvwlVarWhjgU).l844Z(new BorderModifierNodeElement(1.5f, new Support_d69b16(Pklcmu2(c3kDDFvK3)), tjvwlVarWhjgU));
             }
         } catch (Throwable unused2) {
         }
@@ -164,7 +164,7 @@ public final class ThemeColorManager {
     }
 
     public static final long Pklcmu2(int i) {
-        return SupportA05t2pmh_da8547.ezDzCv6(((long) i) & 4294967295L);
+        return Support_da8547.ezDzCv6(((long) i) & 4294967295L);
     }
 
     public static void RgszFzzQd(int i) {
@@ -270,9 +270,9 @@ public final class ThemeColorManager {
             VjuiSz15.PQeTSVc();
             Support_428db6 qSmcwHoKzW0KhwPmH4 = w0KhwPmH4(xxxbs8, 0);
             if (qSmcwHoKzW0KhwPmH4 == null) {
-                qSmcwHoKzW0KhwPmH4 = SupportEzdzcv6_ed8c25.whjgU(0.0f);
+                qSmcwHoKzW0KhwPmH4 = Support_ed8c25.whjgU(0.0f);
             }
-            return xxxbs8.l844Z(new BorderModifierNodeElement(1.25f, new SupportEquals_d69b16(Pklcmu2(iAaOLnv())), qSmcwHoKzW0KhwPmH4));
+            return xxxbs8.l844Z(new BorderModifierNodeElement(1.25f, new Support_d69b16(Pklcmu2(iAaOLnv())), qSmcwHoKzW0KhwPmH4));
         } catch (Throwable unused) {
             return xxxbs8;
         }
@@ -284,12 +284,12 @@ public final class ThemeColorManager {
         }
         if (qSmcwHoKz == null) {
             try {
-                qSmcwHoKz = SupportEzdzcv6_ed8c25.whjgU(0.0f);
+                qSmcwHoKz = Support_ed8c25.whjgU(0.0f);
             } catch (Throwable unused) {
                 return xxxbs8;
             }
         }
-        return xxxbs8.l844Z(new BorderModifierNodeElement(1.5f, new SupportEquals_d69b16(Pklcmu2(iAaOLnv())), qSmcwHoKz));
+        return xxxbs8.l844Z(new BorderModifierNodeElement(1.5f, new Support_d69b16(Pklcmu2(iAaOLnv())), qSmcwHoKz));
     }
 
     public static final Support_1d9714 applyActiveSubChipOutline(Support_1d9714 xxxbs8, boolean z, Support_428db6 qSmcwHoKz) {
@@ -298,12 +298,12 @@ public final class ThemeColorManager {
         }
         if (qSmcwHoKz == null) {
             try {
-                qSmcwHoKz = SupportEzdzcv6_ed8c25.whjgU(0.0f);
+                qSmcwHoKz = Support_ed8c25.whjgU(0.0f);
             } catch (Throwable unused) {
                 return xxxbs8;
             }
         }
-        return xxxbs8.l844Z(new BorderModifierNodeElement(1.0f, new SupportEquals_d69b16(Pklcmu2(f7PKgqLlb0(iAaOLnv(), 216))), qSmcwHoKz));
+        return xxxbs8.l844Z(new BorderModifierNodeElement(1.0f, new Support_d69b16(Pklcmu2(f7PKgqLlb0(iAaOLnv(), 216))), qSmcwHoKz));
     }
 
     /* JADX WARN: Code duplicated, block: B:18:0x0030 A[Catch: all -> 0x0060, TryCatch #0 {all -> 0x0060, blocks: (B:16:0x002c, B:25:0x0045, B:27:0x004b, B:28:0x0057, B:18:0x0030, B:20:0x003a, B:23:0x003f), top: B:31:0x002c }] */
@@ -327,15 +327,15 @@ public final class ThemeColorManager {
         }
         if (qSmcwHoKz != null) {
             try {
-                if (qSmcwHoKz == SupportA05t2pmh_a6ff8b.l844Z) {
+                if (qSmcwHoKz == Support_a6ff8b.l844Z) {
                     themeColorManager.PQeTSVc();
                     qSmcwHoKzW0KhwPmH4 = w0KhwPmH4(xxxbs8, 0);
                     if (qSmcwHoKzW0KhwPmH4 != null) {
                         qSmcwHoKz = qSmcwHoKzW0KhwPmH4;
                     } else {
-                        qSmcwHoKz = (SupportF6rokew_947720) qSmcwHoKz;
+                        qSmcwHoKz = (Support_947720) qSmcwHoKz;
                         if (qSmcwHoKz != null) {
-                            qSmcwHoKzW0KhwPmH4 = SupportEzdzcv6_ed8c25.whjgU(0.0f);
+                            qSmcwHoKzW0KhwPmH4 = Support_ed8c25.whjgU(0.0f);
                             qSmcwHoKz = qSmcwHoKzW0KhwPmH4;
                         }
                     }
@@ -349,16 +349,16 @@ public final class ThemeColorManager {
             if (qSmcwHoKzW0KhwPmH4 != null) {
                 qSmcwHoKz = qSmcwHoKzW0KhwPmH4;
             } else {
-                qSmcwHoKz = (SupportF6rokew_947720) qSmcwHoKz;
+                qSmcwHoKz = (Support_947720) qSmcwHoKz;
                 if (qSmcwHoKz != null) {
-                    qSmcwHoKzW0KhwPmH4 = SupportEzdzcv6_ed8c25.whjgU(0.0f);
+                    qSmcwHoKzW0KhwPmH4 = Support_ed8c25.whjgU(0.0f);
                     qSmcwHoKz = qSmcwHoKzW0KhwPmH4;
                 }
             }
         }
-        SupportEquals_d69b16 t6lqm57d = UycxZ1sk;
+        Support_d69b16 t6lqm57d = UycxZ1sk;
         if (t6lqm57d == null) {
-            t6lqm57d = new SupportEquals_d69b16(Pklcmu2(-1));
+            t6lqm57d = new Support_d69b16(Pklcmu2(-1));
             UycxZ1sk = t6lqm57d;
         }
         return xxxbs8.l844Z(new BorderModifierNodeElement(1.0f, t6lqm57d, qSmcwHoKz));
@@ -427,7 +427,7 @@ public final class ThemeColorManager {
     }
 
     public static int c3kDDFvK3(int i) {
-        return SupportCgcjahsiim_c76828.UHRdfFZU(i, 0, 255);
+        return Support_c76828.UHRdfFZU(i, 0, 255);
     }
 
     public static final Support_1d9714 decorateTopBarToggleModifier(Support_1d9714 xxxbs8, boolean z) {
@@ -443,7 +443,7 @@ public final class ThemeColorManager {
             float fAlpha = (Color.alpha(i) / 255.0f) * f2;
             try {
                 long jPklcmu2 = Pklcmu2(-1);
-                if (!(aE05qdu instanceof SupportEquals_243012)) {
+                if (!(aE05qdu instanceof Support_243012)) {
                     if (fAlpha >= 0.5f) {
                         gH189hEdB.LyrUgTu(jPklcmu2, (gH189hEdB.f6rOkeW() * 1.0f) + f, j2, Math.min(1.0f, fAlpha), Support_47ebd7.f6rOkeW);
                     }
@@ -451,7 +451,7 @@ public final class ThemeColorManager {
                     if (fAlpha < 0.15f) {
                         return;
                     }
-                    gH189hEdB.LyrUgTu(jPklcmu2, f, j2, Math.min(1.0f, Math.max(fAlpha, 0.85f)), new SupportEquals_243012((gH189hEdB.f6rOkeW() * 2.0f) + Math.max(((SupportEquals_243012) aE05qdu).f6rOkeW, 1.0f), ((SupportEquals_243012) aE05qdu).whjgU, ((SupportEquals_243012) aE05qdu).ezDzCv6, ((SupportEquals_243012) aE05qdu).ul9uLJUM, ((SupportEquals_243012) aE05qdu).l844Z));
+                    gH189hEdB.LyrUgTu(jPklcmu2, f, j2, Math.min(1.0f, Math.max(fAlpha, 0.85f)), new Support_243012((gH189hEdB.f6rOkeW() * 2.0f) + Math.max(((Support_243012) aE05qdu).f6rOkeW, 1.0f), ((Support_243012) aE05qdu).whjgU, ((Support_243012) aE05qdu).ezDzCv6, ((Support_243012) aE05qdu).ul9uLJUM, ((Support_243012) aE05qdu).l844Z));
                 }
             } catch (Throwable unused) {
             }
@@ -475,7 +475,7 @@ public final class ThemeColorManager {
         }
     }
 
-    public static final void drawDarkAccentPathOutline(Support_9a0988 gH189hEdB, SupportEzdzcv6_5fa930 oEaAD, long j, float f, Support_734111 aE05qdu, int i) {
+    public static final void drawDarkAccentPathOutline(Support_9a0988 gH189hEdB, Support_5fa930 oEaAD, long j, float f, Support_734111 aE05qdu, int i) {
         if (!GKq38MfC || gH189hEdB == null || oEaAD == null || j == 16) {
             return;
         }
@@ -484,7 +484,7 @@ public final class ThemeColorManager {
             float fAlpha = (Color.alpha(i2) / 255.0f) * f;
             try {
                 long jPklcmu2 = Pklcmu2(-1);
-                if (!(aE05qdu instanceof SupportEquals_243012)) {
+                if (!(aE05qdu instanceof Support_243012)) {
                     if (fAlpha >= 0.5f) {
                         gH189hEdB.yzolvGg(oEaAD, jPklcmu2, Math.min(1.0f, fAlpha), rebHBOT7M(gH189hEdB), i);
                     }
@@ -492,7 +492,7 @@ public final class ThemeColorManager {
                     if (fAlpha < 0.2f) {
                         return;
                     }
-                    gH189hEdB.yzolvGg(oEaAD, jPklcmu2, Math.min(1.0f, Math.max(fAlpha, 0.85f)), new SupportEquals_243012((gH189hEdB.f6rOkeW() * 2.0f) + Math.max(((SupportEquals_243012) aE05qdu).f6rOkeW, 1.0f), ((SupportEquals_243012) aE05qdu).whjgU, ((SupportEquals_243012) aE05qdu).ezDzCv6, ((SupportEquals_243012) aE05qdu).ul9uLJUM, ((SupportEquals_243012) aE05qdu).l844Z), i);
+                    gH189hEdB.yzolvGg(oEaAD, jPklcmu2, Math.min(1.0f, Math.max(fAlpha, 0.85f)), new Support_243012((gH189hEdB.f6rOkeW() * 2.0f) + Math.max(((Support_243012) aE05qdu).f6rOkeW, 1.0f), ((Support_243012) aE05qdu).whjgU, ((Support_243012) aE05qdu).ezDzCv6, ((Support_243012) aE05qdu).ul9uLJUM, ((Support_243012) aE05qdu).l844Z), i);
                 }
             } catch (Throwable unused) {
             }
@@ -508,7 +508,7 @@ public final class ThemeColorManager {
             float fAlpha = (Color.alpha(i2) / 255.0f) * f;
             try {
                 long jPklcmu2 = Pklcmu2(-1);
-                if (!(aE05qdu instanceof SupportEquals_243012)) {
+                if (!(aE05qdu instanceof Support_243012)) {
                     if (fAlpha >= 0.65f) {
                         gH189hEdB.kYyJL6z(jPklcmu2, j2, j3, Math.min(1.0f, fAlpha), rebHBOT7M(gH189hEdB), i);
                     }
@@ -516,7 +516,7 @@ public final class ThemeColorManager {
                     if (fAlpha < 0.15f) {
                         return;
                     }
-                    gH189hEdB.kYyJL6z(jPklcmu2, j2, j3, Math.min(1.0f, Math.max(fAlpha, 0.85f)), new SupportEquals_243012((gH189hEdB.f6rOkeW() * 2.0f) + Math.max(((SupportEquals_243012) aE05qdu).f6rOkeW, 1.0f), ((SupportEquals_243012) aE05qdu).whjgU, ((SupportEquals_243012) aE05qdu).ezDzCv6, ((SupportEquals_243012) aE05qdu).ul9uLJUM, ((SupportEquals_243012) aE05qdu).l844Z), i);
+                    gH189hEdB.kYyJL6z(jPklcmu2, j2, j3, Math.min(1.0f, Math.max(fAlpha, 0.85f)), new Support_243012((gH189hEdB.f6rOkeW() * 2.0f) + Math.max(((Support_243012) aE05qdu).f6rOkeW, 1.0f), ((Support_243012) aE05qdu).whjgU, ((Support_243012) aE05qdu).ezDzCv6, ((Support_243012) aE05qdu).ul9uLJUM, ((Support_243012) aE05qdu).l844Z), i);
                 }
             } catch (Throwable unused) {
             }
@@ -534,7 +534,7 @@ public final class ThemeColorManager {
                 long jPklcmu2 = Pklcmu2(-1);
                 float fIntBitsToFloat = Float.intBitsToFloat((int) (j4 >>> 32));
                 float fIntBitsToFloat2 = Float.intBitsToFloat((int) (j4 & 4294967295L));
-                if (!(aE05qdu instanceof SupportEquals_243012)) {
+                if (!(aE05qdu instanceof Support_243012)) {
                     if (fAlpha >= 0.65f) {
                         gH189hEdB.QVd7WzeM(jPklcmu2, fIntBitsToFloat, fIntBitsToFloat2, j2, j3, rebHBOT7M(gH189hEdB));
                     }
@@ -542,7 +542,7 @@ public final class ThemeColorManager {
                     if (fAlpha < 0.15f) {
                         return;
                     }
-                    gH189hEdB.QVd7WzeM(jPklcmu2, fIntBitsToFloat, fIntBitsToFloat2, j2, j3, new SupportEquals_243012((gH189hEdB.f6rOkeW() * 2.0f) + Math.max(((SupportEquals_243012) aE05qdu).f6rOkeW, 1.0f), ((SupportEquals_243012) aE05qdu).whjgU, ((SupportEquals_243012) aE05qdu).ezDzCv6, ((SupportEquals_243012) aE05qdu).ul9uLJUM, ((SupportEquals_243012) aE05qdu).l844Z));
+                    gH189hEdB.QVd7WzeM(jPklcmu2, fIntBitsToFloat, fIntBitsToFloat2, j2, j3, new Support_243012((gH189hEdB.f6rOkeW() * 2.0f) + Math.max(((Support_243012) aE05qdu).f6rOkeW, 1.0f), ((Support_243012) aE05qdu).whjgU, ((Support_243012) aE05qdu).ezDzCv6, ((Support_243012) aE05qdu).ul9uLJUM, ((Support_243012) aE05qdu).l844Z));
                 }
             } catch (Throwable unused) {
             }
@@ -580,15 +580,15 @@ public final class ThemeColorManager {
 
     public static void gF9zmS4() {
         try {
-            SupportAawjf6fh_53f22f.LjzdkTaiR = Pklcmu2(OoSFfuaRsz);
-            SupportAawjf6fh_53f22f.kYyJL6z = Pklcmu2(wMfnL4Ss);
-            SupportAawjf6fh_53f22f.u7AVZt5 = Pklcmu2(IIZXRTC);
-            SupportAawjf6fh_53f22f.rDKpR1 = Pklcmu2(oS1pctgTVU);
-            SupportAawjf6fh_53f22f.lfEweIeJ = Pklcmu2(rebHBOT7M);
-            SupportAawjf6fh_53f22f.j8bBm6Bc = Pklcmu2(OoSFfuaRsz);
-            SupportAawjf6fh_53f22f.Nz1TwXGk = Pklcmu2(be1UVu8);
-            SupportAawjf6fh_53f22f.Je7HgT = Pklcmu2(iAaOLnv);
-            rGbTXx59A("SupportAawjf6fh_53f22f", "nccOKIk2y", Pklcmu2(hwGIq43));
+            Support_53f22f.LjzdkTaiR = Pklcmu2(OoSFfuaRsz);
+            Support_53f22f.kYyJL6z = Pklcmu2(wMfnL4Ss);
+            Support_53f22f.u7AVZt5 = Pklcmu2(IIZXRTC);
+            Support_53f22f.rDKpR1 = Pklcmu2(oS1pctgTVU);
+            Support_53f22f.lfEweIeJ = Pklcmu2(rebHBOT7M);
+            Support_53f22f.j8bBm6Bc = Pklcmu2(OoSFfuaRsz);
+            Support_53f22f.Nz1TwXGk = Pklcmu2(be1UVu8);
+            Support_53f22f.Je7HgT = Pklcmu2(iAaOLnv);
+            rGbTXx59A("Support_53f22f", "nccOKIk2y", Pklcmu2(hwGIq43));
         } catch (Throwable unused) {
         }
     }
@@ -630,13 +630,13 @@ public final class ThemeColorManager {
         }
     }
 
-    public static SupportEquals_243012 rebHBOT7M(Support_9a0988 gH189hEdB) {
+    public static Support_243012 rebHBOT7M(Support_9a0988 gH189hEdB) {
         float fF6rOkeW = gH189hEdB.f6rOkeW() * 2.0f;
-        SupportEquals_243012 rt0wcs = GEi5BTC;
+        Support_243012 rt0wcs = GEi5BTC;
         if (rt0wcs != null && RgszFzzQd == fF6rOkeW) {
             return rt0wcs;
         }
-        SupportEquals_243012 rt0wcs2 = new SupportEquals_243012(fF6rOkeW, 4.0f, 0, 0, null);
+        Support_243012 rt0wcs2 = new Support_243012(fF6rOkeW, 4.0f, 0, 0, null);
         RgszFzzQd = fF6rOkeW;
         GEi5BTC = rt0wcs2;
         return rt0wcs2;
@@ -714,8 +714,8 @@ public final class ThemeColorManager {
 
     public static Support_428db6 w0KhwPmH4(Support_1d9714 xxxbs8, int i) {
         if (xxxbs8 != null && i < 32) {
-            if (xxxbs8 instanceof SupportEquals_9d2b29) {
-                SupportEquals_9d2b29 y62int = (SupportEquals_9d2b29) xxxbs8;
+            if (xxxbs8 instanceof Support_9d2b29) {
+                Support_9d2b29 y62int = (Support_9d2b29) xxxbs8;
                 int i2 = i + 1;
                 Support_428db6 qSmcwHoKzW0KhwPmH4 = w0KhwPmH4(y62int.whjgU, i2);
                 return qSmcwHoKzW0KhwPmH4 == null ? w0KhwPmH4(y62int.f6rOkeW, i2) : qSmcwHoKzW0KhwPmH4;
@@ -758,10 +758,10 @@ public final class ThemeColorManager {
                 try {
                     n0s969eVar = cls.getDeclaredField("pCMOplmOO");
                 } catch (Throwable th) {
-                    n0s969eVar = new SupportEquals_a1e75b(th);
+                    n0s969eVar = new Support_a1e75b(th);
                 }
                 Object obj = null;
-                if (n0s969eVar instanceof SupportEquals_a1e75b) {
+                if (n0s969eVar instanceof Support_a1e75b) {
                     n0s969eVar = null;
                 }
                 Field declaredField = (Field) n0s969eVar;
@@ -772,9 +772,9 @@ public final class ThemeColorManager {
                 try {
                     n0s969eVar2 = cls.getDeclaredField("HFMOOd6dn");
                 } catch (Throwable th2) {
-                    n0s969eVar2 = new SupportEquals_a1e75b(th2);
+                    n0s969eVar2 = new Support_a1e75b(th2);
                 }
-                if (!(n0s969eVar2 instanceof SupportEquals_a1e75b)) {
+                if (!(n0s969eVar2 instanceof Support_a1e75b)) {
                     obj = n0s969eVar2;
                 }
                 Field declaredField2 = (Field) obj;

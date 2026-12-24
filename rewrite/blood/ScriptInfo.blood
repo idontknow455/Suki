@@ -1,11 +1,22 @@
-// Port target: com.tsuki.mai.ScriptInfo
-// Source: src\com\tsuki\mai\scripts\ScriptInfo.java
-// Imports (0):
-
-// Public methods (0):
-
+// Port target: com.tsuki.mai.scripts.ScriptInfo
+// Java source: src\com\tsuki\mai\scripts\ScriptInfo.java
+// Imports: 0 total, 0 android/platform
+// Key imports:
+// Fields:
+//   author
+//   description
+//   fileName
+//   filePath
+//   icon
+//   f122id
+//   name
+//   sha256
+//   shortName
+//   version
+// Public methods:
+//   (none detected)
 
 namespace app.script_info
 
-// TODO: implement port of ScriptInfo
-pub fn placeholder() -> u64 { 0 }
+// TODO: port ScriptInfo from Java to Blood.
+pub fn script_info_entry() -> u64 { 0 }

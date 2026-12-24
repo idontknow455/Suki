@@ -1,6 +1,6 @@
 package support;
 
-import android.Suki_e1e1d3;
+import android.R;
 import android.app.Activity;
 import android.app.Dialog;
 import android.content.Context;
@@ -82,7 +82,7 @@ public final class ViewClickListener_c7dba1 {
         int i3 = (i >>> 16) & 255;
         int i4 = (i >>> 8) & 255;
         int i5 = i & 255;
-        return SupportCgcjahsiim_3c7454.DPcYq08IPM((((i2 & 255) - i5) * fMax) + i5) | (SupportCgcjahsiim_3c7454.DPcYq08IPM(((((i2 >>> 16) & 255) - i3) * fMax) + i3) << 16) | (SupportCgcjahsiim_3c7454.DPcYq08IPM(((((i2 >>> 24) & 255) - 255) * fMax) + 255) << 24) | (SupportCgcjahsiim_3c7454.DPcYq08IPM(((((i2 >>> 8) & 255) - i4) * fMax) + i4) << 8);
+        return Support_3c7454.DPcYq08IPM((((i2 & 255) - i5) * fMax) + i5) | (Support_3c7454.DPcYq08IPM(((((i2 >>> 16) & 255) - i3) * fMax) + i3) << 16) | (Support_3c7454.DPcYq08IPM(((((i2 >>> 24) & 255) - 255) * fMax) + 255) << 24) | (Support_3c7454.DPcYq08IPM(((((i2 >>> 8) & 255) - i4) * fMax) + i4) << 8);
     }
 
     public static TextView IIZXRTC(Context context, String str, float f, int i, boolean z) {
@@ -122,14 +122,14 @@ public final class ViewClickListener_c7dba1 {
     public static final String UHRdfFZU(InputStream inputStream) {
         BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(inputStream, StandardCharsets.UTF_8));
         try {
-            String strIAaOLnv = SupportCgcjahsiim_3c7454.iAaOLnv(bufferedReader);
+            String strIAaOLnv = Support_3c7454.iAaOLnv(bufferedReader);
             bufferedReader.close();
             return strIAaOLnv;
         } catch (Throwable th) {
             try {
                 throw th;
             } catch (Throwable th2) {
-                SupportCgcjahsiim_3c7454.c3kDDFvK3(bufferedReader, th);
+                Support_3c7454.c3kDDFvK3(bufferedReader, th);
                 throw th2;
             }
         }
@@ -181,7 +181,7 @@ public final class ViewClickListener_c7dba1 {
             context2 = context;
         }
         DisplayMetrics displayMetrics = context2.getResources().getDisplayMetrics();
-        Dialog dialog = new Dialog(context2, Suki_e1e1d3.style.Theme.Translucent.NoTitleBar);
+        Dialog dialog = new Dialog(context2, R.style.Theme.Translucent.NoTitleBar);
         Window window = dialog.getWindow();
         if (window != null) {
             window.setLayout(-1, -1);
@@ -273,28 +273,28 @@ public final class ViewClickListener_c7dba1 {
 
     public static String hwGIq43(lavxrMEB lavxrmeb) {
         String str;
-        String string = SupportG6qht2s_f472d8.YlnM712G(SupportCgcjahsiim_3c7454.w0KhwPmH4()).toString();
-        String string2 = (lavxrmeb == null || (str = lavxrmeb.iAaOLnv) == null) ? null : SupportG6qht2s_f472d8.YlnM712G(str).toString();
+        String string = Support_f472d8.YlnM712G(Support_3c7454.w0KhwPmH4()).toString();
+        String string2 = (lavxrmeb == null || (str = lavxrmeb.iAaOLnv) == null) ? null : Support_f472d8.YlnM712G(str).toString();
         if (string2 == null) {
             string2 = "";
         }
-        return (string2.length() <= 0 || !SupportG6qht2s_f472d8.G6qHT2S(SupportG6qht2s_f472d8.wZxlcMa(string2, '/'), SupportG6qht2s_f472d8.wZxlcMa(string, '/'))) ? string : string2;
+        return (string2.length() <= 0 || !Support_f472d8.G6qHT2S(Support_f472d8.wZxlcMa(string2, '/'), Support_f472d8.wZxlcMa(string, '/'))) ? string : string2;
     }
 
     public static void sJLpDVHI(MainActivity mainActivity) {
         Support_02af34 nxvupiezev;
-        SupportGnjjjsaf_92e0c0 dha60aas;
-        SupportCgcjahsiim_623f71.GKq38MfC(mainActivity);
-        SupportCgcjahsiim_623f71.GKq38MfC = 1328709193;
+        Support_92e0c0 dha60aas;
+        Support_623f71.GKq38MfC(mainActivity);
+        Support_623f71.GKq38MfC = 1328709193;
         mainActivity.getApplicationContext();
-        SupportCgcjahsiim_3f2a06.GKq38MfC(mainActivity);
-        SupportGnjjjsaf_92e0c0 dha60aas2 = SupportGnjjjsaf_92e0c0.CGCJaHsiIM;
+        Support_3f2a06.GKq38MfC(mainActivity);
+        Support_92e0c0 dha60aas2 = Support_92e0c0.CGCJaHsiIM;
         if (dha60aas2 == null) {
-            synchronized (SupportGnjjjsaf_92e0c0.class) {
-                dha60aas = SupportGnjjjsaf_92e0c0.CGCJaHsiIM;
+            synchronized (Support_92e0c0.class) {
+                dha60aas = Support_92e0c0.CGCJaHsiIM;
                 if (dha60aas == null) {
-                    dha60aas = new SupportGnjjjsaf_92e0c0(mainActivity);
-                    SupportGnjjjsaf_92e0c0.CGCJaHsiIM = dha60aas;
+                    dha60aas = new Support_92e0c0(mainActivity);
+                    Support_92e0c0.CGCJaHsiIM = dha60aas;
                 }
             }
             dha60aas2 = dha60aas;
@@ -429,7 +429,7 @@ public final class ViewClickListener_c7dba1 {
         WeakReference weakReference = GKq38MfC;
         Activity activity2 = weakReference != null ? (Activity) weakReference.get() : null;
         fAumtwso faumtwso2 = UHRdfFZU;
-        if (faumtwso2 != null && activity2 == activity && faumtwso2.getParent() == viewGroup2 && SupportCgcjahsiim_3c7454.GNJJJSAf(string, c3kDDFvK3)) {
+        if (faumtwso2 != null && activity2 == activity && faumtwso2.getParent() == viewGroup2 && Support_3c7454.GNJJJSAf(string, c3kDDFvK3)) {
             faumtwso2.bringToFront();
             faumtwso2.requestFocus();
             return;
@@ -507,14 +507,14 @@ public final class ViewClickListener_c7dba1 {
                                             } else {
                                                 bitmapDecodeStream = null;
                                             }
-                                            SupportCgcjahsiim_3c7454.c3kDDFvK3(inputStreamOpen, null);
+                                            Support_3c7454.c3kDDFvK3(inputStreamOpen, null);
                                         } catch (Throwable th) {
                                             th = th;
                                             Throwable th2 = th;
                                             try {
                                                 throw th2;
                                             } catch (Throwable th3) {
-                                                SupportCgcjahsiim_3c7454.c3kDDFvK3(inputStreamOpen, th2);
+                                                Support_3c7454.c3kDDFvK3(inputStreamOpen, th2);
                                                 throw th3;
                                             }
                                         }
@@ -559,7 +559,7 @@ public final class ViewClickListener_c7dba1 {
         if (z3) {
             str = "System Notice";
         } else if (lavxrmeb.rebHBOT7M.length() > 0) {
-            str = "App Update ﾂｷ " + lavxrmeb.rebHBOT7M;
+            str = "App Update ｽｾ繧托ｽｽｽｷ " + lavxrmeb.rebHBOT7M;
         } else {
             str = "App Update";
         }
@@ -637,7 +637,7 @@ public final class ViewClickListener_c7dba1 {
             textView6.setTypeface(typeface2, 0);
             linearLayout4.addView(textView6);
             TextView textView7 = new TextView(activity);
-            textView7.setText("  竊  ");
+            textView7.setText("  驕ｶ  ");
             textView7.setTextColor(-9276814);
             textView7.setTextSize(2, 12.5f);
             linearLayout4.addView(textView7);
@@ -790,7 +790,7 @@ public final class ViewClickListener_c7dba1 {
         LinearLayout.LayoutParams layoutParams14 = new LinearLayout.LayoutParams(-1, -2);
         layoutParams14.topMargin = TsukiUiKit.UHRdfFZU(displayMetrics, 14.0f);
         linearLayout.addView(textView12, layoutParams14);
-        SupportA05t2pmh_9846f2.addView(linearLayout, new FrameLayout.LayoutParams(i2, -2, 17));
+        Support_9846f2.addView(linearLayout, new FrameLayout.LayoutParams(i2, -2, 17));
         scrollView.addView(frameLayout, new FrameLayout.LayoutParams(-1, -2));
         fAumtwso faumtwso4 = faumtwso;
         faumtwso4.addView(scrollView);

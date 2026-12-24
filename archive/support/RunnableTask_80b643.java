@@ -59,12 +59,12 @@ public final class RunnableTask_80b643 implements Runnable {
                 }
             case 1:
                 Support_dbadaf rVOPG4v9f2 = (Support_dbadaf) this.CGCJaHsiIM;
-                SupportCgcjahsiim_3f2a06 mktb6do = SupportCgcjahsiim_3f2a06.VjuiSz15;
+                Support_3f2a06 mktb6do = Support_3f2a06.VjuiSz15;
                 String str3 = rVOPG4v9f2.UHRdfFZU;
                 if (str3 != null) {
-                    synchronized (SupportCgcjahsiim_3f2a06.VjuiSz15) {
+                    synchronized (Support_3f2a06.VjuiSz15) {
                         try {
-                            ArrayList arrayList = SupportCgcjahsiim_3f2a06.gF9zmS4;
+                            ArrayList arrayList = Support_3f2a06.gF9zmS4;
                             int size = arrayList.size();
                             do {
                                 if (i < size) {
@@ -76,15 +76,15 @@ public final class RunnableTask_80b643 implements Runnable {
                                 rVOPG4v9f = (Support_dbadaf) obj;
                                 if (rVOPG4v9f != null) {
                                     SuiteRegistrar.CGCJaHsiIM(rVOPG4v9f);
-                                    SupportCgcjahsiim_3f2a06.gF9zmS4.remove(rVOPG4v9f);
+                                    Support_3f2a06.gF9zmS4.remove(rVOPG4v9f);
                                     str2 = rVOPG4v9f.CGCJaHsiIM;
                                 }
                                 break;
-                            } while (!SupportCgcjahsiim_3c7454.GNJJJSAf(((Support_dbadaf) obj).UHRdfFZU, str3));
+                            } while (!Support_3c7454.GNJJJSAf(((Support_dbadaf) obj).UHRdfFZU, str3));
                             rVOPG4v9f = (Support_dbadaf) obj;
                             if (rVOPG4v9f != null) {
                                 SuiteRegistrar.CGCJaHsiIM(rVOPG4v9f);
-                                SupportCgcjahsiim_3f2a06.gF9zmS4.remove(rVOPG4v9f);
+                                Support_3f2a06.gF9zmS4.remove(rVOPG4v9f);
                                 str2 = rVOPG4v9f.CGCJaHsiIM;
                             }
                         } catch (Throwable th) {
@@ -92,25 +92,25 @@ public final class RunnableTask_80b643 implements Runnable {
                         }
                         break;
                     }
-                    SupportCgcjahsiim_3f2a06 mktb6do2 = SupportCgcjahsiim_3f2a06.VjuiSz15;
-                    SupportCgcjahsiim_3f2a06.CGCJaHsiIM(str3, str2);
+                    Support_3f2a06 mktb6do2 = Support_3f2a06.VjuiSz15;
+                    Support_3f2a06.CGCJaHsiIM(str3, str2);
                     StringBuilder sb = new StringBuilder("Removed ");
                     Support_dbadaf rVOPG4v9f3 = (Support_dbadaf) obj;
                     if (rVOPG4v9f3 != null && (str = rVOPG4v9f3.GKq38MfC) != null) {
                         str3 = str;
                     }
                     sb.append(str3);
-                    SupportCgcjahsiim_3f2a06.be1UVu8(sb.toString());
+                    Support_3f2a06.be1UVu8(sb.toString());
                 }
                 String str4 = rVOPG4v9f2.CGCJaHsiIM;
                 if (str4 != null) {
-                    SupportCgcjahsiim_3f2a06 mktb6do3 = SupportCgcjahsiim_3f2a06.VjuiSz15;
-                    SupportCgcjahsiim_3f2a06.CGCJaHsiIM(rVOPG4v9f2.UHRdfFZU, str4);
+                    Support_3f2a06 mktb6do3 = Support_3f2a06.VjuiSz15;
+                    Support_3f2a06.CGCJaHsiIM(rVOPG4v9f2.UHRdfFZU, str4);
                 }
                 new Handler(Looper.getMainLooper()).post(new RunnableTask_ad25cb(5, (Activity) this.GNJJJSAf));
                 return;
             default:
-                LinearLayout linearLayout = SupportCgcjahsiim_8e8a49.GNJJJSAf;
+                LinearLayout linearLayout = Support_8e8a49.GNJJJSAf;
                 if (linearLayout == null || (activity = (Activity) this.GNJJJSAf) == null || activity.isFinishing()) {
                     return;
                 }

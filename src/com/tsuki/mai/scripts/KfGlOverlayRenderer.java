@@ -14,20 +14,20 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import support.Support_dd467b;
-import support.SupportAawjf6fh_e895e5;
-import support.SupportAawjf6fh_8e9b58;
-import support.SupportF6rokew_96768f;
-import support.SupportF6rokew_fa15e8;
-import support.SupportEtxmi_6b479a;
+import support.Support_e895e5;
+import support.Support_8e9b58;
+import support.Support_96768f;
+import support.Support_fa15e8;
+import support.Support_6b479a;
 import support.Support_c5689e;
-import support.SupportEquals_25b4e8;
-import support.SupportF6rokew_5b3fe0;
+import support.Support_25b4e8;
+import support.Support_5b3fe0;
 import support.NetworkCallback_011370;
-import support.SupportAawjf6fh_417ed0;
-import support.SupportWhjgu_4e0584;
-import support.SupportEquals_867610;
+import support.Support_417ed0;
+import support.Support_4e0584;
+import support.Support_867610;
 import support.Support_2bf7b6;
-import support.SupportAawjf6fh_d3f392;
+import support.Support_d3f392;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class KfGlOverlayRenderer {
@@ -112,11 +112,11 @@ public final class KfGlOverlayRenderer {
     private static final int[] SAVED_VIEWPORT = new int[4];
     private static volatile boolean sRefInit = false;
 
-    private static long getDurationMs(SupportAawjf6fh_d3f392 xuhrwx0hg) {
+    private static long getDurationMs(Support_d3f392 xuhrwx0hg) {
         return xuhrwx0hg.oi1me3gJ;
     }
 
-    private static long getOffsetPacked(SupportAawjf6fh_8e9b58 gXIrryl0) {
+    private static long getOffsetPacked(Support_8e9b58 gXIrryl0) {
         return gXIrryl0.f6rOkeW;
     }
 
@@ -134,17 +134,17 @@ public final class KfGlOverlayRenderer {
         sRefInit = true;
         try {
             ClassLoader classLoader = KfGlOverlayRenderer.class.getClassLoader();
-            Class<?> cls = Class.forName("SupportEtxmi_6b479a", false, classLoader);
+            Class<?> cls = Class.forName("Support_6b479a", false, classLoader);
             mYhGetCanvas = cls.getMethod("LjzdkTaiR", new Class[0]);
             fYhState = cls.getField("whjgU");
             fYhGen = cls.getField("K9OlLG");
-            Class<?> cls2 = Class.forName("SupportAawjf6fh_e895e5", false, classLoader);
+            Class<?> cls2 = Class.forName("Support_e895e5", false, classLoader);
             fGxWidth = cls2.getField("QVd7WzeM");
             fGxHeight = cls2.getField("ETXmI");
             fGxZoom = cls2.getField("UgSSdblux");
             fGxPanX = cls2.getField("HFMOOd6dn");
             fGxPanY = cls2.getField("pCMOplmOO");
-            Class<?> cls3 = Class.forName("SupportAawjf6fh_d3f392", false, classLoader);
+            Class<?> cls3 = Class.forName("Support_d3f392", false, classLoader);
             fStateComp = cls3.getField("f6rOkeW");
             fStateLayers = cls3.getField("K9OlLG");
             fStateTransforms = cls3.getField("vm8bbaTX");
@@ -153,37 +153,37 @@ public final class KfGlOverlayRenderer {
             fStateFrameDurMs = cls3.getField("v1apS");
             fStateCamera = cls3.getField("M2b6zB");
             fStateCameraFallback = cls3.getField("whjgU");
-            Class<?> cls4 = Class.forName("SupportEquals_867610", false, classLoader);
+            Class<?> cls4 = Class.forName("Support_867610", false, classLoader);
             fCompW = cls4.getField("f6rOkeW");
             fCompH = cls4.getField("whjgU");
             mLambdaInvoke = Class.forName("Support_c5689e", false, classLoader).getMethod("invoke", Object.class);
-            Class<?> cls5 = Class.forName("SupportEquals_25b4e8", false, classLoader);
-            Class<?> cls6 = Class.forName("SupportWhjgu_4e0584", false, classLoader);
+            Class<?> cls5 = Class.forName("Support_25b4e8", false, classLoader);
+            Class<?> cls6 = Class.forName("Support_4e0584", false, classLoader);
             mComputeBounds = Class.forName("NetworkCallback_011370", false, classLoader).getMethod("rj2oTU", Map.class, Map.class, Map.class, cls4, cls5, List.class, List.class, Boolean.TYPE, Map.class, Long.TYPE, Long.TYPE, Map.class, cls6, Boolean.TYPE);
             mLayerActiveAt = cls6.getMethod("K9OlLG", Long.TYPE, Long.TYPE);
             fLayerId = cls6.getField("f6rOkeW");
             fLayerContent = cls6.getField("ul9uLJUM");
             fLayerTransform = cls6.getField("l844Z");
-            Class<?> cls7 = Class.forName("SupportF6rokew_1b93b2", false, classLoader);
+            Class<?> cls7 = Class.forName("Support_1b93b2", false, classLoader);
             fTrPosX = cls7.getField("f6rOkeW");
             fTrPosY = cls7.getField("whjgU");
-            Class<?> cls8 = Class.forName("SupportF6rokew_5b3fe0", false, classLoader);
-            Class<?> cls9 = Class.forName("SupportAawjf6fh_417ed0", false, classLoader);
+            Class<?> cls8 = Class.forName("Support_5b3fe0", false, classLoader);
+            Class<?> cls9 = Class.forName("Support_417ed0", false, classLoader);
             mLayerVisible = cls9.getMethod("qLct9R1Ik", List.class, cls6, cls8);
             mNullActiveAt = cls9.getMethod("wZgCypW", List.class, cls6, Long.TYPE, Long.TYPE, String.class);
-            cCameraContent = Class.forName("SupportF6rokew_96768f", false, classLoader);
+            cCameraContent = Class.forName("Support_96768f", false, classLoader);
             cNullContent = Class.forName("Support_2bf7b6", false, classLoader);
-            cShapeContent = Class.forName("SupportF6rokew_965d9a", false, classLoader);
+            cShapeContent = Class.forName("Support_965d9a", false, classLoader);
             fShapeType = cShapeContent.getField("f6rOkeW");
             fShapeWidth = cShapeContent.getField("l844Z");
             fShapeHeight = cShapeContent.getField("UgSSdblux");
             fShapeCornerRadius = cShapeContent.getField("HFMOOd6dn");
             fShapePointCount = cShapeContent.getField("pCMOplmOO");
             fShapeInnerRatio = cShapeContent.getField("ADIKda");
-            Class<?> cls10 = Class.forName("SupportF6rokew_fa15e8", false, classLoader);
+            Class<?> cls10 = Class.forName("Support_fa15e8", false, classLoader);
             fBoundsCorners = cls10.getField("f6rOkeW");
             fBoundsAnchor = cls10.getField("whjgU");
-            fOffsetPacked = Class.forName("SupportAawjf6fh_8e9b58", false, classLoader).getField("f6rOkeW");
+            fOffsetPacked = Class.forName("Support_8e9b58", false, classLoader).getField("f6rOkeW");
         } catch (Throwable th) {
         }
     }
@@ -317,7 +317,7 @@ public final class KfGlOverlayRenderer {
         List<?> list;
         int i5;
         Set<?> set;
-        SupportEquals_867610 xiow1c;
+        Support_867610 xiow1c;
         long j;
         String str;
         boolean z3;
@@ -335,7 +335,7 @@ public final class KfGlOverlayRenderer {
         KfTransformOverlayHelper.GlOverlaySnapshot glOverlaySnapshot;
         int i7;
         Object objComputeBoundsSafe;
-        SupportF6rokew_fa15e8 w6rmK8c;
+        Support_fa15e8 w6rmK8c;
         char c2;
         float fIntBitsToFloat;
         float fIntBitsToFloat2;
@@ -367,11 +367,11 @@ public final class KfGlOverlayRenderer {
             return;
         }
         try {
-            SupportEtxmi_6b479a yh9SB1 = (SupportEtxmi_6b479a) obj;
+            Support_6b479a yh9SB1 = (Support_6b479a) obj;
             KfTransformOverlayHelper.GlOverlaySnapshot glOverlaySnapshot2 = KfTransformOverlayHelper.getGlOverlaySnapshot();
             boolean zIsSnapX = KfTransformOverlayHelper.isSnapX();
             boolean zIsSnapY = KfTransformOverlayHelper.isSnapY();
-            SupportAawjf6fh_d3f392 xuhrwx0hg = yh9SB1.whjgU;
+            Support_d3f392 xuhrwx0hg = yh9SB1.whjgU;
             if (xuhrwx0hg == null) {
                 sHasFrameCapture = false;
                 return;
@@ -381,7 +381,7 @@ public final class KfGlOverlayRenderer {
                 sHasFrameCapture = false;
                 return;
             }
-            SupportAawjf6fh_e895e5 gX4rmNfLjzdkTaiR = yh9SB1.LjzdkTaiR();
+            Support_e895e5 gX4rmNfLjzdkTaiR = yh9SB1.LjzdkTaiR();
             if (gX4rmNfLjzdkTaiR == null) {
                 sHasFrameCapture = false;
                 return;
@@ -405,7 +405,7 @@ public final class KfGlOverlayRenderer {
                     sHasFrameCapture = false;
                     return;
                 }
-                SupportEquals_867610 xiow1c2 = (SupportEquals_867610) obj4;
+                Support_867610 xiow1c2 = (Support_867610) obj4;
                 float fMax = Math.max(1.0f, xiow1c2.f6rOkeW);
                 float fMax2 = Math.max(1.0f, xiow1c2.whjgU);
                 float f24 = fMax / fMax2;
@@ -524,7 +524,7 @@ public final class KfGlOverlayRenderer {
                                     i6 = i12;
                                     map = map2;
                                 } else {
-                                    SupportWhjgu_4e0584 wrzndvw = (SupportWhjgu_4e0584) obj7;
+                                    Support_4e0584 wrzndvw = (Support_4e0584) obj7;
                                     String str3 = wrzndvw.f6rOkeW;
                                     if (str3 == null) {
                                         i4 = i13;
@@ -551,7 +551,7 @@ public final class KfGlOverlayRenderer {
                                         Support_dd467b bR5hKZl9 = wrzndvw.ul9uLJUM;
                                         if (bR5hKZl9 != null) {
                                             i5 = size;
-                                            if (bR5hKZl9 instanceof SupportF6rokew_96768f) {
+                                            if (bR5hKZl9 instanceof Support_96768f) {
                                                 list = list3;
                                                 set = set2;
                                                 xiow1c = xiow1c2;
@@ -580,7 +580,7 @@ public final class KfGlOverlayRenderer {
                                             glOverlaySnapshot = glOverlaySnapshot2;
                                         } else {
                                             glOverlaySnapshot = glOverlaySnapshot2;
-                                            if (!SupportAawjf6fh_417ed0.qLct9R1Ik(list3, wrzndvw, (SupportF6rokew_5b3fe0) glOverlaySnapshot2.visibilityMap)) {
+                                            if (!Support_417ed0.qLct9R1Ik(list3, wrzndvw, (Support_5b3fe0) glOverlaySnapshot2.visibilityMap)) {
                                                 list = list3;
                                                 set = set2;
                                                 xiow1c = xiow1c2;
@@ -603,7 +603,7 @@ public final class KfGlOverlayRenderer {
                                         }
                                         if (z8) {
                                             z3 = zIsSnapY;
-                                            if (!SupportAawjf6fh_417ed0.wZgCypW(list3, wrzndvw, j3, durationMs, null)) {
+                                            if (!Support_417ed0.wZgCypW(list3, wrzndvw, j3, durationMs, null)) {
                                                 list = list3;
                                                 set = set2;
                                                 xiow1c = xiow1c2;
@@ -647,7 +647,7 @@ public final class KfGlOverlayRenderer {
                                                     f13 = f35;
                                                     i6 = i7;
                                                 } else {
-                                                    w6rmK8c = (SupportF6rokew_fa15e8) objComputeBoundsSafe;
+                                                    w6rmK8c = (Support_fa15e8) objComputeBoundsSafe;
                                                     long j5 = w6rmK8c.whjgU;
                                                     c2 = ' ';
                                                     fIntBitsToFloat = Float.intBitsToFloat((int) (j5 >>> 32));
@@ -695,7 +695,7 @@ public final class KfGlOverlayRenderer {
                                                                         c3 = c2;
                                                                     } else {
                                                                         c3 = c2;
-                                                                        long offsetPacked = getOffsetPacked((SupportAawjf6fh_8e9b58) obj3);
+                                                                        long offsetPacked = getOffsetPacked((Support_8e9b58) obj3);
                                                                         CORNER_X[i9] = f30 + (Float.intBitsToFloat((int) (offsetPacked >>> c3)) * f28);
                                                                         CORNER_Y[i9] = f + (Float.intBitsToFloat((int) (offsetPacked & 4294967295L)) * f29);
                                                                     }
@@ -832,7 +832,7 @@ public final class KfGlOverlayRenderer {
                                                     f13 = f35;
                                                     i6 = i7;
                                                 } else {
-                                                    w6rmK8c = (SupportF6rokew_fa15e8) objComputeBoundsSafe;
+                                                    w6rmK8c = (Support_fa15e8) objComputeBoundsSafe;
                                                     long j7 = w6rmK8c.whjgU;
                                                     c2 = ' ';
                                                     fIntBitsToFloat = Float.intBitsToFloat((int) (j7 >>> 32));
@@ -880,7 +880,7 @@ public final class KfGlOverlayRenderer {
                                                                         c3 = c2;
                                                                     } else {
                                                                         c3 = c2;
-                                                                        long offsetPacked2 = getOffsetPacked((SupportAawjf6fh_8e9b58) obj3);
+                                                                        long offsetPacked2 = getOffsetPacked((Support_8e9b58) obj3);
                                                                         CORNER_X[i9] = f30 + (Float.intBitsToFloat((int) (offsetPacked2 >>> c3)) * f28);
                                                                         CORNER_Y[i9] = f + (Float.intBitsToFloat((int) (offsetPacked2 & 4294967295L)) * f29);
                                                                     }
@@ -1143,7 +1143,7 @@ public final class KfGlOverlayRenderer {
 
     private static Object computeBoundsSafe(KfTransformOverlayHelper.GlOverlaySnapshot glOverlaySnapshot, Map<?, ?> map, Object obj, Object obj2, List<?> list, long j, long j2, Object obj3) {
         try {
-            return NetworkCallback_011370.rj2oTU(glOverlaySnapshot.kfTracks, map, map, (SupportEquals_867610) obj, (SupportEquals_25b4e8) obj2, glOverlaySnapshot.nullLayers, list, glOverlaySnapshot.is3d, (Map) glOverlaySnapshot.visibilityMap, j, j2, glOverlaySnapshot.exprMap, (SupportWhjgu_4e0584) obj3, true);
+            return NetworkCallback_011370.rj2oTU(glOverlaySnapshot.kfTracks, map, map, (Support_867610) obj, (Support_25b4e8) obj2, glOverlaySnapshot.nullLayers, list, glOverlaySnapshot.is3d, (Map) glOverlaySnapshot.visibilityMap, j, j2, glOverlaySnapshot.exprMap, (Support_4e0584) obj3, true);
         } catch (Throwable unused) {
             return null;
         }

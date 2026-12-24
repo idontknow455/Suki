@@ -1,6 +1,7 @@
-// Port target: com.tsuki.mai.AccountPolicyManager
-// Source: src\com\tsuki\mai\auth\AccountPolicyManager.java
-// Imports (20):
+// Port target: com.tsuki.mai.auth.AccountPolicyManager
+// Java source: src\com\tsuki\mai\auth\AccountPolicyManager.java
+// Imports: 20 total, 6 android/platform
+// Key imports:
 //   android.app.Activity
 //   android.content.Context
 //   android.os.Handler
@@ -21,39 +22,65 @@
 //   java.util.concurrent.Executors
 //   java.util.concurrent.atomic.AtomicBoolean
 //   org.json.JSONObject
-// Public methods (38):
-//   getInstance
-//   onActivityCreate
-//   onActivityResume
-//   isFeatureAllowed
-//   checkFeatureOrNotify
-//   run
-//   isProUnlocked
-//   getProfileTelegramSummary
-//   getProfileMemberSummary
-//   getCurrentPolicy
-//   getStore
-//   isOfflinePromptActive
-//   getLastSyncError
-//   enterOfflineLocalMode
-//   manualRefreshNow
-//   manualRefreshNow
-//   triggerSync
-//   run
-//   run
-//   requestLinkCode
-//   run
-//   run
-//   run
-//   run
-//   run
-//   run
-//   linkEmailPassword
-//   run
-//   run
-//   run
+// Fields:
+//   OFFLINE_GRACE_MS
+//   RESUME_THROTTLE_MS
+//   TAG
+//   instance
+//   appContext
+//   currentPolicy
+//   store
+//   executor
+//   mainHandler
+//   syncInFlight
+//   pendingCheckCallbacks
+//   random
+//   currentActivity
+//   offlinePromptActive
+//   lastSyncError
+// Public methods:
+//   getInstance(Context context)
+//   onActivityCreate(Activity activity)
+//   onActivityResume(Activity activity)
+//   isFeatureAllowed(String str)
+//   checkFeatureOrNotify(final Context context, final String str)
+//   run()
+//   isProUnlocked()
+//   getProfileTelegramSummary()
+//   getProfileMemberSummary()
+//   getCurrentPolicy()
+//   getStore()
+//   isOfflinePromptActive()
+//   getLastSyncError()
+//   enterOfflineLocalMode()
+//   manualRefreshNow(Activity activity)
+//   triggerSync(Activity activity, final boolean z, final boolean z2)
+//   requestLinkCode(final boolean z, final CodeCallback codeCallback)
+//   linkEmailPassword(final String str, final String str2, final ActionCallback actionCallback)
+//   unlinkTelegram(final ActionCallback actionCallback)
+//   signOutAndReset(Activity activity)
 
 namespace app.account_policy_manager
 
-// TODO: implement port of AccountPolicyManager
-pub fn placeholder() -> u64 { 0 }
+// TODO: port AccountPolicyManager from Java to Blood.
+pub fn account_policy_manager_entry() -> u64 { 0 }
+pub fn m_getinstance() -> u64 { 0 } // TODO: port getInstance
+pub fn m_onactivitycreate() -> u64 { 0 } // TODO: port onActivityCreate
+pub fn m_onactivityresume() -> u64 { 0 } // TODO: port onActivityResume
+pub fn m_isfeatureallowed() -> u64 { 0 } // TODO: port isFeatureAllowed
+pub fn m_checkfeatureornotify() -> u64 { 0 } // TODO: port checkFeatureOrNotify
+pub fn m_run() -> u64 { 0 } // TODO: port run
+pub fn m_isprounlocked() -> u64 { 0 } // TODO: port isProUnlocked
+pub fn m_getprofiletelegramsummary() -> u64 { 0 } // TODO: port getProfileTelegramSummary
+pub fn m_getprofilemembersummary() -> u64 { 0 } // TODO: port getProfileMemberSummary
+pub fn m_getcurrentpolicy() -> u64 { 0 } // TODO: port getCurrentPolicy
+pub fn m_getstore() -> u64 { 0 } // TODO: port getStore
+pub fn m_isofflinepromptactive() -> u64 { 0 } // TODO: port isOfflinePromptActive
+pub fn m_getlastsyncerror() -> u64 { 0 } // TODO: port getLastSyncError
+pub fn m_enterofflinelocalmode() -> u64 { 0 } // TODO: port enterOfflineLocalMode
+pub fn m_manualrefreshnow() -> u64 { 0 } // TODO: port manualRefreshNow
+pub fn m_triggersync() -> u64 { 0 } // TODO: port triggerSync
+pub fn m_requestlinkcode() -> u64 { 0 } // TODO: port requestLinkCode
+pub fn m_linkemailpassword() -> u64 { 0 } // TODO: port linkEmailPassword
+pub fn m_unlinktelegram() -> u64 { 0 } // TODO: port unlinkTelegram
+pub fn m_signoutandreset() -> u64 { 0 } // TODO: port signOutAndReset

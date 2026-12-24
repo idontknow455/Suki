@@ -1,6 +1,6 @@
 package support;
 
-import android.Suki_e1e1d3;
+import android.R;
 import android.app.Activity;
 import android.app.Dialog;
 import android.content.Context;
@@ -49,7 +49,7 @@ public final /* synthetic */ class ViewClickListener_4eff5e implements Runnable 
         TextView textView;
         switch (this.VjuiSz15) {
             case 0:
-                SupportCgcjahsiim_623f71.gF9zmS4();
+                Support_623f71.gF9zmS4();
                 throw null;
             case 1:
                 WeakReference weakReference = TsukiPresetEffectsHelper.bt1LRXd93;
@@ -70,12 +70,12 @@ public final /* synthetic */ class ViewClickListener_4eff5e implements Runnable 
                 if (activityGKq38MfC == null || activityGKq38MfC.isFinishing() || activityGKq38MfC.getWindow() == null) {
                     return;
                 }
-                View viewFindViewById = activityGKq38MfC.getWindow().getDecorView().findViewById(Suki_e1e1d3.id.content);
+                View viewFindViewById = activityGKq38MfC.getWindow().getDecorView().findViewById(R.id.content);
                 if ((viewFindViewById instanceof FrameLayout) && (viewFindViewWithTag = (frameLayout = (FrameLayout) viewFindViewById).findViewWithTag("TsukiPickWhipOverlay")) != null) {
                     frameLayout.removeView(viewFindViewWithTag);
                 }
                 Handler handler = ViewImpl_25becc.VjuiSz15;
-                SupportCgcjahsiim_3c7454.TmbWSdE();
+                Support_3c7454.TmbWSdE();
                 return;
             case 3:
                 if (PickWhipManager.CGCJaHsiIM) {
@@ -105,14 +105,14 @@ public final /* synthetic */ class ViewClickListener_4eff5e implements Runnable 
                 }
                 return;
             case 5:
-                SupportGf9zms4_eebda2 g5cJYzR = (SupportGf9zms4_eebda2) ViewImpl_25becc.CGCJaHsiIM.get();
+                Support_eebda2 g5cJYzR = (Support_eebda2) ViewImpl_25becc.CGCJaHsiIM.get();
                 if (g5cJYzR != null) {
                     g5cJYzR.CGCJaHsiIM();
                     return;
                 }
                 return;
             case 6:
-                SupportGf9zms4_eebda2 g5cJYzR2 = (SupportGf9zms4_eebda2) ViewImpl_25becc.CGCJaHsiIM.get();
+                Support_eebda2 g5cJYzR2 = (Support_eebda2) ViewImpl_25becc.CGCJaHsiIM.get();
                 if (g5cJYzR2 != null) {
                     g5cJYzR2.VjuiSz15();
                     return;
@@ -128,7 +128,7 @@ public final /* synthetic */ class ViewClickListener_4eff5e implements Runnable 
                 if (activityGKq38MfC2 == null || activityGKq38MfC2.isFinishing() || activityGKq38MfC2.isFinishing() || activityGKq38MfC2.isDestroyed()) {
                     return;
                 }
-                WeakReference weakReference2 = SupportCgcjahsiim_c76828.CGCJaHsiIM;
+                WeakReference weakReference2 = Support_c76828.CGCJaHsiIM;
                 if (weakReference2 != null) {
                     Dialog dialog = (Dialog) weakReference2.get();
                     if (dialog != null && dialog.isShowing()) {
@@ -139,13 +139,13 @@ public final /* synthetic */ class ViewClickListener_4eff5e implements Runnable 
                         }
                     }
                     context = null;
-                    SupportCgcjahsiim_c76828.CGCJaHsiIM = null;
+                    Support_c76828.CGCJaHsiIM = null;
                 } else {
                     context = null;
                 }
                 final boolean zGKq38MfC = TsukiUiKit.GKq38MfC(context);
                 final DisplayMetrics displayMetrics = activityGKq38MfC2.getResources().getDisplayMetrics();
-                Dialog dialog2 = new Dialog(activityGKq38MfC2, Suki_e1e1d3.style.Theme.Translucent.NoTitleBar);
+                Dialog dialog2 = new Dialog(activityGKq38MfC2, R.style.Theme.Translucent.NoTitleBar);
                 Window window = dialog2.getWindow();
                 if (window != null) {
                     window.setLayout(-1, -1);
@@ -297,7 +297,7 @@ public final /* synthetic */ class ViewClickListener_4eff5e implements Runnable 
                 int iMax2 = Math.max(iMax, 15);
                 gxuuvpnwdn.CGCJaHsiIM = iMax2;
                 gxuuvpnwdn.gF9zmS4 = Math.max(iMax2, 90);
-                gxuuvpnwdn.GNJJJSAf(SupportCgcjahsiim_3c7454.DPcYq08IPM(gxuuvpnwdn.UHRdfFZU));
+                gxuuvpnwdn.GNJJJSAf(Support_3c7454.DPcYq08IPM(gxuuvpnwdn.UHRdfFZU));
                 gxuuvpnwdn.setContentDescription(zGKq38MfC ? "Penggeser sudut shutter motion blur" : "Motion blur shutter angle scrubber");
                 LinearLayout.LayoutParams layoutParams8 = new LinearLayout.LayoutParams(-1, TsukiUiKit.UHRdfFZU(displayMetrics, 74));
                 layoutParams8.bottomMargin = TsukiUiKit.UHRdfFZU(displayMetrics, f2);
@@ -383,7 +383,7 @@ public final /* synthetic */ class ViewClickListener_4eff5e implements Runnable 
                             int[] iArr2 = iArr;
                             TextView[] textViewArr4 = textViewArr3;
                             TextView textView24 = textView11;
-                            SupportCgcjahsiim_c76828.oS1pctgTVU(i6, gxuuvpnwdn4, dg5ilkkab2, displayMetrics, linearLayout9, textView18, textView19, textView20, textView21, textView22, textView23, textView24, arrayList3, z, zGKq38MfC, iArr2, textViewArr4);
+                            Support_c76828.oS1pctgTVU(i6, gxuuvpnwdn4, dg5ilkkab2, displayMetrics, linearLayout9, textView18, textView19, textView20, textView21, textView22, textView23, textView24, arrayList3, z, zGKq38MfC, iArr2, textViewArr4);
                         }
                     };
                     textView15 = textView17;
@@ -392,7 +392,7 @@ public final /* synthetic */ class ViewClickListener_4eff5e implements Runnable 
                     i5++;
                     gxuuvpnwdn2 = gxuuvpnwdn3;
                 }
-                SupportCgcjahsiim_c76828.OoSFfuaRsz(dg5ilkkab, z, textView6, displayMetrics, textView15, linearLayout8, arrayList, textView4, zGKq38MfC, textView14, textView10, textView5, gxuuvpnwdn2, iArr, textViewArr3, textView11);
+                Support_c76828.OoSFfuaRsz(dg5ilkkab, z, textView6, displayMetrics, textView15, linearLayout8, arrayList, textView4, zGKq38MfC, textView14, textView10, textView5, gxuuvpnwdn2, iArr, textViewArr3, textView11);
                 frameLayout2.addView(linearLayout);
                 dialog2.setContentView(frameLayout2);
                 if (window != null) {
@@ -401,7 +401,7 @@ public final /* synthetic */ class ViewClickListener_4eff5e implements Runnable 
                 }
                 dialog2.setCanceledOnTouchOutside(true);
                 dialog2.setOnKeyListener(new fmLVkaE8t(0));
-                SupportCgcjahsiim_c76828.CGCJaHsiIM = new WeakReference(dialog2);
+                Support_c76828.CGCJaHsiIM = new WeakReference(dialog2);
                 dialog2.show();
                 frameLayout2.requestApplyInsets();
                 return;
@@ -433,11 +433,11 @@ public final /* synthetic */ class ViewClickListener_4eff5e implements Runnable 
                 } catch (Throwable unused3) {
                 }
                 try {
-                    synchronized (SupportCgcjahsiim_3f2a06.VjuiSz15) {
+                    synchronized (Support_3f2a06.VjuiSz15) {
                         try {
-                            ArrayList arrayList3 = SupportCgcjahsiim_3f2a06.gF9zmS4;
+                            ArrayList arrayList3 = Support_3f2a06.gF9zmS4;
                             if (arrayList3.isEmpty()) {
-                                SupportCgcjahsiim_3f2a06.sJLpDVHI();
+                                Support_3f2a06.sJLpDVHI();
                             }
                             int size = arrayList3.size();
                             int i7 = 0;
@@ -461,20 +461,20 @@ public final /* synthetic */ class ViewClickListener_4eff5e implements Runnable 
                 } catch (Throwable unused5) {
                 }
                 try {
-                    SupportCgcjahsiim_3f2a06.sJLpDVHI();
+                    Support_3f2a06.sJLpDVHI();
                     return;
                 } catch (Throwable unused6) {
                     return;
                 }
             case 13:
-                SupportCgcjahsiim_8e8a49.UHRdfFZU();
+                Support_8e8a49.UHRdfFZU();
                 return;
             case 14:
-                final Activity activityGF9zmS4 = SupportCgcjahsiim_3f2a06.gF9zmS4();
+                final Activity activityGF9zmS4 = Support_3f2a06.gF9zmS4();
                 if (activityGF9zmS4 == null || activityGF9zmS4.isFinishing()) {
                     return;
                 }
-                Dialog dialog3 = SupportCgcjahsiim_8e8a49.VjuiSz15;
+                Dialog dialog3 = Support_8e8a49.VjuiSz15;
                 if (dialog3 != null) {
                     if (!dialog3.isShowing()) {
                         dialog3 = null;
@@ -484,15 +484,15 @@ public final /* synthetic */ class ViewClickListener_4eff5e implements Runnable 
                     }
                 }
                 final boolean zGKq38MfC2 = TsukiUiKit.GKq38MfC(null);
-                Dialog dialog4 = new Dialog(activityGF9zmS4, Suki_e1e1d3.style.Theme.Translucent.NoTitleBar);
-                SupportCgcjahsiim_8e8a49.VjuiSz15 = dialog4;
+                Dialog dialog4 = new Dialog(activityGF9zmS4, R.style.Theme.Translucent.NoTitleBar);
+                Support_8e8a49.VjuiSz15 = dialog4;
                 Window window2 = dialog4.getWindow();
                 if (window2 != null) {
                     window2.setGravity(81);
                     window2.setLayout(-1, -1);
                     window2.setBackgroundDrawable(new ColorDrawable(-1728053248));
                     window2.setSoftInputMode(18);
-                    window2.setWindowAnimations(Suki_e1e1d3.style.Animation.InputMethod);
+                    window2.setWindowAnimations(R.style.Animation.InputMethod);
                 }
                 final DisplayMetrics displayMetrics3 = activityGF9zmS4.getResources().getDisplayMetrics();
                 final int iUHRdfFZU4 = TsukiUiKit.UHRdfFZU(displayMetrics3, 16.0f);
@@ -540,7 +540,7 @@ public final /* synthetic */ class ViewClickListener_4eff5e implements Runnable 
                 LinearLayout.LayoutParams layoutParams12 = new LinearLayout.LayoutParams(-2, -2);
                 layoutParams12.topMargin = TsukiUiKit.UHRdfFZU(displayMetrics3, 2.0f);
                 textView19.setLayoutParams(layoutParams12);
-                SupportCgcjahsiim_8e8a49.CGCJaHsiIM = textView19;
+                Support_8e8a49.CGCJaHsiIM = textView19;
                 linearLayout12.addView(textView19);
                 linearLayout11.addView(linearLayout12);
                 int iUHRdfFZU8 = TsukiUiKit.UHRdfFZU(displayMetrics3, 38.0f);
@@ -579,7 +579,7 @@ public final /* synthetic */ class ViewClickListener_4eff5e implements Runnable 
                 frameLayout5.setClickable(true);
                 frameLayout5.setBackground(TsukiUiKit.VjuiSz15(0, -14540254));
                 frameLayout5.addView(new iJuSCbeMzi(activityGF9zmS4, 2, -7303024), new FrameLayout.LayoutParams(iUHRdfFZU12, iUHRdfFZU12, 17));
-                frameLayout5.setVisibility(SupportCgcjahsiim_8e8a49.GKq38MfC.length() == 0 ? 8 : 0);
+                frameLayout5.setVisibility(Support_8e8a49.GKq38MfC.length() == 0 ? 8 : 0);
                 EditText editText = new EditText(activityGF9zmS4);
                 editText.setHint(zGKq38MfC2 ? "Cari suite, kategori, atau efek..." : "Search suites, categories, or effects...");
                 editText.setHintTextColor(-9276814);
@@ -589,7 +589,7 @@ public final /* synthetic */ class ViewClickListener_4eff5e implements Runnable 
                 editText.setSingleLine(true);
                 editText.setBackground(null);
                 editText.setPadding(0, iUHRdfFZU7, 0, iUHRdfFZU7);
-                editText.setText(SupportCgcjahsiim_8e8a49.GKq38MfC);
+                editText.setText(Support_8e8a49.GKq38MfC);
                 editText.setLayoutParams(new LinearLayout.LayoutParams(0, -2, 1.0f));
                 editText.setOnFocusChangeListener(new View.OnFocusChangeListener() { // from class: BX1P7Ty
                     @Override // android.view.View.OnFocusChangeListener
@@ -598,7 +598,7 @@ public final /* synthetic */ class ViewClickListener_4eff5e implements Runnable 
                     }
                 });
                 editText.addTextChangedListener(new aAdyEH7(frameLayout5, activityGF9zmS4));
-                SupportCgcjahsiim_8e8a49.UHRdfFZU = editText;
+                Support_8e8a49.UHRdfFZU = editText;
                 frameLayout5.setOnClickListener(new ViewClickListener_88017e(6, frameLayout5, activityGF9zmS4));
                 linearLayout14.addView(editText);
                 linearLayout14.addView(frameLayout5);
@@ -612,9 +612,9 @@ public final /* synthetic */ class ViewClickListener_4eff5e implements Runnable 
                 layoutParams14.topMargin = iUHRdfFZU6;
                 textView20.setLayoutParams(layoutParams14);
                 textView20.setVisibility(8);
-                SupportCgcjahsiim_8e8a49.gF9zmS4 = textView20;
+                Support_8e8a49.gF9zmS4 = textView20;
                 linearLayout13.addView(textView20);
-                SupportCgcjahsiim_8e8a49.UHRdfFZU();
+                Support_8e8a49.UHRdfFZU();
                 DY4MNDDiX dY4MNDDiX = new DY4MNDDiX(activityGF9zmS4, (int) (displayMetrics3.heightPixels * 0.56f), 1);
                 dY4MNDDiX.setOverScrollMode(2);
                 dY4MNDDiX.setVerticalScrollBarEnabled(false);
@@ -624,7 +624,7 @@ public final /* synthetic */ class ViewClickListener_4eff5e implements Runnable 
                 LinearLayout linearLayout15 = new LinearLayout(activityGF9zmS4);
                 linearLayout15.setOrientation(1);
                 linearLayout15.setPadding(0, 0, 0, iUHRdfFZU7);
-                SupportCgcjahsiim_8e8a49.GNJJJSAf = linearLayout15;
+                Support_8e8a49.GNJJJSAf = linearLayout15;
                 dY4MNDDiX.addView(linearLayout15);
                 linearLayout13.addView(dY4MNDDiX);
                 linearLayout9.addView(linearLayout13);
@@ -653,7 +653,7 @@ public final /* synthetic */ class ViewClickListener_4eff5e implements Runnable 
                         boolean z2 = zGKq38MfC2;
                         String str = z2 ? "Memindai Unduhan & Telegram..." : "Scanning Downloads & Telegram...";
                         Activity activity3 = activityGF9zmS4;
-                        SupportCgcjahsiim_8e8a49.gF9zmS4(activity3, str);
+                        Support_8e8a49.gF9zmS4(activity3, str);
                         new Thread(new v459UqRFrH(z2, activity3)).start();
                     }
                 });
@@ -663,7 +663,7 @@ public final /* synthetic */ class ViewClickListener_4eff5e implements Runnable 
                 textViewCGCJaHsiIM.setOnClickListener(new qouyht6jQG(2, activityGF9zmS4));
                 linearLayout16.addView(textViewCGCJaHsiIM);
                 linearLayout9.addView(linearLayout16);
-                SupportCgcjahsiim_8e8a49.GNJJJSAf(activityGF9zmS4);
+                Support_8e8a49.GNJJJSAf(activityGF9zmS4);
                 frameLayout3.addView(linearLayout9, new FrameLayout.LayoutParams(iMin, -2, 81));
                 dialog4.setContentView(frameLayout3);
                 dialog4.setCancelable(true);
@@ -674,9 +674,9 @@ public final /* synthetic */ class ViewClickListener_4eff5e implements Runnable 
                 frameLayout3.requestApplyInsets();
                 return;
             default:
-                Activity activityGF9zmS5 = SupportCgcjahsiim_3f2a06.gF9zmS4();
+                Activity activityGF9zmS5 = Support_3f2a06.gF9zmS4();
                 if (activityGF9zmS5 != null) {
-                    SupportCgcjahsiim_8e8a49.GNJJJSAf(activityGF9zmS5);
+                    Support_8e8a49.GNJJJSAf(activityGF9zmS5);
                     return;
                 }
                 return;

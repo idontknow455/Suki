@@ -1,19 +1,24 @@
-// Port target: com.tsuki.mai.LayerStyleComposeBridge
-// Source: src\com\tsuki\mai\style\LayerStyleComposeBridge.java
-// Imports (8):
+// Port target: com.tsuki.mai.style.LayerStyleComposeBridge
+// Java source: src\com\tsuki\mai\style\LayerStyleComposeBridge.java
+// Imports: 8 total, 2 android/platform
+// Key imports:
 //   androidx.compose.foundation.layout.Suki_32756f
-//   androidx.compose.p003ui.viewinterop.SupportEzdzcv6_eee0ac
-//   support.SupportUhkhm3qdn_117c78
-//   support.SupportF6rokew_26d7e9
-//   support.SupportInvoke_35aa3e
-//   support.SupportInvoke_ac91aa
-//   support.SupportInvoke_4918e1
-//   support.SupportInvoke_549d0d
-// Public methods (2):
-//   renderShapeStyleSection
-//   renderTextStyleSection
+//   androidx.compose.p003ui.viewinterop.Support_eee0ac
+//   support.Support_117c78
+//   support.Support_26d7e9
+//   support.Support_35aa3e
+//   support.Support_ac91aa
+//   support.Support_4918e1
+//   support.Support_549d0d
+// Fields:
+//   (none detected)
+// Public methods:
+//   renderShapeStyleSection(long j, Support_117c78 a9wpCYS, int i)
+//   renderTextStyleSection(String str, long j, Support_117c78 a9wpCYS, int i)
 
 namespace app.layer_style_compose_bridge
 
-// TODO: implement port of LayerStyleComposeBridge
-pub fn placeholder() -> u64 { 0 }
+// TODO: port LayerStyleComposeBridge from Java to Blood.
+pub fn layer_style_compose_bridge_entry() -> u64 { 0 }
+pub fn m_rendershapestylesection() -> u64 { 0 } // TODO: port renderShapeStyleSection
+pub fn m_rendertextstylesection() -> u64 { 0 } // TODO: port renderTextStyleSection

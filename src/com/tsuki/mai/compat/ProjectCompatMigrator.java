@@ -6,12 +6,12 @@ import java.util.Iterator;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
-import support.SupportF6rokew_8c6358;
-import support.SupportF6rokew_45c9ae;
-import support.SupportG6qht2s_f472d8;
-import support.SupportWhjgu_76cf8f;
-import support.SupportCgcjahsiim_3c7454;
-import support.SupportCgcjahsiim_c76828;
+import support.Support_8c6358;
+import support.Support_45c9ae;
+import support.Support_f472d8;
+import support.Support_76cf8f;
+import support.Support_3c7454;
+import support.Support_c76828;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class ProjectCompatMigrator {
@@ -21,11 +21,11 @@ public final class ProjectCompatMigrator {
             return null;
         }
         String str = (String) obj;
-        if (!SupportG6qht2s_f472d8.Zzys6L4(str, "fx:") || !str.endsWith(":crop") || (length = str.length() - 5) <= 3) {
+        if (!Support_f472d8.Zzys6L4(str, "fx:") || !str.endsWith(":crop") || (length = str.length() - 5) <= 3) {
             return null;
         }
         String strSubstring = str.substring(3, length);
-        SupportCgcjahsiim_3c7454.UHRdfFZU(strSubstring, "substring(...)");
+        Support_3c7454.UHRdfFZU(strSubstring, "substring(...)");
         if (hashSet.contains(strSubstring)) {
             return strSubstring;
         }
@@ -49,7 +49,7 @@ public final class ProjectCompatMigrator {
         if (Float.isNaN(f) || Float.isInfinite(f) || f <= 0.001f) {
             return -0.5f;
         }
-        return SupportCgcjahsiim_c76828.gF9zmS4((1.0f - (1.0f / f)) * 0.5f, -0.5f, 0.49f);
+        return Support_c76828.gF9zmS4((1.0f - (1.0f / f)) * 0.5f, -0.5f, 0.49f);
     }
 
     public static final boolean gF9zmS4(float f) {
@@ -59,7 +59,7 @@ public final class ProjectCompatMigrator {
     /* JADX WARN: Code duplicated, block: B:134:0x01ff A[Catch: all -> 0x0419, LOOP:7: B:133:0x01fd->B:134:0x01ff, LOOP_END, TryCatch #0 {all -> 0x0419, blocks: (B:5:0x0006, B:8:0x000c, B:11:0x0014, B:12:0x001e, B:15:0x0028, B:17:0x0030, B:21:0x0037, B:22:0x003b, B:24:0x0041, B:26:0x0049, B:30:0x0050, B:32:0x0058, B:35:0x005e, B:36:0x0063, B:37:0x0066, B:39:0x006a, B:41:0x0070, B:43:0x0074, B:46:0x0082, B:48:0x0089, B:52:0x0093, B:55:0x009a, B:57:0x00a0, B:58:0x00a8, B:60:0x00ae, B:62:0x00b6, B:66:0x00bd, B:67:0x00c5, B:69:0x00cb, B:73:0x00e2, B:76:0x00e9, B:78:0x00ed, B:82:0x00f4, B:85:0x00fb, B:86:0x00ff, B:88:0x0105, B:90:0x010d, B:93:0x0119, B:94:0x011e, B:95:0x0122, B:96:0x012b, B:98:0x0131, B:100:0x0143, B:104:0x014c, B:106:0x0153, B:108:0x015a, B:110:0x0162, B:112:0x016d, B:114:0x0174, B:116:0x0183, B:118:0x018b, B:120:0x0192, B:124:0x01a0, B:127:0x01a8, B:132:0x01f3, B:134:0x01ff, B:136:0x020b, B:137:0x020e, B:141:0x021b, B:142:0x0220, B:145:0x022b, B:147:0x0231, B:151:0x023b, B:153:0x0241, B:154:0x024a, B:156:0x0250, B:158:0x0262, B:162:0x026b, B:164:0x0276, B:165:0x027f, B:167:0x0285, B:169:0x0299, B:171:0x029d, B:172:0x02b1, B:174:0x02b7, B:176:0x02c3, B:177:0x0329, B:181:0x0346, B:182:0x034b, B:186:0x0362, B:190:0x0370, B:191:0x0375, B:194:0x0382, B:200:0x0393, B:204:0x03e8, B:208:0x03f7, B:207:0x03f1, B:203:0x03e2), top: B:212:0x0006 }] */
     /* JADX WARN: Code duplicated, block: B:136:0x020b A[Catch: all -> 0x0419, TryCatch #0 {all -> 0x0419, blocks: (B:5:0x0006, B:8:0x000c, B:11:0x0014, B:12:0x001e, B:15:0x0028, B:17:0x0030, B:21:0x0037, B:22:0x003b, B:24:0x0041, B:26:0x0049, B:30:0x0050, B:32:0x0058, B:35:0x005e, B:36:0x0063, B:37:0x0066, B:39:0x006a, B:41:0x0070, B:43:0x0074, B:46:0x0082, B:48:0x0089, B:52:0x0093, B:55:0x009a, B:57:0x00a0, B:58:0x00a8, B:60:0x00ae, B:62:0x00b6, B:66:0x00bd, B:67:0x00c5, B:69:0x00cb, B:73:0x00e2, B:76:0x00e9, B:78:0x00ed, B:82:0x00f4, B:85:0x00fb, B:86:0x00ff, B:88:0x0105, B:90:0x010d, B:93:0x0119, B:94:0x011e, B:95:0x0122, B:96:0x012b, B:98:0x0131, B:100:0x0143, B:104:0x014c, B:106:0x0153, B:108:0x015a, B:110:0x0162, B:112:0x016d, B:114:0x0174, B:116:0x0183, B:118:0x018b, B:120:0x0192, B:124:0x01a0, B:127:0x01a8, B:132:0x01f3, B:134:0x01ff, B:136:0x020b, B:137:0x020e, B:141:0x021b, B:142:0x0220, B:145:0x022b, B:147:0x0231, B:151:0x023b, B:153:0x0241, B:154:0x024a, B:156:0x0250, B:158:0x0262, B:162:0x026b, B:164:0x0276, B:165:0x027f, B:167:0x0285, B:169:0x0299, B:171:0x029d, B:172:0x02b1, B:174:0x02b7, B:176:0x02c3, B:177:0x0329, B:181:0x0346, B:182:0x034b, B:186:0x0362, B:190:0x0370, B:191:0x0375, B:194:0x0382, B:200:0x0393, B:204:0x03e8, B:208:0x03f7, B:207:0x03f1, B:203:0x03e2), top: B:212:0x0006 }] */
     /* JADX WARN: Code duplicated, block: B:267:0x020e A[SYNTHETIC] */
-    public static final SupportF6rokew_45c9ae migrateLoadedProject(SupportF6rokew_45c9ae cIEeezFy) {
+    public static final Support_45c9ae migrateLoadedProject(Support_45c9ae cIEeezFy) {
         LinkedHashMap linkedHashMap;
         LinkedHashMap linkedHashMap2;
         Iterator it;
@@ -86,8 +86,8 @@ public final class ProjectCompatMigrator {
                     List list = obj instanceof List ? (List) obj : null;
                     if (list != null) {
                         for (Object obj2 : list) {
-                            SupportWhjgu_76cf8f hyAptSK2 = obj2 instanceof SupportWhjgu_76cf8f ? (SupportWhjgu_76cf8f) obj2 : null;
-                            if (hyAptSK2 != null && SupportCgcjahsiim_3c7454.GNJJJSAf(hyAptSK2.whjgU, "motion_tile")) {
+                            Support_76cf8f hyAptSK2 = obj2 instanceof Support_76cf8f ? (Support_76cf8f) obj2 : null;
+                            if (hyAptSK2 != null && Support_3c7454.GNJJJSAf(hyAptSK2.whjgU, "motion_tile")) {
                                 String str = hyAptSK2.f6rOkeW;
                                 if (str != null) {
                                     if (hashSet3 == null) {
@@ -123,7 +123,7 @@ public final class ProjectCompatMigrator {
                                         List list2 = value instanceof List ? (List) value : null;
                                         if (list2 != null && !list2.isEmpty()) {
                                             for (Object obj5 : list2) {
-                                                if ((obj5 instanceof SupportF6rokew_8c6358) && gF9zmS4(((SupportF6rokew_8c6358) obj5).QVd7WzeM)) {
+                                                if ((obj5 instanceof Support_8c6358) && gF9zmS4(((Support_8c6358) obj5).QVd7WzeM)) {
                                                     if (hashSet4 == null) {
                                                         hashSet4 = new HashSet();
                                                     }
@@ -154,16 +154,16 @@ public final class ProjectCompatMigrator {
                             int i2 = 0;
                             while (i2 < size) {
                                 Object obj6 = list3.get(i2);
-                                if ((obj6 instanceof SupportWhjgu_76cf8f) && SupportCgcjahsiim_3c7454.GNJJJSAf(((SupportWhjgu_76cf8f) obj6).whjgU, "motion_tile") && ((SupportWhjgu_76cf8f) obj6).ul9uLJUM != null) {
-                                    Object obj7 = ((SupportWhjgu_76cf8f) obj6).ul9uLJUM.get("crop");
+                                if ((obj6 instanceof Support_76cf8f) && Support_3c7454.GNJJJSAf(((Support_76cf8f) obj6).whjgU, "motion_tile") && ((Support_76cf8f) obj6).ul9uLJUM != null) {
+                                    Object obj7 = ((Support_76cf8f) obj6).ul9uLJUM.get("crop");
                                     it5 = it6;
                                     if (obj7 instanceof Number) {
                                         float fFloatValue = ((Number) obj7).floatValue();
-                                        boolean z = (hashSet4 == null || ((SupportWhjgu_76cf8f) obj6).f6rOkeW == null || !hashSet4.contains(((SupportWhjgu_76cf8f) obj6).f6rOkeW)) ? false : true;
+                                        boolean z = (hashSet4 == null || ((Support_76cf8f) obj6).f6rOkeW == null || !hashSet4.contains(((Support_76cf8f) obj6).f6rOkeW)) ? false : true;
                                         if (gF9zmS4(fFloatValue) || z) {
-                                            LinkedHashMap linkedHashMap5 = new LinkedHashMap(((SupportWhjgu_76cf8f) obj6).ul9uLJUM);
+                                            LinkedHashMap linkedHashMap5 = new LinkedHashMap(((Support_76cf8f) obj6).ul9uLJUM);
                                             linkedHashMap5.put("crop", Float.valueOf(VjuiSz15(fFloatValue)));
-                                            hyAptSK = new SupportWhjgu_76cf8f(((SupportWhjgu_76cf8f) obj6).f6rOkeW, ((SupportWhjgu_76cf8f) obj6).whjgU, ((SupportWhjgu_76cf8f) obj6).ezDzCv6, linkedHashMap5, ((SupportWhjgu_76cf8f) obj6).l844Z, ((SupportWhjgu_76cf8f) obj6).UgSSdblux);
+                                            hyAptSK = new Support_76cf8f(((Support_76cf8f) obj6).f6rOkeW, ((Support_76cf8f) obj6).whjgU, ((Support_76cf8f) obj6).ezDzCv6, linkedHashMap5, ((Support_76cf8f) obj6).l844Z, ((Support_76cf8f) obj6).UgSSdblux);
                                         }
                                     }
                                     if (hyAptSK != obj6 && arrayList == null) {
@@ -242,8 +242,8 @@ public final class ProjectCompatMigrator {
                                         for (Object obj8 : (List) value4) {
                                             it7 = it7;
                                             hashSet4 = hashSet4;
-                                            if (obj8 instanceof SupportF6rokew_8c6358) {
-                                                arrayList2.add(new SupportF6rokew_8c6358(((SupportF6rokew_8c6358) obj8).ADIKda, ((SupportF6rokew_8c6358) obj8).AAWjF6fH, VjuiSz15(((SupportF6rokew_8c6358) obj8).QVd7WzeM), ((SupportF6rokew_8c6358) obj8).ETXmI, ((SupportF6rokew_8c6358) obj8).yzolvGg, ((SupportF6rokew_8c6358) obj8).LyrUgTu, ((SupportF6rokew_8c6358) obj8).wZgCypW, ((SupportF6rokew_8c6358) obj8).K9OlLG, ((SupportF6rokew_8c6358) obj8).VqSO4Lt, ((SupportF6rokew_8c6358) obj8).qLct9R1Ik, ((SupportF6rokew_8c6358) obj8).rj2oTU));
+                                            if (obj8 instanceof Support_8c6358) {
+                                                arrayList2.add(new Support_8c6358(((Support_8c6358) obj8).ADIKda, ((Support_8c6358) obj8).AAWjF6fH, VjuiSz15(((Support_8c6358) obj8).QVd7WzeM), ((Support_8c6358) obj8).ETXmI, ((Support_8c6358) obj8).yzolvGg, ((Support_8c6358) obj8).LyrUgTu, ((Support_8c6358) obj8).wZgCypW, ((Support_8c6358) obj8).K9OlLG, ((Support_8c6358) obj8).VqSO4Lt, ((Support_8c6358) obj8).qLct9R1Ik, ((Support_8c6358) obj8).rj2oTU));
                                                 linkedHashMapGNJJJSAf = linkedHashMapGNJJJSAf;
                                                 it8 = it8;
                                                 z2 = true;
@@ -297,7 +297,7 @@ public final class ProjectCompatMigrator {
                     }
                     if (linkedHashMap != null || linkedHashMap2 != null) {
                         LinkedHashMap linkedHashMap6 = linkedHashMap2;
-                        return new SupportF6rokew_45c9ae(cIEeezFy.f6rOkeW, cIEeezFy.whjgU, cIEeezFy.ezDzCv6, cIEeezFy.ul9uLJUM, cIEeezFy.l844Z, cIEeezFy.UgSSdblux, cIEeezFy.HFMOOd6dn, cIEeezFy.pCMOplmOO, cIEeezFy.ADIKda, cIEeezFy.AAWjF6fH, cIEeezFy.QVd7WzeM, cIEeezFy.ETXmI, cIEeezFy.yzolvGg, cIEeezFy.LyrUgTu, cIEeezFy.wZgCypW, cIEeezFy.K9OlLG, cIEeezFy.VqSO4Lt, cIEeezFy.qLct9R1Ik, cIEeezFy.rj2oTU, cIEeezFy.rGxYDgGQl, cIEeezFy.O6GpiiET, cIEeezFy.v1apS, cIEeezFy.LjzdkTaiR, cIEeezFy.kYyJL6z, linkedHashMap6 != null ? linkedHashMap6 : cIEeezFy.u7AVZt5, cIEeezFy.nccOKIk2y, linkedHashMap != null ? linkedHashMap : cIEeezFy.efpUr, cIEeezFy.wG8XtF);
+                        return new Support_45c9ae(cIEeezFy.f6rOkeW, cIEeezFy.whjgU, cIEeezFy.ezDzCv6, cIEeezFy.ul9uLJUM, cIEeezFy.l844Z, cIEeezFy.UgSSdblux, cIEeezFy.HFMOOd6dn, cIEeezFy.pCMOplmOO, cIEeezFy.ADIKda, cIEeezFy.AAWjF6fH, cIEeezFy.QVd7WzeM, cIEeezFy.ETXmI, cIEeezFy.yzolvGg, cIEeezFy.LyrUgTu, cIEeezFy.wZgCypW, cIEeezFy.K9OlLG, cIEeezFy.VqSO4Lt, cIEeezFy.qLct9R1Ik, cIEeezFy.rj2oTU, cIEeezFy.rGxYDgGQl, cIEeezFy.O6GpiiET, cIEeezFy.v1apS, cIEeezFy.LjzdkTaiR, cIEeezFy.kYyJL6z, linkedHashMap6 != null ? linkedHashMap6 : cIEeezFy.u7AVZt5, cIEeezFy.nccOKIk2y, linkedHashMap != null ? linkedHashMap : cIEeezFy.efpUr, cIEeezFy.wG8XtF);
                     }
                 }
             }

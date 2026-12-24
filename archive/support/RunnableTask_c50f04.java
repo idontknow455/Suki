@@ -24,10 +24,10 @@ public final /* synthetic */ class RunnableTask_c50f04 implements Runnable {
                 break;
             default:
                 String str = this.GNJJJSAf;
-                Context context = SupportCgcjahsiim_3f2a06.CGCJaHsiIM;
+                Context context = Support_3f2a06.CGCJaHsiIM;
                 if (context != null) {
                     try {
-                        Toast toast = SupportCgcjahsiim_3f2a06.GKq38MfC;
+                        Toast toast = Support_3f2a06.GKq38MfC;
                         if (toast != null) {
                             toast.cancel();
                         }
@@ -36,7 +36,7 @@ public final /* synthetic */ class RunnableTask_c50f04 implements Runnable {
                     }
                     Toast toastMakeText = Toast.makeText(context, str, 0);
                     toastMakeText.show();
-                    SupportCgcjahsiim_3f2a06.GKq38MfC = toastMakeText;
+                    Support_3f2a06.GKq38MfC = toastMakeText;
                     break;
                 }
                 break;

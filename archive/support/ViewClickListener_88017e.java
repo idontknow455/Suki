@@ -44,7 +44,7 @@ public final /* synthetic */ class ViewClickListener_88017e implements View.OnCl
                     }
                     nxvupiezev2 = nxvupiezev;
                 }
-                nxvupiezev2.UHRdfFZU.execute(new RunnableTask_8a617f(5, nxvupiezev2, new SupportGnjjjsaf_92e0c0(textView, activity)));
+                nxvupiezev2.UHRdfFZU.execute(new RunnableTask_8a617f(5, nxvupiezev2, new Support_92e0c0(textView, activity)));
                 return;
             case 1:
                 TsukiPresetEffectsHelper.CGCJaHsiIM((Context) this.GNJJJSAf, (RunnableTask_ccb206) this.CGCJaHsiIM);
@@ -57,25 +57,25 @@ public final /* synthetic */ class ViewClickListener_88017e implements View.OnCl
                 ((RunnableTask_ccb206) this.CGCJaHsiIM).run();
                 return;
             case 4:
-                HashSet hashSet = SupportCgcjahsiim_8e8a49.IIZXRTC;
+                HashSet hashSet = Support_8e8a49.IIZXRTC;
                 String str = (String) this.GNJJJSAf;
                 if (!hashSet.remove(str)) {
                     hashSet.add(str);
                 }
-                SupportCgcjahsiim_8e8a49.GNJJJSAf((Activity) this.CGCJaHsiIM);
+                Support_8e8a49.GNJJJSAf((Activity) this.CGCJaHsiIM);
                 return;
             case 5:
-                Dialog dialog = SupportCgcjahsiim_8e8a49.VjuiSz15;
-                SupportCgcjahsiim_8e8a49.VjuiSz15((Activity) this.CGCJaHsiIM, (Support_dbadaf) this.GNJJJSAf);
+                Dialog dialog = Support_8e8a49.VjuiSz15;
+                Support_8e8a49.VjuiSz15((Activity) this.CGCJaHsiIM, (Support_dbadaf) this.GNJJJSAf);
                 return;
             default:
-                SupportCgcjahsiim_8e8a49.GKq38MfC = "";
-                EditText editText = SupportCgcjahsiim_8e8a49.UHRdfFZU;
+                Support_8e8a49.GKq38MfC = "";
+                EditText editText = Support_8e8a49.UHRdfFZU;
                 if (editText != null) {
                     editText.setText("");
                 }
                 ((FrameLayout) this.GNJJJSAf).setVisibility(8);
-                SupportCgcjahsiim_8e8a49.GNJJJSAf((Activity) this.CGCJaHsiIM);
+                Support_8e8a49.GNJJJSAf((Activity) this.CGCJaHsiIM);
                 return;
         }
     }

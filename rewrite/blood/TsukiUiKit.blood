@@ -1,7 +1,8 @@
-// Port target: com.tsuki.mai.TsukiUiKit
-// Source: src\com\tsuki\mai\p006ui\TsukiUiKit.java
-// Imports (17):
-//   android.Suki_e1e1d3
+// Port target: com.tsuki.mai.p006ui.TsukiUiKit
+// Java source: src\com\tsuki\mai\p006ui\TsukiUiKit.java
+// Imports: 17 total, 14 android/platform
+// Key imports:
+//   android.R
 //   android.app.Activity
 //   android.app.ActivityThread
 //   android.content.Context
@@ -16,24 +17,44 @@
 //   android.widget.LinearLayout
 //   android.widget.TextView
 //   java.util.Locale
-//   support.SupportG6qht2s_f472d8
-//   support.SupportCgcjahsiim_3c7454
-// Public methods (13):
+//   support.Support_f472d8
+//   support.Support_3c7454
+// Fields:
 //   CGCJaHsiIM
 //   GKq38MfC
 //   GNJJJSAf
-//   IIZXRTC
-//   PQeTSVc
 //   UHRdfFZU
 //   VjuiSz15
-//   be1UVu8
-//   c3kDDFvK3
-//   computeTimelineBottomClearanceDp
 //   gF9zmS4
-//   sJLpDVHI
-//   setTimelineViewportHeightPx
+// Public methods:
+//   CGCJaHsiIM(Context context, DisplayMetrics displayMetrics, String str, String str2, float f, float f2)
+//   GKq38MfC(Context context)
+//   GNJJJSAf(Activity activity, DisplayMetrics displayMetrics)
+//   IIZXRTC(TextView textView, DisplayMetrics displayMetrics, int i, int i2)
+//   PQeTSVc(DisplayMetrics displayMetrics, int i, int i2, float f)
+//   UHRdfFZU(DisplayMetrics displayMetrics, float f)
+//   VjuiSz15(int i, int i2)
+//   be1UVu8(TextView textView, DisplayMetrics displayMetrics, boolean z)
+//   c3kDDFvK3(DisplayMetrics displayMetrics, int i, int i2, float f, float f2)
+//   computeTimelineBottomClearanceDp(float f, int i, float f2, String str, boolean z)
+//   gF9zmS4(Context context, DisplayMetrics displayMetrics, String str, String str2, float f, float f2)
+//   sJLpDVHI(DisplayMetrics displayMetrics, int i, int i2, int i3, int i4, float f)
+//   setTimelineViewportHeightPx(int i)
 
 namespace app.tsuki_ui_kit
 
-// TODO: implement port of TsukiUiKit
-pub fn placeholder() -> u64 { 0 }
+// TODO: port TsukiUiKit from Java to Blood.
+pub fn tsuki_ui_kit_entry() -> u64 { 0 }
+pub fn m_cgcjahsiim() -> u64 { 0 } // TODO: port CGCJaHsiIM
+pub fn m_gkq38mfc() -> u64 { 0 } // TODO: port GKq38MfC
+pub fn m_gnjjjsaf() -> u64 { 0 } // TODO: port GNJJJSAf
+pub fn m_iizxrtc() -> u64 { 0 } // TODO: port IIZXRTC
+pub fn m_pqetsvc() -> u64 { 0 } // TODO: port PQeTSVc
+pub fn m_uhrdffzu() -> u64 { 0 } // TODO: port UHRdfFZU
+pub fn m_vjuisz15() -> u64 { 0 } // TODO: port VjuiSz15
+pub fn m_be1uvu8() -> u64 { 0 } // TODO: port be1UVu8
+pub fn m_c3kddfvk3() -> u64 { 0 } // TODO: port c3kDDFvK3
+pub fn m_computetimelinebottomclearancedp() -> u64 { 0 } // TODO: port computeTimelineBottomClearanceDp
+pub fn m_gf9zms4() -> u64 { 0 } // TODO: port gF9zmS4
+pub fn m_sjlpdvhi() -> u64 { 0 } // TODO: port sJLpDVHI
+pub fn m_settimelineviewportheightpx() -> u64 { 0 } // TODO: port setTimelineViewportHeightPx

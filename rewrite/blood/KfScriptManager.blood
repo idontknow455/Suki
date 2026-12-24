@@ -1,6 +1,7 @@
-// Port target: com.tsuki.mai.KfScriptManager
-// Source: src\com\tsuki\mai\scripts\KfScriptManager.java
-// Imports (29):
+// Port target: com.tsuki.mai.scripts.KfScriptManager
+// Java source: src\com\tsuki\mai\scripts\KfScriptManager.java
+// Imports: 29 total, 12 android/platform
+// Key imports:
 //   android.app.Activity
 //   android.content.ContentResolver
 //   android.content.ContentUris
@@ -21,39 +22,102 @@
 //   java.io.InputStream
 //   java.nio.charset.StandardCharsets
 //   java.security.MessageDigest
-// Public methods (39):
-//   invalidateCache
-//   setBackend
-//   getBackend
-//   getScriptsDir
-//   getOutputsDir
-//   launchSafPicker
-//   getSavedScanTreeUri
-//   saveScanTreeUri
-//   getSavedScanFolderLabel
-//   launchSafTreePicker
-//   handleActivityResult
-//   run
-//   run
-//   run
-//   run
-//   run
-//   importFromUri
-//   scanStorageFolders
-//   saveScriptBytes
-//   ensureBuiltInScripts
-//   listScripts
-//   listEnabledScripts
-//   isScriptEnabled
-//   saveAndApproveScript
-//   isEdgePanelEnabled
-//   setEdgePanelEnabled
-//   isEdgeSideRight
-//   setEdgeSideRight
-//   getEdgeHandleYFraction
-//   setEdgeHandleYFraction
+//   java.util.ArrayList
+//   java.util.Collections
+//   java.util.Comparator
+//   java.util.HashSet
+//   java.util.Iterator
+// Fields:
+//   ASSETS_SCRIPTS_DIR
+//   KEY_APPROVED_PREFIX
+//   KEY_BUILTIN_PREFIX
+//   KEY_DISABLED_PREFIX
+//   KEY_EDGE_ENABLED
+//   KEY_EDGE_SIDE_RIGHT
+//   KEY_EDGE_Y_FRAC
+//   KEY_SCAN_TREE_URI
+//   MAX_SCRIPT_BYTES
+//   PREFS_NAME
+//   REQUEST_IMPORT_SCRIPT
+//   REQUEST_PICK_SCRIPT_TREE
+//   SCRIPTS_DIR
+//   sBackend
+//   sBuiltInsEnsured
+//   sCachedScripts
+//   sBuiltInAssetNames
+// Public methods:
+//   invalidateCache()
+//   setBackend(EditorBackend editorBackend)
+//   getBackend()
+//   getScriptsDir(Context context)
+//   getOutputsDir(Context context)
+//   launchSafPicker(Activity activity)
+//   getSavedScanTreeUri(Context context)
+//   saveScanTreeUri(Context context, Uri uri)
+//   getSavedScanFolderLabel(Context context)
+//   launchSafTreePicker(Activity activity, int i)
+//   handleActivityResult(final Activity activity, int i, int i2, Intent intent)
+//   run()
+//   importFromUri(Context context, Uri uri)
+//   scanStorageFolders(Context context)
+//   saveScriptBytes(Context context, String str, byte[] bArr)
+//   ensureBuiltInScripts(Context context)
+//   listScripts(Context context)
+//   listEnabledScripts(Context context)
+//   isScriptEnabled(Context context, String str)
+//   saveAndApproveScript(Context context, String str, String str2)
+//   isEdgePanelEnabled(Context context)
+//   setEdgePanelEnabled(Context context, boolean z)
+//   isEdgeSideRight(Context context)
+//   setEdgeSideRight(Context context, boolean z)
+//   getEdgeHandleYFraction(Context context)
+//   setEdgeHandleYFraction(Context context, float f)
+//   setScriptEnabled(Context context, String str, boolean z)
+//   isBuiltInScript(Context context, ScriptInfo scriptInfo)
+//   countMissingBuiltInScripts(Context context)
+//   installBuiltInScripts(Context context, boolean z)
+//   apply(Object obj)
+//   deleteScript(Context context, String str)
+//   readScriptSource(ScriptInfo scriptInfo)
+//   isFirstRunApproved(Context context, ScriptInfo scriptInfo)
+//   markFirstRunApproved(Context context, ScriptInfo scriptInfo)
 
 namespace app.kf_script_manager
 
-// TODO: implement port of KfScriptManager
-pub fn placeholder() -> u64 { 0 }
+// TODO: port KfScriptManager from Java to Blood.
+pub fn kf_script_manager_entry() -> u64 { 0 }
+pub fn m_invalidatecache() -> u64 { 0 } // TODO: port invalidateCache
+pub fn m_setbackend() -> u64 { 0 } // TODO: port setBackend
+pub fn m_getbackend() -> u64 { 0 } // TODO: port getBackend
+pub fn m_getscriptsdir() -> u64 { 0 } // TODO: port getScriptsDir
+pub fn m_getoutputsdir() -> u64 { 0 } // TODO: port getOutputsDir
+pub fn m_launchsafpicker() -> u64 { 0 } // TODO: port launchSafPicker
+pub fn m_getsavedscantreeuri() -> u64 { 0 } // TODO: port getSavedScanTreeUri
+pub fn m_savescantreeuri() -> u64 { 0 } // TODO: port saveScanTreeUri
+pub fn m_getsavedscanfolderlabel() -> u64 { 0 } // TODO: port getSavedScanFolderLabel
+pub fn m_launchsaftreepicker() -> u64 { 0 } // TODO: port launchSafTreePicker
+pub fn m_handleactivityresult() -> u64 { 0 } // TODO: port handleActivityResult
+pub fn m_run() -> u64 { 0 } // TODO: port run
+pub fn m_importfromuri() -> u64 { 0 } // TODO: port importFromUri
+pub fn m_scanstoragefolders() -> u64 { 0 } // TODO: port scanStorageFolders
+pub fn m_savescriptbytes() -> u64 { 0 } // TODO: port saveScriptBytes
+pub fn m_ensurebuiltinscripts() -> u64 { 0 } // TODO: port ensureBuiltInScripts
+pub fn m_listscripts() -> u64 { 0 } // TODO: port listScripts
+pub fn m_listenabledscripts() -> u64 { 0 } // TODO: port listEnabledScripts
+pub fn m_isscriptenabled() -> u64 { 0 } // TODO: port isScriptEnabled
+pub fn m_saveandapprovescript() -> u64 { 0 } // TODO: port saveAndApproveScript
+pub fn m_isedgepanelenabled() -> u64 { 0 } // TODO: port isEdgePanelEnabled
+pub fn m_setedgepanelenabled() -> u64 { 0 } // TODO: port setEdgePanelEnabled
+pub fn m_isedgesideright() -> u64 { 0 } // TODO: port isEdgeSideRight
+pub fn m_setedgesideright() -> u64 { 0 } // TODO: port setEdgeSideRight
+pub fn m_getedgehandleyfraction() -> u64 { 0 } // TODO: port getEdgeHandleYFraction
+pub fn m_setedgehandleyfraction() -> u64 { 0 } // TODO: port setEdgeHandleYFraction
+pub fn m_setscriptenabled() -> u64 { 0 } // TODO: port setScriptEnabled
+pub fn m_isbuiltinscript() -> u64 { 0 } // TODO: port isBuiltInScript
+pub fn m_countmissingbuiltinscripts() -> u64 { 0 } // TODO: port countMissingBuiltInScripts
+pub fn m_installbuiltinscripts() -> u64 { 0 } // TODO: port installBuiltInScripts
+pub fn m_apply() -> u64 { 0 } // TODO: port apply
+pub fn m_deletescript() -> u64 { 0 } // TODO: port deleteScript
+pub fn m_readscriptsource() -> u64 { 0 } // TODO: port readScriptSource
+pub fn m_isfirstrunapproved() -> u64 { 0 } // TODO: port isFirstRunApproved
+pub fn m_markfirstrunapproved() -> u64 { 0 } // TODO: port markFirstRunApproved

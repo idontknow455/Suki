@@ -1,6 +1,6 @@
 package support;
 
-import android.Suki_e1e1d3;
+import android.R;
 import android.app.Activity;
 import android.graphics.Typeface;
 import android.graphics.drawable.GradientDrawable;
@@ -52,8 +52,8 @@ public abstract class ViewClickListener_7c92b1 {
         gradientDrawable3.setColor(i);
         gradientDrawable3.setCornerRadius(fGF9zmS4);
         gradientDrawable3.setStroke(iGF9zmS4, i3);
-        stateListDrawable.addState(new int[]{Suki_e1e1d3.attr.state_pressed}, gradientDrawable);
-        stateListDrawable.addState(new int[]{Suki_e1e1d3.attr.state_focused}, gradientDrawable2);
+        stateListDrawable.addState(new int[]{R.attr.state_pressed}, gradientDrawable);
+        stateListDrawable.addState(new int[]{R.attr.state_focused}, gradientDrawable2);
         stateListDrawable.addState(new int[0], gradientDrawable3);
         return stateListDrawable;
     }
@@ -130,7 +130,7 @@ public abstract class ViewClickListener_7c92b1 {
         if (mainActivity.isFinishing()) {
             return;
         }
-        SupportCgcjahsiim_623f71.GKq38MfC(mainActivity);
+        Support_623f71.GKq38MfC(mainActivity);
         IIZXRTC = false;
         VjuiSz15 = new WeakReference(mainActivity);
         Handler handler = sJLpDVHI;

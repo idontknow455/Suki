@@ -1,6 +1,7 @@
-// Port target: com.tsuki.mai.SecureAuthStore
-// Source: src\com\tsuki\mai\auth\SecureAuthStore.java
-// Imports (15):
+// Port target: com.tsuki.mai.auth.SecureAuthStore
+// Java source: src\com\tsuki\mai\auth\SecureAuthStore.java
+// Imports: 15 total, 4 android/platform
+// Key imports:
 //   android.content.Context
 //   android.content.SharedPreferences
 //   android.security.keystore.KeyGenParameterSpec
@@ -16,27 +17,68 @@
 //   javax.crypto.spec.GCMParameterSpec
 //   org.json.JSONObject
 //   org.mozilla.javascript.Token
-// Public methods (18):
-//   saveAuthTokens
-//   getUid
-//   getIdToken
-//   getRefreshToken
-//   getExpiresAtMs
-//   getLegacyOfflineId
-//   clearLegacyOfflineId
-//   getOrCreatePendingLocalId
-//   saveAuthProviders
-//   hasNonAnonymousProvider
-//   clearAuthSession
-//   savePolicyJson
-//   getCachedPolicyJson
-//   getLastVerifiedAtMs
-//   getLastPolicyFetchMs
-//   setPendingTelegramReturn
-//   isPendingTelegramReturn
-//   clearPolicyCache
+// Fields:
+//   ANDROID_KEYSTORE
+//   AUTH_PREFS
+//   CIPHER_ALGO
+//   ENC_PREFIX
+//   KEY_ALIAS
+//   K_EXPIRES_AT
+//   K_ID_TOKEN
+//   K_LAST_PROVIDERS
+//   K_LEGACY_OFFLINE
+//   K_PENDING_LOCAL
+//   K_REFRESH_TOKEN
+//   K_UID
+//   POLICY_PREFS
+//   PROFILE_PREFS
+//   P_LAST_FETCH
+//   P_PENDING_TG
+//   P_POLICY_JSON
+//   P_VERIFIED_AT
+//   appContext
+//   authPrefs
+//   policyPrefs
+//   profilePrefs
+// Public methods:
+//   saveAuthTokens(String str, String str2, String str3, long j)
+//   getUid()
+//   getIdToken()
+//   getRefreshToken()
+//   getExpiresAtMs()
+//   getLegacyOfflineId()
+//   clearLegacyOfflineId()
+//   getOrCreatePendingLocalId()
+//   saveAuthProviders(String str)
+//   hasNonAnonymousProvider()
+//   clearAuthSession()
+//   savePolicyJson(String str, boolean z)
+//   getCachedPolicyJson()
+//   getLastVerifiedAtMs()
+//   getLastPolicyFetchMs()
+//   setPendingTelegramReturn(boolean z)
+//   isPendingTelegramReturn()
+//   clearPolicyCache()
 
 namespace app.secure_auth_store
 
-// TODO: implement port of SecureAuthStore
-pub fn placeholder() -> u64 { 0 }
+// TODO: port SecureAuthStore from Java to Blood.
+pub fn secure_auth_store_entry() -> u64 { 0 }
+pub fn m_saveauthtokens() -> u64 { 0 } // TODO: port saveAuthTokens
+pub fn m_getuid() -> u64 { 0 } // TODO: port getUid
+pub fn m_getidtoken() -> u64 { 0 } // TODO: port getIdToken
+pub fn m_getrefreshtoken() -> u64 { 0 } // TODO: port getRefreshToken
+pub fn m_getexpiresatms() -> u64 { 0 } // TODO: port getExpiresAtMs
+pub fn m_getlegacyofflineid() -> u64 { 0 } // TODO: port getLegacyOfflineId
+pub fn m_clearlegacyofflineid() -> u64 { 0 } // TODO: port clearLegacyOfflineId
+pub fn m_getorcreatependinglocalid() -> u64 { 0 } // TODO: port getOrCreatePendingLocalId
+pub fn m_saveauthproviders() -> u64 { 0 } // TODO: port saveAuthProviders
+pub fn m_hasnonanonymousprovider() -> u64 { 0 } // TODO: port hasNonAnonymousProvider
+pub fn m_clearauthsession() -> u64 { 0 } // TODO: port clearAuthSession
+pub fn m_savepolicyjson() -> u64 { 0 } // TODO: port savePolicyJson
+pub fn m_getcachedpolicyjson() -> u64 { 0 } // TODO: port getCachedPolicyJson
+pub fn m_getlastverifiedatms() -> u64 { 0 } // TODO: port getLastVerifiedAtMs
+pub fn m_getlastpolicyfetchms() -> u64 { 0 } // TODO: port getLastPolicyFetchMs
+pub fn m_setpendingtelegramreturn() -> u64 { 0 } // TODO: port setPendingTelegramReturn
+pub fn m_ispendingtelegramreturn() -> u64 { 0 } // TODO: port isPendingTelegramReturn
+pub fn m_clearpolicycache() -> u64 { 0 } // TODO: port clearPolicyCache

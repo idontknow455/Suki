@@ -1,6 +1,7 @@
-// Port target: com.tsuki.mai.KfScriptRunner
-// Source: src\com\tsuki\mai\scripts\KfScriptRunner.java
-// Imports (13):
+// Port target: com.tsuki.mai.scripts.KfScriptRunner
+// Java source: src\com\tsuki\mai\scripts\KfScriptRunner.java
+// Imports: 13 total, 3 android/platform
+// Key imports:
 //   android.app.Activity
 //   android.os.Handler
 //   android.os.HandlerThread
@@ -14,31 +15,58 @@
 //   org.mozilla.javascript.RhinoException
 //   org.mozilla.javascript.Script
 //   org.mozilla.javascript.ScriptableObject
-// Public methods (22):
-//   ensureWorkerRhino
-//   prewarm
-//   run
-//   runScript
-//   runScript
-//   shutdownActive
-//   getActive
-//   getScriptInfo
-//   getDockHost
-//   isCancelled
-//   isClosed
-//   cancel
-//   registerPanel
-//   notifySelectionChanged
-//   postCallback
-//   run
-//   shutdown
-//   run
-//   run
-//   run
-//   run
-//   run
+// Fields:
+//   sActive
+//   sSealedStd
+//   sSharedContext
+//   sWorkerHandler
+//   sWorkerThread
+//   activePanel
+//   activity
+//   backend
+//   cancelled
+//   closed
+//   dockHost
+//   info
+//   runScope
+//   WORKER_LOCK
+//   SHARED_HOST
+//   sScriptCache
+// Public methods:
+//   removeEldestEntry(Map.Entry<String, CachedScript> entry)
+//   ensureWorkerRhino(AtomicBoolean atomicBoolean)
+//   prewarm()
+//   run()
+//   runScript(Activity activity, EditorBackend editorBackend, ScriptInfo scriptInfo)
+//   shutdownActive()
+//   getActive()
+//   getScriptInfo()
+//   getDockHost()
+//   isCancelled()
+//   isClosed()
+//   cancel()
+//   registerPanel(KfScriptUi.ScriptPanelSession scriptPanelSession)
+//   notifySelectionChanged()
+//   postCallback(final Callable callable)
+//   shutdown()
 
 namespace app.kf_script_runner
 
-// TODO: implement port of KfScriptRunner
-pub fn placeholder() -> u64 { 0 }
+// TODO: port KfScriptRunner from Java to Blood.
+pub fn kf_script_runner_entry() -> u64 { 0 }
+pub fn m_removeeldestentry() -> u64 { 0 } // TODO: port removeEldestEntry
+pub fn m_ensureworkerrhino() -> u64 { 0 } // TODO: port ensureWorkerRhino
+pub fn m_prewarm() -> u64 { 0 } // TODO: port prewarm
+pub fn m_run() -> u64 { 0 } // TODO: port run
+pub fn m_runscript() -> u64 { 0 } // TODO: port runScript
+pub fn m_shutdownactive() -> u64 { 0 } // TODO: port shutdownActive
+pub fn m_getactive() -> u64 { 0 } // TODO: port getActive
+pub fn m_getscriptinfo() -> u64 { 0 } // TODO: port getScriptInfo
+pub fn m_getdockhost() -> u64 { 0 } // TODO: port getDockHost
+pub fn m_iscancelled() -> u64 { 0 } // TODO: port isCancelled
+pub fn m_isclosed() -> u64 { 0 } // TODO: port isClosed
+pub fn m_cancel() -> u64 { 0 } // TODO: port cancel
+pub fn m_registerpanel() -> u64 { 0 } // TODO: port registerPanel
+pub fn m_notifyselectionchanged() -> u64 { 0 } // TODO: port notifySelectionChanged
+pub fn m_postcallback() -> u64 { 0 } // TODO: port postCallback
+pub fn m_shutdown() -> u64 { 0 } // TODO: port shutdown

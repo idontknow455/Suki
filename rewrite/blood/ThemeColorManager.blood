@@ -1,13 +1,14 @@
-// Port target: com.tsuki.mai.ThemeColorManager
-// Source: src\com\tsuki\mai\p006ui\ThemeColorManager.java
-// Imports (42):
+// Port target: com.tsuki.mai.p006ui.ThemeColorManager
+// Java source: src\com\tsuki\mai\p006ui\ThemeColorManager.java
+// Imports: 42 total, 7 android/platform
+// Key imports:
 //   android.app.Activity
 //   android.content.Context
 //   android.content.SharedPreferences
 //   android.graphics.Color
 //   androidx.compose.foundation.BorderModifierNodeElement
 //   androidx.compose.foundation.layout.Suki_32756f
-//   androidx.compose.foundation.layout.SupportEzdzcv6_eee0ac
+//   androidx.compose.foundation.layout.Support_eee0ac
 //   java.lang.reflect.Field
 //   java.util.Arrays
 //   java.util.Collections
@@ -16,12 +17,17 @@
 //   java.util.WeakHashMap
 //   java.util.concurrent.ConcurrentHashMap
 //   support.Support_734111
-//   support.SupportA05t2pmh_8603db
-//   support.SupportF6rokew_26d7e9
-//   support.SupportAawjf6fh_e30dd9
+//   support.Support_8603db
+//   support.Support_26d7e9
+//   support.Support_e30dd9
 //   support.Support_9a0988
-//   support.SupportEzdzcv6_5fa930
-// Public methods (55):
+//   support.Support_5fa930
+//   support.Support_428db6
+//   support.Support_383d85
+//   support.Support_3c7454
+//   support.Support_d69b16
+//   support.Support_53f22f
+// Fields:
 //   CGCJaHsiIM
 //   DPcYq08IPM
 //   G6qHT2S
@@ -31,29 +37,141 @@
 //   IIZXRTC
 //   KFWzVXZUa
 //   OoSFfuaRsz
+//   PQeTSVc
 //   Pklcmu2
 //   RgszFzzQd
 //   TmbWSdE
 //   UHRdfFZU
 //   UycxZ1sk
-//   VjuiSz15
-//   applyActiveCardOutline
-//   applyActivePropertyOutline
-//   applyActiveSubChipOutline
-//   applyDarkAccentOutline
-//   applyFxDtet
-//   applyHwI6Aon
-//   applyWbHWjVL
 //   b41aE3Xw6x
 //   be1UVu8
-//   bindWaveformData
 //   c3kDDFvK3
-//   decorateTopBarToggleModifier
-//   drawDarkAccentCircleOutline
-//   drawDarkAccentLineOutline
-//   drawDarkAccentPathOutline
+//   gF9zmS4
+//   hwGIq43
+//   iAaOLnv
+//   oS1pctgTVU
+//   rGbTXx59A
+//   rebHBOT7M
+//   sJLpDVHI
+//   w0KhwPmH4
+//   wMfnL4Ss
+//   VjuiSz15
+//   f7PKgqLlb0
+//   oNyrbkj3mb
+//   Zzys6L4
+// Public methods:
+//   CGCJaHsiIM()
+//   DPcYq08IPM(int i)
+//   G6qHT2S(Context context)
+//   GEi5BTC(int i)
+//   GKq38MfC(int i, int i2, float f)
+//   GNJJJSAf()
+//   IIZXRTC(Support_1d9714 xxxbs8, boolean z, float f, float f2)
+//   KFWzVXZUa(int i)
+//   OoSFfuaRsz(int i)
+//   Pklcmu2(int i)
+//   RgszFzzQd(int i)
+//   TmbWSdE(int i)
+//   UHRdfFZU()
+//   UycxZ1sk(Context context)
+//   VjuiSz15()
+//   applyActiveCardOutline(Support_1d9714 xxxbs8, boolean z)
+//   applyActivePropertyOutline(Support_1d9714 xxxbs8, boolean z, Support_428db6 qSmcwHoKz)
+//   applyActiveSubChipOutline(Support_1d9714 xxxbs8, boolean z, Support_428db6 qSmcwHoKz)
+//   applyDarkAccentOutline(Support_1d9714 xxxbs8, long j, Support_428db6 qSmcwHoKz)
+//   applyFxDtet()
+//   applyHwI6Aon()
+//   applyWbHWjVL()
+//   b41aE3Xw6x(Context context)
+//   be1UVu8(int i, int i2)
+//   bindWaveformData(String str, Object obj)
+//   c3kDDFvK3(int i)
+//   decorateTopBarToggleModifier(Support_1d9714 xxxbs8, boolean z)
+//   drawDarkAccentCircleOutline(Support_9a0988 gH189hEdB, long j, float f, long j2, float f2, Support_734111 aE05qdu)
+//   drawDarkAccentLineOutline(Support_9a0988 gH189hEdB, long j, long j2, long j3, float f, int i, Support_8c5676 mwicn, float f2)
+//   drawDarkAccentPathOutline(Support_9a0988 gH189hEdB, Support_5fa930 oEaAD, long j, float f, Support_734111 aE05qdu, int i)
+//   drawDarkAccentRectOutline(Support_9a0988 gH189hEdB, long j, long j2, long j3, float f, Support_734111 aE05qdu, int i)
+//   drawDarkAccentRoundRectOutline(Support_9a0988 gH189hEdB, long j, long j2, long j3, long j4, Support_734111 aE05qdu, float f)
+//   ensureButtonContrastComposeColor(long j, long j2)
+//   f7PKgqLlb0(int i, int i2)
+//   gF9zmS4()
+//   getFixedTsukiGreenComposeColor()
+//   getOnAccentComposeColor()
+//   getParentMenuSelectedBgComposeColor()
+//   getTopBarToggleActiveIconComposeColor()
+//   iAaOLnv()
+//   oS1pctgTVU(double d)
+//   rGbTXx59A(String str, String str2, long j)
+//   rebHBOT7M(Support_9a0988 gH189hEdB)
+//   recordWaveformTrackColor(String str, long j)
+//   resolveContrastComposeColor(long j)
+//   resolveDarkAccentForegroundComposeColor(long j)
+//   resolveDarkAccentStrokeComposeColor(long j)
+//   resolveLayerLabelComposeColor(long j, boolean z)
+//   resolveSliderAccentComposeColor(long j)
+//   resolveWaveformBaseComposeColorForData(Object obj)
+//   sJLpDVHI(int i)
+//   w0KhwPmH4(Support_1d9714 xxxbs8, int i)
+//   wMfnL4Ss()
+//   PQeTSVc()
+//   hwGIq43()
 
 namespace app.theme_color_manager
 
-// TODO: implement port of ThemeColorManager
-pub fn placeholder() -> u64 { 0 }
+// TODO: port ThemeColorManager from Java to Blood.
+pub fn theme_color_manager_entry() -> u64 { 0 }
+pub fn m_cgcjahsiim() -> u64 { 0 } // TODO: port CGCJaHsiIM
+pub fn m_dpcyq08ipm() -> u64 { 0 } // TODO: port DPcYq08IPM
+pub fn m_g6qht2s() -> u64 { 0 } // TODO: port G6qHT2S
+pub fn m_gei5btc() -> u64 { 0 } // TODO: port GEi5BTC
+pub fn m_gkq38mfc() -> u64 { 0 } // TODO: port GKq38MfC
+pub fn m_gnjjjsaf() -> u64 { 0 } // TODO: port GNJJJSAf
+pub fn m_iizxrtc() -> u64 { 0 } // TODO: port IIZXRTC
+pub fn m_kfwzvxzua() -> u64 { 0 } // TODO: port KFWzVXZUa
+pub fn m_oosffuarsz() -> u64 { 0 } // TODO: port OoSFfuaRsz
+pub fn m_pklcmu2() -> u64 { 0 } // TODO: port Pklcmu2
+pub fn m_rgszfzzqd() -> u64 { 0 } // TODO: port RgszFzzQd
+pub fn m_tmbwsde() -> u64 { 0 } // TODO: port TmbWSdE
+pub fn m_uhrdffzu() -> u64 { 0 } // TODO: port UHRdfFZU
+pub fn m_uycxz1sk() -> u64 { 0 } // TODO: port UycxZ1sk
+pub fn m_vjuisz15() -> u64 { 0 } // TODO: port VjuiSz15
+pub fn m_applyactivecardoutline() -> u64 { 0 } // TODO: port applyActiveCardOutline
+pub fn m_applyactivepropertyoutline() -> u64 { 0 } // TODO: port applyActivePropertyOutline
+pub fn m_applyactivesubchipoutline() -> u64 { 0 } // TODO: port applyActiveSubChipOutline
+pub fn m_applydarkaccentoutline() -> u64 { 0 } // TODO: port applyDarkAccentOutline
+pub fn m_applyfxdtet() -> u64 { 0 } // TODO: port applyFxDtet
+pub fn m_applyhwi6aon() -> u64 { 0 } // TODO: port applyHwI6Aon
+pub fn m_applywbhwjvl() -> u64 { 0 } // TODO: port applyWbHWjVL
+pub fn m_b41ae3xw6x() -> u64 { 0 } // TODO: port b41aE3Xw6x
+pub fn m_be1uvu8() -> u64 { 0 } // TODO: port be1UVu8
+pub fn m_bindwaveformdata() -> u64 { 0 } // TODO: port bindWaveformData
+pub fn m_c3kddfvk3() -> u64 { 0 } // TODO: port c3kDDFvK3
+pub fn m_decoratetopbartogglemodifier() -> u64 { 0 } // TODO: port decorateTopBarToggleModifier
+pub fn m_drawdarkaccentcircleoutline() -> u64 { 0 } // TODO: port drawDarkAccentCircleOutline
+pub fn m_drawdarkaccentlineoutline() -> u64 { 0 } // TODO: port drawDarkAccentLineOutline
+pub fn m_drawdarkaccentpathoutline() -> u64 { 0 } // TODO: port drawDarkAccentPathOutline
+pub fn m_drawdarkaccentrectoutline() -> u64 { 0 } // TODO: port drawDarkAccentRectOutline
+pub fn m_drawdarkaccentroundrectoutline() -> u64 { 0 } // TODO: port drawDarkAccentRoundRectOutline
+pub fn m_ensurebuttoncontrastcomposecolor() -> u64 { 0 } // TODO: port ensureButtonContrastComposeColor
+pub fn m_f7pkgqllb0() -> u64 { 0 } // TODO: port f7PKgqLlb0
+pub fn m_gf9zms4() -> u64 { 0 } // TODO: port gF9zmS4
+pub fn m_getfixedtsukigreencomposecolor() -> u64 { 0 } // TODO: port getFixedTsukiGreenComposeColor
+pub fn m_getonaccentcomposecolor() -> u64 { 0 } // TODO: port getOnAccentComposeColor
+pub fn m_getparentmenuselectedbgcomposecolor() -> u64 { 0 } // TODO: port getParentMenuSelectedBgComposeColor
+pub fn m_gettopbartoggleactiveiconcomposecolor() -> u64 { 0 } // TODO: port getTopBarToggleActiveIconComposeColor
+pub fn m_iaaolnv() -> u64 { 0 } // TODO: port iAaOLnv
+pub fn m_os1pctgtvu() -> u64 { 0 } // TODO: port oS1pctgTVU
+pub fn m_rgbtxx59a() -> u64 { 0 } // TODO: port rGbTXx59A
+pub fn m_rebhbot7m() -> u64 { 0 } // TODO: port rebHBOT7M
+pub fn m_recordwaveformtrackcolor() -> u64 { 0 } // TODO: port recordWaveformTrackColor
+pub fn m_resolvecontrastcomposecolor() -> u64 { 0 } // TODO: port resolveContrastComposeColor
+pub fn m_resolvedarkaccentforegroundcomposecolor() -> u64 { 0 } // TODO: port resolveDarkAccentForegroundComposeColor
+pub fn m_resolvedarkaccentstrokecomposecolor() -> u64 { 0 } // TODO: port resolveDarkAccentStrokeComposeColor
+pub fn m_resolvelayerlabelcomposecolor() -> u64 { 0 } // TODO: port resolveLayerLabelComposeColor
+pub fn m_resolveslideraccentcomposecolor() -> u64 { 0 } // TODO: port resolveSliderAccentComposeColor
+pub fn m_resolvewaveformbasecomposecolorfordata() -> u64 { 0 } // TODO: port resolveWaveformBaseComposeColorForData
+pub fn m_sjlpdvhi() -> u64 { 0 } // TODO: port sJLpDVHI
+pub fn m_w0khwpmh4() -> u64 { 0 } // TODO: port w0KhwPmH4
+pub fn m_wmfnl4ss() -> u64 { 0 } // TODO: port wMfnL4Ss
+pub fn m_pqetsvc() -> u64 { 0 } // TODO: port PQeTSVc
+pub fn m_hwgiq43() -> u64 { 0 } // TODO: port hwGIq43

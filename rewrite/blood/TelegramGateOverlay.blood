@@ -1,6 +1,7 @@
-// Port target: com.tsuki.mai.TelegramGateOverlay
-// Source: src\com\tsuki\mai\auth\TelegramGateOverlay.java
-// Imports (26):
+// Port target: com.tsuki.mai.auth.TelegramGateOverlay
+// Java source: src\com\tsuki\mai\auth\TelegramGateOverlay.java
+// Imports: 26 total, 23 android/platform
+// Key imports:
 //   android.app.Activity
 //   android.app.AlertDialog
 //   android.content.ClipData
@@ -21,39 +22,59 @@
 //   android.widget.EditText
 //   android.widget.FrameLayout
 //   android.widget.LinearLayout
-// Public methods (38):
-//   showOrUpdate
-//   dismiss
-//   onTouch
-//   onKey
-//   onClick
-//   onClick
-//   onTick
-//   onFinish
-//   onClick
-//   onComplete
-//   onClick
-//   onClick
-//   onClick
-//   onClick
-//   onClick
-//   onSuccess
-//   onError
-//   onComplete
-//   confirmSignOut
-//   onClick
-//   bindPendingCodeUi
-//   onClick
-//   onTick
-//   onFinish
-//   showFeatureRestrictedDialog
-//   showAccountSheet
-//   onClick
-//   onClick
-//   onClick
-//   onClick
+//   android.widget.ScrollView
+//   android.widget.TextView
+//   android.widget.Toast
+//   java.lang.ref.WeakReference
+//   java.util.Locale
+// Fields:
+//   OVERLAY_TAG
+//   activeActivity
+//   activeTimer
+//   lastVerifyCheckMessage
+//   lastVerifyCheckOk
+//   manualCodeVisible
+//   pendingCode
+//   pendingCodeExpiresAtMs
+//   pendingDeepLink
+//   rootOverlay
+// Public methods:
+//   showOrUpdate(Activity activity, AccountPolicyManager accountPolicyManager)
+//   dismiss(Activity activity)
+//   onTouch(View view, MotionEvent motionEvent)
+//   onKey(View view, int i, KeyEvent keyEvent)
+//   onClick(View view)
+//   onTick(long j)
+//   onFinish()
+//   onComplete(boolean z, String str)
+//   onSuccess(String str, String str2, String str3, long j)
+//   onError(String str)
+//   confirmSignOut(final Activity activity, final AccountPolicyManager accountPolicyManager)
+//   bindPendingCodeUi(final Activity activity, boolean z, String str, long j, LinearLayout linearLayout, TextView textView, final TextView textView2)
+//   showFeatureRestrictedDialog(Activity activity, String str, String str2)
+//   showAccountSheet(Context context)
+//   showAccountActionsDialog(final Activity activity, final AccountPolicyManager accountPolicyManager)
+//   copyToClipboard(Context context, String str)
+//   formatDuration(long j)
 
 namespace app.telegram_gate_overlay
 
-// TODO: implement port of TelegramGateOverlay
-pub fn placeholder() -> u64 { 0 }
+// TODO: port TelegramGateOverlay from Java to Blood.
+pub fn telegram_gate_overlay_entry() -> u64 { 0 }
+pub fn m_showorupdate() -> u64 { 0 } // TODO: port showOrUpdate
+pub fn m_dismiss() -> u64 { 0 } // TODO: port dismiss
+pub fn m_ontouch() -> u64 { 0 } // TODO: port onTouch
+pub fn m_onkey() -> u64 { 0 } // TODO: port onKey
+pub fn m_onclick() -> u64 { 0 } // TODO: port onClick
+pub fn m_ontick() -> u64 { 0 } // TODO: port onTick
+pub fn m_onfinish() -> u64 { 0 } // TODO: port onFinish
+pub fn m_oncomplete() -> u64 { 0 } // TODO: port onComplete
+pub fn m_onsuccess() -> u64 { 0 } // TODO: port onSuccess
+pub fn m_onerror() -> u64 { 0 } // TODO: port onError
+pub fn m_confirmsignout() -> u64 { 0 } // TODO: port confirmSignOut
+pub fn m_bindpendingcodeui() -> u64 { 0 } // TODO: port bindPendingCodeUi
+pub fn m_showfeaturerestricteddialog() -> u64 { 0 } // TODO: port showFeatureRestrictedDialog
+pub fn m_showaccountsheet() -> u64 { 0 } // TODO: port showAccountSheet
+pub fn m_showaccountactionsdialog() -> u64 { 0 } // TODO: port showAccountActionsDialog
+pub fn m_copytoclipboard() -> u64 { 0 } // TODO: port copyToClipboard
+pub fn m_formatduration() -> u64 { 0 } // TODO: port formatDuration

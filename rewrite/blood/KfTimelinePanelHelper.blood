@@ -1,6 +1,7 @@
-// Port target: com.tsuki.mai.KfTimelinePanelHelper
-// Source: src\com\tsuki\mai\scripts\KfTimelinePanelHelper.java
-// Imports (27):
+// Port target: com.tsuki.mai.scripts.KfTimelinePanelHelper
+// Java source: src\com\tsuki\mai\scripts\KfTimelinePanelHelper.java
+// Imports: 27 total, 16 android/platform
+// Key imports:
 //   android.app.Activity
 //   android.content.res.Resources
 //   android.graphics.Canvas
@@ -21,24 +22,83 @@
 //   java.lang.ref.WeakReference
 //   java.lang.reflect.Field
 //   java.lang.reflect.Method
-// Public methods (15):
-//   compare
-//   run
-//   doFrame
-//   doFrame
-//   recordColumnBounds
-//   updatePickWhipAutoScroll
-//   stopPickWhipAutoScroll
-//   ensureReflection
-//   ensurePaints
-//   getEffectiveBottom
-//   applyRangeToY
-//   activateSwitchDrag
-//   cancelSwitchDrag
-//   onViewportPointerEvent
-//   drawPickWhipOverlay
+//   java.util.ArrayList
+//   java.util.Collections
+//   java.util.Comparator
+//   java.util.HashMap
+//   java.util.List
+// Fields:
+//   COLOR_INVALID
+//   COLOR_UNLINK
+//   COLOR_VALID
+//   COL_3D
+//   COL_MB
+//   COL_NONE
+//   LONG_PRESS_MS
+//   fChId
+//   fChPos
+//   fChPressed
+//   fChPrevPressed
+//   fEventChanges
+//   fHasRowBounds
+//   fHasSpiralBounds
+//   fLayerId
+//   fLayerIs3d
+//   fLayerType
+//   fLayersListRef
+//   fMbMapRef
+//   fNodeChildExistingParent
+//   fNodeChildId
+//   fNodeChildName
+//   fNodeCurX
+//   fNodeCurY
+//   fNodeDragging
+//   fNodeHoverStatus
+//   fNodeHoverTargetId
+//   fNodeTracking
+//   fNodeVpHeight
+//   fRowBottom
+//   fRowId
+//   fRowScrollY
+//   fRowTop
+//   fRowsMap
+//   fShow3d
+//   fShowMb
+//   fShowPickWhip
+//   fSpiralBottom
+//   fSpiralLeft
+//   fSpiralRight
+// Public methods:
+//   compare(RowEntry rowEntry, RowEntry rowEntry2)
+//   run()
+//   doFrame(long j)
+//   recordColumnBounds(int i, float f, float f2)
+//   updatePickWhipAutoScroll(Object obj, float f)
+//   stopPickWhipAutoScroll()
+//   ensureReflection()
+//   ensurePaints()
+//   getEffectiveBottom(float f)
+//   applyRangeToY(float f, float f2)
+//   activateSwitchDrag(String str)
+//   cancelSwitchDrag()
+//   onViewportPointerEvent(Object obj, long j)
+//   drawPickWhipOverlay(Object obj, Canvas canvas, float f, float f2)
 
 namespace app.kf_timeline_panel_helper
 
-// TODO: implement port of KfTimelinePanelHelper
-pub fn placeholder() -> u64 { 0 }
+// TODO: port KfTimelinePanelHelper from Java to Blood.
+pub fn kf_timeline_panel_helper_entry() -> u64 { 0 }
+pub fn m_compare() -> u64 { 0 } // TODO: port compare
+pub fn m_run() -> u64 { 0 } // TODO: port run
+pub fn m_doframe() -> u64 { 0 } // TODO: port doFrame
+pub fn m_recordcolumnbounds() -> u64 { 0 } // TODO: port recordColumnBounds
+pub fn m_updatepickwhipautoscroll() -> u64 { 0 } // TODO: port updatePickWhipAutoScroll
+pub fn m_stoppickwhipautoscroll() -> u64 { 0 } // TODO: port stopPickWhipAutoScroll
+pub fn m_ensurereflection() -> u64 { 0 } // TODO: port ensureReflection
+pub fn m_ensurepaints() -> u64 { 0 } // TODO: port ensurePaints
+pub fn m_geteffectivebottom() -> u64 { 0 } // TODO: port getEffectiveBottom
+pub fn m_applyrangetoy() -> u64 { 0 } // TODO: port applyRangeToY
+pub fn m_activateswitchdrag() -> u64 { 0 } // TODO: port activateSwitchDrag
+pub fn m_cancelswitchdrag() -> u64 { 0 } // TODO: port cancelSwitchDrag
+pub fn m_onviewportpointerevent() -> u64 { 0 } // TODO: port onViewportPointerEvent
+pub fn m_drawpickwhipoverlay() -> u64 { 0 } // TODO: port drawPickWhipOverlay

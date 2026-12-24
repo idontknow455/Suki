@@ -1,6 +1,7 @@
-// Port target: com.tsuki.mai.KfTransformOverlayHelper
-// Source: src\com\tsuki\mai\scripts\KfTransformOverlayHelper.java
-// Imports (19):
+// Port target: com.tsuki.mai.scripts.KfTransformOverlayHelper
+// Java source: src\com\tsuki\mai\scripts\KfTransformOverlayHelper.java
+// Imports: 19 total, 9 android/platform
+// Key imports:
 //   android.content.res.Resources
 //   android.graphics.Canvas
 //   android.graphics.Paint
@@ -16,36 +17,100 @@
 //   java.util.List
 //   java.util.Map
 //   java.util.Set
-//   support.SupportEquals_25b4e8
-//   support.SupportF6rokew_5b3fe0
-//   support.SupportEquals_867610
-//   support.SupportInvoke_f2e3f3
-// Public methods (23):
-//   syncGlOverlayFromCompose
-//   getGlOverlaySnapshot
-//   isTransformScrubbing
-//   isTransformPanelOpen
-//   isSnapX
-//   isSnapY
-//   recordPrimaryAnchorOffset
-//   hasActiveGlRenderer
-//   isGlOverlayActive
-//   shouldSkipComposeNullOverlay
-//   onGlOverlayReady
-//   requestGlRender
-//   run
-//   onTransformPanelAttached
-//   onTransformPanelDetached
-//   setTransformScrubbing
-//   onDirectDragMode
-//   endTransformDrag
-//   snapCenterX
-//   snapCenterY
-//   computeDirectDragSnap
-//   drawAmBoundingBox
-//   drawCenterGuides
+//   support.Support_25b4e8
+//   support.Support_5b3fe0
+//   support.Support_867610
+//   support.Support_f2e3f3
+// Fields:
+//   COLOR_CASING
+//   COLOR_DOT_CORE
+//   COLOR_DOT_RING
+//   COLOR_GUIDE_RED
+//   COLOR_HANDLE_FILL
+//   COLOR_HANDLE_STROKE
+//   COLOR_OUTLINE
+//   COLOR_OUTLINE_SECONDARY
+//   COLOR_ROTATE_STEM
+//   SNAP_ENTER_PX
+//   SNAP_EXIT_PX
+//   cShapeContent
+//   fActiveGlRenderer
+//   fAndroidCanvas
+//   fGlRendererYh
+//   fLayerContent
+//   fOffsetPacked
+//   fShapeCornerRadius
+//   fShapeHeight
+//   fShapeInnerRatio
+//   fShapePointCount
+//   fShapeType
+//   fShapeWidth
+//   fYhRequester
+//   fZvActiveCamera
+//   fZvComp
+//   fZvDurationMs
+//   fZvExprMap
+//   fZvIs3d
+//   fZvIsPlaying
+//   fZvKfTracks
+//   fZvLayers
+//   fZvMaskTracks
+//   fZvNullLayers
+//   fZvPrimaryId
+//   fZvSelectedIds
+//   fZvShowBoxes
+//   fZvShowNulls
+//   fZvTransforms
+//   fZvVisMap
+// Public methods:
+//   syncGlOverlayFromCompose(Object obj)
+//   getGlOverlaySnapshot()
+//   isTransformScrubbing()
+//   isTransformPanelOpen()
+//   isSnapX()
+//   isSnapY()
+//   recordPrimaryAnchorOffset(float f, float f2)
+//   hasActiveGlRenderer()
+//   isGlOverlayActive()
+//   shouldSkipComposeNullOverlay()
+//   onGlOverlayReady()
+//   requestGlRender()
+//   run()
+//   onTransformPanelAttached()
+//   onTransformPanelDetached()
+//   setTransformScrubbing(boolean z)
+//   onDirectDragMode(int i)
+//   endTransformDrag()
+//   snapCenterX(View view, int i)
+//   snapCenterY(View view, int i)
+//   computeDirectDragSnap(long j, float f)
+//   drawAmBoundingBox(Object obj, Object obj2, List<?> list, long j, float f, boolean z)
+//   drawCenterGuides(Object obj, float f)
 
 namespace app.kf_transform_overlay_helper
 
-// TODO: implement port of KfTransformOverlayHelper
-pub fn placeholder() -> u64 { 0 }
+// TODO: port KfTransformOverlayHelper from Java to Blood.
+pub fn kf_transform_overlay_helper_entry() -> u64 { 0 }
+pub fn m_syncgloverlayfromcompose() -> u64 { 0 } // TODO: port syncGlOverlayFromCompose
+pub fn m_getgloverlaysnapshot() -> u64 { 0 } // TODO: port getGlOverlaySnapshot
+pub fn m_istransformscrubbing() -> u64 { 0 } // TODO: port isTransformScrubbing
+pub fn m_istransformpanelopen() -> u64 { 0 } // TODO: port isTransformPanelOpen
+pub fn m_issnapx() -> u64 { 0 } // TODO: port isSnapX
+pub fn m_issnapy() -> u64 { 0 } // TODO: port isSnapY
+pub fn m_recordprimaryanchoroffset() -> u64 { 0 } // TODO: port recordPrimaryAnchorOffset
+pub fn m_hasactiveglrenderer() -> u64 { 0 } // TODO: port hasActiveGlRenderer
+pub fn m_isgloverlayactive() -> u64 { 0 } // TODO: port isGlOverlayActive
+pub fn m_shouldskipcomposenulloverlay() -> u64 { 0 } // TODO: port shouldSkipComposeNullOverlay
+pub fn m_ongloverlayready() -> u64 { 0 } // TODO: port onGlOverlayReady
+pub fn m_requestglrender() -> u64 { 0 } // TODO: port requestGlRender
+pub fn m_run() -> u64 { 0 } // TODO: port run
+pub fn m_ontransformpanelattached() -> u64 { 0 } // TODO: port onTransformPanelAttached
+pub fn m_ontransformpaneldetached() -> u64 { 0 } // TODO: port onTransformPanelDetached
+pub fn m_settransformscrubbing() -> u64 { 0 } // TODO: port setTransformScrubbing
+pub fn m_ondirectdragmode() -> u64 { 0 } // TODO: port onDirectDragMode
+pub fn m_endtransformdrag() -> u64 { 0 } // TODO: port endTransformDrag
+pub fn m_snapcenterx() -> u64 { 0 } // TODO: port snapCenterX
+pub fn m_snapcentery() -> u64 { 0 } // TODO: port snapCenterY
+pub fn m_computedirectdragsnap() -> u64 { 0 } // TODO: port computeDirectDragSnap
+pub fn m_drawamboundingbox() -> u64 { 0 } // TODO: port drawAmBoundingBox
+pub fn m_drawcenterguides() -> u64 { 0 } // TODO: port drawCenterGuides

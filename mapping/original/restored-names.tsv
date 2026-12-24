@@ -1,0 +1,4 @@
+# new_stem	restored_stem	new_path	old_path
+Suki_4cdbd2	Graph	src/com/google/mediapipe/framework/Suki_4cdbd2.java	src/com/google/mediapipe/framework/Graph.java
+Suki_ed36a1	Any	src/com/google/protobuf/Suki_ed36a1.java	src/com/google/protobuf/Any.java
+Suki_e1e1d3	R	src/com/tsuki/mai/Suki_e1e1d3.java	src/com/tsuki/mai/R.java

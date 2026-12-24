@@ -1,14 +1,17 @@
-// Port target: com.tsuki.mai.EditorBackend
-// Source: src\com\tsuki\mai\scripts\EditorBackend.java
-// Imports (4):
+// Port target: com.tsuki.mai.scripts.EditorBackend
+// Java source: src\com\tsuki\mai\scripts\EditorBackend.java
+// Imports: 4 total, 2 android/platform
+// Key imports:
 //   android.app.Activity
 //   android.graphics.Bitmap
 //   java.util.List
 //   java.util.Map
-// Public methods (0):
-
+// Fields:
+//   (none detected)
+// Public methods:
+//   (none detected)
 
 namespace app.editor_backend
 
-// TODO: implement port of EditorBackend
-pub fn placeholder() -> u64 { 0 }
+// TODO: port EditorBackend from Java to Blood.
+pub fn editor_backend_entry() -> u64 { 0 }

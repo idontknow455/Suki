@@ -1,12 +1,16 @@
-// Port target: com.tsuki.mai.NativeGuardBridge
-// Source: src\com\tsuki\mai\security\NativeGuardBridge.java
-// Imports (0):
-
-// Public methods (2):
-//   nativeGetConfig
-//   nativeVerify
+// Port target: com.tsuki.mai.security.NativeGuardBridge
+// Java source: src\com\tsuki\mai\security\NativeGuardBridge.java
+// Imports: 0 total, 0 android/platform
+// Key imports:
+// Fields:
+//   VjuiSz15
+// Public methods:
+//   nativeGetConfig(int i)
+//   nativeVerify(String str, String str2, String str3)
 
 namespace app.native_guard_bridge
 
-// TODO: implement port of NativeGuardBridge
-pub fn placeholder() -> u64 { 0 }
+// TODO: port NativeGuardBridge from Java to Blood.
+pub fn native_guard_bridge_entry() -> u64 { 0 }
+pub fn m_nativegetconfig() -> u64 { 0 } // TODO: port nativeGetConfig
+pub fn m_nativeverify() -> u64 { 0 } // TODO: port nativeVerify

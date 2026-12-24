@@ -1,6 +1,7 @@
-// Port target: com.tsuki.mai.KfScriptApi
-// Source: src\com\tsuki\mai\scripts\KfScriptApi.java
-// Imports (29):
+// Port target: com.tsuki.mai.scripts.KfScriptApi
+// Java source: src\com\tsuki\mai\scripts\KfScriptApi.java
+// Imports: 29 total, 11 android/platform
+// Key imports:
 //   android.app.Activity
 //   android.graphics.Bitmap
 //   android.graphics.BitmapFactory
@@ -21,39 +22,25 @@
 //   java.util.Iterator
 //   java.util.LinkedHashMap
 //   java.util.List
-// Public methods (73):
-//   buildKf
-//   invoke
-//   invoke
-//   invoke
-//   invoke
-//   invoke
-//   invoke
-//   invoke
-//   invoke
-//   invoke
-//   invoke
-//   invoke
-//   invoke
-//   invoke
-//   invoke
-//   invoke
-//   invoke
-//   invoke
-//   invoke
-//   invoke
-//   invoke
-//   invoke
-//   invoke
-//   invoke
-//   invoke
-//   invoke
-//   invoke
-//   invoke
-//   invoke
-//   invoke
+//   java.util.Locale
+//   java.util.Map
+//   java.util.UUID
+//   org.mozilla.javascript.Callable
+//   org.mozilla.javascript.Context
+// Fields:
+//   FEAT_CH
+//   FEAT_CW
+//   FEAT_H
+//   FEAT_W
+// Public methods:
+//   buildKf(Context context, Scriptable scriptable, Activity activity, EditorBackend editorBackend, KfScriptRunner kfScriptRunner)
+//   invoke(Context context2, Scriptable scriptable2, Object[] objArr)
+//   compare(Object obj, Object obj2)
 
 namespace app.kf_script_api
 
-// TODO: implement port of KfScriptApi
-pub fn placeholder() -> u64 { 0 }
+// TODO: port KfScriptApi from Java to Blood.
+pub fn kf_script_api_entry() -> u64 { 0 }
+pub fn m_buildkf() -> u64 { 0 } // TODO: port buildKf
+pub fn m_invoke() -> u64 { 0 } // TODO: port invoke
+pub fn m_compare() -> u64 { 0 } // TODO: port compare

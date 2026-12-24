@@ -1,7 +1,7 @@
 package com.tsuki.mai.core.nativeverify;
 
 import android.content.Context;
-import support.SupportEquals_de7c31;
+import support.Support_de7c31;
 
 /* JADX INFO: loaded from: classes.dex */
 public final class NativeIdentity {
@@ -35,9 +35,9 @@ public final class NativeIdentity {
         try {
             qTFpCLH = context.getApplicationInfo().sourceDir;
         } catch (Throwable th) {
-            qTFpCLH = new SupportEquals_de7c31(th);
+            qTFpCLH = new Support_de7c31(th);
         }
-        if (qTFpCLH instanceof SupportEquals_de7c31) {
+        if (qTFpCLH instanceof Support_de7c31) {
             qTFpCLH = null;
         }
         String str = (String) qTFpCLH;
@@ -47,9 +47,9 @@ public final class NativeIdentity {
         try {
             qTFpCLH2 = nativeSignerSha256(str);
         } catch (Throwable th2) {
-            qTFpCLH2 = new SupportEquals_de7c31(th2);
+            qTFpCLH2 = new Support_de7c31(th2);
         }
-        return (String) (qTFpCLH2 instanceof SupportEquals_de7c31 ? null : qTFpCLH2);
+        return (String) (qTFpCLH2 instanceof Support_de7c31 ? null : qTFpCLH2);
     }
 
     public final boolean f6rOkeW() {
@@ -85,11 +85,11 @@ public final class NativeIdentity {
             goto L1a
         L13:
             r3 = move-exception
-            SupportEquals_de7c31 r0 = new SupportEquals_de7c31
+            Support_de7c31 r0 = new Support_de7c31
             r0.<init>(r3)
             r3 = r0
         L1a:
-            boolean r0 = r3 instanceof support.SupportEquals_de7c31
+            boolean r0 = r3 instanceof support.Support_de7c31
             if (r0 == 0) goto L20
             r3 = r1
         L20:
@@ -101,11 +101,11 @@ public final class NativeIdentity {
             goto L31
         L2a:
             r2 = move-exception
-            SupportEquals_de7c31 r3 = new SupportEquals_de7c31
+            Support_de7c31 r3 = new Support_de7c31
             r3.<init>(r2)
             r2 = r3
         L31:
-            boolean r3 = r2 instanceof support.SupportEquals_de7c31
+            boolean r3 = r2 instanceof support.Support_de7c31
             if (r3 == 0) goto L37
             goto L38
         L37:

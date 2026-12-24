@@ -1,6 +1,7 @@
-// Port target: com.tsuki.mai.FirebaseAuthRestClient
-// Source: src\com\tsuki\mai\auth\FirebaseAuthRestClient.java
-// Imports (11):
+// Port target: com.tsuki.mai.auth.FirebaseAuthRestClient
+// Java source: src\com\tsuki\mai\auth\FirebaseAuthRestClient.java
+// Imports: 11 total, 2 android/platform
+// Key imports:
 //   android.content.Context
 //   android.util.Log
 //   java.io.BufferedReader
@@ -12,14 +13,25 @@
 //   java.net.URLEncoder
 //   java.nio.charset.StandardCharsets
 //   org.json.JSONObject
-// Public methods (5):
-//   ensureValidSession
-//   refreshIdToken
-//   signInAnonymously
-//   linkEmailPassword
-//   linkGoogleIdToken
+// Fields:
+//   TAG
+//   errorMessage
+//   idToken
+//   status
+//   uid
+// Public methods:
+//   ensureValidSession(Context context, SecureAuthStore secureAuthStore, boolean z)
+//   refreshIdToken(SecureAuthStore secureAuthStore, String str)
+//   signInAnonymously(SecureAuthStore secureAuthStore)
+//   linkEmailPassword(SecureAuthStore secureAuthStore, String str, String str2)
+//   linkGoogleIdToken(SecureAuthStore secureAuthStore, String str)
 
 namespace app.firebase_auth_rest_client
 
-// TODO: implement port of FirebaseAuthRestClient
-pub fn placeholder() -> u64 { 0 }
+// TODO: port FirebaseAuthRestClient from Java to Blood.
+pub fn firebase_auth_rest_client_entry() -> u64 { 0 }
+pub fn m_ensurevalidsession() -> u64 { 0 } // TODO: port ensureValidSession
+pub fn m_refreshidtoken() -> u64 { 0 } // TODO: port refreshIdToken
+pub fn m_signinanonymously() -> u64 { 0 } // TODO: port signInAnonymously
+pub fn m_linkemailpassword() -> u64 { 0 } // TODO: port linkEmailPassword
+pub fn m_linkgoogleidtoken() -> u64 { 0 } // TODO: port linkGoogleIdToken

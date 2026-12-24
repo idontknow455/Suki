@@ -34,7 +34,7 @@ public final /* synthetic */ class Support_90958a implements Support_7dc2da {
     /*  JADX ERROR: JadxRuntimeException in pass: IfRegionVisitor
         jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r4v39 java.lang.Object, still in use, count: 2, list:
           (r4v39 java.lang.Object) from 0x036d: PHI (r4 I:??) = (r4v31 java.lang.Object), (r4v39 java.lang.Object) binds: [B:102:0x036c, B:327:0x036d] A[DONT_GENERATE, DONT_INLINE]
-          (r4v39 java.lang.Object) from 0x0361: CHECK_CAST (SupportWhjgu_4e0584) (r4v39 java.lang.Object)
+          (r4v39 java.lang.Object) from 0x0361: CHECK_CAST (Support_4e0584) (r4v39 java.lang.Object)
         	at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
         	at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
         	at jadx.core.utils.InsnRemover.unbindInsn(InsnRemover.java:93)

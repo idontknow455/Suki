@@ -1,23 +1,52 @@
-// Port target: com.tsuki.mai.AccountPolicy
-// Source: src\com\tsuki\mai\auth\AccountPolicy.java
-// Imports (6):
+// Port target: com.tsuki.mai.auth.AccountPolicy
+// Java source: src\com\tsuki\mai\auth\AccountPolicy.java
+// Imports: 6 total, 0 android/platform
+// Key imports:
 //   java.time.Instant
 //   java.util.ArrayList
 //   java.util.Collections
 //   java.util.List
 //   org.json.JSONArray
 //   org.json.JSONObject
-// Public methods (8):
-//   fromJson
-//   localOffline
-//   localBannedFallback
-//   isBannedOrSuspended
-//   getGateState
-//   isVerifiedForApp
-//   isFeatureAllowed
-//   getDisplayMessage
+// Fields:
+//   accountStatus
+//   authProviders
+//   botUsername
+//   customMessage
+//   issuedAtMs
+//   offlineLocalMode
+//   pendingTelegramUsername
+//   policyTtlSec
+//   restrictedFeatures
+//   restrictionReason
+//   sessionEpoch
+//   suspensionExpiresAtMs
+//   telegramId
+//   telegramLinked
+//   telegramUsername
+//   uid
+//   userNumber
+//   verificationReason
+//   verificationRequired
+// Public methods:
+//   fromJson(String str)
+//   localOffline(String str)
+//   localBannedFallback(String str)
+//   isBannedOrSuspended()
+//   getGateState()
+//   isVerifiedForApp()
+//   isFeatureAllowed(String str)
+//   getDisplayMessage(String str)
 
 namespace app.account_policy
 
-// TODO: implement port of AccountPolicy
-pub fn placeholder() -> u64 { 0 }
+// TODO: port AccountPolicy from Java to Blood.
+pub fn account_policy_entry() -> u64 { 0 }
+pub fn m_fromjson() -> u64 { 0 } // TODO: port fromJson
+pub fn m_localoffline() -> u64 { 0 } // TODO: port localOffline
+pub fn m_localbannedfallback() -> u64 { 0 } // TODO: port localBannedFallback
+pub fn m_isbannedorsuspended() -> u64 { 0 } // TODO: port isBannedOrSuspended
+pub fn m_getgatestate() -> u64 { 0 } // TODO: port getGateState
+pub fn m_isverifiedforapp() -> u64 { 0 } // TODO: port isVerifiedForApp
+pub fn m_isfeatureallowed() -> u64 { 0 } // TODO: port isFeatureAllowed
+pub fn m_getdisplaymessage() -> u64 { 0 } // TODO: port getDisplayMessage

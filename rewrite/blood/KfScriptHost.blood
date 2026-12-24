@@ -1,6 +1,7 @@
-// Port target: com.tsuki.mai.KfScriptHost
-// Source: src\com\tsuki\mai\scripts\KfScriptHost.java
-// Imports (12):
+// Port target: com.tsuki.mai.scripts.KfScriptHost
+// Java source: src\com\tsuki\mai\scripts\KfScriptHost.java
+// Imports: 12 total, 0 android/platform
+// Key imports:
 //   java.util.LinkedHashMap
 //   java.util.List
 //   java.util.Map
@@ -13,34 +14,65 @@
 //   org.mozilla.javascript.Scriptable
 //   org.mozilla.javascript.ScriptableObject
 //   org.mozilla.javascript.Undefined
-// Public methods (25):
-//   makeContext
-//   visibleToScripts
-//   hasFeature
-//   observeInstructionCount
-//   enter
-//   resetBudget
-//   exit
-//   createRunScope
-//   createRunScope
-//   newNamespace
-//   seal
-//   defFn
-//   call
-//   arg
-//   isUndefinedOrNull
-//   asString
-//   asDouble
-//   asFloat
-//   asInt
-//   asLong
-//   asBool
-//   asCallable
-//   asScriptable
-//   toFloatMap
-//   toJsValue
+// Fields:
+//   DEFAULT_MAX_INSTRUCTIONS
+//   FEATURE_ENHANCED_JAVA_ACCESS
+//   factory
+//   userCancelled
+//   cancelled
+//   remainingInstructions
+//   budgetLocal
+// Public methods:
+//   makeContext()
+//   visibleToScripts(String str)
+//   hasFeature(Context context, int i)
+//   observeInstructionCount(Context context, int i)
+//   enter(AtomicBoolean atomicBoolean)
+//   resetBudget(AtomicBoolean atomicBoolean)
+//   exit()
+//   createRunScope(Context context, Scriptable scriptable)
+//   newNamespace(Context context, Scriptable scriptable)
+//   seal(ScriptableObject scriptableObject)
+//   defFn(ScriptableObject scriptableObject, String str, final JsFn jsFn)
+//   call(Context context, Scriptable scriptable, Scriptable scriptable2, Object[] objArr)
+//   arg(Object[] objArr, int i)
+//   isUndefinedOrNull(Object obj)
+//   asString(Object[] objArr, int i, String str)
+//   asDouble(Object[] objArr, int i, double d)
+//   asFloat(Object[] objArr, int i, float f)
+//   asInt(Object[] objArr, int i, int i2)
+//   asLong(Object[] objArr, int i, long j)
+//   asBool(Object[] objArr, int i, boolean z)
+//   asCallable(Object[] objArr, int i)
+//   asScriptable(Object[] objArr, int i)
+//   toFloatMap(Scriptable scriptable)
+//   toJsValue(Context context, Scriptable scriptable, Object obj)
 
 namespace app.kf_script_host
 
-// TODO: implement port of KfScriptHost
-pub fn placeholder() -> u64 { 0 }
+// TODO: port KfScriptHost from Java to Blood.
+pub fn kf_script_host_entry() -> u64 { 0 }
+pub fn m_makecontext() -> u64 { 0 } // TODO: port makeContext
+pub fn m_visibletoscripts() -> u64 { 0 } // TODO: port visibleToScripts
+pub fn m_hasfeature() -> u64 { 0 } // TODO: port hasFeature
+pub fn m_observeinstructioncount() -> u64 { 0 } // TODO: port observeInstructionCount
+pub fn m_enter() -> u64 { 0 } // TODO: port enter
+pub fn m_resetbudget() -> u64 { 0 } // TODO: port resetBudget
+pub fn m_exit() -> u64 { 0 } // TODO: port exit
+pub fn m_createrunscope() -> u64 { 0 } // TODO: port createRunScope
+pub fn m_newnamespace() -> u64 { 0 } // TODO: port newNamespace
+pub fn m_seal() -> u64 { 0 } // TODO: port seal
+pub fn m_deffn() -> u64 { 0 } // TODO: port defFn
+pub fn m_call() -> u64 { 0 } // TODO: port call
+pub fn m_arg() -> u64 { 0 } // TODO: port arg
+pub fn m_isundefinedornull() -> u64 { 0 } // TODO: port isUndefinedOrNull
+pub fn m_asstring() -> u64 { 0 } // TODO: port asString
+pub fn m_asdouble() -> u64 { 0 } // TODO: port asDouble
+pub fn m_asfloat() -> u64 { 0 } // TODO: port asFloat
+pub fn m_asint() -> u64 { 0 } // TODO: port asInt
+pub fn m_aslong() -> u64 { 0 } // TODO: port asLong
+pub fn m_asbool() -> u64 { 0 } // TODO: port asBool
+pub fn m_ascallable() -> u64 { 0 } // TODO: port asCallable
+pub fn m_asscriptable() -> u64 { 0 } // TODO: port asScriptable
+pub fn m_tofloatmap() -> u64 { 0 } // TODO: port toFloatMap
+pub fn m_tojsvalue() -> u64 { 0 } // TODO: port toJsValue

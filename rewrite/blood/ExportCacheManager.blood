@@ -1,6 +1,7 @@
-// Port target: com.tsuki.mai.ExportCacheManager
-// Source: src\com\tsuki\mai\export\ExportCacheManager.java
-// Imports (33):
+// Port target: com.tsuki.mai.export.ExportCacheManager
+// Java source: src\com\tsuki\mai\export\ExportCacheManager.java
+// Imports: 33 total, 1 android/platform
+// Key imports:
 //   android.content.Context
 //   java.io.ByteArrayOutputStream
 //   java.io.File
@@ -21,31 +22,66 @@
 //   org.json.JSONObject
 //   org.json.JSONTokener
 //   support.Support_cc6187
-// Public methods (22):
-//   CGCJaHsiIM
-//   GKq38MfC
-//   GNJJJSAf
-//   IIZXRTC
-//   PQeTSVc
-//   TmbWSdE
-//   UHRdfFZU
+//   support.Support_45c9ae
+//   support.Support_f472d8
+//   support.Support_adbac4
+//   support.Support_0921ec
+//   support.Support_1ad1d0
+// Fields:
 //   VjuiSz15
-//   attachSessionFile
-//   be1UVu8
-//   beginExportLookup
-//   c3kDDFvK3
-//   deleteIfNotCached
+//   GNJJJSAf
+//   CGCJaHsiIM
 //   gF9zmS4
-//   hwGIq43
-//   lookupCachedResult
-//   onProjectSaved
-//   sJLpDVHI
-//   stageRestoreArgs
-//   storeExportResult
-//   tryRestoreOnOpen
-//   w0KhwPmH4
+//   UHRdfFZU
+//   GKq38MfC
+//   c3kDDFvK3
+// Public methods:
+//   CGCJaHsiIM(File file, String str)
+//   GKq38MfC(File file, File file2)
+//   GNJJJSAf(Context context, String str, String str2, Support_867610 xiow1c)
+//   IIZXRTC(String str)
+//   PQeTSVc(byte[] bArr)
+//   TmbWSdE(File file, String str, String str2, String str3, String str4, int i, String str5, float f)
+//   UHRdfFZU(File file, String str, String str2)
+//   VjuiSz15(Object obj, TreeSet treeSet)
+//   attachSessionFile(File file, File file2)
+//   be1UVu8(JSONObject jSONObject, Support_d4d68a bcoboemnl, Support_d4d68a bcoboemnl2, Support_d4d68a bcoboemnl3)
+//   beginExportLookup(Context context, String str, String str2, Support_45c9ae cIEeezFy)
+//   c3kDDFvK3(File file)
+//   deleteIfNotCached(String str)
+//   gF9zmS4(Context context)
+//   hwGIq43(MessageDigest messageDigest, int i)
+//   lookupCachedResult(Support_867610 xiow1c, Support_0921ec grZwg, int i, Support_543f96 ov6mvb)
+//   onProjectSaved(String str)
+//   sJLpDVHI(File file)
+//   stageRestoreArgs(Context context, String str, String str2, Support_867610 xiow1c)
+//   storeExportResult(Support_cf0908 otmiHZcyb, String str, int i, int i2, int i3, boolean z, boolean z2)
+//   tryRestoreOnOpen(Support_d4d68a bcoboemnl, Support_d4d68a bcoboemnl2, Support_d4d68a bcoboemnl3, Support_d4d68a bcoboemnl4)
+//   w0KhwPmH4(File file, JSONObject jSONObject)
 
 namespace app.export_cache_manager
 
-// TODO: implement port of ExportCacheManager
-pub fn placeholder() -> u64 { 0 }
+// TODO: port ExportCacheManager from Java to Blood.
+pub fn export_cache_manager_entry() -> u64 { 0 }
+pub fn m_cgcjahsiim() -> u64 { 0 } // TODO: port CGCJaHsiIM
+pub fn m_gkq38mfc() -> u64 { 0 } // TODO: port GKq38MfC
+pub fn m_gnjjjsaf() -> u64 { 0 } // TODO: port GNJJJSAf
+pub fn m_iizxrtc() -> u64 { 0 } // TODO: port IIZXRTC
+pub fn m_pqetsvc() -> u64 { 0 } // TODO: port PQeTSVc
+pub fn m_tmbwsde() -> u64 { 0 } // TODO: port TmbWSdE
+pub fn m_uhrdffzu() -> u64 { 0 } // TODO: port UHRdfFZU
+pub fn m_vjuisz15() -> u64 { 0 } // TODO: port VjuiSz15
+pub fn m_attachsessionfile() -> u64 { 0 } // TODO: port attachSessionFile
+pub fn m_be1uvu8() -> u64 { 0 } // TODO: port be1UVu8
+pub fn m_beginexportlookup() -> u64 { 0 } // TODO: port beginExportLookup
+pub fn m_c3kddfvk3() -> u64 { 0 } // TODO: port c3kDDFvK3
+pub fn m_deleteifnotcached() -> u64 { 0 } // TODO: port deleteIfNotCached
+pub fn m_gf9zms4() -> u64 { 0 } // TODO: port gF9zmS4
+pub fn m_hwgiq43() -> u64 { 0 } // TODO: port hwGIq43
+pub fn m_lookupcachedresult() -> u64 { 0 } // TODO: port lookupCachedResult
+pub fn m_onprojectsaved() -> u64 { 0 } // TODO: port onProjectSaved
+pub fn m_sjlpdvhi() -> u64 { 0 } // TODO: port sJLpDVHI
+pub fn m_stagerestoreargs() -> u64 { 0 } // TODO: port stageRestoreArgs
+pub fn m_storeexportresult() -> u64 { 0 } // TODO: port storeExportResult
+pub fn m_tryrestoreonopen() -> u64 { 0 } // TODO: port tryRestoreOnOpen
+pub fn m_w0khwpmh4() -> u64 { 0 } // TODO: port w0KhwPmH4

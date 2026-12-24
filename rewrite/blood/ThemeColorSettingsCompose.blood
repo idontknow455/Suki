@@ -1,20 +1,24 @@
-// Port target: com.tsuki.mai.ThemeColorSettingsCompose
-// Source: src\com\tsuki\mai\p006ui\ThemeColorSettingsCompose.java
-// Imports (10):
+// Port target: com.tsuki.mai.p006ui.ThemeColorSettingsCompose
+// Java source: src\com\tsuki\mai\p006ui\ThemeColorSettingsCompose.java
+// Imports: 10 total, 2 android/platform
+// Key imports:
 //   android.content.Context
 //   androidx.compose.p003ui.platform.AndroidCompositionLocals_androidKt
-//   support.SupportUhkhm3qdn_117c78
-//   support.SupportAawjf6fh_461551
+//   support.Support_117c78
+//   support.Support_461551
 //   support.Support_67dc41
-//   support.SupportEtxmi_0ad8ed
+//   support.Support_0ad8ed
 //   p000.J881hOZdp
-//   support.SupportCgcjahsiim_3c7454
-//   support.SupportEzdzcv6_cbba2d
-//   support.SupportInvoke_533a53
-// Public methods (1):
-//   renderSection
+//   support.Support_3c7454
+//   support.Support_cbba2d
+//   support.Support_533a53
+// Fields:
+//   (none detected)
+// Public methods:
+//   renderSection(int i, Support_117c78 a9wpCYS)
 
 namespace app.theme_color_settings_compose
 
-// TODO: implement port of ThemeColorSettingsCompose
-pub fn placeholder() -> u64 { 0 }
+// TODO: port ThemeColorSettingsCompose from Java to Blood.
+pub fn theme_color_settings_compose_entry() -> u64 { 0 }
+pub fn m_rendersection() -> u64 { 0 } // TODO: port renderSection

@@ -1,13 +1,17 @@
-// Port target: com.tsuki.mai.ProfileSheetAction
-// Source: src\com\tsuki\mai\auth\ProfileSheetAction.java
-// Imports (3):
+// Port target: com.tsuki.mai.auth.ProfileSheetAction
+// Java source: src\com\tsuki\mai\auth\ProfileSheetAction.java
+// Imports: 3 total, 1 android/platform
+// Key imports:
 //   android.content.Context
 //   support.Support_7dc2da
-//   support.SupportTostring_a86e5b
-// Public methods (1):
-//   f6rOkeW
+//   support.Support_a86e5b
+// Fields:
+//   context
+// Public methods:
+//   f6rOkeW()
 
 namespace app.profile_sheet_action
 
-// TODO: implement port of ProfileSheetAction
-pub fn placeholder() -> u64 { 0 }
+// TODO: port ProfileSheetAction from Java to Blood.
+pub fn profile_sheet_action_entry() -> u64 { 0 }
+pub fn m_f6rokew() -> u64 { 0 } // TODO: port f6rOkeW

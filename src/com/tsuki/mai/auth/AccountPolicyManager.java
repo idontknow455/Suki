@@ -183,9 +183,9 @@ public final class AccountPolicyManager {
         }
         if (accountPolicy.telegramLinked) {
             if (accountPolicy.telegramUsername == null || accountPolicy.telegramUsername.isEmpty()) {
-                return "ID " + accountPolicy.telegramId + " 窶｢ Verified";
+                return "ID " + accountPolicy.telegramId + " 遯ｶｽ｢ Verified";
             }
-            return "@" + accountPolicy.telegramUsername + " 窶｢ Verified";
+            return "@" + accountPolicy.telegramUsername + " 遯ｶｽ｢ Verified";
         }
         return "Not Linked";
     }
@@ -205,7 +205,7 @@ public final class AccountPolicyManager {
         } else {
             str = "Pending";
         }
-        return str + " 窶｢ " + accountPolicy.accountStatus;
+        return str + " 遯ｶｽ｢ " + accountPolicy.accountStatus;
     }
 
     public AccountPolicy getCurrentPolicy() {
@@ -773,7 +773,7 @@ public final class AccountPolicyManager {
         } catch (Throwable th2) {
         }
         try {
-            Class.forName("SupportEzdzcv6_b7adf3").getMethod("ezDzCv6", new Class[0]).invoke(null, new Object[0]);
+            Class.forName("Support_b7adf3").getMethod("ezDzCv6", new Class[0]).invoke(null, new Object[0]);
         } catch (Throwable th3) {
         }
     }

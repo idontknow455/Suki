@@ -1,18 +1,24 @@
-// Port target: com.tsuki.mai.PreRenderCacheManager
-// Source: src\com\tsuki\mai\playback\PreRenderCacheManager.java
-// Imports (6):
+// Port target: com.tsuki.mai.playback.PreRenderCacheManager
+// Java source: src\com\tsuki\mai\playback\PreRenderCacheManager.java
+// Imports: 6 total, 0 android/platform
+// Key imports:
 //   java.lang.ref.WeakReference
 //   support.Support_7dc2da
-//   support.SupportEtxmi_6b479a
-//   support.SupportF6rokew_fff4ac
+//   support.Support_6b479a
+//   support.Support_fff4ac
 //   support.ViewImpl_80df23
-//   support.SupportF6rokew_eb63ca
-// Public methods (3):
-//   GNJJJSAf
+//   support.Support_eb63ca
+// Fields:
 //   VjuiSz15
-//   registerEditorRenderer
+// Public methods:
+//   GNJJJSAf()
+//   VjuiSz15()
+//   registerEditorRenderer(ViewImpl_80df23 qcmlacwn)
 
 namespace app.pre_render_cache_manager
 
-// TODO: implement port of PreRenderCacheManager
-pub fn placeholder() -> u64 { 0 }
+// TODO: port PreRenderCacheManager from Java to Blood.
+pub fn pre_render_cache_manager_entry() -> u64 { 0 }
+pub fn m_gnjjjsaf() -> u64 { 0 } // TODO: port GNJJJSAf
+pub fn m_vjuisz15() -> u64 { 0 } // TODO: port VjuiSz15
+pub fn m_registereditorrenderer() -> u64 { 0 } // TODO: port registerEditorRenderer

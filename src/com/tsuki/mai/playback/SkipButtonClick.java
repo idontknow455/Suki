@@ -1,7 +1,7 @@
 package com.tsuki.mai.playback;
 
 import support.Support_7dc2da;
-import support.SupportTostring_a86e5b;
+import support.Support_a86e5b;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class SkipButtonClick implements Support_7dc2da {
@@ -25,6 +25,6 @@ public final class SkipButtonClick implements Support_7dc2da {
     @Override // support.Support_7dc2da
     public Object f6rOkeW() {
         FrameStepManager.onButtonClick(this.forward, this);
-        return SupportTostring_a86e5b.f6rOkeW;
+        return Support_a86e5b.f6rOkeW;
     }
 }

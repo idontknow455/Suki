@@ -297,7 +297,7 @@ public final class LuminarTools {
         linearLayoutColumn2.addView(text(activity, "Tools", 19.0f, C_TEXT, true));
         linearLayoutColumn2.addView(text(activity, "Editor tools", 11.0f, C_MUTED, false));
         linearLayoutRow.addView(linearLayoutColumn2, new LinearLayout.LayoutParams(0, -2, 1.0f));
-        TextView textViewText = text(activity, "笨", 13.0f, C_MUTED, true);
+        TextView textViewText = text(activity, "隨ｨ", 13.0f, C_MUTED, true);
         textViewText.setGravity(17);
         textViewText.setPadding(m73dp(activity, 10.0f), m73dp(activity, 8.0f), m73dp(activity, 10.0f), m73dp(activity, 8.0f));
         textViewText.setOnClickListener(new View.OnClickListener() { // from class: com.tsuki.mai.tools.LuminarTools.2
@@ -315,7 +315,7 @@ public final class LuminarTools {
         scrollView.setFillViewport(true);
         LinearLayout linearLayoutColumn3 = column(activity);
         linearLayoutColumn3.setPadding(m73dp(activity, 12.0f), m73dp(activity, 10.0f), m73dp(activity, 12.0f), m73dp(activity, 24.0f));
-        linearLayoutColumn3.addView(toolRow(activity, 1, "Luminar", "Speed ﾂｷ duplicate cut ﾂｷ motion blur", new View.OnClickListener() { // from class: com.tsuki.mai.tools.LuminarTools.3
+        linearLayoutColumn3.addView(toolRow(activity, 1, "Luminar", "Speed ｾゑｽｷ duplicate cut ｾゑｽｷ motion blur", new View.OnClickListener() { // from class: com.tsuki.mai.tools.LuminarTools.3
             @Override // android.view.View.OnClickListener
             public void onClick(View view) {
                 LuminarTools.showPanel(activity);
@@ -339,7 +339,7 @@ public final class LuminarTools {
         linearLayoutColumn.addView(text(activity, str, 14.5f, C_TEXT, true));
         linearLayoutColumn.addView(text(activity, str2, 11.0f, C_MUTED, false));
         linearLayoutRow.addView(linearLayoutColumn, new LinearLayout.LayoutParams(0, -2, 1.0f));
-        TextView textViewText = text(activity, "窶ｺ", 18.0f, C_MUTED, true);
+        TextView textViewText = text(activity, "遯ｶｽｺ", 18.0f, C_MUTED, true);
         textViewText.setPadding(m73dp(activity, 6.0f), 0, m73dp(activity, 4.0f), 0);
         linearLayoutRow.addView(textViewText);
         LinearLayout linearLayoutColumn2 = column(activity);
@@ -429,7 +429,7 @@ public final class LuminarTools {
             i = i2;
         }
         final int[] iArr = {i};
-        final TextView textViewText = text(activity, strArr[i] + "  笆ｾ", 11.5f, C_TEXT, false);
+        final TextView textViewText = text(activity, strArr[i] + "  隨ｽｾ", 11.5f, C_TEXT, false);
         textViewText.setGravity(17);
         textViewText.setPadding(m73dp(activity, 9.0f), m73dp(activity, 4.0f), m73dp(activity, 9.0f), m73dp(activity, 4.0f));
         textViewText.setBackground(roundRect(C_FIELD, C_FIELD_STROKE, 5.0f, activity));
@@ -442,7 +442,7 @@ public final class LuminarTools {
                     public void onClick(DialogInterface dialogInterface, int i3) {
                         iArr[0] = i3;
                         sharedPreferences.edit().putInt(str, i3).apply();
-                        textViewText.setText(strArr[i3] + "  笆ｾ");
+                        textViewText.setText(strArr[i3] + "  隨ｽｾ");
                         dialogInterface.dismiss();
                         if (runnable != null) {
                             runnable.run();
@@ -470,7 +470,7 @@ public final class LuminarTools {
 
     private static TextView checkbox(Activity activity, final SharedPreferences sharedPreferences, final String str, boolean z, final Runnable runnable) {
         final boolean[] zArr = {sharedPreferences.getBoolean(str, z)};
-        final TextView textViewText = text(activity, zArr[0] ? "笘" : "笘", 15.0f, zArr[0] ? C_BLUE : C_MUTED, false);
+        final TextView textViewText = text(activity, zArr[0] ? "隨" : "隨", 15.0f, zArr[0] ? C_BLUE : C_MUTED, false);
         textViewText.setGravity(17);
         textViewText.setPadding(m73dp(activity, 4.0f), m73dp(activity, 1.0f), m73dp(activity, 4.0f), m73dp(activity, 1.0f));
         textViewText.setClickable(true);
@@ -479,7 +479,7 @@ public final class LuminarTools {
             public void onClick(View view) {
                 zArr[0] = !zArr[0];
                 sharedPreferences.edit().putBoolean(str, zArr[0]).apply();
-                textViewText.setText(zArr[0] ? "笘" : "笘");
+                textViewText.setText(zArr[0] ? "隨" : "隨");
                 textViewText.setTextColor(zArr[0] ? LuminarTools.C_BLUE : LuminarTools.C_MUTED);
                 if (runnable != null) {
                     runnable.run();
@@ -621,7 +621,7 @@ public final class LuminarTools {
 
         @Override // android.view.View.OnClickListener
         public void onClick(View view) {
-            this.val$status.setText("Scanning selected layer窶ｦ");
+            this.val$status.setText("Scanning selected layer遯ｶｽｦ");
             this.val$status.setTextColor(LuminarTools.C_MUTED);
             this.val$status.setVisibility(0);
             LuminarTools.runCadence(this.val$a, this.val$prefs, this.val$status);
@@ -640,7 +640,7 @@ public final class LuminarTools {
 
         @Override // android.view.View.OnClickListener
         public void onClick(View view) {
-            this.val$status.setText("Running IFNet (Tensor AI v11.26 FP16)窶ｦ");
+            this.val$status.setText("Running IFNet (Tensor AI v11.26 FP16)遯ｶｽｦ");
             this.val$status.setTextColor(LuminarTools.C_MUTED);
             this.val$status.setVisibility(0);
             LuminarTools.runIfnetPreview(this.val$a, this.val$status);
@@ -661,7 +661,7 @@ public final class LuminarTools {
         public void onClick(View view) {
             boolean z = this.val$groupBody.getVisibility() == 0;
             this.val$groupBody.setVisibility(z ? 8 : 0);
-            this.val$arrow.setText(z ? "笆ｸ" : "笆ｾ");
+            this.val$arrow.setText(z ? "隨ｽｸ" : "隨ｽｾ");
         }
     }
 
@@ -899,10 +899,10 @@ public final class LuminarTools {
                                                     if (i2 > 0 && RunnableC032315.this.val$detectMode != 0) {
                                                         int iRemoveFreezeFrames = LuminarTools.removeFreezeFrames(RunnableC032315.this.val$layerId, jArr, j, i);
                                                         if (iRemoveFreezeFrames > 0) {
-                                                            str3 = str3 + " 窶 removed " + iRemoveFreezeFrames + " duplicate frame" + (iRemoveFreezeFrames == 1 ? "" : "s");
+                                                            str3 = str3 + " 遯ｶ removed " + iRemoveFreezeFrames + " duplicate frame" + (iRemoveFreezeFrames == 1 ? "" : "s");
                                                             i11 = LuminarTools.C_GREEN;
                                                         } else {
-                                                            str3 = str3 + " 窶 removal failed (no free timeline range)";
+                                                            str3 = str3 + " 遯ｶ removal failed (no free timeline range)";
                                                         }
                                                     }
                                                     RunnableC032315.this.val$status.setText(str3);
@@ -1005,10 +1005,10 @@ public final class LuminarTools {
                                                     if (i2 > 0 && RunnableC032315.this.val$detectMode != 0) {
                                                         int iRemoveFreezeFrames = LuminarTools.removeFreezeFrames(RunnableC032315.this.val$layerId, jArr, j, i);
                                                         if (iRemoveFreezeFrames > 0) {
-                                                            str4 = str4 + " 窶 removed " + iRemoveFreezeFrames + " duplicate frame" + (iRemoveFreezeFrames == 1 ? "" : "s");
+                                                            str4 = str4 + " 遯ｶ removed " + iRemoveFreezeFrames + " duplicate frame" + (iRemoveFreezeFrames == 1 ? "" : "s");
                                                             i16 = LuminarTools.C_GREEN;
                                                         } else {
-                                                            str4 = str4 + " 窶 removal failed (no free timeline range)";
+                                                            str4 = str4 + " 遯ｶ removal failed (no free timeline range)";
                                                         }
                                                     }
                                                     RunnableC032315.this.val$status.setText(str4);
@@ -1031,7 +1031,7 @@ public final class LuminarTools {
                                     System.arraycopy(jArr3, 0, jArr2, 0, i9);
                                     try {
                                         String str4 = "";
-                                        StringBuilder sbAppend = new StringBuilder().append("Cadence: ").append(i9).append(" freeze frame").append(i9 == 1 ? "" : "s").append(" ﾂｷ ").append(i16).append(" scene cut");
+                                        StringBuilder sbAppend = new StringBuilder().append("Cadence: ").append(i9).append(" freeze frame").append(i9 == 1 ? "" : "s").append(" ｾゑｽｷ ").append(i16).append(" scene cut");
                                         if (i16 != 1) {
                                             str4 = "s";
                                         }
@@ -1117,10 +1117,10 @@ public final class LuminarTools {
                         if (i2 > 0 && RunnableC032315.this.val$detectMode != 0) {
                             int iRemoveFreezeFrames = LuminarTools.removeFreezeFrames(RunnableC032315.this.val$layerId, jArr, j, i);
                             if (iRemoveFreezeFrames > 0) {
-                                str9 = str9 + " 窶 removed " + iRemoveFreezeFrames + " duplicate frame" + (iRemoveFreezeFrames == 1 ? "" : "s");
+                                str9 = str9 + " 遯ｶ removed " + iRemoveFreezeFrames + " duplicate frame" + (iRemoveFreezeFrames == 1 ? "" : "s");
                                 i17 = LuminarTools.C_GREEN;
                             } else {
-                                str9 = str9 + " 窶 removal failed (no free timeline range)";
+                                str9 = str9 + " 遯ｶ removal failed (no free timeline range)";
                             }
                         }
                         RunnableC032315.this.val$status.setText(str9);
@@ -1383,7 +1383,7 @@ public final class LuminarTools {
             if (!(obj3 instanceof WeakReference) || (obj2 = ((WeakReference) obj3).get()) == null) {
                 return false;
             }
-            Class<?> cls = Class.forName("SupportF6rokew_8c6358");
+            Class<?> cls = Class.forName("Support_8c6358");
             Class<?> cls2 = Class.forName("d24Zke");
             Object obj4 = cls2.getField("LINEAR").get(null);
             Constructor<?> declaredConstructor = cls.getDeclaredConstructor(String.class, Long.TYPE, Float.TYPE, cls2, Class.forName("LeN7m3vlA"), Class.forName("LeN7m3vlA"), Integer.TYPE, Class.forName("LLGma1wH"), List.class, Float.class, Float.class, Integer.TYPE);
@@ -1559,7 +1559,7 @@ public final class LuminarTools {
                                         r2 = LuminarTools.C_RED;
                                         r1 = "IFNet returned no frame";
                                     } else {
-                                        String str2 = "IFNet preview " + iMax + "x" + iMax2 + " ﾂｷ t=0.50 ﾂｷ " + jNanoTime2 + " ms";
+                                        String str2 = "IFNet preview " + iMax + "x" + iMax2 + " ｾゑｽｷ t=0.50 ｾゑｽｷ " + jNanoTime2 + " ms";
                                         r4 = bitmapInterpolate;
                                         r7 = LuminarTools.C_GREEN;
                                         r6 = str2;
@@ -1616,7 +1616,7 @@ public final class LuminarTools {
                                         imageView.setImageBitmap(r4);
                                         int iM73dp = LuminarTools.m73dp(activity, 12.0f);
                                         imageView.setPadding(iM73dp, iM73dp, iM73dp, iM73dp);
-                                        new AlertDialog.Builder(activity).setTitle("IFNet preview ﾂｷ t = 0.50").setView(imageView).setPositiveButton("Close", (DialogInterface.OnClickListener) null).show();
+                                        new AlertDialog.Builder(activity).setTitle("IFNet preview ｾゑｽｷ t = 0.50").setView(imageView).setPositiveButton("Close", (DialogInterface.OnClickListener) null).show();
                                     }
                                 } catch (Throwable th10) {
                                 }

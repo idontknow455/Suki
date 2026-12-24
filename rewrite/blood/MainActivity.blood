@@ -1,6 +1,7 @@
 // Port target: com.tsuki.mai.MainActivity
-// Source: src\com\tsuki\mai\MainActivity.java
-// Imports (81):
+// Java source: src\com\tsuki\mai\MainActivity.java
+// Imports: 81 total, 11 android/platform
+// Key imports:
 //   android.app.Activity
 //   android.app.ActivityManager
 //   android.app.Dialog
@@ -21,15 +22,28 @@
 //   java.io.File
 //   java.lang.ref.WeakReference
 //   java.util.HashSet
-// Public methods (6):
-//   GNJJJSAf
-//   onActivityResult
-//   onCreate
-//   onNewIntent
-//   onPause
-//   onResume
+//   support.Support_c3b515
+//   support.Support_4b3cd7
+//   support.Support_485400
+//   p000.C1140wz
+//   support.Support_385db8
+// Fields:
+//   (none detected)
+// Public methods:
+//   GNJJJSAf(File file)
+//   onActivityResult(int i, int i2, Intent intent)
+//   onCreate(Bundle bundle)
+//   onNewIntent(Intent intent)
+//   onPause()
+//   onResume()
 
 namespace app.main_activity
 
-// TODO: implement port of MainActivity
-pub fn placeholder() -> u64 { 0 }
+// TODO: port MainActivity from Java to Blood.
+pub fn main_activity_entry() -> u64 { 0 }
+pub fn m_gnjjjsaf() -> u64 { 0 } // TODO: port GNJJJSAf
+pub fn m_onactivityresult() -> u64 { 0 } // TODO: port onActivityResult
+pub fn m_oncreate() -> u64 { 0 } // TODO: port onCreate
+pub fn m_onnewintent() -> u64 { 0 } // TODO: port onNewIntent
+pub fn m_onpause() -> u64 { 0 } // TODO: port onPause
+pub fn m_onresume() -> u64 { 0 } // TODO: port onResume

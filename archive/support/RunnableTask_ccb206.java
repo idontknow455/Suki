@@ -38,7 +38,7 @@ public final /* synthetic */ class RunnableTask_ccb206 implements Runnable {
                 sb2.append("\"...");
                 String string = sb2.toString();
                 Activity activity = (Activity) this.CGCJaHsiIM;
-                SupportCgcjahsiim_8e8a49.gF9zmS4(activity, string);
+                Support_8e8a49.gF9zmS4(activity, string);
                 if (z) {
                     sb = new StringBuilder("Suite \"");
                     sb.append(rVOPG4v9f.GKq38MfC);
@@ -49,7 +49,7 @@ public final /* synthetic */ class RunnableTask_ccb206 implements Runnable {
                     str = "\".";
                 }
                 sb.append(str);
-                SupportCgcjahsiim_8e8a49.CGCJaHsiIM(sb.toString(), false);
+                Support_8e8a49.CGCJaHsiIM(sb.toString(), false);
                 new Thread(new RunnableTask_80b643(activity, rVOPG4v9f, 1)).start();
                 break;
         }

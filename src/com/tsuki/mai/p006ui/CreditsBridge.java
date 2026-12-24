@@ -10,7 +10,7 @@ import android.widget.CompoundButton;
 import android.widget.Toast;
 import java.lang.ref.WeakReference;
 import support.Support_340a26;
-import support.SupportF6rokew_f27e74;
+import support.Support_f27e74;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class CreditsBridge implements Runnable, View.OnClickListener, CompoundButton.OnCheckedChangeListener {
@@ -42,7 +42,7 @@ public final class CreditsBridge implements Runnable, View.OnClickListener, Comp
     public static native boolean resumeGate(Activity activity);
 
     public static boolean safeLaunch(Activity activity, Object obj, Object obj2) {
-        ((SupportF6rokew_f27e74) obj).setContent((Support_340a26) obj2);
+        ((Support_f27e74) obj).setContent((Support_340a26) obj2);
         return true;
     }
 

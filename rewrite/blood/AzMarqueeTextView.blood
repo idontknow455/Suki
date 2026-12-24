@@ -1,6 +1,7 @@
-// Port target: com.tsuki.mai.AzMarqueeTextView
-// Source: src\com\tsuki\mai\scripts\AzMarqueeTextView.java
-// Imports (10):
+// Port target: com.tsuki.mai.scripts.AzMarqueeTextView
+// Java source: src\com\tsuki\mai\scripts\AzMarqueeTextView.java
+// Imports: 10 total, 10 android/platform
+// Key imports:
 //   android.content.Context
 //   android.graphics.Canvas
 //   android.graphics.Color
@@ -11,14 +12,53 @@
 //   android.text.TextPaint
 //   android.view.View
 //   android.widget.TextView
-// Public methods (5):
-//   run
-//   computeGapPx
-//   needsMarquee
-//   stopLoop
-//   onWindowFocusChanged
+// Fields:
+//   HOLD_START_SEC
+//   RAMP_SEC
+//   SPEED_DP_PER_SEC
+//   bothEdgesShader
+//   cachedColor
+//   cachedFadeW
+//   cachedPadL
+//   cachedPadR
+//   cachedW
+//   density
+//   fadeColors
+//   fadePositions
+//   fontMetrics
+//   holdElapsedSec
+//   lastFrameMs
+//   rightOnlyShader
+//   running
+//   scrollElapsedSec
+//   scrollOffset
+//   textWidth
+//   tickRunnable
+// Public methods:
+//   run()
+//   computeGapPx()
+//   needsMarquee()
+//   stopLoop()
+//   onTextChanged(CharSequence charSequence, int i, int i2, int i3)
+//   onSizeChanged(int i, int i2, int i3, int i4)
+//   onAttachedToWindow()
+//   onDetachedFromWindow()
+//   onVisibilityChanged(View view, int i)
+//   onWindowFocusChanged(boolean z)
+//   onDraw(Canvas canvas)
 
 namespace app.az_marquee_text_view
 
-// TODO: implement port of AzMarqueeTextView
-pub fn placeholder() -> u64 { 0 }
+// TODO: port AzMarqueeTextView from Java to Blood.
+pub fn az_marquee_text_view_entry() -> u64 { 0 }
+pub fn m_run() -> u64 { 0 } // TODO: port run
+pub fn m_computegappx() -> u64 { 0 } // TODO: port computeGapPx
+pub fn m_needsmarquee() -> u64 { 0 } // TODO: port needsMarquee
+pub fn m_stoploop() -> u64 { 0 } // TODO: port stopLoop
+pub fn m_ontextchanged() -> u64 { 0 } // TODO: port onTextChanged
+pub fn m_onsizechanged() -> u64 { 0 } // TODO: port onSizeChanged
+pub fn m_onattachedtowindow() -> u64 { 0 } // TODO: port onAttachedToWindow
+pub fn m_ondetachedfromwindow() -> u64 { 0 } // TODO: port onDetachedFromWindow
+pub fn m_onvisibilitychanged() -> u64 { 0 } // TODO: port onVisibilityChanged
+pub fn m_onwindowfocuschanged() -> u64 { 0 } // TODO: port onWindowFocusChanged
+pub fn m_ondraw() -> u64 { 0 } // TODO: port onDraw

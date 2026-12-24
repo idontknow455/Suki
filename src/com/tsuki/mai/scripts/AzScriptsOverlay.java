@@ -1,6 +1,6 @@
 package com.tsuki.mai.scripts;
 
-import android.Suki_e1e1d3;
+import android.R;
 import android.app.Activity;
 import android.content.Context;
 import android.graphics.Canvas;
@@ -440,7 +440,7 @@ public final class AzScriptsOverlay {
     private void attach() {
         ViewGroup viewGroup;
         Activity activity = this.activityRef.get();
-        if (activity == null || activity.isFinishing() || (viewGroup = (ViewGroup) activity.findViewById(Suki_e1e1d3.id.content)) == null) {
+        if (activity == null || activity.isFinishing() || (viewGroup = (ViewGroup) activity.findViewById(R.id.content)) == null) {
             return;
         }
         if (this.rootOverlay.getParent() != null) {
@@ -1494,7 +1494,7 @@ public final class AzScriptsOverlay {
         this.feedContent.removeAllViews();
         LinearLayout linearLayoutBuildM3Card = buildM3Card(activity, this.f114dm, this.theme, "Trust Script");
         TextView textView = new TextView(activity);
-        textView.setText("By " + scriptInfo.author + " ﾂｷ v" + scriptInfo.version + "\nRuns in sandbox with 1-tap undo.");
+        textView.setText("By " + scriptInfo.author + " ｾゑｽｷ v" + scriptInfo.version + "\nRuns in sandbox with 1-tap undo.");
         textView.setTextColor(this.theme.onSurfaceVariant);
         textView.setTextSize(2, 10.5f);
         linearLayoutBuildM3Card.addView(textView);

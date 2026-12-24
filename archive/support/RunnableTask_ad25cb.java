@@ -1,6 +1,6 @@
 package support;
 
-import android.Suki_e1e1d3;
+import android.R;
 import android.app.Activity;
 import android.graphics.Typeface;
 import android.graphics.drawable.GradientDrawable;
@@ -62,7 +62,7 @@ public final /* synthetic */ class RunnableTask_ad25cb implements Runnable {
                 if (mainActivity.isFinishing() || mainActivity.isDestroyed() || mainActivity.getWindow() == null) {
                     return;
                 }
-                View viewFindViewById = mainActivity.getWindow().getDecorView().findViewById(Suki_e1e1d3.id.content);
+                View viewFindViewById = mainActivity.getWindow().getDecorView().findViewById(R.id.content);
                 ViewGroup viewGroup = viewFindViewById instanceof FrameLayout ? (FrameLayout) viewFindViewById : null;
                 if (viewGroup == null) {
                     return;
@@ -144,28 +144,28 @@ public final /* synthetic */ class RunnableTask_ad25cb implements Runnable {
             case 5:
                 Activity activity = (Activity) this.GNJJJSAf;
                 if (activity != null) {
-                    SupportCgcjahsiim_8e8a49.GNJJJSAf(activity);
+                    Support_8e8a49.GNJJJSAf(activity);
                     return;
                 }
                 return;
             default:
                 Uri uri = (Uri) this.GNJJJSAf;
-                if (SupportCgcjahsiim_3f2a06.CGCJaHsiIM != null) {
+                if (Support_3f2a06.CGCJaHsiIM != null) {
                     try {
-                        SupportCgcjahsiim_3f2a06 mktb6do = SupportCgcjahsiim_3f2a06.VjuiSz15;
-                        fileGNJJJSAf = SupportCgcjahsiim_3f2a06.GNJJJSAf(uri);
+                        Support_3f2a06 mktb6do = Support_3f2a06.VjuiSz15;
+                        fileGNJJJSAf = Support_3f2a06.GNJJJSAf(uri);
                         try {
                             StringBuilder sb = new StringBuilder();
-                            Support_dbadaf rVOPG4v9fBe1UVu8 = SupportCgcjahsiim_3c7454.be1UVu8(fileGNJJJSAf, SupportCgcjahsiim_3f2a06.UHRdfFZU(), sb);
+                            Support_dbadaf rVOPG4v9fBe1UVu8 = Support_3c7454.be1UVu8(fileGNJJJSAf, Support_3f2a06.UHRdfFZU(), sb);
                             fileGNJJJSAf.delete();
                             if (rVOPG4v9fBe1UVu8 == null) {
                                 String string = sb.length() > 0 ? sb.toString() : "Invalid effect suite package (.kfpack missing suite.json or valid shader.glsl).";
-                                SupportCgcjahsiim_8e8a49.CGCJaHsiIM(string, true);
-                                SupportCgcjahsiim_3f2a06.be1UVu8(string);
+                                Support_8e8a49.CGCJaHsiIM(string, true);
+                                Support_3f2a06.be1UVu8(string);
                             } else {
                                 synchronized (mktb6do) {
                                     try {
-                                        ArrayList arrayList = SupportCgcjahsiim_3f2a06.gF9zmS4;
+                                        ArrayList arrayList = Support_3f2a06.gF9zmS4;
                                         int size = arrayList.size();
                                         int i2 = 0;
                                         int i3 = 0;
@@ -173,7 +173,7 @@ public final /* synthetic */ class RunnableTask_ad25cb implements Runnable {
                                             if (i3 < size) {
                                                 Object obj = arrayList.get(i3);
                                                 i3++;
-                                                if (SupportCgcjahsiim_3c7454.GNJJJSAf(((Support_dbadaf) obj).UHRdfFZU, rVOPG4v9fBe1UVu8.UHRdfFZU)) {
+                                                if (Support_3c7454.GNJJJSAf(((Support_dbadaf) obj).UHRdfFZU, rVOPG4v9fBe1UVu8.UHRdfFZU)) {
                                                     i = i2;
                                                 } else {
                                                     i2++;
@@ -183,19 +183,19 @@ public final /* synthetic */ class RunnableTask_ad25cb implements Runnable {
                                             }
                                         }
                                         if (i >= 0) {
-                                            ArrayList arrayList2 = SupportCgcjahsiim_3f2a06.gF9zmS4;
+                                            ArrayList arrayList2 = Support_3f2a06.gF9zmS4;
                                             SuiteRegistrar.CGCJaHsiIM((Support_dbadaf) arrayList2.get(i));
                                             arrayList2.remove(i);
                                         }
-                                        SupportCgcjahsiim_3f2a06.gF9zmS4.add(rVOPG4v9fBe1UVu8);
+                                        Support_3f2a06.gF9zmS4.add(rVOPG4v9fBe1UVu8);
                                         SuiteRegistrar.GNJJJSAf(rVOPG4v9fBe1UVu8);
                                     } catch (Throwable th) {
                                         throw th;
                                     }
                                 }
                                 String str = "Installed \"" + rVOPG4v9fBe1UVu8.GKq38MfC + "\" (" + rVOPG4v9fBe1UVu8.gF9zmS4.size() + " effects).";
-                                SupportCgcjahsiim_8e8a49.CGCJaHsiIM(str, false);
-                                SupportCgcjahsiim_3f2a06.be1UVu8(str);
+                                Support_8e8a49.CGCJaHsiIM(str, false);
+                                Support_3f2a06.be1UVu8(str);
                             }
                         } catch (Throwable th2) {
                             th = th2;
@@ -206,8 +206,8 @@ public final /* synthetic */ class RunnableTask_ad25cb implements Runnable {
                                 }
                             }
                             String str2 = (fileGNJJJSAf == null ? "Failed to read package file: " : "Failed to import suite: ") + th.getMessage();
-                            SupportCgcjahsiim_8e8a49.CGCJaHsiIM(str2, true);
-                            SupportCgcjahsiim_3f2a06.be1UVu8(str2);
+                            Support_8e8a49.CGCJaHsiIM(str2, true);
+                            Support_3f2a06.be1UVu8(str2);
                         }
                     } catch (Throwable th3) {
                         th = th3;

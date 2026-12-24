@@ -20,20 +20,20 @@ public final /* synthetic */ class RunnableTask_fc9528 implements Runnable {
         File file = this.AAWjF6fH;
         switch (i) {
             case 0:
-                SupportAawjf6fh_a91eb1 mr6lo5i = SupportAawjf6fh_a91eb1.f6rOkeW;
+                Support_a91eb1 mr6lo5i = Support_a91eb1.f6rOkeW;
                 try {
-                    SupportAawjf6fh_a91eb1.QVd7WzeM(file);
+                    Support_a91eb1.QVd7WzeM(file);
                     return;
                 } catch (Throwable unused) {
                     return;
                 }
             case 1:
-                CountDownLatch countDownLatch = SupportF6rokew_cc6f42.ul9uLJUM;
+                CountDownLatch countDownLatch = Support_cc6f42.ul9uLJUM;
                 try {
-                    List list = SupportF6rokew_cc6f42.f6rOkeW;
+                    List list = Support_cc6f42.f6rOkeW;
                     try {
                         file.getClass();
-                        SupportF6rokew_cc6f42.f6rOkeW(file, System.currentTimeMillis());
+                        Support_cc6f42.f6rOkeW(file, System.currentTimeMillis());
                         break;
                     } catch (Throwable unused2) {
                     }
@@ -42,9 +42,9 @@ public final /* synthetic */ class RunnableTask_fc9528 implements Runnable {
                     countDownLatch.countDown();
                 }
             default:
-                SupportUgssdblux_cdbc66 gybog = SupportUgssdblux_cdbc66.f6rOkeW;
+                Support_cdbc66 gybog = Support_cdbc66.f6rOkeW;
                 try {
-                    SupportUgssdblux_cdbc66.UgSSdblux(file);
+                    Support_cdbc66.UgSSdblux(file);
                     return;
                 } catch (Throwable unused3) {
                     return;

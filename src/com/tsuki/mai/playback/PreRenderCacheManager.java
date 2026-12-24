@@ -2,10 +2,10 @@ package com.tsuki.mai.playback;
 
 import java.lang.ref.WeakReference;
 import support.Support_7dc2da;
-import support.SupportEtxmi_6b479a;
-import support.SupportF6rokew_fff4ac;
+import support.Support_6b479a;
+import support.Support_fff4ac;
 import support.ViewImpl_80df23;
-import support.SupportF6rokew_eb63ca;
+import support.Support_eb63ca;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class PreRenderCacheManager {
@@ -17,10 +17,10 @@ public final class PreRenderCacheManager {
             return;
         }
         try {
-            SupportEtxmi_6b479a yh9SB1 = qcmlacwnVjuiSz15.wZgCypW;
+            Support_6b479a yh9SB1 = qcmlacwnVjuiSz15.wZgCypW;
             if (yh9SB1 != null) {
                 yh9SB1.K9OlLG++;
-                SupportF6rokew_eb63ca tw5ksc8x = yh9SB1.ezDzCv6;
+                Support_eb63ca tw5ksc8x = yh9SB1.ezDzCv6;
                 if (tw5ksc8x != null) {
                     tw5ksc8x.ul9uLJUM();
                 }
@@ -42,7 +42,7 @@ public final class PreRenderCacheManager {
 
     public static final ViewImpl_80df23 VjuiSz15() {
         try {
-            ViewImpl_80df23 qcmlacwn = SupportF6rokew_fff4ac.f6rOkeW;
+            ViewImpl_80df23 qcmlacwn = Support_fff4ac.f6rOkeW;
             if (qcmlacwn != null) {
                 return qcmlacwn;
             }

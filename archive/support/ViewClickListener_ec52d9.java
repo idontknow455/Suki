@@ -1,6 +1,6 @@
 package support;
 
-import android.Suki_e1e1d3;
+import android.R;
 import android.app.Activity;
 import android.app.Dialog;
 import android.content.ContentUris;
@@ -102,7 +102,7 @@ public final class ViewClickListener_ec52d9 {
     }
 
     static /* synthetic */ void lambda$openSuiteManager$1() {
-        Activity activityGF9zmS4 = SupportCgcjahsiim_3f2a06.gF9zmS4();
+        Activity activityGF9zmS4 = Support_3f2a06.gF9zmS4();
         if (activityGF9zmS4 != null && !activityGF9zmS4.isFinishing()) {
             showFullScreenPage(activityGF9zmS4);
         }
@@ -347,9 +347,9 @@ public final class ViewClickListener_ec52d9 {
 
     private static List<Support_dbadaf> getInstalledSuites() {
         ArrayList arrayList = new ArrayList();
-        synchronized (SupportCgcjahsiim_3f2a06.VjuiSz15) {
-            if (SupportCgcjahsiim_3f2a06.gF9zmS4 != null) {
-                for (Object obj : SupportCgcjahsiim_3f2a06.gF9zmS4) {
+        synchronized (Support_3f2a06.VjuiSz15) {
+            if (Support_3f2a06.gF9zmS4 != null) {
+                for (Object obj : Support_3f2a06.gF9zmS4) {
                     if (obj instanceof Support_dbadaf) {
                         arrayList.add((Support_dbadaf) obj);
                     }
@@ -368,7 +368,7 @@ public final class ViewClickListener_ec52d9 {
         }
         boolean zGKq38MfC = TsukiUiKit.GKq38MfC(activity);
         final DisplayMetrics displayMetrics = activity.getResources().getDisplayMetrics();
-        final Dialog dialog = new Dialog(activity, Suki_e1e1d3.style.Theme.Black.NoTitleBar);
+        final Dialog dialog = new Dialog(activity, R.style.Theme.Black.NoTitleBar);
         sCurrentDialog = dialog;
         Window window = dialog.getWindow();
         if (window != null) {
@@ -378,7 +378,7 @@ public final class ViewClickListener_ec52d9 {
             window.clearFlags(67108864);
             window.setStatusBarColor(COLOR_BG_CANVAS);
             window.setNavigationBarColor(COLOR_BG_CANVAS);
-            window.setWindowAnimations(Suki_e1e1d3.style.Animation.Activity);
+            window.setWindowAnimations(R.style.Animation.Activity);
         }
         FrameLayout frameLayout = new FrameLayout(activity);
         frameLayout.setLayoutParams(new ViewGroup.LayoutParams(-1, -1));
@@ -758,7 +758,7 @@ public final class ViewClickListener_ec52d9 {
         linearLayout3.addView(linearLayout4);
         String str3 = (rVOPG4v9f.VjuiSz15 == null || rVOPG4v9f.VjuiSz15.isEmpty()) ? "Community" : rVOPG4v9f.VjuiSz15;
         TextView textView3 = new TextView(activity);
-        textView3.setText((z ? "Oleh " : "By ") + str3 + "  ﾂｷ  .kfpack");
+        textView3.setText((z ? "Oleh " : "By ") + str3 + "  ｽｾ繧托ｽｽｽｷ  .kfpack");
         textView3.setTextColor(COLOR_TEXT_MUTED);
         textView3.setTextSize(2, 12.0f);
         textView3.setSingleLine(true);
@@ -902,7 +902,7 @@ public final class ViewClickListener_ec52d9 {
                         StringBuilder sb2 = new StringBuilder();
                         sb2.append(size3).append(z ? " param" : " ctrl");
                         if (size4 > 1) {
-                            sb2.append("  ﾂｷ  ").append(size4).append(" pass");
+                            sb2.append("  ｽｾ繧托ｽｽｽｷ  ").append(size4).append(" pass");
                         }
                         TextView textView8 = new TextView(activity);
                         textView8.setText(sb2.toString());
@@ -1092,7 +1092,7 @@ public final class ViewClickListener_ec52d9 {
                                     Uri uriBuildDocumentUriUsingTree = DocumentsContract.buildDocumentUriUsingTree(uri, string);
                                     if (set.add(uriBuildDocumentUriUsingTree.toString())) {
                                         try {
-                                            fileGNJJJSAf = SupportCgcjahsiim_3f2a06.GNJJJSAf(uriBuildDocumentUriUsingTree);
+                                            fileGNJJJSAf = Support_3f2a06.GNJJJSAf(uriBuildDocumentUriUsingTree);
                                             if (fileGNJJJSAf != null) {
                                                 try {
                                                     if (fileGNJJJSAf.isFile()) {
@@ -1185,12 +1185,12 @@ public final class ViewClickListener_ec52d9 {
             return false;
         }
         try {
-            String strRebHBOT7M = SupportCgcjahsiim_3c7454.rebHBOT7M(file);
+            String strRebHBOT7M = Support_3c7454.rebHBOT7M(file);
             if (strRebHBOT7M == null) {
                 return false;
             }
             String strTrim = strRebHBOT7M.trim();
-            return (strTrim.isEmpty() || new File(new File(file2, strTrim.replaceAll("[^a-zA-Z0-9_-]", "_")), "suite.json").exists() || new File(new File(file2, strTrim), "suite.json").exists() || SupportCgcjahsiim_3c7454.be1UVu8(file, file2, null) == null) ? false : true;
+            return (strTrim.isEmpty() || new File(new File(file2, strTrim.replaceAll("[^a-zA-Z0-9_-]", "_")), "suite.json").exists() || new File(new File(file2, strTrim), "suite.json").exists() || Support_3c7454.be1UVu8(file, file2, null) == null) ? false : true;
         } catch (Throwable th) {
             return false;
         }
@@ -1224,7 +1224,7 @@ public final class ViewClickListener_ec52d9 {
                                 Uri uriWithAppendedId = ContentUris.withAppendedId(contentUri, cursorQuery.getLong(columnIndex));
                                 if (set.add(uriWithAppendedId.toString())) {
                                     try {
-                                        fileGNJJJSAf = SupportCgcjahsiim_3f2a06.GNJJJSAf(uriWithAppendedId);
+                                        fileGNJJJSAf = Support_3f2a06.GNJJJSAf(uriWithAppendedId);
                                         if (fileGNJJJSAf != null && fileGNJJJSAf.isFile()) {
                                             i++;
                                             installKfpackIfNew(fileGNJJJSAf, file);
@@ -1310,13 +1310,13 @@ public final class ViewClickListener_ec52d9 {
         int size3;
         final int iMax = 0;
         try {
-            if (AccountPolicyManager.isFeatureAllowed("plugins") && (fileUHRdfFZU = SupportCgcjahsiim_3f2a06.UHRdfFZU()) != null) {
+            if (AccountPolicyManager.isFeatureAllowed("plugins") && (fileUHRdfFZU = Support_3f2a06.UHRdfFZU()) != null) {
                 if (!fileUHRdfFZU.exists()) {
                     fileUHRdfFZU.mkdirs();
                 }
-                synchronized (SupportCgcjahsiim_3f2a06.VjuiSz15) {
+                synchronized (Support_3f2a06.VjuiSz15) {
                     try {
-                        size2 = SupportCgcjahsiim_3f2a06.gF9zmS4 != null ? SupportCgcjahsiim_3f2a06.gF9zmS4.size() : 0;
+                        size2 = Support_3f2a06.gF9zmS4 != null ? Support_3f2a06.gF9zmS4.size() : 0;
                     } catch (Throwable th) {
                         th = th;
                         while (true) {
@@ -1355,10 +1355,10 @@ public final class ViewClickListener_ec52d9 {
                         while (it.hasNext()) {
                             installKfpackIfNew((File) it.next(), fileUHRdfFZU);
                         }
-                        SupportCgcjahsiim_3f2a06.sJLpDVHI();
-                        synchronized (SupportCgcjahsiim_3f2a06.VjuiSz15) {
-                            if (SupportCgcjahsiim_3f2a06.gF9zmS4 != null) {
-                                size3 = SupportCgcjahsiim_3f2a06.gF9zmS4.size();
+                        Support_3f2a06.sJLpDVHI();
+                        synchronized (Support_3f2a06.VjuiSz15) {
+                            if (Support_3f2a06.gF9zmS4 != null) {
+                                size3 = Support_3f2a06.gF9zmS4.size();
                             } else {
                                 size3 = 0;
                             }
@@ -1381,10 +1381,10 @@ public final class ViewClickListener_ec52d9 {
                     while (it.hasNext()) {
                         installKfpackIfNew((File) it.next(), fileUHRdfFZU);
                     }
-                    SupportCgcjahsiim_3f2a06.sJLpDVHI();
-                    synchronized (SupportCgcjahsiim_3f2a06.VjuiSz15) {
-                        if (SupportCgcjahsiim_3f2a06.gF9zmS4 != null) {
-                            size3 = SupportCgcjahsiim_3f2a06.gF9zmS4.size();
+                    Support_3f2a06.sJLpDVHI();
+                    synchronized (Support_3f2a06.VjuiSz15) {
+                        if (Support_3f2a06.gF9zmS4 != null) {
+                            size3 = Support_3f2a06.gF9zmS4.size();
                         } else {
                             size3 = 0;
                         }
@@ -1473,7 +1473,7 @@ public final class ViewClickListener_ec52d9 {
         }
         String str3 = zGKq38MfC ? "Batal" : "Cancel";
         String str4 = zGKq38MfC ? "Hapus" : "Remove";
-        final Dialog dialog = new Dialog(activity, Suki_e1e1d3.style.Theme.Translucent.NoTitleBar);
+        final Dialog dialog = new Dialog(activity, R.style.Theme.Translucent.NoTitleBar);
         Window window = dialog.getWindow();
         if (window != null) {
             window.setLayout(-1, -1);
@@ -1622,7 +1622,7 @@ public final class ViewClickListener_ec52d9 {
         }
         String str4 = zGKq38MfC ? "Batal" : "Cancel";
         String str5 = zGKq38MfC ? "Hapus" : "Remove";
-        final Dialog dialog = new Dialog(activity, Suki_e1e1d3.style.Theme.Translucent.NoTitleBar);
+        final Dialog dialog = new Dialog(activity, R.style.Theme.Translucent.NoTitleBar);
         Window window = dialog.getWindow();
         if (window != null) {
             window.setLayout(-1, -1);
@@ -1739,7 +1739,7 @@ public final class ViewClickListener_ec52d9 {
         } catch (Throwable th) {
             String str = "Cannot open file picker: " + th.getMessage();
             setStatusBanner(str, true);
-            SupportCgcjahsiim_3f2a06.be1UVu8(str);
+            Support_3f2a06.be1UVu8(str);
         }
     }
 

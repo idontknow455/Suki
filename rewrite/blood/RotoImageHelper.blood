@@ -1,6 +1,7 @@
-// Port target: com.tsuki.mai.RotoImageHelper
-// Source: src\com\tsuki\mai\roto\RotoImageHelper.java
-// Imports (7):
+// Port target: com.tsuki.mai.roto.RotoImageHelper
+// Java source: src\com\tsuki\mai\roto\RotoImageHelper.java
+// Imports: 7 total, 4 android/platform
+// Key imports:
 //   android.graphics.Bitmap
 //   android.graphics.BitmapFactory
 //   android.graphics.Matrix
@@ -8,12 +9,17 @@
 //   java.util.Locale
 //   org.mozilla.javascript.Context
 //   support.Support_3d0196
-// Public methods (3):
-//   decodeImageToFrame
-//   getLongZero
-//   isImageFile
+// Fields:
+//   ZERO_LONG
+// Public methods:
+//   decodeImageToFrame(String str)
+//   getLongZero()
+//   isImageFile(String str)
 
 namespace app.roto_image_helper
 
-// TODO: implement port of RotoImageHelper
-pub fn placeholder() -> u64 { 0 }
+// TODO: port RotoImageHelper from Java to Blood.
+pub fn roto_image_helper_entry() -> u64 { 0 }
+pub fn m_decodeimagetoframe() -> u64 { 0 } // TODO: port decodeImageToFrame
+pub fn m_getlongzero() -> u64 { 0 } // TODO: port getLongZero
+pub fn m_isimagefile() -> u64 { 0 } // TODO: port isImageFile

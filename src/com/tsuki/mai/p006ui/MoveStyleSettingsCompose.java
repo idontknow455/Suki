@@ -8,13 +8,13 @@ import android.view.View;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 import androidx.compose.p003ui.platform.AndroidCompositionLocals_androidKt;
-import support.SupportUhkhm3qdn_117c78;
-import support.SupportAawjf6fh_461551;
+import support.Support_117c78;
+import support.Support_461551;
 import support.Support_67dc41;
-import support.SupportEtxmi_0ad8ed;
-import support.SupportInvoke_fa2edf;
-import support.SupportCgcjahsiim_3c7454;
-import support.SupportEzdzcv6_cbba2d;
+import support.Support_0ad8ed;
+import support.Support_fa2edf;
+import support.Support_3c7454;
+import support.Support_cbba2d;
 import p000.jEnp78SJ3y;
 import support.ViewClickListener_2b635c;
 
@@ -89,27 +89,27 @@ public final class MoveStyleSettingsCompose {
         linearLayout.addView(linearLayout2);
     }
 
-    public static final void renderSection(int i, SupportUhkhm3qdn_117c78 a9wpCYS) {
+    public static final void renderSection(int i, Support_117c78 a9wpCYS) {
         a9wpCYS.tGbU5au(1517470529);
         if (a9wpCYS.EdgpIq(i & 1, i != 0)) {
             Object objQVd7WzeM = a9wpCYS.QVd7WzeM(AndroidCompositionLocals_androidKt.whjgU);
-            SupportCgcjahsiim_3c7454.gF9zmS4(objQVd7WzeM, "null cannot be cast to non-null type android.content.Context");
+            Support_3c7454.gF9zmS4(objQVd7WzeM, "null cannot be cast to non-null type android.content.Context");
             Context context = (Context) objQVd7WzeM;
             Object objNypfFTf = a9wpCYS.NypfFTf();
             if (objNypfFTf == Support_67dc41.f6rOkeW) {
-                objNypfFTf = new SupportEtxmi_0ad8ed(new jEnp78SJ3y(context), true, 1121458597);
+                objNypfFTf = new Support_0ad8ed(new jEnp78SJ3y(context), true, 1121458597);
                 a9wpCYS.IlzY9q(objNypfFTf);
-            } else if (objNypfFTf instanceof SupportEtxmi_0ad8ed) {
-                ((SupportEtxmi_0ad8ed) objNypfFTf).QVd7WzeM = new jEnp78SJ3y(context);
+            } else if (objNypfFTf instanceof Support_0ad8ed) {
+                ((Support_0ad8ed) objNypfFTf).QVd7WzeM = new jEnp78SJ3y(context);
             }
-            SupportCgcjahsiim_3c7454.gF9zmS4(objNypfFTf, "null cannot be cast to non-null type defpackage.SupportEtxmi_0ad8ed");
-            SupportAawjf6fh_461551.QVd7WzeM("Move Style", (SupportEtxmi_0ad8ed) objNypfFTf, a9wpCYS, 48);
+            Support_3c7454.gF9zmS4(objNypfFTf, "null cannot be cast to non-null type defpackage.Support_0ad8ed");
+            Support_461551.QVd7WzeM("Move Style", (Support_0ad8ed) objNypfFTf, a9wpCYS, 48);
         } else {
             a9wpCYS.VIhQS3();
         }
-        SupportEzdzcv6_cbba2d d1j8kzvblVarV1apS = a9wpCYS.v1apS();
+        Support_cbba2d d1j8kzvblVarV1apS = a9wpCYS.v1apS();
         if (d1j8kzvblVarV1apS != null) {
-            d1j8kzvblVarV1apS.ul9uLJUM = new SupportInvoke_fa2edf(i);
+            d1j8kzvblVarV1apS.ul9uLJUM = new Support_fa2edf(i);
         }
     }
 }

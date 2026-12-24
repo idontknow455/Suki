@@ -1,6 +1,7 @@
-// Port target: com.tsuki.mai.TransformMovePanelCompose
-// Source: src\com\tsuki\mai\p006ui\TransformMovePanelCompose.java
-// Imports (19):
+// Port target: com.tsuki.mai.p006ui.TransformMovePanelCompose
+// Java source: src\com\tsuki\mai\p006ui\TransformMovePanelCompose.java
+// Imports: 19 total, 8 android/platform
+// Key imports:
 //   android.app.Activity
 //   android.content.res.Configuration
 //   android.content.res.Resources
@@ -8,24 +9,29 @@
 //   android.graphics.Paint
 //   android.graphics.Path
 //   androidx.compose.foundation.layout.Suki_32756f
-//   androidx.compose.p003ui.viewinterop.SupportEzdzcv6_eee0ac
+//   androidx.compose.p003ui.viewinterop.Support_eee0ac
 //   java.util.Set
-//   support.SupportUhkhm3qdn_117c78
-//   support.SupportF6rokew_26d7e9
+//   support.Support_117c78
+//   support.Support_26d7e9
 //   support.Support_340a26
-//   support.SupportInvoke_aa285c
-//   support.SupportInvoke_ae0f75
+//   support.Support_aa285c
+//   support.Support_ae0f75
 //   support.Support_7dc2da
-//   support.SupportInvoke_35c6e7
+//   support.Support_35c6e7
 //   support.Support_c5689e
 //   support.ViewClickListener_7c92b1
-//   support.SupportInvoke_8062db
-// Public methods (3):
-//   VjuiSz15
-//   render
-//   renderAnchor
+//   support.Support_8062db
+// Fields:
+//   (none detected)
+// Public methods:
+//   VjuiSz15(Canvas canvas, Path path, Paint paint, Paint paint2, float f, float f2, float f3, boolean z, int i, float f4)
+//   render(boolean z, boolean z2, boolean z3, Object obj, Support_c5689e dlg4i, int i, Support_c5689e dlg4i2, int i2, Support_c5689e dlg4i3, int i3, Support_c5689e dlg4i4, int i4, Support_c5689e dlg4i5, int i5, Support_c5689e dlg4i6, Support_7dc2da oeH2scV0n, int i6, Support_c5689e dlg4i7, int i7, Support_c5689e dlg4i8, int i8, Support_c5689e dlg4i9, float f, Support_c5689e dlg4i10, Set set, Set set2, Support_117c78 a9wpCYS)
+//   renderAnchor(float f, Support_c5689e dlg4i, float f2, Support_c5689e dlg4i2, Support_340a26 hZG6iE9, int i, int i2, int i3, Set set, Set set2, Support_c5689e dlg4i3, Support_117c78 a9wpCYS)
 
 namespace app.transform_move_panel_compose
 
-// TODO: implement port of TransformMovePanelCompose
-pub fn placeholder() -> u64 { 0 }
+// TODO: port TransformMovePanelCompose from Java to Blood.
+pub fn transform_move_panel_compose_entry() -> u64 { 0 }
+pub fn m_vjuisz15() -> u64 { 0 } // TODO: port VjuiSz15
+pub fn m_render() -> u64 { 0 } // TODO: port render
+pub fn m_renderanchor() -> u64 { 0 } // TODO: port renderAnchor

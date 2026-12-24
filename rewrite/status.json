@@ -1,0 +1,572 @@
+[
+  {
+    "class": "AccountPolicy",
+    "package": "com.tsuki.mai.auth",
+    "source": "src\\com\\tsuki\\mai\\auth\\AccountPolicy.java",
+    "blood_stub": "rewrite/blood/AccountPolicy.blood",
+    "imports": 6,
+    "android_imports": 0,
+    "methods": 8,
+    "ported": false
+  },
+  {
+    "class": "AccountPolicyManager",
+    "package": "com.tsuki.mai.auth",
+    "source": "src\\com\\tsuki\\mai\\auth\\AccountPolicyManager.java",
+    "blood_stub": "rewrite/blood/AccountPolicyManager.blood",
+    "imports": 20,
+    "android_imports": 6,
+    "methods": 38,
+    "ported": false
+  },
+  {
+    "class": "AuthConfig",
+    "package": "com.tsuki.mai.auth",
+    "source": "src\\com\\tsuki\\mai\\auth\\AuthConfig.java",
+    "blood_stub": "rewrite/blood/AuthConfig.blood",
+    "imports": 1,
+    "android_imports": 1,
+    "methods": 2,
+    "ported": false
+  },
+  {
+    "class": "FirebaseAuthRestClient",
+    "package": "com.tsuki.mai.auth",
+    "source": "src\\com\\tsuki\\mai\\auth\\FirebaseAuthRestClient.java",
+    "blood_stub": "rewrite/blood/FirebaseAuthRestClient.blood",
+    "imports": 11,
+    "android_imports": 2,
+    "methods": 5,
+    "ported": false
+  },
+  {
+    "class": "ProfileSheetAction",
+    "package": "com.tsuki.mai.auth",
+    "source": "src\\com\\tsuki\\mai\\auth\\ProfileSheetAction.java",
+    "blood_stub": "rewrite/blood/ProfileSheetAction.blood",
+    "imports": 3,
+    "android_imports": 1,
+    "methods": 1,
+    "ported": false
+  },
+  {
+    "class": "SecureAuthStore",
+    "package": "com.tsuki.mai.auth",
+    "source": "src\\com\\tsuki\\mai\\auth\\SecureAuthStore.java",
+    "blood_stub": "rewrite/blood/SecureAuthStore.blood",
+    "imports": 15,
+    "android_imports": 4,
+    "methods": 18,
+    "ported": false
+  },
+  {
+    "class": "TelegramGateOverlay",
+    "package": "com.tsuki.mai.auth",
+    "source": "src\\com\\tsuki\\mai\\auth\\TelegramGateOverlay.java",
+    "blood_stub": "rewrite/blood/TelegramGateOverlay.blood",
+    "imports": 26,
+    "android_imports": 23,
+    "methods": 38,
+    "ported": false
+  },
+  {
+    "class": "TsukiPresetEffectsHelper",
+    "package": "com.tsuki.mai.clipboard",
+    "source": "src\\com\\tsuki\\mai\\clipboard\\TsukiPresetEffectsHelper.java",
+    "blood_stub": "rewrite/blood/TsukiPresetEffectsHelper.blood",
+    "imports": 136,
+    "android_imports": 24,
+    "methods": 75,
+    "ported": false
+  },
+  {
+    "class": "ProjectCompatMigrator",
+    "package": "com.tsuki.mai.compat",
+    "source": "src\\com\\tsuki\\mai\\compat\\ProjectCompatMigrator.java",
+    "blood_stub": "rewrite/blood/ProjectCompatMigrator.blood",
+    "imports": 12,
+    "android_imports": 0,
+    "methods": 5,
+    "ported": false
+  },
+  {
+    "class": "NativeIdentity",
+    "package": "com.tsuki.mai.core.nativeverify",
+    "source": "src\\com\\tsuki\\mai\\core\\nativeverify\\NativeIdentity.java",
+    "blood_stub": "rewrite/blood/NativeIdentity.blood",
+    "imports": 2,
+    "android_imports": 1,
+    "methods": 3,
+    "ported": false
+  },
+  {
+    "class": "SuiteOnClick",
+    "package": "com.tsuki.mai.effects.loader",
+    "source": "src\\com\\tsuki\\mai\\effects\\loader\\SuiteOnClick.java",
+    "blood_stub": "rewrite/blood/SuiteOnClick.blood",
+    "imports": 4,
+    "android_imports": 0,
+    "methods": 2,
+    "ported": false
+  },
+  {
+    "class": "SuiteRegistrar",
+    "package": "com.tsuki.mai.effects.loader",
+    "source": "src\\com\\tsuki\\mai\\effects\\loader\\SuiteRegistrar.java",
+    "blood_stub": "rewrite/blood/SuiteRegistrar.blood",
+    "imports": 15,
+    "android_imports": 0,
+    "methods": 4,
+    "ported": false
+  },
+  {
+    "class": "ExportCacheManager",
+    "package": "com.tsuki.mai.export",
+    "source": "src\\com\\tsuki\\mai\\export\\ExportCacheManager.java",
+    "blood_stub": "rewrite/blood/ExportCacheManager.blood",
+    "imports": 33,
+    "android_imports": 1,
+    "methods": 22,
+    "ported": false
+  },
+  {
+    "class": "ExportCodecCompatHelper",
+    "package": "com.tsuki.mai.export",
+    "source": "src\\com\\tsuki\\mai\\export\\ExportCodecCompatHelper.java",
+    "blood_stub": "rewrite/blood/ExportCodecCompatHelper.blood",
+    "imports": 47,
+    "android_imports": 16,
+    "methods": 22,
+    "ported": false
+  },
+  {
+    "class": "PreExportAudioHelper",
+    "package": "com.tsuki.mai.export",
+    "source": "src\\com\\tsuki\\mai\\export\\PreExportAudioHelper.java",
+    "blood_stub": "rewrite/blood/PreExportAudioHelper.blood",
+    "imports": 32,
+    "android_imports": 4,
+    "methods": 9,
+    "ported": false
+  },
+  {
+    "class": "KeyframeDragHelper",
+    "package": "com.tsuki.mai",
+    "source": "src\\com\\tsuki\\mai\\KeyframeDragHelper.java",
+    "blood_stub": "rewrite/blood/KeyframeDragHelper.blood",
+    "imports": 5,
+    "android_imports": 3,
+    "methods": 5,
+    "ported": false
+  },
+  {
+    "class": "MainActivity",
+    "package": "com.tsuki.mai",
+    "source": "src\\com\\tsuki\\mai\\MainActivity.java",
+    "blood_stub": "rewrite/blood/MainActivity.blood",
+    "imports": 81,
+    "android_imports": 11,
+    "methods": 6,
+    "ported": false
+  },
+  {
+    "class": "CreditsBridge",
+    "package": "com.tsuki.mai.p006ui",
+    "source": "src\\com\\tsuki\\mai\\p006ui\\CreditsBridge.java",
+    "blood_stub": "rewrite/blood/CreditsBridge.blood",
+    "imports": 11,
+    "android_imports": 8,
+    "methods": 13,
+    "ported": false
+  },
+  {
+    "class": "LandscapeIdlePanel",
+    "package": "com.tsuki.mai.p006ui",
+    "source": "src\\com\\tsuki\\mai\\p006ui\\LandscapeIdlePanel.java",
+    "blood_stub": "rewrite/blood/LandscapeIdlePanel.blood",
+    "imports": 51,
+    "android_imports": 7,
+    "methods": 27,
+    "ported": false
+  },
+  {
+    "class": "MoveStyleManager",
+    "package": "com.tsuki.mai.p006ui",
+    "source": "src\\com\\tsuki\\mai\\p006ui\\MoveStyleManager.java",
+    "blood_stub": "rewrite/blood/MoveStyleManager.blood",
+    "imports": 5,
+    "android_imports": 2,
+    "methods": 6,
+    "ported": false
+  },
+  {
+    "class": "MoveStyleSettingsCompose",
+    "package": "com.tsuki.mai.p006ui",
+    "source": "src\\com\\tsuki\\mai\\p006ui\\MoveStyleSettingsCompose.java",
+    "blood_stub": "rewrite/blood/MoveStyleSettingsCompose.blood",
+    "imports": 17,
+    "android_imports": 8,
+    "methods": 2,
+    "ported": false
+  },
+  {
+    "class": "PanelLayoutPersistence",
+    "package": "com.tsuki.mai.p006ui",
+    "source": "src\\com\\tsuki\\mai\\p006ui\\PanelLayoutPersistence.java",
+    "blood_stub": "rewrite/blood/PanelLayoutPersistence.blood",
+    "imports": 15,
+    "android_imports": 6,
+    "methods": 11,
+    "ported": false
+  },
+  {
+    "class": "PickWhipManager",
+    "package": "com.tsuki.mai.p006ui",
+    "source": "src\\com\\tsuki\\mai\\p006ui\\PickWhipManager.java",
+    "blood_stub": "rewrite/blood/PickWhipManager.blood",
+    "imports": 87,
+    "android_imports": 11,
+    "methods": 44,
+    "ported": false
+  },
+  {
+    "class": "ThemeColorManager",
+    "package": "com.tsuki.mai.p006ui",
+    "source": "src\\com\\tsuki\\mai\\p006ui\\ThemeColorManager.java",
+    "blood_stub": "rewrite/blood/ThemeColorManager.blood",
+    "imports": 42,
+    "android_imports": 7,
+    "methods": 55,
+    "ported": false
+  },
+  {
+    "class": "ThemeColorSettingsCompose",
+    "package": "com.tsuki.mai.p006ui",
+    "source": "src\\com\\tsuki\\mai\\p006ui\\ThemeColorSettingsCompose.java",
+    "blood_stub": "rewrite/blood/ThemeColorSettingsCompose.blood",
+    "imports": 10,
+    "android_imports": 2,
+    "methods": 1,
+    "ported": false
+  },
+  {
+    "class": "TransformMovePanelCompose",
+    "package": "com.tsuki.mai.p006ui",
+    "source": "src\\com\\tsuki\\mai\\p006ui\\TransformMovePanelCompose.java",
+    "blood_stub": "rewrite/blood/TransformMovePanelCompose.blood",
+    "imports": 19,
+    "android_imports": 8,
+    "methods": 3,
+    "ported": false
+  },
+  {
+    "class": "TsukiUiKit",
+    "package": "com.tsuki.mai.p006ui",
+    "source": "src\\com\\tsuki\\mai\\p006ui\\TsukiUiKit.java",
+    "blood_stub": "rewrite/blood/TsukiUiKit.blood",
+    "imports": 17,
+    "android_imports": 14,
+    "methods": 13,
+    "ported": false
+  },
+  {
+    "class": "WaveSharpnessHelper",
+    "package": "com.tsuki.mai.p006ui",
+    "source": "src\\com\\tsuki\\mai\\p006ui\\WaveSharpnessHelper.java",
+    "blood_stub": "rewrite/blood/WaveSharpnessHelper.blood",
+    "imports": 2,
+    "android_imports": 0,
+    "methods": 8,
+    "ported": false
+  },
+  {
+    "class": "FrameStepManager",
+    "package": "com.tsuki.mai.playback",
+    "source": "src\\com\\tsuki\\mai\\playback\\FrameStepManager.java",
+    "blood_stub": "rewrite/blood/FrameStepManager.blood",
+    "imports": 29,
+    "android_imports": 10,
+    "methods": 14,
+    "ported": false
+  },
+  {
+    "class": "MotionBlurLayerManager",
+    "package": "com.tsuki.mai.playback",
+    "source": "src\\com\\tsuki\\mai\\playback\\MotionBlurLayerManager.java",
+    "blood_stub": "rewrite/blood/MotionBlurLayerManager.blood",
+    "imports": 44,
+    "android_imports": 0,
+    "methods": 44,
+    "ported": false
+  },
+  {
+    "class": "PlaybackScrubHelper",
+    "package": "com.tsuki.mai.playback",
+    "source": "src\\com\\tsuki\\mai\\playback\\PlaybackScrubHelper.java",
+    "blood_stub": "rewrite/blood/PlaybackScrubHelper.blood",
+    "imports": 6,
+    "android_imports": 1,
+    "methods": 5,
+    "ported": false
+  },
+  {
+    "class": "PreRenderCacheManager",
+    "package": "com.tsuki.mai.playback",
+    "source": "src\\com\\tsuki\\mai\\playback\\PreRenderCacheManager.java",
+    "blood_stub": "rewrite/blood/PreRenderCacheManager.blood",
+    "imports": 6,
+    "android_imports": 0,
+    "methods": 3,
+    "ported": false
+  },
+  {
+    "class": "PreviewSyncController",
+    "package": "com.tsuki.mai.playback",
+    "source": "src\\com\\tsuki\\mai\\playback\\PreviewSyncController.java",
+    "blood_stub": "rewrite/blood/PreviewSyncController.blood",
+    "imports": 8,
+    "android_imports": 0,
+    "methods": 3,
+    "ported": false
+  },
+  {
+    "class": "SkipButtonClick",
+    "package": "com.tsuki.mai.playback",
+    "source": "src\\com\\tsuki\\mai\\playback\\SkipButtonClick.java",
+    "blood_stub": "rewrite/blood/SkipButtonClick.blood",
+    "imports": 2,
+    "android_imports": 0,
+    "methods": 2,
+    "ported": false
+  },
+  {
+    "class": "SkipButtonLongPress",
+    "package": "com.tsuki.mai.playback",
+    "source": "src\\com\\tsuki\\mai\\playback\\SkipButtonLongPress.java",
+    "blood_stub": "rewrite/blood/SkipButtonLongPress.blood",
+    "imports": 2,
+    "android_imports": 0,
+    "methods": 1,
+    "ported": false
+  },
+  {
+    "class": "RotoImageHelper",
+    "package": "com.tsuki.mai.roto",
+    "source": "src\\com\\tsuki\\mai\\roto\\RotoImageHelper.java",
+    "blood_stub": "rewrite/blood/RotoImageHelper.blood",
+    "imports": 7,
+    "android_imports": 4,
+    "methods": 3,
+    "ported": false
+  },
+  {
+    "class": "RotoOpacitySliderHelper",
+    "package": "com.tsuki.mai",
+    "source": "src\\com\\tsuki\\mai\\RotoOpacitySliderHelper.java",
+    "blood_stub": "rewrite/blood/RotoOpacitySliderHelper.blood",
+    "imports": 7,
+    "android_imports": 3,
+    "methods": 1,
+    "ported": false
+  },
+  {
+    "class": "AzMarqueeTextView",
+    "package": "com.tsuki.mai.scripts",
+    "source": "src\\com\\tsuki\\mai\\scripts\\AzMarqueeTextView.java",
+    "blood_stub": "rewrite/blood/AzMarqueeTextView.blood",
+    "imports": 10,
+    "android_imports": 10,
+    "methods": 11,
+    "ported": false
+  },
+  {
+    "class": "AzScriptsOverlay",
+    "package": "com.tsuki.mai.scripts",
+    "source": "src\\com\\tsuki\\mai\\scripts\\AzScriptsOverlay.java",
+    "blood_stub": "rewrite/blood/AzScriptsOverlay.blood",
+    "imports": 38,
+    "android_imports": 28,
+    "methods": 66,
+    "ported": false
+  },
+  {
+    "class": "EditorBackend",
+    "package": "com.tsuki.mai.scripts",
+    "source": "src\\com\\tsuki\\mai\\scripts\\EditorBackend.java",
+    "blood_stub": "rewrite/blood/EditorBackend.blood",
+    "imports": 4,
+    "android_imports": 2,
+    "methods": 0,
+    "ported": false
+  },
+  {
+    "class": "KfGlOverlayRenderer",
+    "package": "com.tsuki.mai.scripts",
+    "source": "src\\com\\tsuki\\mai\\scripts\\KfGlOverlayRenderer.java",
+    "blood_stub": "rewrite/blood/KfGlOverlayRenderer.blood",
+    "imports": 28,
+    "android_imports": 4,
+    "methods": 4,
+    "ported": false
+  },
+  {
+    "class": "KfScriptApi",
+    "package": "com.tsuki.mai.scripts",
+    "source": "src\\com\\tsuki\\mai\\scripts\\KfScriptApi.java",
+    "blood_stub": "rewrite/blood/KfScriptApi.blood",
+    "imports": 29,
+    "android_imports": 11,
+    "methods": 73,
+    "ported": false
+  },
+  {
+    "class": "KfScriptHost",
+    "package": "com.tsuki.mai.scripts",
+    "source": "src\\com\\tsuki\\mai\\scripts\\KfScriptHost.java",
+    "blood_stub": "rewrite/blood/KfScriptHost.blood",
+    "imports": 12,
+    "android_imports": 0,
+    "methods": 25,
+    "ported": false
+  },
+  {
+    "class": "KfScriptManager",
+    "package": "com.tsuki.mai.scripts",
+    "source": "src\\com\\tsuki\\mai\\scripts\\KfScriptManager.java",
+    "blood_stub": "rewrite/blood/KfScriptManager.blood",
+    "imports": 29,
+    "android_imports": 12,
+    "methods": 39,
+    "ported": false
+  },
+  {
+    "class": "KfScriptRunner",
+    "package": "com.tsuki.mai.scripts",
+    "source": "src\\com\\tsuki\\mai\\scripts\\KfScriptRunner.java",
+    "blood_stub": "rewrite/blood/KfScriptRunner.blood",
+    "imports": 13,
+    "android_imports": 3,
+    "methods": 23,
+    "ported": false
+  },
+  {
+    "class": "KfScriptUi",
+    "package": "com.tsuki.mai.scripts",
+    "source": "src\\com\\tsuki\\mai\\scripts\\KfScriptUi.java",
+    "blood_stub": "rewrite/blood/KfScriptUi.blood",
+    "imports": 57,
+    "android_imports": 38,
+    "methods": 184,
+    "ported": false
+  },
+  {
+    "class": "KfTimelinePanelHelper",
+    "package": "com.tsuki.mai.scripts",
+    "source": "src\\com\\tsuki\\mai\\scripts\\KfTimelinePanelHelper.java",
+    "blood_stub": "rewrite/blood/KfTimelinePanelHelper.blood",
+    "imports": 27,
+    "android_imports": 16,
+    "methods": 15,
+    "ported": false
+  },
+  {
+    "class": "KfTransformOverlayHelper",
+    "package": "com.tsuki.mai.scripts",
+    "source": "src\\com\\tsuki\\mai\\scripts\\KfTransformOverlayHelper.java",
+    "blood_stub": "rewrite/blood/KfTransformOverlayHelper.blood",
+    "imports": 19,
+    "android_imports": 9,
+    "methods": 23,
+    "ported": false
+  },
+  {
+    "class": "ScriptInfo",
+    "package": "com.tsuki.mai.scripts",
+    "source": "src\\com\\tsuki\\mai\\scripts\\ScriptInfo.java",
+    "blood_stub": "rewrite/blood/ScriptInfo.blood",
+    "imports": 0,
+    "android_imports": 0,
+    "methods": 0,
+    "ported": false
+  },
+  {
+    "class": "NativeGuardBridge",
+    "package": "com.tsuki.mai.security",
+    "source": "src\\com\\tsuki\\mai\\security\\NativeGuardBridge.java",
+    "blood_stub": "rewrite/blood/NativeGuardBridge.blood",
+    "imports": 0,
+    "android_imports": 0,
+    "methods": 2,
+    "ported": false
+  },
+  {
+    "class": "LayerStyleComposeBridge",
+    "package": "com.tsuki.mai.style",
+    "source": "src\\com\\tsuki\\mai\\style\\LayerStyleComposeBridge.java",
+    "blood_stub": "rewrite/blood/LayerStyleComposeBridge.blood",
+    "imports": 8,
+    "android_imports": 2,
+    "methods": 2,
+    "ported": false
+  },
+  {
+    "class": "LayerStyleManager",
+    "package": "com.tsuki.mai.style",
+    "source": "src\\com\\tsuki\\mai\\style\\LayerStyleManager.java",
+    "blood_stub": "rewrite/blood/LayerStyleManager.blood",
+    "imports": 36,
+    "android_imports": 0,
+    "methods": 39,
+    "ported": false
+  },
+  {
+    "class": "LuminarCutFix",
+    "package": "com.tsuki.mai.tools",
+    "source": "src\\com\\tsuki\\mai\\tools\\LuminarCutFix.java",
+    "blood_stub": "rewrite/blood/LuminarCutFix.blood",
+    "imports": 17,
+    "android_imports": 10,
+    "methods": 6,
+    "ported": false
+  },
+  {
+    "class": "LuminarEngine",
+    "package": "com.tsuki.mai.tools",
+    "source": "src\\com\\tsuki\\mai\\tools\\LuminarEngine.java",
+    "blood_stub": "rewrite/blood/LuminarEngine.blood",
+    "imports": 5,
+    "android_imports": 2,
+    "methods": 4,
+    "ported": false
+  },
+  {
+    "class": "LuminarPanel",
+    "package": "com.tsuki.mai.tools",
+    "source": "src\\com\\tsuki\\mai\\tools\\LuminarPanel.java",
+    "blood_stub": "rewrite/blood/LuminarPanel.blood",
+    "imports": 17,
+    "android_imports": 14,
+    "methods": 14,
+    "ported": false
+  },
+  {
+    "class": "LuminarTools",
+    "package": "com.tsuki.mai.tools",
+    "source": "src\\com\\tsuki\\mai\\tools\\LuminarTools.java",
+    "blood_stub": "rewrite/blood/LuminarTools.blood",
+    "imports": 37,
+    "android_imports": 25,
+    "methods": 36,
+    "ported": false
+  },
+  {
+    "class": "ToolIcons",
+    "package": "com.tsuki.mai.tools",
+    "source": "src\\com\\tsuki\\mai\\tools\\ToolIcons.java",
+    "blood_stub": "rewrite/blood/ToolIcons.blood",
+    "imports": 9,
+    "android_imports": 9,
+    "methods": 3,
+    "ported": false
+  }
+]

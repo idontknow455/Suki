@@ -15,50 +15,50 @@ import java.util.concurrent.atomic.AtomicInteger;
 import org.json.JSONArray;
 import org.json.JSONObject;
 import support.Support_dd467b;
-import support.SupportG6qht2s_f472d8;
-import support.SupportAawjf6fh_fb1e82;
-import support.SupportAawjf6fh_b1c1dc;
-import support.SupportAawjf6fh_19f52c;
+import support.Support_f472d8;
+import support.Support_fb1e82;
+import support.Support_b1c1dc;
+import support.Support_19f52c;
 import support.Support_7dc2da;
 import support.Support_472272;
-import support.SupportCgcjahsiim_3c7454;
-import support.SupportUgssdblux_75f6ef;
+import support.Support_3c7454;
+import support.Support_75f6ef;
 import support.Support_e0b7b9;
-import support.SupportF6rokew_af3f92;
-import support.SupportEtxmi_6b479a;
-import support.SupportF6rokew_fff4ac;
-import support.SupportF6rokew_965d9a;
-import support.SupportA05t2pmh_c9af92;
+import support.Support_af3f92;
+import support.Support_6b479a;
+import support.Support_fff4ac;
+import support.Support_965d9a;
+import support.Support_c9af92;
 import support.ViewImpl_80df23;
-import support.SupportCgcjahsiim_623f71;
-import support.SupportF6rokew_eb63ca;
-import support.SupportWhjgu_4e0584;
-import support.SupportCompare_3d9d00;
-import support.SupportF6rokew_2b18f4;
+import support.Support_623f71;
+import support.Support_eb63ca;
+import support.Support_4e0584;
+import support.Support_3d9d00;
+import support.Support_2b18f4;
 import support.Support_2decd9;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class LayerStyleManager {
-    public static SupportUgssdblux_75f6ef CGCJaHsiIM;
+    public static Support_75f6ef CGCJaHsiIM;
     public static volatile String GKq38MfC;
     public static volatile long UHRdfFZU;
-    public static final SupportCompare_3d9d00 c3kDDFvK3;
+    public static final Support_3d9d00 c3kDDFvK3;
     public static volatile String gF9zmS4;
     public static final ConcurrentHashMap VjuiSz15 = new ConcurrentHashMap();
     public static final AtomicInteger GNJJJSAf = new AtomicInteger(1);
 
     static {
         HashMap map = new HashMap(8);
-        map.put("shadow_color", new SupportAawjf6fh_fb1e82("shadow_color", "Warna Bayangan"));
-        map.put("shadow_size", new SupportAawjf6fh_fb1e82("shadow_size", "Ukuran Bayangan"));
-        map.put("shadow_alpha", new SupportAawjf6fh_fb1e82("shadow_alpha", "Alpha Bayangan"));
-        map.put("shadow_pos_x", new SupportAawjf6fh_fb1e82("shadow_pos_x", "Posisi X Bayangan"));
-        map.put("shadow_pos_y", new SupportAawjf6fh_fb1e82("shadow_pos_y", "Posisi Y Bayangan"));
-        map.put("shadow_pos", new SupportAawjf6fh_fb1e82("shadow_pos", "Posisi Bayangan"));
-        map.put("border_color", new SupportAawjf6fh_fb1e82("border_color", "Warna Border"));
-        map.put("border_size", new SupportAawjf6fh_fb1e82("border_size", "Ukuran Border"));
+        map.put("shadow_color", new Support_fb1e82("shadow_color", "Warna Bayangan"));
+        map.put("shadow_size", new Support_fb1e82("shadow_size", "Ukuran Bayangan"));
+        map.put("shadow_alpha", new Support_fb1e82("shadow_alpha", "Alpha Bayangan"));
+        map.put("shadow_pos_x", new Support_fb1e82("shadow_pos_x", "Posisi X Bayangan"));
+        map.put("shadow_pos_y", new Support_fb1e82("shadow_pos_y", "Posisi Y Bayangan"));
+        map.put("shadow_pos", new Support_fb1e82("shadow_pos", "Posisi Bayangan"));
+        map.put("border_color", new Support_fb1e82("border_color", "Warna Border"));
+        map.put("border_size", new Support_fb1e82("border_size", "Ukuran Border"));
         Collections.unmodifiableMap(map);
-        c3kDDFvK3 = new SupportCompare_3d9d00();
+        c3kDDFvK3 = new Support_3d9d00();
     }
 
     public static final Support_472272 CGCJaHsiIM(String str, long j, boolean z) {
@@ -106,7 +106,7 @@ public final class LayerStyleManager {
             return;
         }
         try {
-            SupportAawjf6fh_19f52c nvu1i76tCGCJaHsiIM = FrameStepManager.CGCJaHsiIM();
+            Support_19f52c nvu1i76tCGCJaHsiIM = FrameStepManager.CGCJaHsiIM();
             if (nvu1i76tCGCJaHsiIM == null || nvu1i76tCGCJaHsiIM.ul9uLJUM == null || nvu1i76tCGCJaHsiIM.pCMOplmOO() || (zzmjorsiHwGIq43 = hwGIq43(wMfnL4Ss(str))) == null || zzmjorsiHwGIq43.PQeTSVc.isEmpty()) {
                 return;
             }
@@ -191,7 +191,7 @@ public final class LayerStyleManager {
             GKq38MfC = null;
             int i = GNJJJSAf.get();
             try {
-                SupportUgssdblux_75f6ef v5wTnZ = CGCJaHsiIM;
+                Support_75f6ef v5wTnZ = CGCJaHsiIM;
                 if (v5wTnZ != null) {
                     v5wTnZ.setValue(Integer.valueOf(i));
                 }
@@ -236,9 +236,9 @@ public final class LayerStyleManager {
     public static final void KFWzVXZUa() {
         try {
             if (CGCJaHsiIM == null) {
-                CGCJaHsiIM = SupportA05t2pmh_c9af92.Nz1TwXGk(Integer.valueOf(GNJJJSAf.get()));
+                CGCJaHsiIM = Support_c9af92.Nz1TwXGk(Integer.valueOf(GNJJJSAf.get()));
             }
-            SupportUgssdblux_75f6ef v5wTnZ = CGCJaHsiIM;
+            Support_75f6ef v5wTnZ = CGCJaHsiIM;
             if (v5wTnZ != null) {
                 v5wTnZ.getValue();
             }
@@ -338,14 +338,14 @@ public final class LayerStyleManager {
     }
 
     /* JADX WARN: Code duplicated, block: B:23:0x0067  */
-    public static final Support_472272 UHRdfFZU(SupportWhjgu_4e0584 wrzndvw, long j) {
+    public static final Support_472272 UHRdfFZU(Support_4e0584 wrzndvw, long j) {
         String str;
         Support_2decd9 zzmjorsiHwGIq43;
         boolean z;
         if (!VjuiSz15.isEmpty() && wrzndvw != null && (str = wrzndvw.f6rOkeW) != null && (zzmjorsiHwGIq43 = hwGIq43(str)) != null) {
             Support_dd467b bR5hKZl9 = wrzndvw.ul9uLJUM;
-            boolean z2 = bR5hKZl9 instanceof SupportF6rokew_965d9a;
-            boolean z3 = bR5hKZl9 instanceof SupportF6rokew_2b18f4;
+            boolean z2 = bR5hKZl9 instanceof Support_965d9a;
+            boolean z3 = bR5hKZl9 instanceof Support_2b18f4;
             if (z2 || z3) {
                 synchronized (zzmjorsiHwGIq43) {
                     try {
@@ -398,9 +398,9 @@ public final class LayerStyleManager {
         return ("shadow_pos_x".equals(str) || "shadow_pos_y".equals(str)) ? Math.max(-100.0f, Math.min(100.0f, f)) : Math.max(0.0f, Math.min(100.0f, f));
     }
 
-    public static final List appendLayerStyleEffects(SupportWhjgu_4e0584 wrzndvw, List list, long j) {
+    public static final List appendLayerStyleEffects(Support_4e0584 wrzndvw, List list, long j) {
         Support_472272 qigpcTxWUHRdfFZU;
-        if (VjuiSz15.isEmpty() || !SupportCgcjahsiim_623f71.VjuiSz15() || (qigpcTxWUHRdfFZU = UHRdfFZU(wrzndvw, j)) == null) {
+        if (VjuiSz15.isEmpty() || !Support_623f71.VjuiSz15() || (qigpcTxWUHRdfFZU = UHRdfFZU(wrzndvw, j)) == null) {
             return list;
         }
         ArrayList arrayList = new ArrayList((list != null ? list.size() : 0) + 2);
@@ -418,7 +418,7 @@ public final class LayerStyleManager {
             map.put("position", Float.valueOf(qigpcTxWUHRdfFZU.sJLpDVHI));
             map.put("softness", Float.valueOf(0.002f));
             map.put("opacity", Float.valueOf(1.0f));
-            arrayList.add(new SupportF6rokew_af3f92("border", null, map, Collections.EMPTY_MAP));
+            arrayList.add(new Support_af3f92("border", null, map, Collections.EMPTY_MAP));
         }
         if (!qigpcTxWUHRdfFZU.VjuiSz15) {
             return arrayList;
@@ -444,7 +444,7 @@ public final class LayerStyleManager {
         map2.put("direction", Float.valueOf(degrees));
         map2.put("distance", Float.valueOf(fHypot));
         map2.put("softness", Float.valueOf(fMax3));
-        arrayList.add(new SupportF6rokew_af3f92("drop_shadow", null, map2, Collections.EMPTY_MAP));
+        arrayList.add(new Support_af3f92("drop_shadow", null, map2, Collections.EMPTY_MAP));
         return arrayList;
     }
 
@@ -567,7 +567,7 @@ public final class LayerStyleManager {
                     int i5 = (i3 >> 16) & 255;
                     int i6 = (i3 >> 8) & 255;
                     int i7 = i3 & 255;
-                    return Math.max(0, Math.min(255, SupportCgcjahsiim_3c7454.DPcYq08IPM((((i4 & 255) - i7) * f) + i7))) | (Math.max(0, Math.min(255, SupportCgcjahsiim_3c7454.DPcYq08IPM(((((i4 >> 16) & 255) - i5) * f) + i5))) << 16) | (-16777216) | (Math.max(0, Math.min(255, SupportCgcjahsiim_3c7454.DPcYq08IPM(((((i4 >> 8) & 255) - i6) * f) + i6))) << 8);
+                    return Math.max(0, Math.min(255, Support_3c7454.DPcYq08IPM((((i4 & 255) - i7) * f) + i7))) | (Math.max(0, Math.min(255, Support_3c7454.DPcYq08IPM(((((i4 >> 16) & 255) - i5) * f) + i5))) << 16) | (-16777216) | (Math.max(0, Math.min(255, Support_3c7454.DPcYq08IPM(((((i4 >> 8) & 255) - i6) * f) + i6))) << 8);
                 }
             }
         }
@@ -580,7 +580,7 @@ public final class LayerStyleManager {
         return -1;
     }
 
-    public static final float getEffectOverscanX(SupportF6rokew_af3f92 xke4AdRM, float f, float f2) {
+    public static final float getEffectOverscanX(Support_af3f92 xke4AdRM, float f, float f2) {
         if (xke4AdRM == null || f <= 0.0f || f2 <= 0.0f) {
             return 0.0f;
         }
@@ -591,7 +591,7 @@ public final class LayerStyleManager {
         return (f2 / f) * getEffectOverscanY(xke4AdRM, f, f2);
     }
 
-    public static final float getEffectOverscanY(SupportF6rokew_af3f92 xke4AdRM, float f, float f2) {
+    public static final float getEffectOverscanY(Support_af3f92 xke4AdRM, float f, float f2) {
         String str;
         int length;
         if (xke4AdRM != null && f > 0.0f && f2 > 0.0f && ((length = (str = xke4AdRM.f6rOkeW).length()) == 6 || length == 11)) {
@@ -615,7 +615,7 @@ public final class LayerStyleManager {
         return GNJJJSAf.get();
     }
 
-    public static final int getLayerStyleHash(SupportWhjgu_4e0584 wrzndvw, long j) {
+    public static final int getLayerStyleHash(Support_4e0584 wrzndvw, long j) {
         Support_472272 qigpcTxWUHRdfFZU;
         if (VjuiSz15.isEmpty() || (qigpcTxWUHRdfFZU = UHRdfFZU(wrzndvw, j)) == null) {
             return 0;
@@ -634,22 +634,22 @@ public final class LayerStyleManager {
     public static void iAaOLnv() {
         int iIncrementAndGet = GNJJJSAf.incrementAndGet();
         try {
-            SupportUgssdblux_75f6ef v5wTnZ = CGCJaHsiIM;
+            Support_75f6ef v5wTnZ = CGCJaHsiIM;
             if (v5wTnZ != null) {
                 v5wTnZ.setValue(Integer.valueOf(iIncrementAndGet));
             }
         } catch (Throwable unused) {
         }
         PreRenderCacheManager.GNJJJSAf();
-        oNyrbkj3mb(SupportF6rokew_fff4ac.f6rOkeW);
+        oNyrbkj3mb(Support_fff4ac.f6rOkeW);
         ViewImpl_80df23 qcmlacwnVjuiSz15 = PreRenderCacheManager.VjuiSz15();
-        if (qcmlacwnVjuiSz15 == null || qcmlacwnVjuiSz15 == SupportF6rokew_fff4ac.f6rOkeW) {
+        if (qcmlacwnVjuiSz15 == null || qcmlacwnVjuiSz15 == Support_fff4ac.f6rOkeW) {
             return;
         }
         oNyrbkj3mb(qcmlacwnVjuiSz15);
     }
 
-    public static final void loadLayerStylesFromProjectJson(SupportAawjf6fh_b1c1dc gs0LuPN) {
+    public static final void loadLayerStylesFromProjectJson(Support_b1c1dc gs0LuPN) {
         LinkedHashMap linkedHashMap;
         int i;
         int i2;
@@ -759,10 +759,10 @@ public final class LayerStyleManager {
             return;
         }
         try {
-            SupportEtxmi_6b479a yh9SB1 = qcmlacwn.wZgCypW;
+            Support_6b479a yh9SB1 = qcmlacwn.wZgCypW;
             if (yh9SB1 != null) {
                 yh9SB1.K9OlLG++;
-                SupportF6rokew_eb63ca tw5ksc8x = yh9SB1.ezDzCv6;
+                Support_eb63ca tw5ksc8x = yh9SB1.ezDzCv6;
                 if (tw5ksc8x != null) {
                     tw5ksc8x.ul9uLJUM();
                 }
@@ -797,12 +797,12 @@ public final class LayerStyleManager {
             try {
                 RgszFzzQd(zzmjorsiPQeTSVc, str2, fVjuiSz15);
                 if (z) {
-                    if (SupportG6qht2s_f472d8.Zzys6L4(str2, "shadow_")) {
+                    if (Support_f472d8.Zzys6L4(str2, "shadow_")) {
                         zzmjorsiPQeTSVc.VjuiSz15 = true;
                         if (!"shadow_alpha".equals(str2) && zzmjorsiPQeTSVc.gF9zmS4 <= 0.01f) {
                             zzmjorsiPQeTSVc.gF9zmS4 = 75.0f;
                         }
-                    } else if (SupportG6qht2s_f472d8.Zzys6L4(str2, "border_")) {
+                    } else if (Support_f472d8.Zzys6L4(str2, "border_")) {
                         zzmjorsiPQeTSVc.c3kDDFvK3 = true;
                         if (!"border_size".equals(str2) && zzmjorsiPQeTSVc.be1UVu8 <= 0.01f) {
                             zzmjorsiPQeTSVc.be1UVu8 = 18.0f;
@@ -828,7 +828,7 @@ public final class LayerStyleManager {
         GKq38MfC = str;
         int i = GNJJJSAf.get();
         try {
-            SupportUgssdblux_75f6ef v5wTnZ = CGCJaHsiIM;
+            Support_75f6ef v5wTnZ = CGCJaHsiIM;
             if (v5wTnZ != null) {
                 v5wTnZ.setValue(Integer.valueOf(i));
             }
@@ -838,7 +838,7 @@ public final class LayerStyleManager {
 
     public static final void setActiveEditorContext(String str, long j, boolean z) {
         if (str != null && str.length() != 0) {
-            if (!SupportCgcjahsiim_3c7454.GNJJJSAf(str, gF9zmS4)) {
+            if (!Support_3c7454.GNJJJSAf(str, gF9zmS4)) {
                 GKq38MfC = null;
             }
             gF9zmS4 = str;
@@ -868,7 +868,7 @@ public final class LayerStyleManager {
         return gF9zmS4;
     }
 
-    public static final void writeLayerStylesToProjectJson(SupportAawjf6fh_b1c1dc gs0LuPN) {
+    public static final void writeLayerStylesToProjectJson(Support_b1c1dc gs0LuPN) {
         if (gs0LuPN != null) {
             ConcurrentHashMap concurrentHashMap = VjuiSz15;
             if (concurrentHashMap.isEmpty()) {

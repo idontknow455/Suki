@@ -1,6 +1,7 @@
-// Port target: com.tsuki.mai.PickWhipManager
-// Source: src\com\tsuki\mai\p006ui\PickWhipManager.java
-// Imports (87):
+// Port target: com.tsuki.mai.p006ui.PickWhipManager
+// Java source: src\com\tsuki\mai\p006ui\PickWhipManager.java
+// Imports: 87 total, 11 android/platform
+// Key imports:
 //   android.app.Activity
 //   android.os.Handler
 //   android.os.Looper
@@ -9,7 +10,7 @@
 //   android.widget.Toast
 //   androidx.compose.foundation.BorderModifierNodeElement
 //   androidx.compose.foundation.CombinedClickableElement
-//   androidx.compose.foundation.SupportEzdzcv6_eee0ac
+//   androidx.compose.foundation.Support_eee0ac
 //   androidx.compose.foundation.layout.Suki_930144
 //   androidx.compose.foundation.layout.Suki_32756f
 //   com.tsuki.mai.playback.MotionBlurLayerManager
@@ -19,41 +20,145 @@
 //   java.util.List
 //   java.util.Map
 //   java.util.concurrent.ConcurrentHashMap
-//   support.SupportUhkhm3qdn_117c78
-//   support.SupportA05t2pmh_8603db
-// Public methods (44):
+//   support.Support_117c78
+//   support.Support_8603db
+//   support.Support_26d7e9
+//   support.Support_2ada6a
+//   support.Support_3e9484
+//   support.Support_f472d8
+//   support.Support_e30dd9
+// Fields:
 //   CGCJaHsiIM
-//   DPcYq08IPM
 //   G6qHT2S
 //   GEi5BTC
 //   GKq38MfC
-//   GNJJJSAf
 //   IIZXRTC
-//   KFWzVXZUa
-//   OoSFfuaRsz
 //   PQeTSVc
 //   Pklcmu2
-//   RgszFzzQd
 //   TmbWSdE
 //   UHRdfFZU
 //   UycxZ1sk
-//   VjuiSz15
-//   attachBottomOverlayBoundsModifier
-//   attachRowBoundsModifier
-//   attachTimelineViewportModifier
+//   YlnM712G
+//   Zzys6L4
 //   b41aE3Xw6x
 //   be1UVu8
+//   bt1LRXd93
 //   c3kDDFvK3
-//   captureEffectStore
-//   captureLayersList
-//   captureMotionBlurMap
-//   decorateTopBarParentToggleModifier
 //   f7PKgqLlb0
 //   gF9zmS4
-//   getTimelineLeftGutterWidthDp
-//   getToggleClickAction
+//   hwGIq43
+//   oNyrbkj3mb
+//   oS1pctgTVU
+//   rGbTXx59A
+//   rebHBOT7M
+//   sJLpDVHI
+//   w0KhwPmH4
+//   wMfnL4Ss
+//   VjuiSz15
+//   GNJJJSAf
+//   iAaOLnv
+//   DPcYq08IPM
+//   KFWzVXZUa
+//   OoSFfuaRsz
+//   RgszFzzQd
+//   wZxlcMa
+//   RsPcH7B
+//   ZpsnwqfzIQ
+//   pxhsHnMlN
+//   J0iYPhGf3
+//   C2fDXoB
+//   fm68OOAe1o
+// Public methods:
+//   CGCJaHsiIM(String str, int i)
+//   DPcYq08IPM()
+//   G6qHT2S(boolean z)
+//   GEi5BTC(boolean z)
+//   GKq38MfC(String str)
+//   GNJJJSAf()
+//   IIZXRTC(float f)
+//   KFWzVXZUa(Support_d2032f pKZt48, String str, boolean z, Support_428db6 qSmcwHoKz, int i, boolean z2, boolean z3, Support_7dc2da oeH2scV0n, Support_117c78 a9wpCYS)
+//   OoSFfuaRsz(int i, Support_d2032f pKZt48, String str, boolean z, Support_7dc2da oeH2scV0n, Support_117c78 a9wpCYS)
+//   PQeTSVc(String str)
+//   Pklcmu2(String str)
+//   RgszFzzQd(String str, String str2)
+//   TmbWSdE(Support_606df1 req5nkpx, String str, String str2)
+//   UHRdfFZU()
+//   UycxZ1sk(String str)
+//   VjuiSz15(float f, float f2, float f3)
+//   attachBottomOverlayBoundsModifier(Support_1d9714 xxxbs8)
+//   attachRowBoundsModifier(Support_1d9714 xxxbs8, Support_a5fdc0 mnRVUi)
+//   attachTimelineViewportModifier(Support_1d9714 xxxbs8)
+//   b41aE3Xw6x(Activity activity, String str)
+//   be1UVu8()
+//   c3kDDFvK3()
+//   captureEffectStore(Object obj)
+//   captureLayersList(Object obj)
+//   captureMotionBlurMap(Object obj)
+//   decorateTopBarParentToggleModifier(Support_1d9714 xxxbs8)
+//   f7PKgqLlb0(String str, String str2)
+//   gF9zmS4()
+//   getTimelineLeftGutterWidthDp()
+//   getToggleClickAction()
+//   hwGIq43()
+//   iAaOLnv()
+//   oS1pctgTVU(float f)
+//   rGbTXx59A()
+//   rebHBOT7M()
+//   registerParentCallback(Object obj)
+//   renderRowPickWhip(Support_a5fdc0 mnRVUi, Support_117c78 a9wpCYS)
+//   renderScriptsTopBarButton(Support_117c78 a9wpCYS)
+//   renderTopBarParentIcon(Support_d2032f pKZt48, String str, String str2, Support_117c78 a9wpCYS)
+//   renderUnselectedTopBarParentButton(Support_169a62 clntcv2m, Support_117c78 a9wpCYS)
+//   sJLpDVHI(String str)
+//   setupTimelineGutter(Support_1d9714 xxxbs8, Support_de577c i54hsdt, List list, Support_117c78 a9wpCYS)
+//   w0KhwPmH4()
+//   wMfnL4Ss(boolean z)
 
 namespace app.pick_whip_manager
 
-// TODO: implement port of PickWhipManager
-pub fn placeholder() -> u64 { 0 }
+// TODO: port PickWhipManager from Java to Blood.
+pub fn pick_whip_manager_entry() -> u64 { 0 }
+pub fn m_cgcjahsiim() -> u64 { 0 } // TODO: port CGCJaHsiIM
+pub fn m_dpcyq08ipm() -> u64 { 0 } // TODO: port DPcYq08IPM
+pub fn m_g6qht2s() -> u64 { 0 } // TODO: port G6qHT2S
+pub fn m_gei5btc() -> u64 { 0 } // TODO: port GEi5BTC
+pub fn m_gkq38mfc() -> u64 { 0 } // TODO: port GKq38MfC
+pub fn m_gnjjjsaf() -> u64 { 0 } // TODO: port GNJJJSAf
+pub fn m_iizxrtc() -> u64 { 0 } // TODO: port IIZXRTC
+pub fn m_kfwzvxzua() -> u64 { 0 } // TODO: port KFWzVXZUa
+pub fn m_oosffuarsz() -> u64 { 0 } // TODO: port OoSFfuaRsz
+pub fn m_pqetsvc() -> u64 { 0 } // TODO: port PQeTSVc
+pub fn m_pklcmu2() -> u64 { 0 } // TODO: port Pklcmu2
+pub fn m_rgszfzzqd() -> u64 { 0 } // TODO: port RgszFzzQd
+pub fn m_tmbwsde() -> u64 { 0 } // TODO: port TmbWSdE
+pub fn m_uhrdffzu() -> u64 { 0 } // TODO: port UHRdfFZU
+pub fn m_uycxz1sk() -> u64 { 0 } // TODO: port UycxZ1sk
+pub fn m_vjuisz15() -> u64 { 0 } // TODO: port VjuiSz15
+pub fn m_attachbottomoverlayboundsmodifier() -> u64 { 0 } // TODO: port attachBottomOverlayBoundsModifier
+pub fn m_attachrowboundsmodifier() -> u64 { 0 } // TODO: port attachRowBoundsModifier
+pub fn m_attachtimelineviewportmodifier() -> u64 { 0 } // TODO: port attachTimelineViewportModifier
+pub fn m_b41ae3xw6x() -> u64 { 0 } // TODO: port b41aE3Xw6x
+pub fn m_be1uvu8() -> u64 { 0 } // TODO: port be1UVu8
+pub fn m_c3kddfvk3() -> u64 { 0 } // TODO: port c3kDDFvK3
+pub fn m_captureeffectstore() -> u64 { 0 } // TODO: port captureEffectStore
+pub fn m_capturelayerslist() -> u64 { 0 } // TODO: port captureLayersList
+pub fn m_capturemotionblurmap() -> u64 { 0 } // TODO: port captureMotionBlurMap
+pub fn m_decoratetopbarparenttogglemodifier() -> u64 { 0 } // TODO: port decorateTopBarParentToggleModifier
+pub fn m_f7pkgqllb0() -> u64 { 0 } // TODO: port f7PKgqLlb0
+pub fn m_gf9zms4() -> u64 { 0 } // TODO: port gF9zmS4
+pub fn m_gettimelineleftgutterwidthdp() -> u64 { 0 } // TODO: port getTimelineLeftGutterWidthDp
+pub fn m_gettoggleclickaction() -> u64 { 0 } // TODO: port getToggleClickAction
+pub fn m_hwgiq43() -> u64 { 0 } // TODO: port hwGIq43
+pub fn m_iaaolnv() -> u64 { 0 } // TODO: port iAaOLnv
+pub fn m_os1pctgtvu() -> u64 { 0 } // TODO: port oS1pctgTVU
+pub fn m_rgbtxx59a() -> u64 { 0 } // TODO: port rGbTXx59A
+pub fn m_rebhbot7m() -> u64 { 0 } // TODO: port rebHBOT7M
+pub fn m_registerparentcallback() -> u64 { 0 } // TODO: port registerParentCallback
+pub fn m_renderrowpickwhip() -> u64 { 0 } // TODO: port renderRowPickWhip
+pub fn m_renderscriptstopbarbutton() -> u64 { 0 } // TODO: port renderScriptsTopBarButton
+pub fn m_rendertopbarparenticon() -> u64 { 0 } // TODO: port renderTopBarParentIcon
+pub fn m_renderunselectedtopbarparentbutton() -> u64 { 0 } // TODO: port renderUnselectedTopBarParentButton
+pub fn m_sjlpdvhi() -> u64 { 0 } // TODO: port sJLpDVHI
+pub fn m_setuptimelinegutter() -> u64 { 0 } // TODO: port setupTimelineGutter
+pub fn m_w0khwpmh4() -> u64 { 0 } // TODO: port w0KhwPmH4
+pub fn m_wmfnl4ss() -> u64 { 0 } // TODO: port wMfnL4Ss

@@ -1,6 +1,7 @@
-// Port target: com.tsuki.mai.LuminarCutFix
-// Source: src\com\tsuki\mai\tools\LuminarCutFix.java
-// Imports (17):
+// Port target: com.tsuki.mai.tools.LuminarCutFix
+// Java source: src\com\tsuki\mai\tools\LuminarCutFix.java
+// Imports: 17 total, 10 android/platform
+// Key imports:
 //   android.graphics.Rect
 //   android.media.Image
 //   android.media.MediaCodec
@@ -18,15 +19,34 @@
 //   java.util.Iterator
 //   java.util.List
 //   org.mozilla.javascript.Token
-// Public methods (6):
-//   start
-//   run
-//   run
-//   run
-//   apply
-//   show
+// Fields:
+//   bridge
+//   cutThresh
+//   detect
+//   guard
+//   inMs
+//   layerId
+//   main
+//   mediaId
+//   offsetMs
+//   outMs
+//   path
+//   rescue
+//   sens
+//   status
+//   kept
+//   previous
+// Public methods:
+//   start(Object obj, String str, int i, float f, boolean z, boolean z2, float f2, TextView textView)
+//   run()
+//   apply(Detector detector, List<long[]> list)
+//   show(TextView textView, String str)
 
 namespace app.luminar_cut_fix
 
-// TODO: implement port of LuminarCutFix
-pub fn placeholder() -> u64 { 0 }
+// TODO: port LuminarCutFix from Java to Blood.
+pub fn luminar_cut_fix_entry() -> u64 { 0 }
+pub fn m_start() -> u64 { 0 } // TODO: port start
+pub fn m_run() -> u64 { 0 } // TODO: port run
+pub fn m_apply() -> u64 { 0 } // TODO: port apply
+pub fn m_show() -> u64 { 0 } // TODO: port show

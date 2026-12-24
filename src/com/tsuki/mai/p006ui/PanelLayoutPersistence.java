@@ -9,11 +9,11 @@ import android.util.DisplayMetrics;
 import java.util.Collections;
 import java.util.Map;
 import java.util.WeakHashMap;
-import support.SupportCgcjahsiim_3c7454;
-import support.SupportCgcjahsiim_c76828;
+import support.Support_3c7454;
+import support.Support_c76828;
 import support.Support_17ea2d;
 import support.ViewClickListener_7c92b1;
-import support.SupportF6rokew_8629ba;
+import support.Support_8629ba;
 import p000.zoc2E;
 
 /* JADX INFO: loaded from: classes3.dex */
@@ -29,7 +29,7 @@ public final class PanelLayoutPersistence {
         Resources resources;
         Configuration configuration;
         try {
-            return SupportF6rokew_8629ba.f6rOkeW();
+            return Support_8629ba.f6rOkeW();
         } catch (Throwable unused) {
             try {
                 Context contextUHRdfFZU = UHRdfFZU();
@@ -125,14 +125,14 @@ public final class PanelLayoutPersistence {
         if (f <= 0.0f || Math.abs(f) > Float.MAX_VALUE) {
             return null;
         }
-        return new zoc2E(SupportCgcjahsiim_c76828.gF9zmS4(f, 250.0f, 640.0f));
+        return new zoc2E(Support_c76828.gF9zmS4(f, 250.0f, 640.0f));
     }
 
     public static final void saveLandscapeRightWidthDp(float f) {
         if (Math.abs(f) > Float.MAX_VALUE || f <= 0.0f) {
             return;
         }
-        float fGF9zmS4 = SupportCgcjahsiim_c76828.gF9zmS4(f, 250.0f, 640.0f);
+        float fGF9zmS4 = Support_c76828.gF9zmS4(f, 250.0f, 640.0f);
         CGCJaHsiIM = fGF9zmS4;
         GNJJJSAf = true;
         gF9zmS4("tsuki_panel_land_right_width_dp", fGF9zmS4);
@@ -205,7 +205,7 @@ public final class PanelLayoutPersistence {
             if (f3 < f4) {
                 f3 = f4;
             }
-            int iDPcYq08IPM = SupportCgcjahsiim_3c7454.DPcYq08IPM(SupportCgcjahsiim_c76828.gF9zmS4(f, f2, f3) * fVjuiSz15);
+            int iDPcYq08IPM = Support_3c7454.DPcYq08IPM(Support_c76828.gF9zmS4(f, f2, f3) * fVjuiSz15);
             if (iDPcYq08IPM < 1) {
                 iDPcYq08IPM = 1;
             }

@@ -1,12 +1,16 @@
-// Port target: com.tsuki.mai.SkipButtonLongPress
-// Source: src\com\tsuki\mai\playback\SkipButtonLongPress.java
-// Imports (2):
+// Port target: com.tsuki.mai.playback.SkipButtonLongPress
+// Java source: src\com\tsuki\mai\playback\SkipButtonLongPress.java
+// Imports: 2 total, 0 android/platform
+// Key imports:
 //   support.Support_7dc2da
-//   support.SupportTostring_a86e5b
-// Public methods (1):
-//   f6rOkeW
+//   support.Support_a86e5b
+// Fields:
+//   INSTANCE
+// Public methods:
+//   f6rOkeW()
 
 namespace app.skip_button_long_press
 
-// TODO: implement port of SkipButtonLongPress
-pub fn placeholder() -> u64 { 0 }
+// TODO: port SkipButtonLongPress from Java to Blood.
+pub fn skip_button_long_press_entry() -> u64 { 0 }
+pub fn m_f6rokew() -> u64 { 0 } // TODO: port f6rOkeW

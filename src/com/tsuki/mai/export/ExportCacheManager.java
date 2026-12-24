@@ -20,19 +20,19 @@ import org.json.JSONArray;
 import org.json.JSONObject;
 import org.json.JSONTokener;
 import support.Support_cc6187;
-import support.SupportF6rokew_45c9ae;
-import support.SupportG6qht2s_f472d8;
-import support.SupportCompare_adbac4;
-import support.SupportValueof_0921ec;
-import support.SupportA05t2pmh_1ad1d0;
-import support.SupportHfmood6dn_cf0908;
-import support.SupportCgcjahsiim_3c7454;
+import support.Support_45c9ae;
+import support.Support_f472d8;
+import support.Support_adbac4;
+import support.Support_0921ec;
+import support.Support_1ad1d0;
+import support.Support_cf0908;
+import support.Support_3c7454;
 import support.Support_af6725;
 import support.Support_d4d68a;
-import support.SupportAawjf6fh_019c81;
-import support.SupportF6rokew_543f96;
-import support.SupportValueof_1fe402;
-import support.SupportEquals_867610;
+import support.Support_019c81;
+import support.Support_543f96;
+import support.Support_1fe402;
+import support.Support_867610;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class ExportCacheManager {
@@ -54,12 +54,12 @@ public final class ExportCacheManager {
         for (File file2 : fileArrListFiles) {
             if (file2 != null && file2.isFile()) {
                 String name = file2.getName();
-                if (SupportG6qht2s_f472d8.GEi5BTC(name, ".mp4")) {
+                if (Support_f472d8.GEi5BTC(name, ".mp4")) {
                     arrayList.add(file2);
                     length += file2.length();
                 } else if (name.endsWith(".meta")) {
                     String strSubstring = name.substring(0, name.length() - 5);
-                    SupportCgcjahsiim_3c7454.UHRdfFZU(strSubstring, "substring(...)");
+                    Support_3c7454.UHRdfFZU(strSubstring, "substring(...)");
                     File file3 = new File(file, strSubstring.concat(".mp4"));
                     if (!file3.isFile() || file3.length() <= 0) {
                         file2.delete();
@@ -70,7 +70,7 @@ public final class ExportCacheManager {
         long j = 419430400;
         if (arrayList.size() > 5 || length > 419430400) {
             if (arrayList.size() > 1) {
-                SupportCompare_adbac4 etuOudR16 = new SupportCompare_adbac4();
+                Support_adbac4 etuOudR16 = new Support_adbac4();
                 if (arrayList.size() > 1) {
                     Collections.sort(arrayList, etuOudR16);
                 }
@@ -86,10 +86,10 @@ public final class ExportCacheManager {
                 if (size <= 5 && length <= j) {
                     return;
                 }
-                if (!SupportCgcjahsiim_3c7454.GNJJJSAf(file4.getName(), str2)) {
+                if (!Support_3c7454.GNJJJSAf(file4.getName(), str2)) {
                     long length2 = file4.length();
                     String strSubstring2 = file4.getName().substring(0, file4.getName().length() - 4);
-                    SupportCgcjahsiim_3c7454.UHRdfFZU(strSubstring2, "substring(...)");
+                    Support_3c7454.UHRdfFZU(strSubstring2, "substring(...)");
                     if (file4.delete()) {
                         new File(file, strSubstring2.concat(".meta")).delete();
                         length -= length2;
@@ -132,14 +132,14 @@ public final class ExportCacheManager {
                         try {
                             throw th;
                         } catch (Throwable th2) {
-                            SupportCgcjahsiim_3c7454.c3kDDFvK3(fileOutputStream, th);
+                            Support_3c7454.c3kDDFvK3(fileOutputStream, th);
                             throw th2;
                         }
                     }
                     try {
                         throw th;
                     } catch (Throwable th3) {
-                        SupportCgcjahsiim_3c7454.c3kDDFvK3(fileInputStream, th);
+                        Support_3c7454.c3kDDFvK3(fileInputStream, th);
                         throw th3;
                     }
                 }
@@ -152,13 +152,13 @@ public final class ExportCacheManager {
         }
     }
 
-    public static String GNJJJSAf(Context context, String str, String str2, SupportEquals_867610 xiow1c) {
+    public static String GNJJJSAf(Context context, String str, String str2, Support_867610 xiow1c) {
         byte[] bArrC3kDDFvK3;
         if (context == null || str == null || xiow1c == null) {
             return null;
         }
         if (str2 == null) {
-            File fileBeCsUfuE = SupportAawjf6fh_019c81.BeCsUfuE(context.getFilesDir(), str);
+            File fileBeCsUfuE = Support_019c81.BeCsUfuE(context.getFilesDir(), str);
             if (fileBeCsUfuE == null || !fileBeCsUfuE.isFile() || (bArrC3kDDFvK3 = c3kDDFvK3(fileBeCsUfuE)) == null || bArrC3kDDFvK3.length == 0) {
                 return null;
             }
@@ -171,17 +171,17 @@ public final class ExportCacheManager {
             hwGIq43(messageDigest, xiow1c.ezDzCv6);
             messageDigest.update((byte) 0);
             byte[] bytes = str2.getBytes(StandardCharsets.UTF_8);
-            SupportCgcjahsiim_3c7454.UHRdfFZU(bytes, "getBytes(...)");
+            Support_3c7454.UHRdfFZU(bytes, "getBytes(...)");
             messageDigest.update(bytes);
             messageDigest.update((byte) 0);
             TreeSet<String> treeSet = new TreeSet();
             VjuiSz15(new JSONTokener(str2).nextValue(), treeSet);
             for (String str3 : treeSet) {
                 byte[] bytes2 = str3.getBytes(StandardCharsets.UTF_8);
-                SupportCgcjahsiim_3c7454.UHRdfFZU(bytes2, "getBytes(...)");
+                Support_3c7454.UHRdfFZU(bytes2, "getBytes(...)");
                 messageDigest.update(bytes2);
                 messageDigest.update((byte) 58);
-                if (SupportG6qht2s_f472d8.Zzys6L4(str3, "/")) {
+                if (Support_f472d8.Zzys6L4(str3, "/")) {
                     File file = new File(str3);
                     boolean zIsFile = file.isFile();
                     messageDigest.update(zIsFile ? (byte) 1 : (byte) 0);
@@ -206,9 +206,9 @@ public final class ExportCacheManager {
         try {
             MessageDigest messageDigest = MessageDigest.getInstance("SHA-256");
             byte[] bytes = str.getBytes(StandardCharsets.UTF_8);
-            SupportCgcjahsiim_3c7454.UHRdfFZU(bytes, "getBytes(...)");
+            Support_3c7454.UHRdfFZU(bytes, "getBytes(...)");
             byte[] bArrCopyOf = Arrays.copyOf(messageDigest.digest(bytes), 16);
-            SupportCgcjahsiim_3c7454.UHRdfFZU(bArrCopyOf, "copyOf(...)");
+            Support_3c7454.UHRdfFZU(bArrCopyOf, "copyOf(...)");
             return PQeTSVc(bArrCopyOf);
         } catch (NoSuchAlgorithmException unused) {
             return Integer.toHexString(str.hashCode());
@@ -242,7 +242,7 @@ public final class ExportCacheManager {
         }
     }
 
-    public static SupportHfmood6dn_cf0908 UHRdfFZU(File file, String str, String str2) {
+    public static Support_cf0908 UHRdfFZU(File file, String str, String str2) {
         JSONObject jSONObjectSJLpDVHI;
         File file2 = new File(file, str + ".mp4");
         File file3 = new File(file, str + ".meta");
@@ -264,7 +264,7 @@ public final class ExportCacheManager {
         long jCurrentTimeMillis = System.currentTimeMillis();
         file2.setLastModified(jCurrentTimeMillis);
         file3.setLastModified(jCurrentTimeMillis);
-        return new SupportHfmood6dn_cf0908(iOptInt, iOptInt2, iOptInt3, file2.getAbsolutePath(), str3, zOptBoolean, zOptBoolean2, false);
+        return new Support_cf0908(iOptInt, iOptInt2, iOptInt3, file2.getAbsolutePath(), str3, zOptBoolean, zOptBoolean2, false);
     }
 
     public static void VjuiSz15(Object obj, TreeSet treeSet) {
@@ -296,7 +296,7 @@ public final class ExportCacheManager {
         }
         if (obj instanceof String) {
             String str = (String) obj;
-            if ((!SupportG6qht2s_f472d8.Zzys6L4(str, "/") || str.length() <= 1) && !SupportG6qht2s_f472d8.Zzys6L4(str, "content://")) {
+            if ((!Support_f472d8.Zzys6L4(str, "/") || str.length() <= 1) && !Support_f472d8.Zzys6L4(str, "content://")) {
                 return;
             }
             treeSet.add(obj);
@@ -323,7 +323,7 @@ public final class ExportCacheManager {
             if (file3 != null && file3.isFile()) {
                 String name = file3.getName();
                 String absolutePath2 = file3.getAbsolutePath();
-                if (!SupportCgcjahsiim_3c7454.GNJJJSAf(absolutePath2, absolutePath) && !concurrentHashMap.containsKey(absolutePath2) && ((SupportG6qht2s_f472d8.Zzys6L4(name, "Tsuki_") && name.endsWith(".mp4")) || (SupportG6qht2s_f472d8.Zzys6L4(name, "mux_Tsuki_") && name.endsWith(".mp4")))) {
+                if (!Support_3c7454.GNJJJSAf(absolutePath2, absolutePath) && !concurrentHashMap.containsKey(absolutePath2) && ((Support_f472d8.Zzys6L4(name, "Tsuki_") && name.endsWith(".mp4")) || (Support_f472d8.Zzys6L4(name, "mux_Tsuki_") && name.endsWith(".mp4")))) {
                     file3.delete();
                 }
             }
@@ -331,14 +331,14 @@ public final class ExportCacheManager {
     }
 
     public static void be1UVu8(JSONObject jSONObject, Support_d4d68a bcoboemnl, Support_d4d68a bcoboemnl2, Support_d4d68a bcoboemnl3) {
-        SupportValueof_0921ec grZwg;
-        SupportValueof_0921ec grZwg2;
+        Support_0921ec grZwg;
+        Support_0921ec grZwg2;
         String strOptString = jSONObject.optString("res", "");
-        SupportValueof_1fe402 ou8pzVar = null;
+        Support_1fe402 ou8pzVar = null;
         if (strOptString.length() > 0 && bcoboemnl != null) {
             Object value = bcoboemnl.getValue();
-            if (value instanceof SupportValueof_0921ec) {
-                SupportValueof_0921ec[] grZwgArrValues = SupportValueof_0921ec.values();
+            if (value instanceof Support_0921ec) {
+                Support_0921ec[] grZwgArrValues = Support_0921ec.values();
                 int length = grZwgArrValues.length;
                 int i = 0;
                 while (true) {
@@ -357,7 +357,7 @@ public final class ExportCacheManager {
                     bcoboemnl.setValue(grZwg2);
                 }
             } else if (value instanceof String) {
-                SupportValueof_0921ec[] grZwgArrValues2 = SupportValueof_0921ec.values();
+                Support_0921ec[] grZwgArrValues2 = Support_0921ec.values();
                 int length2 = grZwgArrValues2.length;
                 int i2 = 0;
                 while (true) {
@@ -383,21 +383,21 @@ public final class ExportCacheManager {
         }
         String strOptString2 = jSONObject.optString("bitrateMode", "");
         float fOptDouble = (float) jSONObject.optDouble("customBitrate", 12.0d);
-        if (strOptString2.length() <= 0 || bcoboemnl3 == null || !(bcoboemnl3.getValue() instanceof SupportF6rokew_543f96)) {
+        if (strOptString2.length() <= 0 || bcoboemnl3 == null || !(bcoboemnl3.getValue() instanceof Support_543f96)) {
             return;
         }
-        for (SupportValueof_1fe402 ou8pzVar2 : SupportValueof_1fe402.values()) {
+        for (Support_1fe402 ou8pzVar2 : Support_1fe402.values()) {
             if (strOptString2.equals(ou8pzVar2.ADIKda)) {
                 ou8pzVar = ou8pzVar2;
                 break;
             }
         }
         if (ou8pzVar != null) {
-            bcoboemnl3.setValue(new SupportF6rokew_543f96(ou8pzVar, fOptDouble));
+            bcoboemnl3.setValue(new Support_543f96(ou8pzVar, fOptDouble));
         }
     }
 
-    public static final void beginExportLookup(Context context, String str, String str2, SupportF6rokew_45c9ae cIEeezFy) {
+    public static final void beginExportLookup(Context context, String str, String str2, Support_45c9ae cIEeezFy) {
         GKq38MfC.remove();
         if (context == null || str == null) {
             return;
@@ -405,7 +405,7 @@ public final class ExportCacheManager {
         gF9zmS4.set(new Support_cc6187(context, str, str2, null));
         ThreadLocal threadLocal = UHRdfFZU;
         if (cIEeezFy != null) {
-            threadLocal.set(SupportA05t2pmh_1ad1d0.pCMOplmOO(cIEeezFy));
+            threadLocal.set(Support_1ad1d0.pCMOplmOO(cIEeezFy));
         } else {
             threadLocal.remove();
         }
@@ -434,7 +434,7 @@ public final class ExportCacheManager {
                 try {
                     throw th;
                 } catch (Throwable th2) {
-                    SupportCgcjahsiim_3c7454.c3kDDFvK3(fileInputStream, th);
+                    Support_3c7454.c3kDDFvK3(fileInputStream, th);
                     throw th2;
                 }
             }
@@ -450,7 +450,7 @@ public final class ExportCacheManager {
         File file = new File(str);
         c3kDDFvK3.remove(file.getAbsolutePath());
         File parentFile = file.getParentFile();
-        if (parentFile != null && SupportCgcjahsiim_3c7454.GNJJJSAf(parentFile.getName(), "export-cache") && SupportG6qht2s_f472d8.GEi5BTC(file.getName(), ".mp4")) {
+        if (parentFile != null && Support_3c7454.GNJJJSAf(parentFile.getName(), "export-cache") && Support_f472d8.GEi5BTC(file.getName(), ".mp4")) {
             return false;
         }
         return file.delete();
@@ -471,12 +471,12 @@ public final class ExportCacheManager {
         messageDigest.update((byte) i);
     }
 
-    public static final SupportHfmood6dn_cf0908 lookupCachedResult(SupportEquals_867610 xiow1c, SupportValueof_0921ec grZwg, int i, SupportF6rokew_543f96 ov6mvb) {
+    public static final Support_cf0908 lookupCachedResult(Support_867610 xiow1c, Support_0921ec grZwg, int i, Support_543f96 ov6mvb) {
         Context context;
         String str;
         String str2;
         String str3;
-        SupportValueof_1fe402 ou8pzVar;
+        Support_1fe402 ou8pzVar;
         ThreadLocal threadLocal = gF9zmS4;
         Support_cc6187 aR4y0fJns = (Support_cc6187) threadLocal.get();
         ThreadLocal threadLocal2 = UHRdfFZU;
@@ -500,7 +500,7 @@ public final class ExportCacheManager {
                 if (str7 == null || !GNJJJSAf.containsKey(str7)) {
                     synchronized (VjuiSz15) {
                         File fileGF9zmS4 = gF9zmS4(aR4y0fJns.VjuiSz15);
-                        SupportHfmood6dn_cf0908 otmiHZcybUHRdfFZU = UHRdfFZU(fileGF9zmS4, strIIZXRTC, aR4y0fJns.CGCJaHsiIM);
+                        Support_cf0908 otmiHZcybUHRdfFZU = UHRdfFZU(fileGF9zmS4, strIIZXRTC, aR4y0fJns.CGCJaHsiIM);
                         if (otmiHZcybUHRdfFZU != null) {
                             TmbWSdE(fileGF9zmS4, aR4y0fJns.GNJJJSAf, strGNJJJSAf, strIIZXRTC, str5, i, str6, f);
                             return otmiHZcybUHRdfFZU;
@@ -534,11 +534,11 @@ public final class ExportCacheManager {
         }
     }
 
-    public static final void stageRestoreArgs(Context context, String str, String str2, SupportEquals_867610 xiow1c) {
+    public static final void stageRestoreArgs(Context context, String str, String str2, Support_867610 xiow1c) {
         gF9zmS4.set(new Support_cc6187(context, str, str2, xiow1c));
     }
 
-    public static final SupportHfmood6dn_cf0908 storeExportResult(SupportHfmood6dn_cf0908 otmiHZcyb, String str, int i, int i2, int i3, boolean z, boolean z2) {
+    public static final Support_cf0908 storeExportResult(Support_cf0908 otmiHZcyb, String str, int i, int i2, int i3, boolean z, boolean z2) {
         String str2;
         Support_af6725 v7zmJHfPu1;
         if (otmiHZcyb != null && (str2 = otmiHZcyb.f6rOkeW) != null && (v7zmJHfPu1 = (Support_af6725) c3kDDFvK3.remove(str2)) != null && v7zmJHfPu1.VjuiSz15 != null) {
@@ -567,11 +567,11 @@ public final class ExportCacheManager {
                             w0KhwPmH4(file3, jSONObject);
                             TmbWSdE(fileGF9zmS4, v7zmJHfPu1.GNJJJSAf, v7zmJHfPu1.CGCJaHsiIM, v7zmJHfPu1.gF9zmS4, v7zmJHfPu1.UHRdfFZU, v7zmJHfPu1.GKq38MfC, v7zmJHfPu1.c3kDDFvK3, v7zmJHfPu1.sJLpDVHI);
                             CGCJaHsiIM(fileGF9zmS4, v7zmJHfPu1.gF9zmS4);
-                            return new SupportHfmood6dn_cf0908(i, i2, i3, file2.getAbsolutePath(), str3, z, z2, false);
+                            return new Support_cf0908(i, i2, i3, file2.getAbsolutePath(), str3, z, z2, false);
                         } catch (Exception unused) {
                             String str4 = str3;
                             file3.delete();
-                            return new SupportHfmood6dn_cf0908(i, i2, i3, file2.getAbsolutePath(), str4, z, z2, false);
+                            return new Support_cf0908(i, i2, i3, file2.getAbsolutePath(), str4, z, z2, false);
                         }
                     } catch (Throwable th) {
                         throw th;
@@ -602,7 +602,7 @@ public final class ExportCacheManager {
                 if (strOptString.length() == 0) {
                     return;
                 }
-                SupportHfmood6dn_cf0908 otmiHZcybUHRdfFZU = UHRdfFZU(fileGF9zmS4, strOptString, aR4y0fJns.CGCJaHsiIM);
+                Support_cf0908 otmiHZcybUHRdfFZU = UHRdfFZU(fileGF9zmS4, strOptString, aR4y0fJns.CGCJaHsiIM);
                 if (otmiHZcybUHRdfFZU == null) {
                     return;
                 }
@@ -617,7 +617,7 @@ public final class ExportCacheManager {
         FileOutputStream fileOutputStream = new FileOutputStream(file2);
         try {
             byte[] bytes = jSONObject.toString().getBytes(StandardCharsets.UTF_8);
-            SupportCgcjahsiim_3c7454.UHRdfFZU(bytes, "getBytes(...)");
+            Support_3c7454.UHRdfFZU(bytes, "getBytes(...)");
             fileOutputStream.write(bytes);
             fileOutputStream.flush();
             fileOutputStream.close();
@@ -632,7 +632,7 @@ public final class ExportCacheManager {
             try {
                 throw th;
             } catch (Throwable th2) {
-                SupportCgcjahsiim_3c7454.c3kDDFvK3(fileOutputStream, th);
+                Support_3c7454.c3kDDFvK3(fileOutputStream, th);
                 throw th2;
             }
         }

@@ -16,7 +16,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.view.ViewParent;
 import android.view.Window;
-import com.tsuki.mai.Suki_e1e1d3;
+import com.tsuki.mai.R;
 import java.lang.ref.WeakReference;
 import java.lang.reflect.Field;
 import java.lang.reflect.InvocationTargetException;
@@ -44,7 +44,7 @@ public abstract class Activity_390153 extends Activity implements XrrhSesa, XGFS
     public boolean efpUr;
     public final CopyOnWriteArrayList kYyJL6z;
     public boolean nccOKIk2y;
-    public final SupportL844z_588ee1 qLct9R1Ik;
+    public final Support_588ee1 qLct9R1Ik;
     public final rDW3mB rGxYDgGQl;
     public final AtomicInteger rj2oTU;
     public final CopyOnWriteArrayList u7AVZt5;
@@ -65,7 +65,7 @@ public abstract class Activity_390153 extends Activity implements XrrhSesa, XGFS
         wa7yqk wa7yqkVar = new wa7yqk(this);
         this.VqSO4Lt = wa7yqkVar;
         int i = 0;
-        this.qLct9R1Ik = new SupportL844z_588ee1(wa7yqkVar, new wIsBA(this, i));
+        this.qLct9R1Ik = new Support_588ee1(wa7yqkVar, new wIsBA(this, i));
         this.rj2oTU = new AtomicInteger();
         this.rGxYDgGQl = new rDW3mB(this);
         this.O6GpiiET = new CopyOnWriteArrayList();
@@ -201,13 +201,13 @@ public abstract class Activity_390153 extends Activity implements XrrhSesa, XGFS
         Field field = YLklNBk9A.f6rOkeW;
         if (Build.VERSION.SDK_INT < 28) {
             ArrayList arrayList = omvMSLp.ul9uLJUM;
-            omvMSLp omvmslp = (omvMSLp) decorView2.getTag(Suki_e1e1d3.id.tag_unhandled_key_event_manager);
+            omvMSLp omvmslp = (omvMSLp) decorView2.getTag(R.id.tag_unhandled_key_event_manager);
             if (omvmslp == null) {
                 omvmslp = new omvMSLp();
                 omvmslp.f6rOkeW = null;
                 omvmslp.whjgU = null;
                 omvmslp.ezDzCv6 = null;
-                decorView2.setTag(Suki_e1e1d3.id.tag_unhandled_key_event_manager, omvmslp);
+                decorView2.setTag(R.id.tag_unhandled_key_event_manager, omvmslp);
             }
             if (keyEvent.getAction() == 0) {
                 WeakHashMap weakHashMap = omvmslp.f6rOkeW;
@@ -275,10 +275,10 @@ public abstract class Activity_390153 extends Activity implements XrrhSesa, XGFS
         if (application != null) {
             linkedHashMap.put(jZkb9.wZgCypW, getApplication());
         }
-        linkedHashMap.put(SupportAawjf6fh_913689.ezDzCv6, this);
-        linkedHashMap.put(SupportAawjf6fh_913689.ul9uLJUM, this);
+        linkedHashMap.put(Support_913689.ezDzCv6, this);
+        linkedHashMap.put(Support_913689.ul9uLJUM, this);
         if (getIntent() != null && getIntent().getExtras() != null) {
-            linkedHashMap.put(SupportAawjf6fh_913689.l844Z, getIntent().getExtras());
+            linkedHashMap.put(Support_913689.l844Z, getIntent().getExtras());
         }
         return xvwkk4D;
     }
@@ -473,29 +473,29 @@ public abstract class Activity_390153 extends Activity implements XrrhSesa, XGFS
     public final void pCMOplmOO() {
         View decorView = getWindow().getDecorView();
         decorView.getClass();
-        decorView.setTag(Suki_e1e1d3.id.view_tree_lifecycle_owner, this);
+        decorView.setTag(R.id.view_tree_lifecycle_owner, this);
         View decorView2 = getWindow().getDecorView();
         decorView2.getClass();
-        decorView2.setTag(Suki_e1e1d3.id.view_tree_view_model_store_owner, this);
+        decorView2.setTag(R.id.view_tree_view_model_store_owner, this);
         View decorView3 = getWindow().getDecorView();
         decorView3.getClass();
-        decorView3.setTag(Suki_e1e1d3.id.view_tree_saved_state_registry_owner, this);
+        decorView3.setTag(R.id.view_tree_saved_state_registry_owner, this);
         View decorView4 = getWindow().getDecorView();
         decorView4.getClass();
-        decorView4.setTag(Suki_e1e1d3.id.view_tree_on_back_pressed_dispatcher_owner, this);
+        decorView4.setTag(R.id.view_tree_on_back_pressed_dispatcher_owner, this);
         View decorView5 = getWindow().getDecorView();
         decorView5.getClass();
-        decorView5.setTag(Suki_e1e1d3.id.report_drawn, this);
+        decorView5.setTag(R.id.report_drawn, this);
     }
 
     @Override // android.app.Activity
     public final void reportFullyDrawn() {
         try {
-            if (SupportAawjf6fh_8b5e3d.HFMOOd6dn()) {
-                SupportAawjf6fh_8b5e3d.ezDzCv6("reportFullyDrawn() for ComponentActivity");
+            if (Support_8b5e3d.HFMOOd6dn()) {
+                Support_8b5e3d.ezDzCv6("reportFullyDrawn() for ComponentActivity");
             }
             super.reportFullyDrawn();
-            SupportL844z_588ee1 jFQRMx = this.qLct9R1Ik;
+            Support_588ee1 jFQRMx = this.qLct9R1Ik;
             synchronized (jFQRMx.QVd7WzeM) {
                 try {
                     jFQRMx.AAWjF6fH = true;

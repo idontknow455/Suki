@@ -1,6 +1,7 @@
-// Port target: com.tsuki.mai.LayerStyleManager
-// Source: src\com\tsuki\mai\style\LayerStyleManager.java
-// Imports (36):
+// Port target: com.tsuki.mai.style.LayerStyleManager
+// Java source: src\com\tsuki\mai\style\LayerStyleManager.java
+// Imports: 36 total, 0 android/platform
+// Key imports:
 //   com.tsuki.mai.playback.FrameStepManager
 //   com.tsuki.mai.playback.MotionBlurLayerManager
 //   com.tsuki.mai.playback.PreRenderCacheManager
@@ -16,44 +17,105 @@
 //   org.json.JSONArray
 //   org.json.JSONObject
 //   support.Support_dd467b
-//   support.SupportG6qht2s_f472d8
-//   support.SupportAawjf6fh_fb1e82
-//   support.SupportAawjf6fh_b1c1dc
-//   support.SupportAawjf6fh_19f52c
+//   support.Support_f472d8
+//   support.Support_fb1e82
+//   support.Support_b1c1dc
+//   support.Support_19f52c
 //   support.Support_7dc2da
-// Public methods (39):
+//   support.Support_472272
+//   support.Support_3c7454
+//   support.Support_75f6ef
+//   support.Support_e0b7b9
+//   support.Support_af3f92
+// Fields:
 //   CGCJaHsiIM
-//   DPcYq08IPM
-//   G6qHT2S
-//   GEi5BTC
 //   GKq38MfC
-//   GNJJJSAf
-//   IIZXRTC
-//   KFWzVXZUa
-//   OoSFfuaRsz
-//   PQeTSVc
-//   Pklcmu2
-//   RgszFzzQd
-//   TmbWSdE
 //   UHRdfFZU
-//   UycxZ1sk
-//   VjuiSz15
-//   appendLayerStyleEffects
-//   b41aE3Xw6x
-//   be1UVu8
 //   c3kDDFvK3
-//   f7PKgqLlb0
 //   gF9zmS4
-//   getEffectOverscanX
-//   getEffectOverscanY
-//   getGlobalStyleVersion
-//   getLayerStyleHash
-//   hwGIq43
-//   iAaOLnv
-//   loadLayerStylesFromProjectJson
-//   mergeRenderRevision
+//   VjuiSz15
+//   GNJJJSAf
+// Public methods:
+//   CGCJaHsiIM(String str, long j, boolean z)
+//   DPcYq08IPM(String str)
+//   G6qHT2S(String str, int i, boolean z)
+//   GEi5BTC(String str, boolean z)
+//   GKq38MfC(Support_2decd9 zzmjorsi, String str, long j)
+//   GNJJJSAf()
+//   IIZXRTC(Support_2decd9 zzmjorsi, String str)
+//   KFWzVXZUa()
+//   OoSFfuaRsz(Map map, String str, float f)
+//   PQeTSVc(String str)
+//   Pklcmu2(String str, boolean z)
+//   RgszFzzQd(Support_2decd9 zzmjorsi, String str, float f)
+//   TmbWSdE(String str, String str2, long j)
+//   UHRdfFZU(Support_4e0584 wrzndvw, long j)
+//   UycxZ1sk(long j)
+//   VjuiSz15(String str, float f)
+//   appendLayerStyleEffects(Support_4e0584 wrzndvw, List list, long j)
+//   b41aE3Xw6x(String str, String str2, int i, long j)
+//   be1UVu8(String str, String str2)
+//   c3kDDFvK3(List list, long j)
+//   f7PKgqLlb0(List list, long j, float f)
+//   gF9zmS4(Support_2decd9 zzmjorsi, String str, long j)
+//   getEffectOverscanX(Support_af3f92 xke4AdRM, float f, float f2)
+//   getEffectOverscanY(Support_af3f92 xke4AdRM, float f, float f2)
+//   getGlobalStyleVersion()
+//   getLayerStyleHash(Support_4e0584 wrzndvw, long j)
+//   hwGIq43(String str)
+//   iAaOLnv()
+//   loadLayerStylesFromProjectJson(Support_b1c1dc gs0LuPN)
+//   mergeRenderRevision(int i)
+//   oNyrbkj3mb(ViewImpl_80df23 qcmlacwn)
+//   oS1pctgTVU(Support_2decd9 zzmjorsi, String str, long j)
+//   rGbTXx59A(String str, String str2, float f, long j, boolean z)
+//   rebHBOT7M(String str)
+//   sJLpDVHI(String str)
+//   setActiveEditorContext(String str, long j, boolean z)
+//   w0KhwPmH4(Support_2decd9 zzmjorsi, String str)
+//   wMfnL4Ss(String str)
+//   writeLayerStylesToProjectJson(Support_b1c1dc gs0LuPN)
 
 namespace app.layer_style_manager
 
-// TODO: implement port of LayerStyleManager
-pub fn placeholder() -> u64 { 0 }
+// TODO: port LayerStyleManager from Java to Blood.
+pub fn layer_style_manager_entry() -> u64 { 0 }
+pub fn m_cgcjahsiim() -> u64 { 0 } // TODO: port CGCJaHsiIM
+pub fn m_dpcyq08ipm() -> u64 { 0 } // TODO: port DPcYq08IPM
+pub fn m_g6qht2s() -> u64 { 0 } // TODO: port G6qHT2S
+pub fn m_gei5btc() -> u64 { 0 } // TODO: port GEi5BTC
+pub fn m_gkq38mfc() -> u64 { 0 } // TODO: port GKq38MfC
+pub fn m_gnjjjsaf() -> u64 { 0 } // TODO: port GNJJJSAf
+pub fn m_iizxrtc() -> u64 { 0 } // TODO: port IIZXRTC
+pub fn m_kfwzvxzua() -> u64 { 0 } // TODO: port KFWzVXZUa
+pub fn m_oosffuarsz() -> u64 { 0 } // TODO: port OoSFfuaRsz
+pub fn m_pqetsvc() -> u64 { 0 } // TODO: port PQeTSVc
+pub fn m_pklcmu2() -> u64 { 0 } // TODO: port Pklcmu2
+pub fn m_rgszfzzqd() -> u64 { 0 } // TODO: port RgszFzzQd
+pub fn m_tmbwsde() -> u64 { 0 } // TODO: port TmbWSdE
+pub fn m_uhrdffzu() -> u64 { 0 } // TODO: port UHRdfFZU
+pub fn m_uycxz1sk() -> u64 { 0 } // TODO: port UycxZ1sk
+pub fn m_vjuisz15() -> u64 { 0 } // TODO: port VjuiSz15
+pub fn m_appendlayerstyleeffects() -> u64 { 0 } // TODO: port appendLayerStyleEffects
+pub fn m_b41ae3xw6x() -> u64 { 0 } // TODO: port b41aE3Xw6x
+pub fn m_be1uvu8() -> u64 { 0 } // TODO: port be1UVu8
+pub fn m_c3kddfvk3() -> u64 { 0 } // TODO: port c3kDDFvK3
+pub fn m_f7pkgqllb0() -> u64 { 0 } // TODO: port f7PKgqLlb0
+pub fn m_gf9zms4() -> u64 { 0 } // TODO: port gF9zmS4
+pub fn m_geteffectoverscanx() -> u64 { 0 } // TODO: port getEffectOverscanX
+pub fn m_geteffectoverscany() -> u64 { 0 } // TODO: port getEffectOverscanY
+pub fn m_getglobalstyleversion() -> u64 { 0 } // TODO: port getGlobalStyleVersion
+pub fn m_getlayerstylehash() -> u64 { 0 } // TODO: port getLayerStyleHash
+pub fn m_hwgiq43() -> u64 { 0 } // TODO: port hwGIq43
+pub fn m_iaaolnv() -> u64 { 0 } // TODO: port iAaOLnv
+pub fn m_loadlayerstylesfromprojectjson() -> u64 { 0 } // TODO: port loadLayerStylesFromProjectJson
+pub fn m_mergerenderrevision() -> u64 { 0 } // TODO: port mergeRenderRevision
+pub fn m_onyrbkj3mb() -> u64 { 0 } // TODO: port oNyrbkj3mb
+pub fn m_os1pctgtvu() -> u64 { 0 } // TODO: port oS1pctgTVU
+pub fn m_rgbtxx59a() -> u64 { 0 } // TODO: port rGbTXx59A
+pub fn m_rebhbot7m() -> u64 { 0 } // TODO: port rebHBOT7M
+pub fn m_sjlpdvhi() -> u64 { 0 } // TODO: port sJLpDVHI
+pub fn m_setactiveeditorcontext() -> u64 { 0 } // TODO: port setActiveEditorContext
+pub fn m_w0khwpmh4() -> u64 { 0 } // TODO: port w0KhwPmH4
+pub fn m_wmfnl4ss() -> u64 { 0 } // TODO: port wMfnL4Ss
+pub fn m_writelayerstylestoprojectjson() -> u64 { 0 } // TODO: port writeLayerStylesToProjectJson

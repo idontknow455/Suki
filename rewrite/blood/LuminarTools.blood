@@ -1,6 +1,7 @@
-// Port target: com.tsuki.mai.LuminarTools
-// Source: src\com\tsuki\mai\tools\LuminarTools.java
-// Imports (37):
+// Port target: com.tsuki.mai.tools.LuminarTools
+// Java source: src\com\tsuki\mai\tools\LuminarTools.java
+// Imports: 37 total, 25 android/platform
+// Key imports:
 //   android.app.Activity
 //   android.app.AlertDialog
 //   android.app.Dialog
@@ -21,39 +22,79 @@
 //   android.view.Window
 //   android.widget.EditText
 //   android.widget.FrameLayout
-// Public methods (36):
-//   showPanel
-//   ensureInstalled
-//   applySpeed
-//   applyMotionBlur
-//   open
-//   run
-//   showToolsList
-//   onClick
-//   onClick
-//   m73dp
-//   onClick
-//   onClick
-//   keyToTitle
-//   onClick
-//   fmt
-//   onClick
-//   onClick
-//   onClick
-//   onClick
-//   onValue
-//   onValue
-//   onClick
-//   onClick
-//   onClick
-//   mad
-//   blockMad
-//   toRgb
-//   runCadence
-//   run
-//   run
+//   android.widget.ImageView
+//   android.widget.LinearLayout
+//   android.widget.ScrollView
+//   android.widget.TextView
+//   android.widget.Toast
+// Fields:
+//   C_BG
+//   C_BLUE
+//   C_FIELD
+//   C_FIELD_STROKE
+//   C_GREEN
+//   C_MUTED
+//   C_RED
+//   C_ROW_LINE
+//   C_TEXT
+//   K_ENGINE
+//   K_FF_ACTION
+//   K_FF_DETECT
+//   K_FF_GUARD
+//   K_FF_RANGE
+//   K_FF_RESCUE
+//   K_FF_SENS
+//   K_FF_THRESH
+//   K_MANUAL
+//   K_MBLUR
+//   K_SPEED
+//   K_TIME_MODE
+//   PREFS
+//   current
+//   ifnet
+//   ENGINE_OPTS
+//   TIME_MODE_OPTS
+//   DETECT_OPTS
+//   ACTION_OPTS
+// Public methods:
+//   showPanel(Activity activity)
+//   ensureInstalled(Context context)
+//   applySpeed(Activity activity, float f)
+//   applyMotionBlur(Activity activity, float f)
+//   open()
+//   run()
+//   showToolsList(final Activity activity)
+//   onClick(View view)
+//   m73dp(Context context, float f)
+//   keyToTitle(String str)
+//   fmt(float f, int i)
+//   onValue(float f)
+//   mad(int[] iArr, int[] iArr2)
+//   blockMad(int[] iArr, int[] iArr2, int i, int i2)
+//   toRgb(Bitmap bitmap)
+//   runCadence(Activity activity, SharedPreferences sharedPreferences, TextView textView)
+//   removeFreezeFrames(String str, long[] jArr, long j, int i)
+//   runIfnetPreview(final Activity activity, final TextView textView)
 
 namespace app.luminar_tools
 
-// TODO: implement port of LuminarTools
-pub fn placeholder() -> u64 { 0 }
+// TODO: port LuminarTools from Java to Blood.
+pub fn luminar_tools_entry() -> u64 { 0 }
+pub fn m_showpanel() -> u64 { 0 } // TODO: port showPanel
+pub fn m_ensureinstalled() -> u64 { 0 } // TODO: port ensureInstalled
+pub fn m_applyspeed() -> u64 { 0 } // TODO: port applySpeed
+pub fn m_applymotionblur() -> u64 { 0 } // TODO: port applyMotionBlur
+pub fn m_open() -> u64 { 0 } // TODO: port open
+pub fn m_run() -> u64 { 0 } // TODO: port run
+pub fn m_showtoolslist() -> u64 { 0 } // TODO: port showToolsList
+pub fn m_onclick() -> u64 { 0 } // TODO: port onClick
+pub fn m_m73dp() -> u64 { 0 } // TODO: port m73dp
+pub fn m_keytotitle() -> u64 { 0 } // TODO: port keyToTitle
+pub fn m_fmt() -> u64 { 0 } // TODO: port fmt
+pub fn m_onvalue() -> u64 { 0 } // TODO: port onValue
+pub fn m_mad() -> u64 { 0 } // TODO: port mad
+pub fn m_blockmad() -> u64 { 0 } // TODO: port blockMad
+pub fn m_torgb() -> u64 { 0 } // TODO: port toRgb
+pub fn m_runcadence() -> u64 { 0 } // TODO: port runCadence
+pub fn m_removefreezeframes() -> u64 { 0 } // TODO: port removeFreezeFrames
+pub fn m_runifnetpreview() -> u64 { 0 } // TODO: port runIfnetPreview

@@ -1,26 +1,34 @@
-// Port target: com.tsuki.mai.ProjectCompatMigrator
-// Source: src\com\tsuki\mai\compat\ProjectCompatMigrator.java
-// Imports (12):
+// Port target: com.tsuki.mai.compat.ProjectCompatMigrator
+// Java source: src\com\tsuki\mai\compat\ProjectCompatMigrator.java
+// Imports: 12 total, 0 android/platform
+// Key imports:
 //   java.util.ArrayList
 //   java.util.HashSet
 //   java.util.Iterator
 //   java.util.LinkedHashMap
 //   java.util.List
 //   java.util.Map
-//   support.SupportF6rokew_8c6358
-//   support.SupportF6rokew_45c9ae
-//   support.SupportG6qht2s_f472d8
-//   support.SupportWhjgu_76cf8f
-//   support.SupportCgcjahsiim_3c7454
-//   support.SupportCgcjahsiim_c76828
-// Public methods (5):
-//   CGCJaHsiIM
-//   GNJJJSAf
-//   VjuiSz15
-//   gF9zmS4
-//   migrateLoadedProject
+//   support.Support_8c6358
+//   support.Support_45c9ae
+//   support.Support_f472d8
+//   support.Support_76cf8f
+//   support.Support_3c7454
+//   support.Support_c76828
+// Fields:
+//   (none detected)
+// Public methods:
+//   CGCJaHsiIM(Object obj, HashSet hashSet)
+//   GNJJJSAf(Map map, Object obj)
+//   VjuiSz15(float f)
+//   gF9zmS4(float f)
+//   migrateLoadedProject(Support_45c9ae cIEeezFy)
 
 namespace app.project_compat_migrator
 
-// TODO: implement port of ProjectCompatMigrator
-pub fn placeholder() -> u64 { 0 }
+// TODO: port ProjectCompatMigrator from Java to Blood.
+pub fn project_compat_migrator_entry() -> u64 { 0 }
+pub fn m_cgcjahsiim() -> u64 { 0 } // TODO: port CGCJaHsiIM
+pub fn m_gnjjjsaf() -> u64 { 0 } // TODO: port GNJJJSAf
+pub fn m_vjuisz15() -> u64 { 0 } // TODO: port VjuiSz15
+pub fn m_gf9zms4() -> u64 { 0 } // TODO: port gF9zmS4
+pub fn m_migrateloadedproject() -> u64 { 0 } // TODO: port migrateLoadedProject

@@ -1,6 +1,7 @@
-// Port target: com.tsuki.mai.PanelLayoutPersistence
-// Source: src\com\tsuki\mai\p006ui\PanelLayoutPersistence.java
-// Imports (15):
+// Port target: com.tsuki.mai.p006ui.PanelLayoutPersistence
+// Java source: src\com\tsuki\mai\p006ui\PanelLayoutPersistence.java
+// Imports: 15 total, 6 android/platform
+// Key imports:
 //   android.app.Activity
 //   android.content.Context
 //   android.content.SharedPreferences
@@ -10,26 +11,44 @@
 //   java.util.Collections
 //   java.util.Map
 //   java.util.WeakHashMap
-//   support.SupportCgcjahsiim_3c7454
-//   support.SupportCgcjahsiim_c76828
+//   support.Support_3c7454
+//   support.Support_c76828
 //   support.Support_17ea2d
 //   support.ViewClickListener_7c92b1
-//   support.SupportF6rokew_8629ba
+//   support.Support_8629ba
 //   p000.zoc2E
-// Public methods (11):
+// Fields:
 //   CGCJaHsiIM
-//   UHRdfFZU
-//   VjuiSz15
-//   clearCurrentPreviewHeight
-//   clearLandscapeRightWidthDp
-//   gF9zmS4
-//   loadLandscapeRightWidthDp
-//   saveLandscapeRightWidthDp
-//   savePreviewHeightPx
-//   syncPreviewHeight
 //   GNJJJSAf
+//   UHRdfFZU
+//   gF9zmS4
+//   VjuiSz15
+//   GKq38MfC
+// Public methods:
+//   CGCJaHsiIM()
+//   UHRdfFZU()
+//   VjuiSz15()
+//   clearCurrentPreviewHeight()
+//   clearLandscapeRightWidthDp()
+//   gF9zmS4(String str, float f)
+//   loadLandscapeRightWidthDp()
+//   saveLandscapeRightWidthDp(float f)
+//   savePreviewHeightPx(int i)
+//   syncPreviewHeight(Support_17ea2d bqjv57y)
+//   GNJJJSAf()
 
 namespace app.panel_layout_persistence
 
-// TODO: implement port of PanelLayoutPersistence
-pub fn placeholder() -> u64 { 0 }
+// TODO: port PanelLayoutPersistence from Java to Blood.
+pub fn panel_layout_persistence_entry() -> u64 { 0 }
+pub fn m_cgcjahsiim() -> u64 { 0 } // TODO: port CGCJaHsiIM
+pub fn m_uhrdffzu() -> u64 { 0 } // TODO: port UHRdfFZU
+pub fn m_vjuisz15() -> u64 { 0 } // TODO: port VjuiSz15
+pub fn m_clearcurrentpreviewheight() -> u64 { 0 } // TODO: port clearCurrentPreviewHeight
+pub fn m_clearlandscaperightwidthdp() -> u64 { 0 } // TODO: port clearLandscapeRightWidthDp
+pub fn m_gf9zms4() -> u64 { 0 } // TODO: port gF9zmS4
+pub fn m_loadlandscaperightwidthdp() -> u64 { 0 } // TODO: port loadLandscapeRightWidthDp
+pub fn m_savelandscaperightwidthdp() -> u64 { 0 } // TODO: port saveLandscapeRightWidthDp
+pub fn m_savepreviewheightpx() -> u64 { 0 } // TODO: port savePreviewHeightPx
+pub fn m_syncpreviewheight() -> u64 { 0 } // TODO: port syncPreviewHeight
+pub fn m_gnjjjsaf() -> u64 { 0 } // TODO: port GNJJJSAf

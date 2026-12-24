@@ -1,6 +1,7 @@
-// Port target: com.tsuki.mai.CreditsBridge
-// Source: src\com\tsuki\mai\p006ui\CreditsBridge.java
-// Imports (11):
+// Port target: com.tsuki.mai.p006ui.CreditsBridge
+// Java source: src\com\tsuki\mai\p006ui\CreditsBridge.java
+// Imports: 11 total, 8 android/platform
+// Key imports:
 //   android.app.Activity
 //   android.app.Dialog
 //   android.content.Context
@@ -11,23 +12,41 @@
 //   android.widget.Toast
 //   java.lang.ref.WeakReference
 //   support.Support_340a26
-//   support.SupportF6rokew_f27e74
-// Public methods (13):
-//   isDialogShowing
-//   launch
-//   resumeGate
-//   safeLaunch
-//   safeResumeGate
-//   safeSyncGate
-//   setBlur
-//   setHide
-//   syncGate
-//   tickHide
-//   onCheckedChanged
-//   onClick
-//   run
+//   support.Support_f27e74
+// Fields:
+//   sActiveDialog
+//   f126a
+//   f127b
+//   f128c
+// Public methods:
+//   isDialogShowing()
+//   launch(Activity activity, Object obj, Object obj2)
+//   resumeGate(Activity activity)
+//   safeLaunch(Activity activity, Object obj, Object obj2)
+//   safeResumeGate(Activity activity)
+//   safeSyncGate(Context context, boolean z, String str, String str2)
+//   setBlur(Activity activity, boolean z)
+//   setHide(Context context, boolean z)
+//   syncGate(Context context, boolean z, String str, String str2)
+//   tickHide(Context context, Object obj)
+//   onCheckedChanged(CompoundButton compoundButton, boolean z)
+//   onClick(View view)
+//   run()
 
 namespace app.credits_bridge
 
-// TODO: implement port of CreditsBridge
-pub fn placeholder() -> u64 { 0 }
+// TODO: port CreditsBridge from Java to Blood.
+pub fn credits_bridge_entry() -> u64 { 0 }
+pub fn m_isdialogshowing() -> u64 { 0 } // TODO: port isDialogShowing
+pub fn m_launch() -> u64 { 0 } // TODO: port launch
+pub fn m_resumegate() -> u64 { 0 } // TODO: port resumeGate
+pub fn m_safelaunch() -> u64 { 0 } // TODO: port safeLaunch
+pub fn m_saferesumegate() -> u64 { 0 } // TODO: port safeResumeGate
+pub fn m_safesyncgate() -> u64 { 0 } // TODO: port safeSyncGate
+pub fn m_setblur() -> u64 { 0 } // TODO: port setBlur
+pub fn m_sethide() -> u64 { 0 } // TODO: port setHide
+pub fn m_syncgate() -> u64 { 0 } // TODO: port syncGate
+pub fn m_tickhide() -> u64 { 0 } // TODO: port tickHide
+pub fn m_oncheckedchanged() -> u64 { 0 } // TODO: port onCheckedChanged
+pub fn m_onclick() -> u64 { 0 } // TODO: port onClick
+pub fn m_run() -> u64 { 0 } // TODO: port run

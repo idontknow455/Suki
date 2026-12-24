@@ -1,20 +1,26 @@
-// Port target: com.tsuki.mai.PreviewSyncController
-// Source: src\com\tsuki\mai\playback\PreviewSyncController.java
-// Imports (8):
+// Port target: com.tsuki.mai.playback.PreviewSyncController
+// Java source: src\com\tsuki\mai\playback\PreviewSyncController.java
+// Imports: 8 total, 0 android/platform
+// Key imports:
 //   java.util.ArrayList
 //   java.util.List
 //   java.util.Set
-//   support.SupportF6rokew_fff4ac
-//   support.SupportAddall_1be32d
+//   support.Support_fff4ac
+//   support.Support_1be32d
 //   support.ViewImpl_80df23
-//   support.SupportWhjgu_4e0584
+//   support.Support_4e0584
 //   support.Support_2bf7b6
-// Public methods (3):
-//   VjuiSz15
-//   filterSelectedNullLayers
-//   releaseRendererIfCurrent
+// Fields:
+//   (none detected)
+// Public methods:
+//   VjuiSz15()
+//   filterSelectedNullLayers(List list, Set set)
+//   releaseRendererIfCurrent(ViewImpl_80df23 qcmlacwn)
 
 namespace app.preview_sync_controller
 
-// TODO: implement port of PreviewSyncController
-pub fn placeholder() -> u64 { 0 }
+// TODO: port PreviewSyncController from Java to Blood.
+pub fn preview_sync_controller_entry() -> u64 { 0 }
+pub fn m_vjuisz15() -> u64 { 0 } // TODO: port VjuiSz15
+pub fn m_filterselectednulllayers() -> u64 { 0 } // TODO: port filterSelectedNullLayers
+pub fn m_releaserendererifcurrent() -> u64 { 0 } // TODO: port releaseRendererIfCurrent

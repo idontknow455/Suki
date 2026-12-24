@@ -1,6 +1,7 @@
-// Port target: com.tsuki.mai.PreExportAudioHelper
-// Source: src\com\tsuki\mai\export\PreExportAudioHelper.java
-// Imports (32):
+// Port target: com.tsuki.mai.export.PreExportAudioHelper
+// Java source: src\com\tsuki\mai\export\PreExportAudioHelper.java
+// Imports: 32 total, 4 android/platform
+// Key imports:
 //   android.app.ActivityManager
 //   android.content.Context
 //   android.media.MediaExtractor
@@ -16,23 +17,39 @@
 //   java.util.LinkedHashMap
 //   java.util.concurrent.CancellationException
 //   java.util.concurrent.ConcurrentHashMap
-//   support.SupportAawjf6fh_461551
-//   support.SupportF6rokew_45c9ae
-//   support.SupportG6qht2s_f472d8
-//   support.SupportUgssdblux_a627d9
-//   support.SupportInvoke_e311db
-// Public methods (9):
-//   CGCJaHsiIM
-//   GKq38MfC
-//   GNJJJSAf
-//   UHRdfFZU
+//   support.Support_461551
+//   support.Support_45c9ae
+//   support.Support_f472d8
+//   support.Support_a627d9
+//   support.Support_e311db
+//   support.Support_e51b68
+//   support.Support_642ed9
+//   support.Support_3c7454
+//   support.Support_6e0884
+//   support.Support_eee0ac
+// Fields:
 //   VjuiSz15
-//   cleanupOldPreExports
-//   gF9zmS4
-//   muxAudioForPreExport
-//   resolveAudioDropped
+// Public methods:
+//   CGCJaHsiIM(java.lang.String r30, java.lang.String r31, java.lang.String r32, long r33, long r35)
+//   GKq38MfC(File file, File file2)
+//   GNJJJSAf(MediaExtractor mediaExtractor, String str)
+//   UHRdfFZU(ArrayList arrayList, LinkedHashMap linkedHashMap, long j, long j2, long j3, File file)
+//   VjuiSz15(File file, File file2)
+//   cleanupOldPreExports(File file, File file2)
+//   gF9zmS4(Context context, ArrayList arrayList, long j)
+//   muxAudioForPreExport(Context context, Support_45c9ae cIEeezFy, long j, int i, int i2, int i3, File file)
+//   resolveAudioDropped(String str, Support_45c9ae cIEeezFy, long j)
 
 namespace app.pre_export_audio_helper
 
-// TODO: implement port of PreExportAudioHelper
-pub fn placeholder() -> u64 { 0 }
+// TODO: port PreExportAudioHelper from Java to Blood.
+pub fn pre_export_audio_helper_entry() -> u64 { 0 }
+pub fn m_cgcjahsiim() -> u64 { 0 } // TODO: port CGCJaHsiIM
+pub fn m_gkq38mfc() -> u64 { 0 } // TODO: port GKq38MfC
+pub fn m_gnjjjsaf() -> u64 { 0 } // TODO: port GNJJJSAf
+pub fn m_uhrdffzu() -> u64 { 0 } // TODO: port UHRdfFZU
+pub fn m_vjuisz15() -> u64 { 0 } // TODO: port VjuiSz15
+pub fn m_cleanupoldpreexports() -> u64 { 0 } // TODO: port cleanupOldPreExports
+pub fn m_gf9zms4() -> u64 { 0 } // TODO: port gF9zmS4
+pub fn m_muxaudioforpreexport() -> u64 { 0 } // TODO: port muxAudioForPreExport
+pub fn m_resolveaudiodropped() -> u64 { 0 } // TODO: port resolveAudioDropped

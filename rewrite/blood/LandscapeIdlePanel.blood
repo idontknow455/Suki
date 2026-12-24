@@ -1,56 +1,105 @@
-// Port target: com.tsuki.mai.LandscapeIdlePanel
-// Source: src\com\tsuki\mai\p006ui\LandscapeIdlePanel.java
-// Imports (51):
+// Port target: com.tsuki.mai.p006ui.LandscapeIdlePanel
+// Java source: src\com\tsuki\mai\p006ui\LandscapeIdlePanel.java
+// Imports: 51 total, 7 android/platform
+// Key imports:
 //   android.content.Context
 //   android.graphics.Bitmap
 //   android.graphics.BitmapFactory
 //   androidx.compose.foundation.BorderModifierNodeElement
 //   androidx.compose.foundation.layout.Suki_930144
 //   androidx.compose.foundation.layout.Suki_32756f
-//   androidx.compose.foundation.layout.SupportEzdzcv6_eee0ac
+//   androidx.compose.foundation.layout.Support_eee0ac
 //   java.io.InputStream
 //   java.lang.ref.WeakReference
 //   java.util.Locale
-//   support.SupportUhkhm3qdn_117c78
-//   support.SupportA05t2pmh_8603db
-//   support.SupportF6rokew_26d7e9
-//   support.SupportG6qht2s_f472d8
-//   support.SupportAawjf6fh_e30dd9
-//   support.SupportValueof_a1f196
-//   support.SupportA05t2pmh_dab2b6
+//   support.Support_117c78
+//   support.Support_8603db
+//   support.Support_26d7e9
+//   support.Support_f472d8
+//   support.Support_e30dd9
+//   support.Support_a1f196
+//   support.Support_dab2b6
 //   support.Support_7dc2da
-//   support.SupportEquals_d2032f
-//   support.SupportInvoke_3c0529
-// Public methods (27):
+//   support.Support_d2032f
+//   support.Support_3c0529
+//   support.Support_635ea6
+//   support.Support_3c7454
+//   support.Support_d69b16
+//   support.Support_75f6ef
+//   support.Support_53f22f
+// Fields:
 //   CGCJaHsiIM
-//   GKq38MfC
 //   GNJJJSAf
-//   UHRdfFZU
-//   VjuiSz15
-//   applyPanelContentHeight
-//   buildLockedLandscapeOverlayModifier
-//   captureActivePanelState
-//   captureLayersList
-//   captureSelectedLayerState
-//   captureShowAddShapeState
-//   decorateRightPanelColumnModifier
-//   decorateRightRailItemModifier
+//   IIZXRTC
+//   PQeTSVc
+//   TmbWSdE
+//   be1UVu8
 //   gF9zmS4
-//   observeShowLayerOptions
-//   registerCurveCloseCallback
-//   render
-//   renderLandscapeCenterSpacer
-//   renderLeftRailLayerOptionsButton
-//   resolveCurveColumnArrangement
-//   resolveCurveGraphModifier
-//   resolveCurvePresetsArrangement
-//   resolveInnerCurveCanvasModifier
-//   resolvePanelContentArrangement
-//   resolveRightPanelOuterArrangement
-//   syncPanelState
-//   wrapRightRailClick
+//   w0KhwPmH4
+//   VjuiSz15
+//   UHRdfFZU
+//   GKq38MfC
+//   c3kDDFvK3
+//   sJLpDVHI
+//   hwGIq43
+//   rebHBOT7M
+// Public methods:
+//   CGCJaHsiIM()
+//   GKq38MfC(boolean z)
+//   GNJJJSAf(float f)
+//   UHRdfFZU(Support_a1f196 k0ByhRNIW, Support_705905 rminpd)
+//   VjuiSz15(Context context)
+//   applyPanelContentHeight(Support_1d9714 xxxbs8, float f)
+//   buildLockedLandscapeOverlayModifier(Object obj)
+//   captureActivePanelState(Object obj)
+//   captureLayersList(Object obj)
+//   captureSelectedLayerState(Object obj)
+//   captureShowAddShapeState(Object obj)
+//   decorateRightPanelColumnModifier(Support_1d9714 xxxbs8)
+//   decorateRightRailItemModifier(Support_1d9714 xxxbs8, String str, Support_7dc2da oeH2scV0n)
+//   gF9zmS4()
+//   observeShowLayerOptions()
+//   registerCurveCloseCallback(Support_7dc2da oeH2scV0n)
+//   render(Support_117c78 a9wpCYS)
+//   renderLandscapeCenterSpacer(Object obj, Support_117c78 a9wpCYS)
+//   renderLeftRailLayerOptionsButton(Support_117c78 a9wpCYS)
+//   resolveCurveColumnArrangement(Support_aa037e satmbpofb)
+//   resolveCurveGraphModifier(Support_1d9714 xxxbs8)
+//   resolveCurvePresetsArrangement(Support_aa037e satmbpofb)
+//   resolveInnerCurveCanvasModifier(Support_1d9714 xxxbs8)
+//   resolvePanelContentArrangement(Support_aa037e satmbpofb)
+//   resolveRightPanelOuterArrangement(Support_aa037e satmbpofb)
+//   syncPanelState()
+//   wrapRightRailClick(Support_7dc2da oeH2scV0n)
 
 namespace app.landscape_idle_panel
 
-// TODO: implement port of LandscapeIdlePanel
-pub fn placeholder() -> u64 { 0 }
+// TODO: port LandscapeIdlePanel from Java to Blood.
+pub fn landscape_idle_panel_entry() -> u64 { 0 }
+pub fn m_cgcjahsiim() -> u64 { 0 } // TODO: port CGCJaHsiIM
+pub fn m_gkq38mfc() -> u64 { 0 } // TODO: port GKq38MfC
+pub fn m_gnjjjsaf() -> u64 { 0 } // TODO: port GNJJJSAf
+pub fn m_uhrdffzu() -> u64 { 0 } // TODO: port UHRdfFZU
+pub fn m_vjuisz15() -> u64 { 0 } // TODO: port VjuiSz15
+pub fn m_applypanelcontentheight() -> u64 { 0 } // TODO: port applyPanelContentHeight
+pub fn m_buildlockedlandscapeoverlaymodifier() -> u64 { 0 } // TODO: port buildLockedLandscapeOverlayModifier
+pub fn m_captureactivepanelstate() -> u64 { 0 } // TODO: port captureActivePanelState
+pub fn m_capturelayerslist() -> u64 { 0 } // TODO: port captureLayersList
+pub fn m_captureselectedlayerstate() -> u64 { 0 } // TODO: port captureSelectedLayerState
+pub fn m_captureshowaddshapestate() -> u64 { 0 } // TODO: port captureShowAddShapeState
+pub fn m_decoraterightpanelcolumnmodifier() -> u64 { 0 } // TODO: port decorateRightPanelColumnModifier
+pub fn m_decoraterightrailitemmodifier() -> u64 { 0 } // TODO: port decorateRightRailItemModifier
+pub fn m_gf9zms4() -> u64 { 0 } // TODO: port gF9zmS4
+pub fn m_observeshowlayeroptions() -> u64 { 0 } // TODO: port observeShowLayerOptions
+pub fn m_registercurveclosecallback() -> u64 { 0 } // TODO: port registerCurveCloseCallback
+pub fn m_render() -> u64 { 0 } // TODO: port render
+pub fn m_renderlandscapecenterspacer() -> u64 { 0 } // TODO: port renderLandscapeCenterSpacer
+pub fn m_renderleftraillayeroptionsbutton() -> u64 { 0 } // TODO: port renderLeftRailLayerOptionsButton
+pub fn m_resolvecurvecolumnarrangement() -> u64 { 0 } // TODO: port resolveCurveColumnArrangement
+pub fn m_resolvecurvegraphmodifier() -> u64 { 0 } // TODO: port resolveCurveGraphModifier
+pub fn m_resolvecurvepresetsarrangement() -> u64 { 0 } // TODO: port resolveCurvePresetsArrangement
+pub fn m_resolveinnercurvecanvasmodifier() -> u64 { 0 } // TODO: port resolveInnerCurveCanvasModifier
+pub fn m_resolvepanelcontentarrangement() -> u64 { 0 } // TODO: port resolvePanelContentArrangement
+pub fn m_resolverightpanelouterarrangement() -> u64 { 0 } // TODO: port resolveRightPanelOuterArrangement
+pub fn m_syncpanelstate() -> u64 { 0 } // TODO: port syncPanelState
+pub fn m_wraprightrailclick() -> u64 { 0 } // TODO: port wrapRightRailClick
