@@ -7,14 +7,12 @@ import java.io.*;
 import java.nio.*;
 import java.nio.channels.FileChannel;
 import org.tensorflow.lite.Interpreter;
-import org.tensorflow.lite.gpu.GpuDelegate;
-import org.tensorflow.lite.nnapi.NnApiDelegate;
 
-/** Loads assets/frameflow/*.tflite; GPU, then NNAPI, then CPU (XNNPACK). */
+/** Runs the six FrameFlow models using the TensorFlow Lite CPU/XNNPACK runtime already in Suki. */
 public final class TFLiteNet implements Engine.Net {
   private final Interpreter[] nets = new Interpreter[6];
   private final ByteBuffer[] in = new ByteBuffer[6], out = new ByteBuffer[6];
-  public String delegate = "";
+  public String delegate = "CPU (XNNPACK)";
 
   public TFLiteNet(AssetManager assets) throws IOException {
     for (int i = 0; i < 6; i++) {
@@ -23,19 +21,11 @@ public final class TFLiteNet implements Engine.Net {
           FileInputStream s = new FileInputStream(f.getFileDescriptor())) {
         model = s.getChannel().map(FileChannel.MapMode.READ_ONLY, f.getStartOffset(), f.getDeclaredLength());
       }
-      for (int d = 0; nets[i] == null; d++) {
-        try {
-          Interpreter.Options o = new Interpreter.Options();
-          if (d == 0) o.addDelegate(new GpuDelegate());
-          else if (d == 1) o.addDelegate(new NnApiDelegate());
-          else o.setUseXNNPACK(true).setNumThreads(4);
-          nets[i] = new Interpreter(model, o);
-          delegate = d == 0 ? "GPU" : d == 1 ? "NNAPI" : "CPU";
-          Log.i("FrameFlow", "model " + i + " on " + delegate);
-        } catch (Throwable e) {
-          if (d >= 2) throw new IOException(e);
-        }
-      }
+      Interpreter.Options options = new Interpreter.Options()
+          .setUseXNNPACK(true)
+          .setNumThreads(4);
+      nets[i] = new Interpreter(model, options);
+      Log.i("FrameFlow", "model " + i + " on " + delegate);
       in[i] = ByteBuffer.allocateDirect(nets[i].getInputTensor(0).numBytes()).order(ByteOrder.nativeOrder());
       out[i] = ByteBuffer.allocateDirect(nets[i].getOutputTensor(0).numBytes()).order(ByteOrder.nativeOrder());
     }
@@ -48,5 +38,9 @@ public final class TFLiteNet implements Engine.Net {
     nets[i].run(in[i], out[i]);
     out[i].rewind();
     out[i].asFloatBuffer().get(y);
+  }
+
+  public void close() {
+    for (Interpreter net : nets) if (net != null) net.close();
   }
 }
