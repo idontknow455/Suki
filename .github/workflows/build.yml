@@ -1,7 +1,5 @@
 name: Build APK from recovered source
 on:
-  push:
-    branches: [ main ]
   workflow_dispatch:
 jobs:
   build:
@@ -12,13 +10,16 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
+      - name: Check recovered project
+        run: |
+          if [ ! -f recovered/apktool.yml ]; then
+            echo "::error::The original recovered APK project is not present. Restore the complete apktool decompile under recovered/ before building."
+            exit 1
+          fi
       - name: Tools
         run: |
-          curl -sL -o apktool.jar https://github.com/iBotPeaches/Apktool/releases/download/v2.11.1/apktool_2.11.1.jar
-          curl -sL -o uber-apk-signer.jar https://github.com/patrickfav/uber-apk-signer/releases/download/v1.3.0/uber-apk-signer-1.3.0.jar
-      - name: Check recovered tree
-        run: |
-          if [ ! -f recovered/apktool.yml ]; then echo "::error::recovered/apktool.yml missing - re-decompile original APK with apktool d"; exit 1; fi
+          curl -fsSL -o apktool.jar https://github.com/iBotPeaches/Apktool/releases/download/v2.11.1/apktool_2.11.1.jar
+          curl -fsSL -o uber-apk-signer.jar https://github.com/patrickfav/uber-apk-signer/releases/download/v1.3.0/uber-apk-signer-1.3.0.jar
       - name: Build
         run: java -jar apktool.jar b recovered -o Suki_unsigned.apk
       - name: Sign
@@ -27,3 +28,4 @@ jobs:
         with:
           name: Suki-apk
           path: signed_out/*.apk
+          if-no-files-found: error

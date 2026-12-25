@@ -1,10 +1,7 @@
-# Suki (Clean Port Workspace)
+# Suki
 
-Deobfuscated reference source extracted for rewriting in Blood.
+Android editing-app source workspace for the `com.tsuki.mai` application.
 
-- `src/com/tsuki/mai/` — 58 real app classes
-- `src/p000/` — referenced deobfuscated dependency classes (298 copied)
-- `docs/` — context dumps
-- `deobf-mapping.txt` — synthetic rename map (if generated)
+The tracked Java files under `src/com/tsuki/mai/` are recovered/decompiled reference sources. This checkout does **not** currently include the complete original Android project (the original manifest/resources and required dependency classes are missing), so it cannot yet reproduce the original installable APK by itself.
 
-Original developer names are unrecoverable without ProGuard/R8 mapping.txt.
+The experimental Blood rewrite, Blood benchmark projects, and Blood-specific workflow scaffolding have been removed. The app's existing package namespace and the existing workflow name are retained.

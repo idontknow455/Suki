@@ -1,4 +1,5 @@
-ｽｻｽｿ*.apk
+*.apk
+*.aab
 *.zip
 *.so
 recovered/
@@ -8,6 +9,8 @@ suki-renamed/
 base_model/
 __pycache__/
 deobf/
-*.apk
 rosal-out/
 build-tools/
+.gradle/
+.idea/
+**/build/

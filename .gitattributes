@@ -5,5 +5,3 @@ deobf/** linguist-vendored=true
 mapping/** linguist-documentation=true
 tools/** linguist-documentation=true
 docs/** linguist-documentation=true
-*.blood linguist-language=Blood
-*.blood linguist-detectable=true

@@ -1,6 +1,0 @@
-// Rewritten from: src\com\tsuki\mai\security\NativeGuardBridge.java
-// Java: com.tsuki.mai.security.NativeGuardBridge
-// Kind: pure | imports: 0 | android: 0
-// Rewritten at: 2026-12-24T22:49:48.982521Z
-
-namespace app.native_guard_bridge
