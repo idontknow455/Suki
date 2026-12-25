@@ -4,22 +4,43 @@ on:
     branches:
       - "tmp/apk-tools"
 jobs:
-  tools:
+  frameflow-dex:
     runs-on: ubuntu-latest
     steps:
-      - name: Download pinned tools
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - name: Build FrameFlow and create its DEX payload
+        shell: bash
         run: |
-          mkdir -p tools/jadx
-          curl -fsSL https://github.com/iBotPeaches/Apktool/releases/download/v3.0.3/apktool_3.0.3.jar -o tools/apktool.jar
-          echo "dbf930b076c6b9be08d57c449cacefc3bdd6b71ebd59b3066fc0e1f5b14f9423  tools/apktool.jar" | sha256sum -c -
-          curl -fsSL https://github.com/skylot/jadx/releases/download/v1.5.6/jadx-1.5.6.zip -o tools/jadx.zip
-          unzip -q tools/jadx.zip -d tools/jadx
-          rm tools/jadx.zip
-          curl -fsSL https://github.com/patrickfav/uber-apk-signer/releases/download/v1.3.0/uber-apk-signer-1.3.0.jar -o tools/uber-apk-signer.jar
-          echo "e1299fd6fcf4da527dd53735b56127e8ea922a321128123b9c32d619bba1d835  tools/uber-apk-signer.jar" | sha256sum -c -
+          set -euo pipefail
+          gradle -p frameflow-android assembleRelease --no-daemon
+          AAR="$(find frameflow-android/build/outputs/aar -name '*release.aar' -type f | head -n1)"
+          test -n "$AAR"
+          mkdir -p work/aar work/out payload/assets/frameflow
+          unzip -q "$AAR" classes.jar -d work/aar
+          D8="$(find "$HOME/.gradle/caches/modules-2/files-2.1/com.android.tools/r8" -name 'r8-*.jar' -type f | sort -V | tail -n1)"
+          TFLITE="$(find "$HOME/.gradle/caches/modules-2/files-2.1/org.tensorflow/tensorflow-lite/2.16.1" -name '*.jar' -type f | head -n1)"
+          ANDROID_JAR="$ANDROID_HOME/platforms/android-34/android.jar"
+          test -f "$D8"
+          test -f "$TFLITE"
+          test -f "$ANDROID_JAR"
+          java -cp "$D8" com.android.tools.r8.D8 \
+            --min-api 26 \
+            --lib "$ANDROID_JAR" \
+            --classpath "$TFLITE" \
+            --output work/out \
+            work/aar/classes.jar
+          cp work/out/classes.dex payload/classes4.dex
+          cp frameflow-android/src/main/assets/frameflow/*.tflite payload/assets/frameflow/
+          test "$(find payload/assets/frameflow -name '*.tflite' | wc -l)" -eq 6
+          unzip -t "$AAR"
+          ls -lh payload/classes4.dex payload/assets/frameflow/*
       - uses: actions/upload-artifact@v4
         with:
-          name: temporary-apk-analysis-tools
-          path: tools/
+          name: frameflow-apk-payload
+          path: payload/
           retention-days: 1
           if-no-files-found: error
