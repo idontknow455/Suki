@@ -1,31 +1,110 @@
 name: Build APK from recovered source
 on:
   workflow_dispatch:
+
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 35
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-java@v5
         with:
           distribution: temurin
-          java-version: 17
-      - name: Check recovered project
+          java-version: '17'
+
+      - name: Download and verify the original Suki APK
+        shell: bash
+        env:
+          SOURCE_ARCHIVE_URL: https://github.com/${{ github.repository }}/releases/download/suki-original-base/Suki-base.zip
         run: |
-          if [ ! -f recovered/apktool.yml ]; then
-            echo "::error::The original recovered APK project is not present. Restore the complete apktool decompile under recovered/ before building."
-            exit 1
-          fi
-      - name: Tools
+          set -euo pipefail
+          mkdir -p work/original
+          curl -fL --retry 3 --retry-delay 2 "$SOURCE_ARCHIVE_URL" -o work/Suki-base.zip
+          printf '%s  %s\n' '520d0afe7f4c01f8e0849f0593a02c7226a78fcbd99a3f81f44910a5e0634411' 'work/Suki-base.zip' | sha256sum --check -
+          mapfile -t APK_ENTRIES < <(unzip -Z1 work/Suki-base.zip | grep -Ei '\.apk$')
+          test "${#APK_ENTRIES[@]}" -eq 1
+          unzip -p work/Suki-base.zip "${APK_ENTRIES[0]}" > work/original/Suki-original.apk
+          printf '%s  %s\n' 'ed871ff67cf57200b4000232fc50412257b23384e4a0f82a24cab785f5fd369c' 'work/original/Suki-original.apk' | sha256sum --check -
+
+      - name: Download pinned APK tools
+        shell: bash
         run: |
-          curl -fsSL -o apktool.jar https://github.com/iBotPeaches/Apktool/releases/download/v2.11.1/apktool_2.11.1.jar
-          curl -fsSL -o uber-apk-signer.jar https://github.com/patrickfav/uber-apk-signer/releases/download/v1.3.0/uber-apk-signer-1.3.0.jar
-      - name: Build
-        run: java -jar apktool.jar b recovered -o Suki_unsigned.apk
-      - name: Sign
-        run: java -jar uber-apk-signer.jar --apks Suki_unsigned.apk --out signed_out
-      - uses: actions/upload-artifact@v4
+          set -euo pipefail
+          mkdir -p tools
+          curl -fL --retry 3 https://github.com/iBotPeaches/Apktool/releases/download/v3.0.3/apktool_3.0.3.jar -o tools/apktool.jar
+          printf '%s  %s\n' 'dbf930b076c6b9be08d57c449cacefc3bdd6b71ebd59b3066fc0e1f5b14f9423' 'tools/apktool.jar' | sha256sum --check -
+          curl -fL --retry 3 https://github.com/patrickfav/uber-apk-signer/releases/download/v1.3.0/uber-apk-signer-1.3.0.jar -o tools/uber-apk-signer.jar
+          printf '%s  %s\n' 'e1299fd6fcf4da527dd53735b56127e8ea922a321128123b9c32d619bba1d835' 'tools/uber-apk-signer.jar' | sha256sum --check -
+
+      - name: Decode the original app and register FrameFlow in selected-layer Tools
+        shell: bash
+        run: |
+          set -euo pipefail
+          java -jar tools/apktool.jar d -f work/original/Suki-original.apk -o work/decoded
+          grep -q 'package="com.tsuki.mai"' work/decoded/AndroidManifest.xml
+          grep -q 'versionCode: 46' work/decoded/apktool.yml
+          python3 scripts/patch_frameflow.py --decoded work/decoded --patch-dir patches/frameflow
+
+      - name: Compile FrameFlow against Suki's bundled LiteRT API
+        shell: bash
+        run: |
+          set -euo pipefail
+          gradle -p frameflow-android assembleRelease --no-daemon
+          AAR="$(find frameflow-android/build/outputs/aar -name '*release.aar' -type f -print -quit)"
+          TFLITE_AAR="$(find "$HOME/.gradle/caches/modules-2/files-2.1/org.tensorflow/tensorflow-lite/2.16.1" -name '*.aar' -type f -print -quit)"
+          D8="$(find "$ANDROID_HOME/build-tools" -path '*/lib/d8.jar' -type f | sort -V | tail -n1)"
+          ANDROID_JAR="$(find "$ANDROID_HOME/platforms" -path '*/android.jar' -type f | sort -V | tail -n1)"
+          test -n "$AAR" && test -f "$TFLITE_AAR" && test -f "$D8" && test -f "$ANDROID_JAR"
+          mkdir -p work/frameflow/aar work/frameflow/cp work/frameflow/dex
+          unzip -p "$AAR" classes.jar > work/frameflow/aar/classes.jar
+          unzip -p "$TFLITE_AAR" classes.jar > work/frameflow/cp/tensorflow-lite.jar
+          java -cp "$D8" com.android.tools.r8.D8 \
+            --min-api 26 \
+            --lib "$ANDROID_JAR" \
+            --classpath work/frameflow/cp/tensorflow-lite.jar \
+            --output work/frameflow/dex \
+            work/frameflow/aar/classes.jar
+          test -s work/frameflow/dex/classes.dex
+          cp work/frameflow/dex/classes.dex work/decoded/classes4.dex
+          mkdir -p work/decoded/assets/frameflow
+          cp frameflow-android/src/main/assets/frameflow/*.tflite work/decoded/assets/frameflow/
+          test "$(find work/decoded/assets/frameflow -name '*.tflite' | wc -l)" -eq 6
+
+      - name: Build the original Suki APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          java -jar tools/apktool.jar b -j 4 --no-crunch work/decoded -o work/Suki-unsigned.apk
+          test -s work/Suki-unsigned.apk
+
+      - name: Sign and verify Suki APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          java -jar tools/uber-apk-signer.jar --apks work/Suki-unsigned.apk --out work/signed
+          SIGNED_APK="$(find work/signed -maxdepth 1 -name '*.apk' -type f -print -quit)"
+          test -n "$SIGNED_APK"
+          APKSIGNER="$(find "$ANDROID_HOME/build-tools" -name apksigner -type f | sort -V | tail -n1)"
+          ZIPALIGN="$(find "$ANDROID_HOME/build-tools" -name zipalign -type f | sort -V | tail -n1)"
+          AAPT="$(find "$ANDROID_HOME/build-tools" -name aapt -type f | sort -V | tail -n1)"
+          test -x "$APKSIGNER" && test -x "$ZIPALIGN" && test -x "$AAPT"
+          "$ZIPALIGN" -c 4 "$SIGNED_APK"
+          CERTS="$("$APKSIGNER" verify --verbose --print-certs "$SIGNED_APK")"
+          printf '%s\n' "$CERTS"
+          printf '%s\n' "$CERTS" | grep -Fqi '1e08a903aef9c3a721510b64ec764d01d3d094eb954161b62544ea8f187b5953'
+          "$AAPT" dump badging "$SIGNED_APK" | grep -F "package: name='com.tsuki.mai' versionCode='46' versionName='1.7.2'"
+          unzip -p "$SIGNED_APK" classes4.dex | strings | grep -q 'FrameFlowActivity'
+          for model in block0 block1 block2 block3 block4 encode; do
+            unzip -l "$SIGNED_APK" "assets/frameflow/$model.tflite" | grep -q "$model.tflite"
+          done
+          mkdir -p dist
+          cp "$SIGNED_APK" dist/Suki.apk
+          ls -lh dist/Suki.apk
+
+      - uses: actions/upload-artifact@v5
         with:
           name: Suki-apk
-          path: signed_out/*.apk
+          path: dist/Suki.apk
           if-no-files-found: error
