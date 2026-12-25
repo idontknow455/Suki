@@ -50,11 +50,11 @@ def main() -> int:
         "assets/frameflow/block4.tflite",
         "assets/frameflow/encode.tflite",
     ]
-    anchor = "- assets/roto/magic_touch.tflite\\n"
-    if not all(f"- {entry}\\n" in yml for entry in model_entries):
+    anchor = "- assets/roto/magic_touch.tflite\n"
+    if not all(f"- {entry}\n" in yml for entry in model_entries):
         if yml.count(anchor) != 1:
             raise RuntimeError("cannot safely update Apktool doNotCompress entries")
-        additions = "".join(f"- {entry}\\n" for entry in model_entries)
+        additions = "".join(f"- {entry}\n" for entry in model_entries)
         yml = yml.replace(anchor, anchor + additions, 1)
         apktool_yml.write_text(yml, encoding="utf-8")
 
