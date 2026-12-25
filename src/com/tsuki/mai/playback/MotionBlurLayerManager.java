@@ -1045,7 +1045,7 @@ public final class MotionBlurLayerManager {
     /* JADX WARN: Type inference failed for: r2v1, types: [java.util.Set] */
     /* JADX WARN: Type inference failed for: r2v3, types: [java.util.HashSet] */
     public static final float getEffectiveMaxShutter(Support_45c9ae cIEeezFy) {
-        ?? hashSet;
+        Object hashSet;
         if (cIEeezFy == null) {
             return 0.0f;
         }
@@ -1237,7 +1237,7 @@ public final class MotionBlurLayerManager {
     public static boolean oS1pctgTVU(Object obj, String str) {
         boolean z;
         Support_4cf088 ndaDDcDTmbWSdE;
-        ?? r3;
+        Object r3;
         Set set;
         Support_d3f392 xuhrwx0hgHwGIq43 = hwGIq43(obj);
         boolean z2 = true;

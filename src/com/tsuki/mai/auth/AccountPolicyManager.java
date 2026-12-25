@@ -334,9 +334,9 @@ public final class AccountPolicyManager {
     /* JADX WARN: Type inference failed for: r3v1, types: [boolean] */
     /* JADX WARN: Type inference failed for: r3v3 */
     private void performSyncInternal(boolean z, boolean z2) {
-        ?? r13;
+        Object r13;
         String message;
-        ?? r3 = 0;
+        Object r3 = 0;
         FirebaseAuthRestClient.SessionResult sessionResultEnsureValidSession = FirebaseAuthRestClient.ensureValidSession(this.appContext, this.store, false);
         if (sessionResultEnsureValidSession.status == FirebaseAuthRestClient.Status.USER_DISABLED) {
             String strFetchBanReasonFallback = fetchBanReasonFallback(this.store.getUid(), "Your account has been permanently banned.");
@@ -510,9 +510,9 @@ public final class AccountPolicyManager {
     /* JADX WARN: Type inference failed for: r4v9 */
     /* JADX INFO: renamed from: lambda$requestLinkCode$7$com-tsuki-tsuki-auth-AccountPolicyManager */
     /* synthetic */ void m20x5c508f5d(final CodeCallback codeCallback, boolean z) {
-        ?? r4;
+        Object r4;
         Throwable th;
-        final ?? r5;
+        final Object r5;
         final String message;
         final String str;
         final String str2;

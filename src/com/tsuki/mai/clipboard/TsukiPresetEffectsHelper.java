@@ -2470,7 +2470,7 @@ public final class TsukiPresetEffectsHelper {
         a9wpCYS2.rinpGNjq6(1383689744);
         Support_26d7e9 ag92vGOx1 = Support_26d7e9.f6rOkeW;
         Support_1d9714 xxxbs8QLct9R1Ik = androidx.compose.foundation.layout.Support_eee0ac.qLct9R1Ik(Suki_32756f.UgSSdblux(ag92vGOx1, 1.0f), 14.0f, 0.0f, 14.0f, 8.0f, 2);
-        ?? r8 = 0;
+        Object r8 = 0;
         Support_26b5b3 wf0ukyyF6rOkeW = Support_3e9484.f6rOkeW(new Support_713fd1(6.0f, true, new Support_e5e3ca(3, false ? 1 : 0)), Support_dab2b6.O6GpiiET, a9wpCYS2, 54);
         int iHashCode = Long.hashCode(a9wpCYS2.UhKhm3qDn);
         Support_0b671b sLvc5MhYzolvGg = a9wpCYS2.yzolvGg();
@@ -2490,7 +2490,7 @@ public final class TsukiPresetEffectsHelper {
         Support_730b25.qLct9R1Ik(a9wpCYS2, Support_5c7f72.ul9uLJUM, xxxbs8HnbcH);
         int iMin = Math.min(iMax, 5);
         int i2 = 0;
-        ?? r0 = a9wpCYS2;
+        Object r0 = a9wpCYS2;
         while (i2 < iMin) {
             r0.rinpGNjq6(1383689760);
             Support_85cffe tjvwlVarWhjgU = Support_ed8c25.whjgU(8.0f);
