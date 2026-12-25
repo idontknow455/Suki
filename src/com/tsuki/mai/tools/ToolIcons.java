@@ -13,7 +13,7 @@ import android.widget.LinearLayout;
 /* JADX INFO: loaded from: classes3.dex */
 public final class ToolIcons {
     public static final int ICON_GENERIC = 3;
-    public static final int ICON_LUMINAR = 1;
+    public static final int ICON_FRAMEFLOW = 1;
     public static final int ICON_NEWTON = 2;
 
     private ToolIcons() {
