@@ -38,6 +38,26 @@ def main() -> int:
     if missing:
         raise RuntimeError("not a complete original Suki Apktool project: " + ", ".join(missing))
 
+    # FrameFlow maps models with AssetManager.openFd(), so keep all six
+    # model entries uncompressed in the rebuilt APK.
+    apktool_yml = root / "apktool.yml"
+    yml = apktool_yml.read_text(encoding="utf-8")
+    model_entries = [
+        "assets/frameflow/block0.tflite",
+        "assets/frameflow/block1.tflite",
+        "assets/frameflow/block2.tflite",
+        "assets/frameflow/block3.tflite",
+        "assets/frameflow/block4.tflite",
+        "assets/frameflow/encode.tflite",
+    ]
+    anchor = "- assets/roto/magic_touch.tflite\\n"
+    if not all(f"- {entry}\\n" in yml for entry in model_entries):
+        if yml.count(anchor) != 1:
+            raise RuntimeError("cannot safely update Apktool doNotCompress entries")
+        additions = "".join(f"- {entry}\\n" for entry in model_entries)
+        yml = yml.replace(anchor, anchor + additions, 1)
+        apktool_yml.write_text(yml, encoding="utf-8")
+
     manifest = root / "AndroidManifest.xml"
     xml = manifest.read_text(encoding="utf-8")
     if 'package="com.tsuki.mai"' not in xml:
