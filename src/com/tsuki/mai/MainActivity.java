@@ -16,7 +16,6 @@ import com.tsuki.mai.p006ui.CreditsBridge;
 import com.tsuki.mai.p006ui.ThemeColorManager;
 import com.tsuki.mai.p006ui.TsukiUiKit;
 import com.tsuki.mai.playback.FrameStepManager;
-import com.tsuki.mai.tools.LuminarTools;
 import java.io.File;
 import java.lang.ref.WeakReference;
 import java.util.HashSet;
@@ -239,7 +238,6 @@ public final class MainActivity extends TsukiMainBase {
         if (!(Support_019c81.ezDzCv6 instanceof Support_94e18d)) {
             Support_019c81.ezDzCv6 = new Support_94e18d(rqxaqqJFnKp);
         }
-        LuminarTools.ensureInstalled(this);
         Support_cb52b9.whjgU.ul9uLJUM(this);
         Support_69b418 bw8tfpp = Support_b7adf3.f6rOkeW;
         NetworkCallback_2ac33d gugbw1my = Support_b7adf3.AAWjF6fH;

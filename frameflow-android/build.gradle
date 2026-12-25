@@ -1,0 +1,15 @@
+plugins { id 'com.android.application' version '8.5.2' }
+android {
+  namespace 'com.tsuki.mai.tools.frameflow'
+  compileSdk 34
+  defaultConfig { applicationId 'com.tsuki.frameflow'; minSdk 26; targetSdk 34; versionCode 1; versionName '1.0'
+    ndk { abiFilters 'arm64-v8a', 'armeabi-v7a' } }
+  sourceSets { main.java { srcDirs = ['../src']; include '**/tools/frameflow/**' } }
+  androidResources { noCompress 'tflite' }
+  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies {
+  implementation 'org.tensorflow:tensorflow-lite:2.16.1'
+  implementation 'org.tensorflow:tensorflow-lite-gpu:2.16.1'
+  implementation 'org.tensorflow:tensorflow-lite-gpu-api:2.16.1'
+}
