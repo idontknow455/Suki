@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: 17
@@ -18,19 +18,20 @@ jobs:
           set -euo pipefail
           gradle -p frameflow-android assembleRelease --no-daemon
           AAR="$(find frameflow-android/build/outputs/aar -name '*release.aar' -type f | head -n1)"
-          test -n "$AAR"
-          mkdir -p work/aar work/out payload/assets/frameflow
-          unzip -q "$AAR" classes.jar -d work/aar
-          D8="$(find "$HOME/.gradle/caches/modules-2/files-2.1/com.android.tools/r8" -name 'r8-*.jar' -type f | sort -V | tail -n1)"
-          TFLITE="$(find "$HOME/.gradle/caches/modules-2/files-2.1/org.tensorflow/tensorflow-lite/2.16.1" -name '*.jar' -type f | head -n1)"
-          ANDROID_JAR="$ANDROID_HOME/platforms/android-34/android.jar"
+          TFLITE_AAR="$(find "$HOME/.gradle/caches/modules-2/files-2.1/org.tensorflow/tensorflow-lite/2.16.1" -name '*.aar' -type f | head -n1)"
+          D8="$(find "$ANDROID_HOME/build-tools" -path '*/lib/d8.jar' -type f | sort -V | tail -n1)"
+          ANDROID_JAR="$(find "$ANDROID_HOME/platforms" -path '*/android.jar' -type f | sort -V | tail -n1)"
+          test -f "$AAR"
+          test -f "$TFLITE_AAR"
           test -f "$D8"
-          test -f "$TFLITE"
           test -f "$ANDROID_JAR"
+          mkdir -p work/aar work/out work/cp payload/assets/frameflow
+          unzip -q "$AAR" classes.jar -d work/aar
+          unzip -p "$TFLITE_AAR" classes.jar > work/cp/tensorflow-lite.jar
           java -cp "$D8" com.android.tools.r8.D8 \
             --min-api 26 \
             --lib "$ANDROID_JAR" \
-            --classpath "$TFLITE" \
+            --classpath work/cp/tensorflow-lite.jar \
             --output work/out \
             work/aar/classes.jar
           cp work/out/classes.dex payload/classes4.dex
