@@ -1,16 +1,11 @@
-# FrameFlow integration status
+# FrameFlow integration
 
-FrameFlow is kept as an Android library in the existing application namespace:
-`com.tsuki.mai.tools.frameflow`.
+FrameFlow is integrated into the existing Suki application (`com.tsuki.mai`), not shipped as a separate launcher app.
 
-- It is not configured as a separate launcher app.
-- The FrameFlow TensorFlow Lite model assets are stored in
-  `frameflow-android/src/main/assets/frameflow/`.
-- The library build is checked by the **FrameFlow Android Library** workflow.
+- The layer Tools registry adds FrameFlow beside the existing video-layer tools.
+- Its visibility uses the same eligibility flag as Roto Brush, so it is shown only for supported video layers.
+- `FrameFlowActivity` is declared in the original APK manifest and its implementation is compiled into the additional DEX by the APK workflow.
+- The six models are stored in `frameflow-android/src/main/assets/frameflow/`.
+- The implementation reuses the TensorFlow Lite/LiteRT classes and native runtime already present in the original Suki APK. The module declares that API as `compileOnly` to avoid packaging another copy.
 
-The current repository still lacks the original Suki Android host project
-(manifest, resources, and the original build/dependency setup). Therefore this
-library can be built independently, but its Activity cannot yet be added to the
-original editor's navigation or shipped as part of the original Suki APK from
-this checkout alone. That host wiring must be done against the complete recovered
-app project; it should not be replaced with a second standalone application ID.
+The original APK archive is supplied once as the `Suki-base.zip` release asset (tag `suki-original-base`). The **Build APK from recovered source** workflow verifies the source hash, decodes the original app, applies the minimal smali/manifest patch, builds and signs the installable APK.
